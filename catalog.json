@@ -1,6 +1,198 @@
 {
   "rows": [
     {
+      "id": "251011",
+      "url": "https://libertycity.net/files/gta-6/251011-realistic-muzzle-effects.html",
+      "name": "Realistic Muzzle Effects",
+      "description": "Download Realistic Muzzle Effects for GTA 6. Fath’s Muzzle Blast is a visual enhancement mod for GTA VI that makes gunfire effects more detailed and realistic. Every shot produces a narrow, pale jet of smoke that bursts out of the barrel, expands, disperses and disappears within a fraction ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_847659.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_795062.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_458290.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_668282.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_312465.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_545778.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_573385.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_227198.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_403583.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_225303.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-muzzle-blast-realistichnye_1797968501_786687.webp"
+      ],
+      "notes": [
+        "Fath’s Muzzle Blast is a visual enhancement mod for GTA VI that makes gunfire effects more detailed and realistic. Every shot produces a narrow, pale jet of smoke that bursts out of the barrel, expands, disperses and disappears within a fraction of a second. At the same time, the air behind the muzzle visibly distorts, creating an effect similar to high-speed footage. The effects respond to different weapon attachments: suppressors produce a tighter smoke jet and release additional smoke through the ejection port, while muzzle brakes and compensators direct smoke out to the sides. Weapons also heat up during sustained firing, producing wisps of rising smoke and visible heat shimmer above the barrel. After approximately one hundred consecutive rounds, the barrel or suppressor begins to glow from the heat and can eventually become red-hot. These effects apply not only to the player's weapons but also to firearms used by police officers, gang members and pedestrians. The mod works in both first-person and third-person views and follows the game's slow-motion effects, allowing you to watch the muzzle blast in greater detail."
+      ],
+      "features": [
+        "Fast, narrow smoke jets coming directly out of the muzzle.",
+        "Special suppressor effects, including smoke from the ejection port.",
+        "Muzzle brakes and compensators direct smoke to both sides.",
+        "Realistic air distortion without additional glowing rings or halos.",
+        "Weapon heating during sustained firing, with smoke and heat shimmer.",
+        "Barrel and suppressor glow after prolonged firing.",
+        "Effects for NPC weapons, including police, gangs and bystanders.",
+        "First-person and third-person support.",
+        "Effects follow the game's slow-motion mode."
+      ],
+      "configuration": [
+        "After the first launch, MuzzleBlast.ini is automatically created next to the ASI file. It contains explanations for all available settings, including smoke, air distortion, dust, lingering effects, heat, glow, NPC weapons, effect range and more. A value of 1 represents the normal intensity, 0.4 provides a more realistic level, and 0 disables the corresponding effect. Changes take effect while playing.",
+        "Known Limitations:",
+        "Tested on the Xbox Series 1.0.2.1 version of GTA VI. On other versions, the mod may not recognize compensators or follow slow motion.",
+        "Air distortion requires Windows 11. Smoke and glow effects still work on Windows 10 (version 2004 or newer).",
+        "Smoke is rendered over the game image. It is hidden behind walls, vehicles and your character, but may remain visible through small objects such as thin poles or other people.",
+        "If something goes wrong, check MuzzleBlast.log in the mods folder for details."
+      ],
+      "requirements": [
+        "GTA VI for PC.",
+        "Vodka Launcher.",
+        "ViceHook version 0.3.2 or newer."
+      ],
+      "installation": [
+        "Close the game.",
+        "In Vodka Launcher, open the Mods section and click Open folder .",
+        "If ViceHook is not installed yet, place ViceHook.dll version 0.3.2 or newer into the opened folder.",
+        "Copy MuzzleBlast.asi from the archive into the same folder.",
+        "Launch the game.",
+        "Uninstallation: Delete MuzzleBlast.asi and MuzzleBlast.ini."
+      ]
+    },
+    {
+      "id": "251013",
+      "url": "https://libertycity.net/files/gta-6/251013-protocol-burnout-ffb-wheel-control.html",
+      "name": "Protocol: Burnout — FFB Wheel Control",
+      "description": "Download Protocol: Burnout — FFB Wheel Control for GTA 6. Protocol: Burnout is a GTA VI mod designed to provide a more immersive driving experience with advanced Force Feedback and comprehensive support for steering wheels and other driving peripherals. The mod supports steering wheels, pedals, gear shi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/protocol-burnout-upravlenie-ruljom-s_1797969952_491302.webp"
+      ],
+      "notes": [
+        "Protocol: Burnout is a GTA VI mod designed to provide a more immersive driving experience with advanced Force Feedback and comprehensive support for steering wheels and other driving peripherals. The mod supports steering wheels, pedals, gear shifters and additional accessories, allowing players to customize their driving setup. Adjustable steering and road effects provide configurable force feedback, while both automatic and manual transmissions are available. Other features include custom button mapping across multiple devices, vehicle controls, driving assists, and a built-in configuration menu with an on-screen HUD. The mod runs through Vodka and does not require any additional software."
+      ],
+      "installation": [
+        "Close GTA VI and Vodka.",
+        "Extract the archive and run Install.cmd. The default installation directory is E:\\vodka-win64. To specify a different location, use:",
+        "powershell -ExecutionPolicy Bypass -File .\\Install.ps1 -VodkaDir \"YOUR VODKA FOLDER\"",
+        "Launch the game through Vodka. Open the mod menu with F9 or RB/R1 + D-pad Down on a gamepad.",
+        "The installer backs up the previous module and the complete configuration. Existing button bindings, device calibration and Force Feedback settings are preserved. Avoid running another wheel-control plugin alongside this mod. To restore the previous installation, run Rollback.ps1 -BackupDir \"BACKUP FOLDER\". Backups are stored in Vodka's FBX-backups folder."
+      ]
+    },
+    {
+      "id": "251014",
+      "url": "https://libertycity.net/files/gta-6/251014-subwoofer-mtx-subwoofer-for-schafter-s.html",
+      "name": "SUBWOOFER++ — MTX Subwoofer for Schafter S [First Version]",
+      "description": "Download SUBWOOFER++ — MTX Subwoofer for Schafter S [First Version] for GTA 6. SUBWOOFER++ is a GTA VI mod that lets you install a real 30 cm MTX subwoofer in the trunk of the Schafter S. Turn on the radio, open the trunk and enjoy powerful bass coming directly from your vehicle. The subwoofer plays the same music as the ca...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/subwoofer-sabvufer-mtx-dlja-schafter-s_1797970384_411440.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/subwoofer-sabvufer-mtx-dlja-schafter-s_1797970384_872048.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/subwoofer-sabvufer-mtx-dlja-schafter-s_1797970384_750323.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/subwoofer-sabvufer-mtx-dlja-schafter-s_1797970384_978715.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/subwoofer-sabvufer-mtx-dlja-schafter-s_1797970384_639420.webp"
+      ],
+      "notes": [
+        "SUBWOOFER++ is a GTA VI mod that lets you install a real 30 cm MTX subwoofer in the trunk of the Schafter S. Turn on the radio, open the trunk and enjoy powerful bass coming directly from your vehicle. The subwoofer plays the same music as the car radio, with stronger bass when the doors and trunk are open. Its sound is spatially positioned around the vehicle and gradually fades as you move away, with a range of up to 80 metres. Music continues playing even after you leave the car, including when the engine is switched off. Custom music folders used by the Custom Radio mod are also supported. The subwoofer cone moves in time with the bass, while the car body starts vibrating at volume level 10 and above when the trunk is closed. A dedicated control also allows you to open or close all four doors and the trunk at once. The built-in menu features an animated spectrum that reacts to the music, volume adjustment from 0 to 14, power display up to 1250 W RMS, frequency adjustment from 50 to 300 Hz, and separate gain controls for interior and exterior sound. The subwoofer, vibrations and radio can each be enabled or disabled. Your settings and installed subwoofer are saved between sessions."
+      ],
+      "controls": [
+        "Open trunk: LT + Y .",
+        "Inside the vehicle: Left Arrow + Y .",
+        "Keyboard: F8 .",
+        "Up/Down — select an option; Left/Right — adjust its value; B — close the menu."
+      ],
+      "requirements": [
+        "GTA VI PC version 1.0.2.1, launched through VODKA.",
+        "VISE version 0.9.0 or a newer 0.9 release (tested with 0.9.0).",
+        ".NET 10 Desktop Runtime x64 — download from Microsoft's website.",
+        "Schafter S vehicle.",
+        "Installation via 6Mods:",
+        "Close the game.",
+        "Click Install with 6Mods on the mod page.",
+        "Make sure the selected VISE folder is the one used by VODKA, then click INSTALL .",
+        "Install .NET 10 Desktop Runtime x64 if it is not already installed.",
+        "Launch GTA VI through VODKA.",
+        "6Mods may display a warning that the mod contains an executable program. This is normal: MixeurSchafter.exe is the audio mixer responsible for playing the bass. It starts automatically with the game and shuts down when the game closes.",
+        "Manual Installation:",
+        "Close the game.",
+        "Download and extract the archive.",
+        "Copy the mods, plugins and scripts folders into %LOCALAPPDATA%\\VODKA.",
+        "Confirm the folder merge.",
+        "Install .NET 10 Desktop Runtime x64 and launch the game through VODKA.",
+        "First Use:",
+        "Find a Schafter S and open its trunk.",
+        "Press LT + Y or F8 to install the subwoofer.",
+        "Get inside, turn on the radio and increase the volume.",
+        "If the bass is out of sync with the music, adjust the SYNC setting in the menu. Lower the value if the bass arrives too early, or increase it if it arrives too late.",
+        "Updating: close the game and install the new version using the same method. Your settings will be preserved.",
+        "Subwoofer Not Playing Sound?",
+        "Make sure .NET 10 Desktop Runtime x64 is installed.",
+        "Check that SUBWOOFER is enabled and VOLUME is not set to 0.",
+        "Try changing the radio station, as some tracks are not recognized.",
+        "If the issue persists, contact the author in the comments and attach VODKAlogsmtx-radio-schafter.log.",
+        "Important: this mod is for single-player only and currently supports the Schafter S exclusively. Spotify and online radio are not supported. This is an experimental first release, and the author welcomes bug reports."
+      ]
+    },
+    {
+      "id": "251009",
+      "url": "https://libertycity.net/files/gta-6/251009-carl-johnson-in-gta-6.html",
+      "name": "Carl Johnson in GTA 6",
+      "description": "Download Carl Johnson in GTA 6 for GTA 6. Carl “CJ” Johnson from Grand Theft Auto: San Andreas can now become your playable character in GTA VI. This mod lets you reunite with the legendary protagonist and enjoy a nostalgic experience while exploring the world of Leonida as a familiar fa...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/karl-dzhonson-v-gta-6_1797967070_93241.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/karl-dzhonson-v-gta-6_1797967070_911262.webp"
+      ],
+      "notes": [
+        "Carl “CJ” Johnson from Grand Theft Auto: San Andreas can now become your playable character in GTA VI. This mod lets you reunite with the legendary protagonist and enjoy a nostalgic experience while exploring the world of Leonida as a familiar face. If you have missed CJ's adventures and would like to see him in a different Grand Theft Auto game, this modification offers a chance to bring back one of the series' most iconic characters. The author would appreciate your support and feedback on the mod."
+      ],
+      "installation": [
+        "Install Vicehook and VicePeds.",
+        "Extract the downloaded ZIP archive.",
+        "Copy Cj.character into the mods/Custom Characters folder.",
+        "Launch GTA VI and press F3 .",
+        "Open Custom Characters and select Cj ."
+      ]
+    },
+    {
+      "id": "251010",
+      "url": "https://libertycity.net/files/gta-6/251010-faths-real-gun-names-real-weapon-names.html",
+      "name": "Fath’s Real Gun Names — Real Weapon Names",
+      "description": "Download Fath’s Real Gun Names — Real Weapon Names for GTA 6. Fath’s Real Gun Names is a GTA VI mod that replaces fictional in-game weapon names with the names of real-world firearms and their manufacturers. For example, the Duke 556 is identified as a Colt M4A1, the Kozlov KZ-59 as an AKM, and the Vom Feue...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-real-gun-names-realnye-nazvanija_1797967896_529357.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-real-gun-names-realnye-nazvanija_1797967896_872439.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-real-gun-names-realnye-nazvanija_1797967896_168175.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-real-gun-names-realnye-nazvanija_1797967896_670814.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-real-gun-names-realnye-nazvanija_1797967896_921027.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-real-gun-names-realnye-nazvanija_1797967896_416926.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-real-gun-names-realnye-nazvanija_1797967896_337470.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-real-gun-names-realnye-nazvanija_1797967896_182530.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-real-gun-names-realnye-nazvanija_1797967896_322464.webp"
+      ],
+      "notes": [
+        "Fath’s Real Gun Names is a GTA VI mod that replaces fictional in-game weapon names with the names of real-world firearms and their manufacturers. For example, the Duke 556 is identified as a Colt M4A1, the Kozlov KZ-59 as an AKM, and the Vom Feuer VF5 as a Heckler & Koch MP5. The modification covers 55 weapons, including pistols, revolvers, submachine guns, shotguns, rifles, sniper rifles, machine guns and launchers. Updated names appear in the weapon wheel, gun shops and weapon locker. Real manufacturer names are also displayed on the second page of the weapon stats card, accessible by pressing C. Matching weapon descriptions have been prepared as well, although their in-game display has not yet been confirmed. The mod changes text only: weapon stats, models and save files remain untouched. All names are stored in a single small text file that can be opened in Notepad, allowing you to customize any weapon name to your liking."
+      ],
+      "features": [
+        "Real-world names for 55 weapons.",
+        "Covers pistols, revolvers, SMGs, shotguns, rifles, sniper rifles, machine guns and launchers.",
+        "Updated names in the weapon wheel, gun shops and weapon locker.",
+        "Real manufacturer names on the second page of the weapon stats card (press C).",
+        "Matching weapon descriptions.",
+        "Text changes only; weapon stats, models and save files remain untouched.",
+        "All names can be edited in a standard text file.",
+        "Additional Information:",
+        "Some weapon identifications are educated guesses: Desert Eagle .50, both Stevens 311 variants, Remington 700 PSS and AICS, and Axon Taser.",
+        "Special one-off weapons retain their original in-game names, including Nitepower AZ1200, Little Cuba Hind and Pete’s KZ-59.",
+        "Manufacturer logos remain unchanged.",
+        "The game uses a shared manufacturer text entry for multiple fictional weapons from the same made-up brand. The mod displays the appropriate manufacturer for the weapons you carry, or lists possible brands (for example, “Ingram / Ruger”) when it cannot determine the exact one.",
+        "Weapon identifications are based on player-submitted comparisons.",
+        "Tested on the Xbox Series 1.0.2.1 version of GTA VI."
+      ],
+      "requirements": [
+        "GTA VI for PC.",
+        "VISE script extender."
+      ],
+      "installation": [
+        "Install VISE if you haven't already.",
+        "Copy RealGunNames.luau from the archive into the scripts folder next to vodka.exe.",
+        "The script can also be installed while the game is running.",
+        "Uninstallation: Delete RealGunNames.luau. The game's original weapon names will be restored."
+      ]
+    },
+    {
       "id": "250962",
       "url": "https://libertycity.net/files/gta-6/250962-leonida-speedometer-digital-kmh-hud-for.html",
       "name": "Leonida Speedometer — Digital km/h HUD for Cars & Bikes",
