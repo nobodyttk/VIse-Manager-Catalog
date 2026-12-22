@@ -1,6 +1,363 @@
 {
   "rows": [
     {
+      "id": "251019",
+      "url": "https://libertycity.net/files/gta-6/251019-tee-time-golf-bookings-and-cart-pickup.html",
+      "name": "Tee Time — Golf Bookings and Cart Pickup",
+      "description": "Download Tee Time — Golf Bookings and Cart Pickup for GTA 6. Tee Time adds a golf booking app to the GTA 6 in-game phone. Choose between Leaf Links and Mount Hailes, select the number of holes and pay for your booking. A driver will arrive in a white golf cart, take you to the first hole and leave the vehi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tee-time-golf-bookings-and-cart-pickup_1797972715_867507.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tee-time-golf-bookings-and-cart-pickup_1797972715_658891.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tee-time-golf-bookings-and-cart-pickup_1797972715_796625.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tee-time-golf-bookings-and-cart-pickup_1797972715_736181.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tee-time-golf-bookings-and-cart-pickup_1797972715_709182.webp"
+      ],
+      "notes": [
+        "Tee Time adds a golf booking app to the GTA 6 in-game phone. Choose between Leaf Links and Mount Hailes, select the number of holes and pay for your booking. A driver will arrive in a white golf cart, take you to the first hole and leave the vehicle with you for the duration of the game."
+      ],
+      "features": [
+        "Two available courses: Leaf Links and Mount Hailes;",
+        "Choose between 9, 18 or 36 holes;",
+        "A driver takes the player to the first hole in a white golf cart;",
+        "The game timer starts when the driver walks away from the vehicle;",
+        "9 holes: 20 minutes; 18 holes: 40 minutes; 36 holes: 80 minutes;",
+        "If you don't have a golf club, you can pick one up at the marked location;",
+        "Use the same golf cart to travel between holes;",
+        "Course security allows you to play without interference while your booking is active;",
+        "The game ends if you become wanted or leave the course for more than 15 seconds;",
+        "A second quick press of the boarding key during the ride cancels the booking."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "VISE 0.9.0 with Luau, GameUI and phone support;",
+        "Story Mode only."
+      ],
+      "installation": [
+        "Close the game and back up your profile. Using a separate save slot is recommended;",
+        "Extract the archive downloaded from LibertyCity;",
+        "Merge the archive's scripts folder with the VISE scripts folder;",
+        "Keep the PNG files in scripts/lib;",
+        "Launch the game and, while freely exploring as Jason or Lucia, find the app with the green flag on your phone.",
+        "If you have already downloaded the mod from Reworld, you only need one copy. If the archive contains another ZIP with the mod, extract that as well.",
+        "How to Play:",
+        "Open the app with the green flag on your phone and book a game;",
+        "Wait for the golf cart to arrive by the road;",
+        "Press F, Y or Triangle once to get in;",
+        "Wait until the driver takes you to the first hole.",
+        "Known Issues:",
+        "During one test, the driver got out of the vehicle on the way, and the mod refunded the booking;",
+        "A previous version caused a game crash when skipping the ride for a fee. It is currently recommended to complete the ride and wait until you arrive.",
+        "Thanks to letilav0 for VISE.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251005",
+      "url": "https://libertycity.net/files/gta-6/251005-leonida-dispatch.html",
+      "name": "Leonida Dispatch",
+      "description": "Download Leonida Dispatch for GTA 6. Leonida Dispatch for GTA 6 Leonida Dispatch lets you become a police officer in GTA 6 Story Mode. Report to the station, choose your patrol unit, receive dispatcher calls over the radio and decide how to handle each situation. Talk to civilians, ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-dispatch-freneszh-police-swat_1797963205_591708.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-dispatch-freneszh-police-swat_1797963205_403358.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-dispatch-freneszh-police-swat_1797963205_478950.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-dispatch-freneszh-police-swat_1797963205_18202.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-dispatch-freneszh-police-swat_1797963205_216157.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-dispatch-freneszh-police-swat_1797963205_460430.webp"
+      ],
+      "notes": [
+        "Leonida Dispatch for GTA 6",
+        "Leonida Dispatch lets you become a police officer in GTA 6 Story Mode. Report to the station, choose your patrol unit, receive dispatcher calls over the radio and decide how to handle each situation. Talk to civilians, conduct traffic stops and arrests, take part in pursuits or respond to high-risk calls as part of the SWAT team. The mod is free, open source and supports Xbox controllers and keyboard controls.",
+        "On Duty:",
+        "Choose between regular patrol and SWAT before starting your shift;",
+        "Select your uniform, weapons and vehicle;",
+        "Patrol freely or respond to dispatcher calls;",
+        "Earn experience and see your rank and budget change based on your performance;",
+        "Face disciplinary consequences for misconduct while on duty.",
+        "Police Radio:",
+        "Most actions can be performed through the radio. Press F6 on the keyboard or LB + D-pad Down on an Xbox controller to open it;",
+        "Accept or decline calls, or start a mission of your choice;",
+        "Talk to civilians and read their responses on screen;",
+        "Request backup, an ambulance or a tow truck;",
+        "Change the language, settings and key bindings.",
+        "39 Call Types:",
+        "Routine calls: shoplifting, drunk drivers, accidents and public disturbances;",
+        "Pursuits: stolen vehicles, hit-and-runs, street races and suspects fleeing on foot or in vehicles;",
+        "High-risk calls: robberies, bank alarms, gang shootouts and ambushes.",
+        "Missions and locations rotate to keep patrols varied.",
+        "Traffic Stops and Arrests:",
+        "Check IDs, driver's licenses and license plates;",
+        "Perform alcohol and drug tests and search suspects;",
+        "Decide whether to issue a warning, write a ticket or make an arrest;",
+        "Transport detainees yourself or request another unit to take custody.",
+        "SWAT / NOOSE Unit:",
+        "While serving with SWAT, you will only receive high-risk calls;",
+        "Light and heavy tactical equipment;",
+        "Duke 556 rifle with attachments;",
+        "Riot, Brigade and APC armored vehicles;",
+        "Engage multiple armed suspects, then secure the area and seize their weapons.",
+        "Additional Features:",
+        "Patrol units with a variety of vehicles, liveries and uniforms;",
+        "Experimental SWAT armored vehicle with three fully equipped officers;",
+        "Experimental roadblocks, spike strips and helicopter support during pursuits.",
+        "Garage and Equipment:",
+        "17 police vehicles organized by category, each with its own liveries;",
+        "Preview vehicles before purchasing;",
+        "Unlock weapons and attachments;",
+        "Restock body armor, medical supplies and ammunition.",
+        "Language Support:",
+        "French, English, Spanish and Simplified Chinese in menus and radio communications;",
+        "More than 1,900 audio recordings across all four languages;",
+        "All dialogue uses synthesized voices instead of the game's original voice actors.",
+        "Windows Launcher:",
+        "Install, update or uninstall the mod while keeping your career progress;",
+        "Automatically detect the game folder and configure VISE;",
+        "Manage settings, language and key bindings."
+      ],
+      "requirements": [
+        "GTA 6 for PC;",
+        "VISE.",
+        "Installation: a dedicated Windows launcher is provided for installing, updating and uninstalling the mod.",
+        "Author and developer — Fritix.",
+        "Previously known as Patrouille Leonida FR.",
+        "The project is based on Patrouille Leonida, created by Zockernext and contributors and released under the GPL-3.0 license. The radio, roadblock and backup systems also draw inspiration from Florinida FR by C'est MK1 (GPL-3.0). VISE is developed by letilav0.",
+        "Leonida Dispatch is distributed under the same GPL-3.0 license. It is not affiliated with or endorsed by Rockstar Games.",
+        "Mod website: https://fritix8477.github.io/leonida-dispatch/",
+        "Source code and support: https://github.com/Fritix8477/leonida-dispatch",
+        "Full credits: https://fritix8477.github.io/leonida-dispatch/credits/",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251003",
+      "url": "https://libertycity.net/files/gta-6/251003-leonidamotors.html",
+      "name": "LeonidaMotors",
+      "description": "Download LeonidaMotors for GTA 6. Leonida Motors for GTA 6 Leonida Motors is a modified version of AUTOVice that adds full controller support when browsing the in-game phone&#039;s vehicle dealership app. Mouse controls are still available for players who prefer using a keyboard and m...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonidamotors_1797962524_468174.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonidamotors_1797962524_366842.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonidamotors_1797962524_64692.webp"
+      ],
+      "notes": [
+        "Leonida Motors for GTA 6",
+        "Leonida Motors is a modified version of AUTOVice that adds full controller support when browsing the in-game phone's vehicle dealership app. Mouse controls are still available for players who prefer using a keyboard and mouse. The mod also introduces an updated interface, vehicle images and removes the forced YouTube embed."
+      ],
+      "features": [
+        "Updated app interface;",
+        "Vehicle images;",
+        "Full controller support when browsing the phone app;",
+        "Mouse controls retained;",
+        "Removal of the forced YouTube embed from larp_phone_web.dll;",
+        "Eliminates unnecessary VRAM usage by the embedded YouTube component, which consumed approximately 0.5–1 GB in the original version.",
+        "Original project — AUTOVice .",
+        "Leonida Motors does not claim credit for the original creation of AUTOVice. The author took inspiration from suggestions in the original project's comments and decided to address several issues that had not yet been fixed by the original creator. Since AUTOVice is not open source, directly modifying its original code was not an option.",
+        "The project has been published on GitHub to make it easier to develop further, fix bugs and receive feedback from the community. The author also hopes the original AUTOVice creator will consider using these improvements.",
+        "Source code and updates: https://github.com/Deadlineem/LeonidaMotors"
+      ]
+    },
+    {
+      "id": "251020",
+      "url": "https://libertycity.net/files/gta-6/251020-simple-ragdoll-mid-air-ragdoll-for-gta-6.html",
+      "name": "Simple Ragdoll — Mid-Air Ragdoll for GTA 6",
+      "description": "Download Simple Ragdoll — Mid-Air Ragdoll for GTA 6 for GTA 6. Simple Ragdoll is a small GTA VI mod that allows your character to enter a ragdoll state while jumping, similar to the mechanic found in GTA V. You can now jump and press the weapon reload button at any moment to make the character lose balance a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/simple-ragdoll-rjegdoll-vo-vremja_1797972726_182033.webp"
+      ],
+      "notes": [
+        "Simple Ragdoll is a small GTA VI mod that allows your character to enter a ragdoll state while jumping, similar to the mechanic found in GTA V. You can now jump and press the weapon reload button at any moment to make the character lose balance and fall freely under the game's physics. The controls are straightforward: simply press the reload button while airborne. The mod uses native game functionality and requires no complicated configuration."
+      ],
+      "controls": [
+        "Press the weapon reload button while jumping to activate ragdoll."
+      ],
+      "installation": [
+        "Extract the archive and place the mod file in your loader's mods folder, for example VODKA/mods. Then launch the game."
+      ]
+    },
+    {
+      "id": "251018",
+      "url": "https://libertycity.net/files/gta-6/251018-vehicle-hud-seatbelt-system-speedometer-and-seatbelt-system-for-vodka.html",
+      "name": "Vehicle HUD & Seatbelt System — Speedometer and Seatbelt System for VODKA",
+      "description": "Download Vehicle HUD & Seatbelt System — Speedometer and Seatbelt System for VODKA for GTA 6. Vehicle HUD &amp; Seatbelt System is a mod for GTA VI Story Mode that adds a customizable dashboard with an additional seatbelt system. The interface automatically appears in the lower-right corner of the screen when Jason or Lucia gets behind the wh...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vehicle-hud-seatbelt-system-spidometr-i_1797972542_575040.webp"
+      ],
+      "notes": [
+        "Vehicle HUD & Seatbelt System is a mod for GTA VI Story Mode that adds a customizable dashboard with an additional seatbelt system. The interface automatically appears in the lower-right corner of the screen when Jason or Lucia gets behind the wheel of a compatible vehicle. Four HUD styles and three display sizes are available, allowing you to choose the dashboard layout that works best for you. Information includes current speed, fuel level, and tank capacity; supported electric vehicles also display battery charge. A separate indicator shows the seatbelt status, which you can toggle manually. Wearing a seatbelt helps prevent you from being thrown through the windshield in a crash. Supported races use a compact speed display that disappears from the results screen. Helicopters and planes have a separate mode that displays speed only. The HUD automatically hides when switching characters and while a vehicle is being repaired in a workshop."
+      ],
+      "controls": [
+        "K — switch HUD style.",
+        "L — change interface size.",
+        "Ctrl + K — switch speed units between km/h and mph.",
+        "Ctrl + Shift + K — hide or show the HUD.",
+        "J — fasten or unfasten the seatbelt in supported vehicles."
+      ],
+      "requirements": [
+        "Windows.",
+        "GTA VI, Xbox build version 1.0.2.1.",
+        "VODKA with VISE installed and the Luau plugin enabled."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the tacho-vodka.zip archive.",
+        "Copy the scripts and plugins folders to the directory containing vodka.exe. By default, this is %LOCALAPPDATA%\\VODKA. If Windows asks to merge the folders, confirm.",
+        "To update, replace the existing files for this mod.",
+        "Launch VODKA, load Story Mode, and get into the driver's seat. The HUD will appear automatically.",
+        "For additional information about controls and removing the mod, see the included README.txt file.",
+        "Vehicle HUD & Seatbelt System — модификация для GTA VI Story Mode, представляющая собой настраиваемую приборную панель с дополнительной системой ремней безопасности. Интерфейс автоматически появляется в правом нижнем углу экрана, когда Джейсон или Люсия садятся за руль совместимого транспортного средства. Доступны четыре варианта оформления HUD и три размера отображения, благодаря чему можно подобрать наиболее удобный вид панели. Информация включает текущую скорость, уровень топлива и вместимость бака, а для поддерживаемых электромобилей также отображается заряд аккумулятора. Отдельный индикатор показывает состояние ремня безопасности: его можно пристегнуть или отстегнуть вручную. Пристёгнутый ремень помогает избежать вылета через лобовое стекло во время аварии. Во время поддерживаемых гонок используется компактное отображение скорости, которое скрывается на экране результатов. Для вертолётов и самолётов предусмотрен отдельный режим с отображением только скорости. HUD автоматически скрывается при переключении между персонажами и во время ремонта автомобиля в мастерской.",
+        "Управление:",
+        "K — переключить оформление HUD.",
+        "L — изменить размер интерфейса.",
+        "Ctrl + K — переключить единицы измерения скорости между км/ч и mph.",
+        "Ctrl + Shift + K — скрыть или показать HUD.",
+        "J — пристегнуть или отстегнуть ремень безопасности в поддерживаемых автомобилях.",
+        "Требования:",
+        "Windows.",
+        "GTA VI, версия Xbox build 1.0.2.1.",
+        "VODKA с установленным VISE и включённым плагином Luau.",
+        "Установка:",
+        "Закройте игру.",
+        "Распакуйте архив tacho-vodka.zip.",
+        "Скопируйте папки scripts и plugins в каталог, где находится vodka.exe. По умолчанию это %LOCALAPPDATA%\\VODKA. Если Windows предложит объединить папки, подтвердите действие.",
+        "При обновлении замените существующие файлы этой модификации.",
+        "Запустите VODKA, загрузите Story Mode и сядьте на водительское место. HUD появится автоматически.",
+        "Дополнительные сведения об управлении и удалении модификации находятся в прилагаемом файле README.txt."
+      ]
+    },
+    {
+      "id": "251017",
+      "url": "https://libertycity.net/files/gta-6/251017-volkswagen-saveiro.html",
+      "name": "Volkswagen Saveiro",
+      "description": "Download Volkswagen Saveiro for GTA 6. The Volkswagen Saveiro is a compact pickup based on the Gol passenger-car platform, designed for everyday use and light cargo transportation. The G4 belongs to the model&#039;s fourth generation and features distinctive front-end styling and an open c...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-saveiro_1797972056_202006.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-saveiro_1797972056_632256.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-saveiro_1797972056_30929.webp"
+      ],
+      "notes": [
+        "The Volkswagen Saveiro is a compact pickup based on the Gol passenger-car platform, designed for everyday use and light cargo transportation. The G4 belongs to the model's fourth generation and features distinctive front-end styling and an open cargo bed. The Saveiro G4 Surf V8 RDTK mod replaces the Ganado (1970) pickup in GTA VI — the vehicle driven by Jason during the first chapter. This version features the Surf specification, with matching body details and RDTK decals. The package includes a dedicated installer compatible with any VODKA profile, provided native mods are enabled. PMESP and Trailblazer are not required. The installer recognizes previously installed paint and lighting files, avoiding duplicates when upgrading from an existing Saveiro V8 installation. It can also prepare a separate game directory with modified lighting while preserving the original files and profile settings. To spawn the vehicle, use the standard Kerosene vehicle spawner. Although the original model is replaced, the vehicle remains listed as Ganado (1970). The included script also removes incompatible accessories from the original vehicle. Body colour can be changed through the Kerosene Workshop, while the Surf stripes and RDTK decal retain their original appearance."
+      ],
+      "requirements": [
+        "GTA VI for Windows, version 1.0.2.1.",
+        "VODKA, VISE, Kerosene, vise-vfs and vise-luau.",
+        "The enable_overlay and enable_luau_watch settings in vise.ini must be set to true.",
+        "A new installation with lighting preparation on the same NTFS drive requires approximately 73 GB of free space. Installation on another drive or a non-NTFS filesystem may require around 209 GB for a full game copy."
+      ],
+      "installation": [
+        "Close the game and launcher. Keep all archive files together.",
+        "For standard VODKA, double-click Instalar.cmd. The installer automatically reads the paths saved by the launcher.",
+        "For Portable VODKA, drag the folder containing vodka.exe and vodka-portable.txt onto Instalar.cmd.",
+        "Check the displayed paths and wait for the installation to finish. If lighting preparation is required, keep the installer window open and the launcher closed until copying is complete.",
+        "Open VODKA, select a profile with native mods enabled and launch the game.",
+        "Spawning the Saveiro:",
+        "Find an open area in the game and press F4 .",
+        "Navigate to Spawner → Vehicle Spawner → SUVs and Pickups → Ganado (1970) .",
+        "Press Enter once and wait a few seconds. If using the search function, type ganado.",
+        "Changing the Appearance:",
+        "Enter the Saveiro and open Workshop → Primary Paint in Kerosene. The selected colour is applied to the body, bumpers, mirror covers and tailgate. The Surf stripes and RDTK decal retain their original appearance. If Live Paint is disabled, select Apply Paint after choosing a colour.",
+        "Restoring the Original Ganado:",
+        "Close the game and launcher, then move the mods\\\\stream\\\\Saveiro-RDTK folder and scripts\\\\Saveiro-RDTK.luau file outside the VODKA directory. If the current game path ends in Dados-Saveiro-V8Jogo, locate Dados-Saveiro-V8origem.txt, open the launcher settings and select the previous game directory. Save the settings and verify the path before launching the game. There is no need to restore the entire JSON file or change profiles. If the script has already been removed, spawn a new Ganado: parts removed by the script will not automatically reappear on vehicles that were spawned earlier.",
+        "Important: if lighting adjustments were already installed, the installer keeps the currently active game directory. Do not manually edit levels.rpf or delete the previous game folder until you are certain that no other mods depend on it. If the vehicle does not appear, check that native mods are enabled in the selected profile and look for Saveiro-RDTK in vise.log."
+      ]
+    },
+    {
+      "id": "251007",
+      "url": "https://libertycity.net/files/gta-6/251007-vice-exchange.html",
+      "name": "Vice Exchange",
+      "description": "Download Vice Exchange for GTA 6. Vice Exchange adds a stock market to GTA 6 Story Mode. Buy and sell shares through an app on your in-game phone. Prices fluctuate on their own and also react to the player&#039;s actions in the game world. What You Can Buy: 41 stocks in total; Car bra...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-exchange-stock-market_1797965235_227886.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-exchange-stock-market_1797965235_117480.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-exchange-stock-market_1797965235_512248.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-exchange-stock-market_1797965235_501154.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-exchange-stock-market_1797965235_78121.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-exchange-stock-market_1797965235_314359.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-exchange-stock-market_1797965235_816595.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-exchange-stock-market_1797965235_104083.webp"
+      ],
+      "notes": [
+        "Vice Exchange adds a stock market to GTA 6 Story Mode. Buy and sell shares through an app on your in-game phone. Prices fluctuate on their own and also react to the player's actions in the game world.",
+        "What You Can Buy:",
+        "41 stocks in total;",
+        "Car brands featured in the game;",
+        "Weapon manufacturers;",
+        "Businesses in insurance, healthcare, retail, security, shipping, fuel and jewelry;",
+        "Cheap starter stocks for new investors;",
+        "Risky stocks and meme coins that can suddenly rise or crash.",
+        "How Your Actions Affect Prices:",
+        "Destroying a brand's cars lowers its stock price;",
+        "Driving a car from a brand gradually raises its stock price;",
+        "Robbing a store lowers retail stocks. Getting spotted by the police is not required;",
+        "Gaining a wanted level raises security stocks;",
+        "Blowing up a fuel tanker raises gas stocks;",
+        "Dying raises hospital stocks.",
+        "Prices gradually return to normal over approximately 20 minutes.",
+        "The More You Earn, the More You Make:",
+        "Start with inexpensive stocks;",
+        "As your wealth grows, job payouts increase;",
+        "Holding stocks earns more money;",
+        "You gain greater influence over stock prices.",
+        "Additional Features:",
+        "Bet on stocks going down as well as up;",
+        "Price alerts delivered by text message;",
+        "Jobs that pay you to push stock prices up or down;",
+        "Achievements;",
+        "Transfer money between cash, your BuckMe account and the app;",
+        "No transaction fees;",
+        "Support for PlayStation and Xbox controllers, as well as keyboard controls."
+      ],
+      "requirements": [
+        "GTA 6 for PC;",
+        "VISE version 0.9.7 or newer;",
+        "Windows or Linux."
+      ],
+      "installation": [
+        "Close the game;",
+        "Extract the archive;",
+        "Double-click install.bat. On Linux, run install.sh.",
+        "To uninstall, double-click uninstall.bat.",
+        "How to Open:",
+        "Tap STOCKS on your in-game phone;",
+        "Press F6;",
+        "Hold R1 and press Up on the D-pad.",
+        "Author — xbutcher_za."
+      ],
+      "credits": [
+        "VISE;",
+        "ViceHook.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251015",
+      "url": "https://libertycity.net/files/gta-6/251015-kingys-functional-backpack-wearable.html",
+      "name": "Kingys Functional Backpack — Wearable Backpack for Jason & Lucia",
+      "description": "Download Kingys Functional Backpack — Wearable Backpack for Jason & Lucia for GTA 6. Kingys Functional Backpack is a GTA VI mod that turns the game&#039;s original backpack into a fully functional portable storage system. It uses the game&#039;s own rucksack model with proper shoulder straps and allows you to carry useful equipment, store ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kingys-functional-backpack_1797970678_256552.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kingys-functional-backpack_1797970678_349127.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kingys-functional-backpack_1797970678_405974.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kingys-functional-backpack_1797970678_283421.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kingys-functional-backpack_1797970678_248543.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kingys-functional-backpack_1797970678_919640.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kingys-functional-backpack_1797970678_977967.webp"
+      ],
+      "notes": [
+        "Kingys Functional Backpack is a GTA VI mod that turns the game's original backpack into a fully functional portable storage system. It uses the game's own rucksack model with proper shoulder straps and allows you to carry useful equipment, store items and leave the bag wherever you want. The backpack can hold up to five weapons, three body armour vests and three ammunition packs. Weapons can be stored and retrieved whenever needed, vests provide additional protection, and ammunition packs replenish the ammo of the weapon currently in your hands. You can also change into any outfit previously saved at the in-game wardrobe without taking off the backpack. Custom names can be assigned to outfits, while your original wardrobe remains untouched. Jason and Lucia can each own one personal backpack, with its size adapted to the character. If one character picks up the other's bag, ownership is transferred, allowing the previous owner to obtain a new one. The backpack can be dropped on solid ground almost anywhere and will remain there with all its contents, even after quitting the game. A blue map marker shows its location. If you cannot return to it, the Bag Shop can restore it free of charge. The shop is marked with a pink icon near the Spire Theatre. Backpacks are free, body armour costs $150, and ammunition packs cost $100. The shop can also be moved through the settings. The mod features separate interfaces for mouse and keyboard and gamepad users, drag-and-drop item management, customizable keyboard and controller bindings, adjustable backpack positioning, an option to allow melee weapons and the ability to hide the backpack.",
+        "Default Controls:",
+        "F2 or LB + D-pad Up on a controller — open or close the backpack.",
+        "Shift + F2 or LB + D-pad Down — open the settings menu.",
+        "The open, settings and interaction controls can be reassigned in the settings menu.",
+        "Requirements and Installation:",
+        "Install VODKA or another ASI Loader with Kerosene's ViceHook and make sure it works in the game.",
+        "Close GTA VI.",
+        "Extract Kingys Functional Backpack V1.0.zip.",
+        "Copy the following three items into your mods folder (the one containing ViceHook.dll): Backpack.asi, Backpack.ini and the Backpack folder.",
+        "Launch the game, find the pink marker near the Spire Theatre and press E to receive your backpack.",
+        "Press F2 to open the backpack menu.",
+        "Uninstallation: remove all weapons from the backpack before uninstalling, as any weapons left inside will be lost. Close the game and delete Backpack.asi, Backpack.ini and the Backpack folder.",
+        "Important: according to the author, this mod is designed for a non-official PC port of GTA VI. It may be unstable or fail to work correctly with other versions. If you encounter problems, send the ViceHook.log file from your mods folder."
+      ]
+    },
+    {
       "id": "251011",
       "url": "https://libertycity.net/files/gta-6/251011-realistic-muzzle-effects.html",
       "name": "Realistic Muzzle Effects",
