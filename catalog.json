@@ -1,6 +1,266 @@
 {
   "rows": [
     {
+      "id": "250962",
+      "url": "https://libertycity.net/files/gta-6/250962-leonida-speedometer-digital-kmh-hud-for.html",
+      "name": "Leonida Speedometer — Digital km/h HUD for Cars & Bikes",
+      "description": "Download Leonida Speedometer — Digital km/h HUD for Cars & Bikes for GTA 6. Leonida Speedometer is a compact speedometer HUD for GTA VI that displays your current vehicle speed in kilometers per hour. The indicator automatically appears in the lower-right corner of the screen when you enter a car or get on a motorcycle. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-speedometer-cifrovojj-spidometr_1797961717_428695.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-speedometer-cifrovojj-spidometr_1797961717_306184.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-speedometer-cifrovojj-spidometr_1797961717_110104.webp"
+      ],
+      "notes": [
+        "Leonida Speedometer is a compact speedometer HUD for GTA VI that displays your current vehicle speed in kilometers per hour. The indicator automatically appears in the lower-right corner of the screen when you enter a car or get on a motorcycle. Alongside the digital speed reading, a slim gauge gradually fills as you accelerate. The separate MAX indicator records your highest speed and keeps displaying it even after you stop. The recorded value resets when you leave the vehicle. The HUD requires no manual activation: it appears automatically when entering a vehicle and fades out when you open your phone or pause the game. Its appearance can be customized directly in the script, including its size, position, opacity and gauge range. This makes it possible to adjust the display to your preferred layout. The modification works independently of installed vehicles and motorcycles, so the vehicles shown in the screenshots are separate mods and are not required for the speedometer to function."
+      ],
+      "features": [
+        "Digital speed display in km/h.",
+        "Slim gauge that fills as you accelerate.",
+        "MAX indicator for recording the highest speed reached during a trip.",
+        "Automatic activation when entering a car or motorcycle.",
+        "HUD hides when opening the phone or pausing the game.",
+        "Adjustable size, position, opacity and gauge range.",
+        "No hotkeys required.",
+        "GTA VI Story Mode, build 1.0.2.1.",
+        "Windows x64.",
+        "VODKA 0.8.1.",
+        "VISE 0.6.2 with the Luau plugin installed and HUD Overlay enabled."
+      ],
+      "installation": [
+        "Close GTA VI and VODKA. Open the folder containing vodka.exe.",
+        "Make sure VISE is installed with the Luau plugin and HUD Overlay enabled. Keep the VISE helper file scripts/lib/vehicle_helpers.luau in place.",
+        "If you already have scripts/drive_speed_hud.luau or a scripts/compteur folder, back them up first.",
+        "Extract the archive and merge its scripts folder with the scripts folder next to vodka.exe. The drive_speed_hud.luau file and the compteur directory should be side by side inside scripts.",
+        "Launch the game in offline Story Mode and enter any vehicle. The speedometer will appear automatically.",
+        "Display Settings",
+        "For SDR displays, set hdr = false near the top of drive_speed_hud.luau. The included README contains information about the remaining settings and uninstall procedure.",
+        "Note: Workshop locations were adapted from the VISE catalogue by letilav0. The MIT license notice is included in the script."
+      ]
+    },
+    {
+      "id": "250888",
+      "url": "https://libertycity.net/files/gta-6/250888-chance-encounter-vagabond.html",
+      "name": "Chance Encounter: Vagabond",
+      "description": "Download Chance Encounter: Vagabond for GTA 6. Chance Encounter: Vagabond is a small story encounter for GTA VI, set in the Keys. An elderly beggar sits against the wall of the Key Lento Mini-Mart, with a paper cup beside him. When Jason approaches, the stranger gets up, walks over and reveal...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chance-encounter-vagabond-sluchajjnaja_1797962530_626258.webp"
+      ],
+      "notes": [
+        "Chance Encounter: Vagabond is a small story encounter for GTA VI, set in the Keys. An elderly beggar sits against the wall of the Key Lento Mini-Mart, with a paper cup beside him. When Jason approaches, the stranger gets up, walks over and reveals an unusual secret: he claims that he was created by an artificial intelligence. The player must then decide how to respond, but the vagabond does not take the answers particularly well."
+      ],
+      "features": [
+        "Fully voiced in Spanish with subtitles. His voice plays directly from his in-game position.",
+        "Two dialogue responses using the game's native greet and antagonize controls. Both lead to a knife fight. If you remain silent, the stranger says goodbye and leaves.",
+        "The encounter is guaranteed the first time you approach him. On subsequent visits, there is a 35% chance of meeting him. The event remains available until he dies.",
+        "The character uses hand gestures while talking and may surrender after taking enough damage.",
+        "A dedicated options page in the Kerosene menu lets you adjust encounter chance, distance, knife attack, voices, gestures and other settings.",
+        "Controls (after the dialogue ends):",
+        "Keyboard: Right Mouse Button + Space — ask him; Right Mouse Button + R — laugh at him.",
+        "Gamepad: LT + A — ask him; LT + X — laugh at him.",
+        "Hold the combination while facing him at close range, on foot and with no weapon in hand. You have approximately 12 seconds to act.",
+        "Additional Information:",
+        "Tested only on VODKA 0.9.0 while playing as Jason.",
+        "Encounter progress is stored separately from your savegames, so loading an older save will not bring the vagabond back. To replay the encounter, go to F4 → Addons → Mendigo IA → “Olvidar a Jason”."
+      ],
+      "installation": [
+        "Install ViceHook and Kerosene, then close the game.",
+        "Extract the archive and copy MendigoIA.asi and the MendigoIA folder into the mods folder containing ViceHook.dll. For VODKA, the usual path is %LOCALAPPDATA%\\VODKA\\mods.",
+        "Launch the game and visit the Key Lento Mini-Mart in the Keys. No additional activation is required.",
+        "Uninstallation: Delete MendigoIA.asi, the MendigoIA folder and Kerosene\\addons\\moddev.mendigo-ia from the mods folder."
+      ]
+    },
+    {
+      "id": "250886",
+      "url": "https://libertycity.net/files/gta-6/250886-car-slots-phone-app-to-save-vehicles.html",
+      "name": "Car Slots (phone app to save vehicles)",
+      "description": "Download Car Slots (phone app to save vehicles) for GTA 6. Car Slots is a convenient GTA VI mod that lets you store up to 100 additional vehicles in Story Mode without purchasing extra garages. Vehicle storage is managed through the dedicated Car Slots app on the in-game phone. You can save your current ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-slots-sokhranenie-avtomobilejj_1797962147_78588.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-slots-sokhranenie-avtomobilejj_1797962147_855000.webp"
+      ],
+      "notes": [
+        "Car Slots is a convenient GTA VI mod that lets you store up to 100 additional vehicles in Story Mode without purchasing extra garages. Vehicle storage is managed through the dedicated Car Slots app on the in-game phone. You can save your current vehicle, request delivery of a previously stored ride, or put a vehicle away for later use. The mod provides extra storage space for your car collection and allows you to manage your saved vehicles directly from the game."
+      ],
+      "installation": [
+        "Close the game and back up your Story Mode save before testing the mod.",
+        "Extract GarageLibre.asi into the mods folder of your active Vodka installation, next to ViceHook.dll. Make sure there is only one copy of the ASI file.",
+        "Launch Story Mode. Open the in-game phone and select the red car icon next to Settings, or press End ."
+      ]
+    },
+    {
+      "id": "251002",
+      "url": "https://libertycity.net/files/gta-6/251002-chevrolet-celta-2014.html",
+      "name": "Chevrolet Celta 2014",
+      "description": "Download Chevrolet Celta 2014 for GTA 6. Chevrolet Celta 2014 is a compact city car manufactured by Chevrolet in Brazil and based on the Opel Corsa B platform. Its small dimensions and practical design make it well suited for everyday urban driving. This modification brings the vehicle ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chevrolet-celta-2014_1797961322_850450.webp"
+      ],
+      "notes": [
+        "Chevrolet Celta 2014 is a compact city car manufactured by Chevrolet in Brazil and based on the Opel Corsa B platform. Its small dimensions and practical design make it well suited for everyday urban driving. This modification brings the vehicle into GTA VI, replacing the in-game Declasse Akane . The original Akane name remains unchanged in the vehicle menu, so this is the name you need to search for when spawning the car. The model package includes three resource files for different levels of detail: standard, high and medium. Installation is designed for VODKA with VISE, vise-vfs and Kerosene. No changes to vehicles.txt are required, as Kerosene already includes the Akane entry. Once the files are installed in the correct streaming directory, the Celta can be spawned using the built-in vehicle spawner."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VODKA with VISE and vise-vfs installed.",
+        "Kerosene 0.14.0-alpha.",
+        "All required tools and plugins must be installed separately. If V27 is already installed, proceed directly to Section 2.",
+        "Installing the vehicle",
+        "Close GTA VI and VODKA.",
+        "Open the folder containing vodka.exe, then navigate to mods\\\\stream. If the mods folder or its stream subfolder does not exist, create them.",
+        "If a Celta folder already exists in the destination, move it somewhere else as a backup. Do the same with any other mods replacing the Akane to prevent multiple vehicle models from loading simultaneously.",
+        "Open the archive's mods\\\\stream folder and copy the entire Celta directory into your VODKA mods\\\\stream folder. Keep the original filenames.",
+        "The resulting folder structure should look like this:",
+        "mods\\\\ └── stream\\\\ └── Celta\\\\ ├── akane.zft ├── akane_hi.zft └── akane_mid.zft",
+        "Launch the game through VODKA. Kerosene already includes the Akane entry, so there is no need to edit vehicles.txt.",
+        "Spawning the vehicle",
+        "Move your character to an open area and press F4 .",
+        "Use the arrow keys and Enter to open Spawner → Vehicle Spawner .",
+        "Select Search All Vehicles and type Akane.",
+        "Alternatively, find it in the Coupes & Sedans category.",
+        "Select Akane and press Enter once. Close the menu with F4.",
+        "If the character remains on foot, check the area in front of them — the spawned vehicle should appear nearby.",
+        "Menu path:",
+        "Spawner → Vehicle Spawner → Search All Vehicles → Akane",
+        "Alternative category: Coupes & Sedans .",
+        "If the original Akane appears",
+        "Close the game and check the file locations described in Section 1. Make sure there are no duplicate akane*.zft files in mods\\\\stream or unnecessary nested folders such as Celta\\\\Celta. Also confirm that the vise-vfs plugin is active. After restarting the game, open vise.log in the VODKA folder and search for Celtaakane to check whether all three model files were loaded.",
+        "If F4 does not open the menu, make sure Kerosene is active and that the menu's open key is correctly assigned in its settings.",
+        "Restoring the original Akane",
+        "Close the game and VODKA. Move only the mods\\\\stream\\\\Celta folder outside the mods\\\\stream directory and restart the game. To use another Akane replacement mod, restore the folder you backed up before installation."
+      ]
+    },
+    {
+      "id": "251000",
+      "url": "https://libertycity.net/files/gta-6/251000-automatic-first-person-vehicle-camera.html",
+      "name": "Automatic First-Person Vehicle Camera — Automatic Camera Switching in Vehicles",
+      "description": "Download Automatic First-Person Vehicle Camera — Automatic Camera Switching in Vehicles for GTA 6. A small GTA VI plugin that automatically switches the camera perspective when entering or exiting a vehicle. When the character gets behind the wheel or takes a passenger seat, the camera switches to first-person view. After leaving the vehicle, ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/automatic-first-person-vehicle-camera_1797960595_695572.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/automatic-first-person-vehicle-camera_1797960595_609345.webp"
+      ],
+      "notes": [
+        "A small GTA VI plugin that automatically switches the camera perspective when entering or exiting a vehicle. When the character gets behind the wheel or takes a passenger seat, the camera switches to first-person view. After leaving the vehicle, it returns to third-person view. The plugin performs these transitions by sending the game's standard F7 camera-toggle key, so no additional manual input is needed. The feature is designed for players who normally use third-person view while on foot and prefer first-person perspective when driving. This provides a convenient way to use different camera perspectives depending on whether the character is inside or outside a vehicle."
+      ],
+      "features": [
+        "Automatic camera switching when entering and exiting vehicles.",
+        "First-person view while inside a vehicle.",
+        "Automatic return to third-person view after leaving the vehicle.",
+        "Uses the game's standard F7 camera-toggle key."
+      ],
+      "requirements": [
+        "GTA VI.",
+        "LARP More Better 0.8.1 or a compatible version.",
+        "F7 must be assigned to the camera-toggle function."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the ZIP archive into your LARP More Better folder, preserving the original directory structure. The file should be located at bin\\plugins\\auto_vehicle_fp.asi.",
+        "Make sure F7 is assigned to the camera-toggle function.",
+        "Launch the game, leave the camera in third-person view while on foot, and enter a vehicle to test the automatic switch."
+      ]
+    },
+    {
+      "id": "250998",
+      "url": "https://libertycity.net/files/gta-6/250998-leonida-air-aviation-career-for-gta-6.html",
+      "name": "Leonida Air — Aviation Career for GTA 6",
+      "description": "Download Leonida Air — Aviation Career for GTA 6 for GTA 6. Turn flying across Leonida into a full-time career with contracts, progression, and a dedicated payment system! Leonida Air is an extensive Story Mode modification for GTA VI that lets Jason or Lucia work in the aviation industry and take on a wi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-air-aviacionnaja-karera-dlja_1797960354_646230.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-air-aviacionnaja-karera-dlja_1797960354_742141.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-air-aviacionnaja-karera-dlja_1797960354_877878.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-air-aviacionnaja-karera-dlja_1797960354_680292.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-air-aviacionnaja-karera-dlja_1797960354_861208.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-air-aviacionnaja-karera-dlja_1797960354_102319.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-air-aviacionnaja-karera-dlja_1797960354_184537.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-air-aviacionnaja-karera-dlja_1797960354_808747.webp"
+      ],
+      "notes": [
+        "Turn flying across Leonida into a full-time career with contracts, progression, and a dedicated payment system! Leonida Air is an extensive Story Mode modification for GTA VI that lets Jason or Lucia work in the aviation industry and take on a wide variety of flight assignments. There are nine different career activities, including commercial airline operations, VIP helicopter transfers, private jet charters, military escorts, cargo deliveries, smuggling, medical evacuations, storm reconnaissance, and sightseeing tours. You can even purchase a ticket and travel as a passenger while another pilot handles the flight. Each activity has its own objectives and challenges. Fly two- or four-engine airliners between Vice City International and Mile Zero, collect wealthy clients from city rooftops, transport freight, or perform dangerous low-altitude night flights while avoiding radar detection. Passengers and other NPCs are actively involved in the missions: clients wait beside aircraft or are already seated, casualties approach with a medic, families board together, and some passengers arrive late. The mod features 27 different passenger arrival and boarding scenes, making airport operations feel more alive. Flights can also be affected by more than 30 unexpected events, including ground stops, runway closures, go-arounds, thunderstorms, hurricanes, bird strikes, sick passengers, full hospitals, patrol aircraft, and clients who suddenly change their plans. Depending on the situation, you may need to wait, divert, or continue with the original route. Unplanned delays can also earn additional payment. There are 21 different types of cargo to transport, ranging from crates of citrus fruit to gallery paintings and gold bullion. Riskier deliveries offer higher rewards but can attract increased radar surveillance, police attention, or hostile attackers. Successful contracts earn money and career experience. The progression system includes 30 professional ranks, starting with Student Pilot and ending with Leonida Legend. Your final payment depends on landing quality, punctuality, passenger comfort, and the condition of your aircraft when you return. Three payment settings let you choose how generous the rewards should be. Pilots can also choose from eight different uniforms, including Airline Captain, Bush Pilot, Navy Flight Suit, and Air Medic. You can keep a preferred outfit or let the mod automatically change your uniform according to the assigned job. Your regular clothing is restored after completing a contract. When Jason and Lucia are together, your companion can occupy the second seat, wear the appropriate uniform, and assist with radio communications. Leonida Air caters to both beginners and experienced virtual pilots. Many actions can be handled with a single button, while the more advanced experience includes flight briefings, wind speeds measured in knots, callsigns, tower clearance, and proper go-around procedures. Both keyboard and controller are supported. Custom airport icons appear on the map, and an extensive settings menu lets you adjust random events, delays, payments, passengers, weather, measurement units, and other options. During contracts, you will not receive a wanted level at airfields or while flying, unless radar detects you during a low-altitude run. If your aircraft is lost, you can request another one and continue the same contract. You can also arrange transportation to an aircraft parked too far away. Please note that Leonida Air is currently a pre-release version. Several activities have been tested in-game all the way through to payment, while the remaining ones have mostly been tested in a simulator. Backing up your save before installation is strongly recommended. Requires GTA VI build 1.0.2.1 and VISE 0.9.5 or later."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the archive and copy the scripts folder into the directory containing vise.ini.",
+        "Merge it with the existing scripts folder. Do not replace the entire folder.",
+        "Launch the game and load your save.",
+        "Open the mod menu with Page Up or RB + D-pad Left on a controller.",
+        "To perform the actions displayed on screen, hold Y or D-pad Right on a controller.",
+        "First Flight: select Cargo & Smuggling , accept a contract, and follow the golden aircraft marker on your map.",
+        "Updating: copy the new files over the existing ones. Your career progress will be preserved.",
+        "Uninstallation: delete scripts\\\\flight_deck.luau, the scripts\\\\LeonidaAir folder, and the files inside scripts\\\\lib whose names begin with Flight."
+      ]
+    },
+    {
+      "id": "251001",
+      "url": "https://libertycity.net/files/gta-6/251001-the-punisher-armor-vest-punisher-skull.html",
+      "name": "The Punisher Armor Vest — Punisher Skull Body Armor",
+      "description": "Download The Punisher Armor Vest — Punisher Skull Body Armor for GTA 6. The Punisher Armor Vest is a cosmetic GTA VI modification featuring a standalone body armor vest for Jason, inspired by the Punisher. The model features a black tactical vest with a white skull emblem, styled after the iconic symbol of The Punish...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-punisher-armor-vest-bronezhilet_1797960877_670737.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-punisher-armor-vest-bronezhilet_1797960877_625850.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-punisher-armor-vest-bronezhilet_1797960877_498821.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-punisher-armor-vest-bronezhilet_1797960877_973776.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-punisher-armor-vest-bronezhilet_1797960877_361066.webp"
+      ],
+      "notes": [
+        "The Punisher Armor Vest is a cosmetic GTA VI modification featuring a standalone body armor vest for Jason, inspired by the Punisher. The model features a black tactical vest with a white skull emblem, styled after the iconic symbol of The Punisher. The skull design has a worn, weathered appearance, resembling old paint that has gradually faded over time. The vest uses a proper 3D model that follows Jason's body and fits into the game's existing equipment system. It appears as an additional option in the item wheel, in the vest slot next to the original in-game armor, and has its own skull icon. No additional hotkeys are required: simply open the item wheel and equip it like any other vest. The modification works as an add-on, leaving the original GTA VI body armor intact and making no changes to the game's archives. Its model files are generated by a dedicated setup utility using the player's own copy of the game, so no original game files are included in the download."
+      ],
+      "features": [
+        "Black tactical vest with a worn white Punisher skull emblem.",
+        "Separate item in the equipment selection wheel.",
+        "Custom icon in the vest section.",
+        "Full 3D model fitted to Jason's body.",
+        "Does not replace original body armor or modify game archives.",
+        "No hotkeys required, avoiding conflicts with other mods"
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 for PC through VODKA or Larp .",
+        "ViceHook 0.10 or newer.",
+        "vicerpf's mod loader 0.2.5 or newer (vicerpf_mods.dll)."
+      ],
+      "installation": [
+        "Install ViceHook and vicerpf's mod loader (vicerpf_mods.dll version 0.2.5 or newer) in your launcher's mods folder.",
+        "Copy the contents of the archive's mods folder into your launcher's mods folder. It should contain SkullVest.asi and the SkullVest folder.",
+        "Run SkullVestSetup.exe inside the SkullVest folder once.",
+        "Launch the game and load a save as Jason. A few seconds after loading, a notification will confirm that the vest has been added.",
+        "Open the item wheel, go to Items , and select the skull vest from the vest slot."
+      ]
+    },
+    {
+      "id": "250997",
+      "url": "https://libertycity.net/files/gta-6/250997-rubber-bullets-travmat.html",
+      "name": "Rubber Bullets — Travmat",
+      "description": "Download Rubber Bullets — Travmat for GTA 6. Rubber Bullets is a GTA VI mod that introduces non-lethal rubber ammunition weapons to Story Mode. Two weapons become available at gun vendors: the Travmat pistol, featuring a 10-round magazine, and the Travmat-12 shotgun, which can knock down a ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rubber-bullets-travmat_1797959624_911604.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rubber-bullets-travmat_1797959624_337644.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rubber-bullets-travmat_1797959624_758873.webp"
+      ],
+      "notes": [
+        "Rubber Bullets is a GTA VI mod that introduces non-lethal rubber ammunition weapons to Story Mode. Two weapons become available at gun vendors: the Travmat pistol, featuring a 10-round magazine, and the Travmat-12 shotgun, which can knock down a standing person with a single shot. Rubber rounds do not cause bleeding or kill their targets immediately. Anyone hit by a rubber bullet will writhe in pain for 25–60 seconds, remaining unconscious during the final 10 seconds before getting back up on their own. Shooting someone who is already writhing on the ground will knock them out immediately. However, the weapons are not completely harmless: 30 consecutive hits can still be fatal. Body armor provides additional protection, requiring three shotgun shots or eight pistol shots to the body; headshots require half as many hits. Rubber rounds also leave vehicle tires and fuel tanks undamaged. The mod does not alter police behavior, so wanted levels, stuns and arrests continue to work as they do in the original game.",
+        "This mod is intended for single-player Story Mode only. Do not use it in online modes. The mod also contains an unfinished third weapon entry for a rifle, but it has no rubber ammunition or custom name and is not included in the current release. To uninstall, simply delete the files copied during installation."
+      ],
+      "features": [
+        "Two non-lethal weapons available at gun vendors: the Travmat pistol and Travmat-12 shotgun.",
+        "Uses the game's native rubber ammunition type (damage type 5), with weapon damage reduced to 10% of its standard value.",
+        "Hits cause extended pain reactions followed by temporary unconsciousness.",
+        "A second shot against an already downed target causes immediate unconsciousness.",
+        "Rubber rounds do not damage vehicle tires or fuel tanks.",
+        "F9 — emergency key to stand the player up if they become stuck lying on the ground.",
+        "Ammunition",
+        "Rubber rounds are not sold separately. When the rubber ammunition runs out, the mod automatically draws standard ammunition of the same calibre at a 1:1 ratio while the corresponding rubber weapon is equipped. Regular ammunition can be purchased from gun vendors as usual."
+      ],
+      "requirements": [
+        "Grand Theft Auto VI for PC, Xbox Series build 1.0.2.1 (for example, using VODKA or VODKA Launcher).",
+        "VISE — VI Script Extender 0.9.0 or newer."
+      ],
+      "installation": [
+        "Install VISE in your runner folder.",
+        "Copy plugins/rubber_items.asi to /plugins/.",
+        "Place scripts/rubber_bullets.luau in /scripts/.",
+        "Copy scripts/lib/rubber_*.luau to /scripts/lib/.",
+        "Launch the game and load a Story Mode save."
+      ]
+    },
+    {
       "id": "250995",
       "url": "https://libertycity.net/files/gta-6/250995-luvgun-love-shotgun-for-gta-6.html",
       "name": "LuvGun — Love Shotgun for GTA 6",
