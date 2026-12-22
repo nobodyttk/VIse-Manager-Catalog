@@ -1,6 +1,101 @@
 {
   "rows": [
     {
+      "id": "250995",
+      "url": "https://libertycity.net/files/gta-6/250995-luvgun-love-shotgun-for-gta-6.html",
+      "name": "LuvGun — Love Shotgun for GTA 6",
+      "description": "Download LuvGun — Love Shotgun for GTA 6 for GTA 6. Turn an ordinary shootout into an unusual romantic adventure! LuvGun is a comedic, non-lethal shotgun for Grand Theft Auto VI that makes people fall in love with the protagonist instead of hurting them. The weapon is available from gun vendors in...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/luvgun-love-shotgun-dlja-gta-6_1797958733_305553.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/luvgun-love-shotgun-dlja-gta-6_1797958733_105436.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/luvgun-love-shotgun-dlja-gta-6_1797958733_262710.webp"
+      ],
+      "notes": [
+        "Turn an ordinary shootout into an unusual romantic adventure! LuvGun is a comedic, non-lethal shotgun for Grand Theft Auto VI that makes people fall in love with the protagonist instead of hurting them. The weapon is available from gun vendors in the Shotguns section of Story Mode. Every pellet hit triggers a special reaction: the target takes no damage and does not fall down. Instead, they fall in love with the player, approach him, stay nearby, follow him, and join his squad for 10 minutes. A heart appears above each lover's head and starts blinking during the final five seconds of the effect. Hitting the same character again resets the timer. A single shot can affect several people at once if they are hit by the pellets. Up to eight characters can be under the effect simultaneously. If you charm a ninth person, the oldest affected NPC is released. Armoured characters require three hits, and their hit counter resets after 30 seconds without another hit. Drivers do not react to the weapon. While LuvGun is equipped, nearby people will not fall from hits, and headshots are no longer lethal. The player's health is restored after being hit. Once the weapon is holstered, the world returns to its normal behaviour, although already charmed characters remain affected until their timers expire. Lovers join the player's group and use the game's standard companion behaviour: they follow the protagonist and get into his vehicle. Ordinary pedestrians retain their usual reactions and weapons, while a police officer in the squad ignores events until a fight begins. If someone injures the protagonist, the lovers turn against the attacker, including police officers. They return to the player after the offender is eliminated, loses track of the group, or becomes charmed. They also defend the squad against enemies who attack its members. When the 10-minute effect expires, each NPC returns to their normal activities. The mod does not install any hooks. Instead, a small VISE plugin writes the weapon into the game's own tables, allowing LuvGun to work alongside other VISE modifications."
+      ],
+      "requirements": [
+        "Grand Theft Auto VI for PC, build 1.0.2.1.",
+        "VISE — VI Script Extender 0.9.0 or newer.",
+        "Story Mode / offline play only."
+      ],
+      "installation": [
+        "Copy plugins/luv_gun.asi into the plugins folder.",
+        "Place scripts/luvgun.luau into the scripts folder.",
+        "Copy the scripts/lib/luv_*.luau files into scripts/lib.",
+        "Load a Story Mode save.",
+        "Find LuvGun at gun vendors in the Shotguns section."
+      ]
+    },
+    {
+      "id": "250994",
+      "url": "https://libertycity.net/files/gta-6/250994-side-mission-markers-russian.html",
+      "name": "Side Mission Markers — Russian Localization for GTA 6",
+      "description": "Download Side Mission Markers — Russian Localization for GTA 6 for GTA 6. This Russian localization of Side Mission Markers makes it easier to find and navigate side missions throughout the world of Grand Theft Auto VI. The modification displays markers for optional activities directly on the map, helping players locat...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/side-mission-markers-russkaja_1797958264_310119.webp"
+      ],
+      "notes": [
+        "This Russian localization of Side Mission Markers makes it easier to find and navigate side missions throughout the world of Grand Theft Auto VI. The modification displays markers for optional activities directly on the map, helping players locate mission starting points without having to search for them manually. This localized version translates side mission names and descriptions, the settings menu, and in-game notifications into Russian. It also features automatic language selection, allowing the game to determine the appropriate language for displaying text. All original Side Mission Markers functionality is preserved: the localization does not change how the marker system works, but makes its menus and information more accessible to Russian-speaking players. You can enable or disable side mission markers and manage their visibility through a dedicated settings panel. This is a useful addition for players who want to explore Leonida, discover optional activities, and follow side missions without dealing with English-language descriptions."
+      ],
+      "installation": [
+        "Install ViceHook if it is not already installed.",
+        "Copy SideMissionMarkers.asi from the archive into the mods folder located next to ViceHook.dll.",
+        "Launch GTA VI. Side mission markers will appear automatically.",
+        "Hotkeys:",
+        "Ctrl + Alt + 7 — toggle side mission markers.",
+        "Ctrl + Alt + 8 — open or close the side mission settings panel.",
+        "Up / Down Arrows — select a menu option.",
+        "Left / Right Arrows — change the selected setting.",
+        "Esc / Back — close the settings panel."
+      ]
+    },
+    {
+      "id": "250996",
+      "url": "https://libertycity.net/files/gta-6/250996-mktrainervi-by-mikakod-trainer-for-gta-6.html",
+      "name": "MKTrainerVI by mikakod — Trainer for GTA 6",
+      "description": "Download MKTrainerVI by mikakod — Trainer for GTA 6 for GTA 6. MKTrainerVI is a comprehensive in-game trainer for GTA VI, bringing together tools for managing the player character, vehicles, weapons, police and the game world. It supports the Larp, VIctory and its forks, Vodka, and Darner launchers. The trai...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mktrainervi-ot-mikakod-trejjner-dlja_1797959167_312368.webp"
+      ],
+      "notes": [
+        "MKTrainerVI is a comprehensive in-game trainer for GTA VI, bringing together tools for managing the player character, vehicles, weapons, police and the game world. It supports the Larp, VIctory and its forks, Vodka, and Darner launchers. The trainer is distributed as a single mktrainervi.dll file with its core and catalogs built in, allowing vehicles, NPCs, weapons and locations to be searched for and spawned without first generating cache files. The interface supports 17 languages, including Russian, seven visual themes, mouse controls and full gamepad support.",
+        "Main Features",
+        "Player: God Mode, health and armor restoration, regeneration, unlimited stamina, focus and breath, protection against bullets, fire, explosions and falls, increased running speed, noclip, flight, jetpack, first-person view, free camera and HUD hiding.",
+        "Character: Switch between Jason and Lucia, take control of the nearest NPC and return to the original character, change character models, use a wardrobe with up to 10 saved outfits, edit body appearance, adjust fitness and stats, and manage criminal profiles.",
+        "Vehicles: Spawn vehicles with previews and search, save up to 10 builds, repair and flip vehicles, call personal vehicles, manage the garage, enable vehicle invincibility, automatic repairs, unlimited fuel and nitro, customize vehicles, apply liveries and use Paint Studio. Additional options include autopilot to a waypoint and control over speed, doors and headlights.",
+        "Teleport: Travel to a waypoint or target, browse a regional catalog of known locations, save up to 10 destinations, view teleport history and undo the last jump. You can also teleport forward by a selected distance or move vertically.",
+        "Weapons: Searchable weapon catalog with unique variants, ready-made weapon sets, unlimited ammunition, no reload, incendiary and explosive ammunition, and the ability to use weapons anywhere.",
+        "Police: Set or clear the wanted level, disable wanted status, escape police instantly, adjust police behavior and frame the nearest NPC.",
+        "Money: Manage cash and bank balances, fill or clear accounts, remove limits and enter an exact amount.",
+        "World: Customizable ESP for people, vehicles and loot, with a viewing range of 50–400 meters and adjustable frame styles and color palettes. Other options include weather, time and date controls, time freezing, slow motion, pedestrian and traffic density, chaos events, and a scene editor supporting up to 10 scenes with 64 objects each. You can also skip checkpoints and cutscenes or unlock the map.",
+        "NPCs: Spawn groups of 1, 10 or 20 characters, summon enemies and bodyguards, and use the inspector to freeze, attack, possess or clone NPCs. The trainer also features a clothing catalog, crowd outfit changes within a 5–100-meter radius, and scenario animations.",
+        "Radio: View track and station names, search for music, control playback and save favorite tracks. Create a custom WKTT radio station using local MP3, FLAC, WAV, M4A, AAC or WMA files, or connect Spotify Desktop with spatial 3D audio.",
+        "Convenience: Save up to 32 favorite commands with a dedicated hotkey, view active effects, clear all cheats with one button, use global search and one-click contextual hints, or enable Clean Recording Mode for OBS."
+      ],
+      "controls": [
+        "F11 — open the menu.",
+        "F6 — execute a hint.",
+        "F5 — toggle first-person view. On Vodka, Larp and Darner, use F4 or F3 because F5–F10 are reserved by the launcher.",
+        "42 remappable keys in Settings → Hotkeys, including 38 quick bindings.",
+        "Alt + Mouse — point and select menu rows, adjust sliders; use the mouse wheel to scroll and right-click to go back.",
+        "Gamepad: RB/R1 + D-pad Left opens the menu. Xbox, DualSense, DualShock 4 and Switch Pro controllers are supported.",
+        "Noclip/Flight: WASD, Space and Ctrl; hold Shift to move three times faster, and use PgUp/PgDn to adjust speed."
+      ],
+      "installation": [
+        "Close GTA VI and back up your save files. The game may lock the DLL while running.",
+        "Automatic installation: Place mktrainervi.dll and MKTrainer-Setup.cmd in the same folder, then run the setup script. It will detect supported launchers and copy the DLL into their respective mods folders. A launcher must have been started at least once; otherwise, the installer will skip it.",
+        "Manual installation: Copy mktrainervi.dll into the mods folder of your launcher:",
+        "Larp: \\mods\\. Keep only one copy of the DLL.",
+        "VIctory and forks: %LOCALAPPDATA%\\victory\\mods\\.",
+        "Darner: %LOCALAPPDATA%\\darner\\mods\\. Older builds, approximately from December 8, 2026, may require DARNER_MODS=1 in darner-settings.txt; the setup script handles this automatically.",
+        "Vodka: Use the path specified by paths.larpExe in launcher-config.json, then open its mods folder.",
+        "Launch the game and press F11 .",
+        "Uninstallation and Important Notes",
+        "To remove the trainer, run MKTrainer-Remove.cmd or select Unload MKTrainerVI from the menu. Settings and cache files in mods\\mktrainervi\\ are preserved.",
+        "If hints or ESP disappear when the menu is closed, disable Clean Recording Mode under Settings → Recording & Privacy. If gameplay hotkeys stop working, check Pause Gameplay Hotkeys — on Vodka, Larp and Darner, this option is accessed with F3 and F4. If the menu does not open with F11, make sure the DLL is in the active mods folder and that Larp does not contain duplicate copies. If the vehicle catalog is empty or outdated, close the game and rename vehicles.cache.txt in mods\\mktrainervi\\. The trainer will then revert to its built-in catalog."
+      ]
+    },
+    {
       "id": "249343",
       "url": "https://libertycity.net/files/gta-6/249343-sokhranenie-100-prokhozhdenie-posle.html",
       "name": "100% Completion Save — After the \\\"End of the Road\\\" Mission [VIctory]",
