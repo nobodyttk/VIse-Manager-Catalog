@@ -1,6 +1,158 @@
 {
   "rows": [
     {
+      "id": "251056",
+      "url": "https://libertycity.net/files/gta-6/251056-leonidaid-indonesian-javanese-sundanese.html",
+      "name": "LeonidaID — Indonesian, Javanese, Sundanese, Minang and Betawi Translation with an In-Game Language Switcher [Xbox build]",
+      "description": "Download LeonidaID — Indonesian, Javanese, Sundanese, Minang and Betawi Translation with an In-Game Language Switcher [Xbox build] for GTA 6. LeonidaID is an unofficial fan translation of GTA 6 (GTA VI) for the PC run of the Xbox Series X|S build 1.0.2.1 (game_scarlett_master.exe) into five languages of Indonesia at once: Indonesian (id), Javanese (jv), Sundanese (su), Minangkabau (min...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonidaid-indonesian-javanese-sundanese_1797998773_336393.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonidaid-indonesian-javanese-sundanese_1797998773_598682.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonidaid-indonesian-javanese-sundanese_1797998773_783440.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonidaid-indonesian-javanese-sundanese_1797998773_897210.webp"
+      ],
+      "notes": [
+        "LeonidaID is an unofficial fan translation of GTA 6 (GTA VI) for the PC run of the Xbox Series X|S build 1.0.2.1 (game_scarlett_master.exe) into five languages of Indonesia at once: Indonesian (id), Javanese (jv), Sundanese (su), Minangkabau (min) and Betawi (btw). Each language covers more than 571,961 lines of game text. It comes with the LeonidaID_Setup.exe installer, which offers two ways to install, and an in-game menu that switches the language live without a restart."
+      ],
+      "features": [
+        "Five languages: Bahasa Indonesia — 571,961 lines, Basa Jawa — 571,961, Basa Sunda — 571,961, Baso Minang — 572,584, Bahasa Betawi — 571,961.",
+        "A Menyoo-style menu on F9 (or LB + RB + D-pad Down on an XInput controller): pick id, jv, su, min, btw or English (OFF) with the arrows or D-pad and confirm with Enter (A) — the language changes at once.",
+        "\"Simpan sebagai Default\" saves the active language to LeonidaID\\config.ini.",
+        "Your own fixes for single lines: a UTF-8 override_.tsv file in mods\\LeonidaID\\overrides, with two columns (English original and new text) or three (hash, original, new text).",
+        "In the installer you choose the languages, the default language and the switch key (F9, F8, F10 or off)."
+      ],
+      "installation": [
+        "Extract the archive to any folder and run LeonidaID_Setup.exe.",
+        "Mode 1 — Mods (Load DLL), recommended : for builds that load .dll files from a mods folder (Vodka, VIctory, LarpCity and so on). No .rpf file is changed: the installer puts LeonidaID_Xbox.dll and the LeonidaID\\packs folder into your build's mods folder (the Vodka path is found automatically). The F9 menu works in this mode.",
+        "Mode 2 — Patch RPF : for dumped Xbox files or setups without a .dll loader. The installer patches the English text tables directly inside data.rpf, pack\\shared_minigame000\\shared_minigame000.rpf and pack\\story000\\story000.rpf, saving every changed block to LeonidaID_RPF_Backup.bin in the game folder first, so the original archives can be restored from the same installer.",
+        "Before using the second mode, keep your own copy of the RPF files anyway. The author has a separate edition of the translation for the PS5 version."
+      ],
+      "credits": [
+        "LeonidaID is a project by hax0rnesia (MIT License). The author asks to credit the source when you show the translation in videos, streams or posts: \"LeonidaID by hax0rnesia\"."
+      ]
+    },
+    {
+      "id": "250887",
+      "url": "https://libertycity.net/files/gta-6/250887-individual-accessories-separate.html",
+      "name": "Individual Accessories — Separate Accessories for Jason and Lucia",
+      "description": "Download Individual Accessories — Separate Accessories for Jason and Lucia for GTA 6. Individual Accessories is a useful GTA VI mod that allows you to control Jason&#039;s and Lucia&#039;s hats and glasses independently. Instead of automatically applying the same accessory to both characters, you can now equip or remove an item only for the...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/individual-accessories-razdelnoe_1797997514_863842.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/individual-accessories-razdelnoe_1797997514_865535.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/individual-accessories-razdelnoe_1797997514_63889.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/individual-accessories-razdelnoe_1797997514_798743.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/individual-accessories-razdelnoe_1797997514_182180.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/individual-accessories-razdelnoe_1797997514_267520.webp"
+      ],
+      "notes": [
+        "Individual Accessories is a useful GTA VI mod that allows you to control Jason's and Lucia's hats and glasses independently. Instead of automatically applying the same accessory to both characters, you can now equip or remove an item only for the character you are currently playing as. If you want both characters to have the same accessory change, simply select the Both mode. The mod works with the original in-game accessory wheel, keeping the familiar selection interface intact."
+      ],
+      "features": [
+        "Separate hat controls for Jason and Lucia.",
+        "Independent equipping and removal of glasses for each character.",
+        "Individual mode — applies the accessory change only to the currently controlled character.",
+        "Both mode — applies the selected change to both characters.",
+        "Uses the original in-game accessory wheel.",
+        "English and Brazilian Portuguese language options. Install only one language version."
+      ],
+      "controls": [
+        "Open the accessory wheel.",
+        "Press D-pad Right to select hats.",
+        "Press D-pad Left to select glasses.",
+        "Press D-pad Up for Individual mode or D-pad Down for Both mode.",
+        "Press A to confirm."
+      ],
+      "requirements": [
+        "GTA VI.",
+        "VISE 0.9.1 .",
+        "A controller.",
+        "Version 1.1.0 was tested on:",
+        "LMB 0.8.1 — Xbox Series X.",
+        "Vodka 0.8.1 — Xbox Series S and Xbox Series X.",
+        "Compatibility with accessories added by other mods has not been confirmed."
+      ],
+      "installation": [
+        "Install the mod according to the instructions included in the archive. Choose only one language version: English or Brazilian Portuguese. A controller is required to use the mod's features."
+      ]
+    },
+    {
+      "id": "251055",
+      "url": "https://libertycity.net/files/gta-6/251055-adaptive-inverse-vignette-a-reshade.html",
+      "name": "Adaptive Inverse Vignette — a ReShade Vignette Remover and HDR Fix for Veyra [PS5, Capture Card]",
+      "description": "Download Adaptive Inverse Vignette — a ReShade Vignette Remover and HDR Fix for Veyra [PS5, Capture Card] for GTA 6. Adaptive Inverse Vignette is a ReShade shader and preset for GTA 6 (GTA VI) that automatically removes the game&#039;s heavy, asymmetric and changing vignette and fixes its HDR. The author tuned it for the PS5 version shown on a PC through a capture c...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/adaptive-inverse-vignette-a-reshade_1797998750_629725.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/adaptive-inverse-vignette-a-reshade_1797998750_937971.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/adaptive-inverse-vignette-a-reshade_1797998750_774489.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/adaptive-inverse-vignette-a-reshade_1797998750_794863.webp"
+      ],
+      "notes": [
+        "Adaptive Inverse Vignette is a ReShade shader and preset for GTA 6 (GTA VI) that automatically removes the game's heavy, asymmetric and changing vignette and fixes its HDR. The author tuned it for the PS5 version shown on a PC through a capture card in Veyra (video frame generation software), but the shader can be adapted to other games on PC or consoles. It works in HDR10 PQ, scRGB and SDR, measures brightness in nits and keeps its state between frames."
+      ],
+      "features": [
+        "Removes the always-on on-foot vignette with separate top and bottom falloff.",
+        "Detects the strong high-speed driving vignette by itself and adds a corner and edge lift plus a subtle full-screen exposure boost — no hotkeys needed.",
+        "Tracks the time of day: in daytime the vignette is heavier at the top, in the late evening and at night at the bottom; the shift is slow and smooth, so dark interiors in daytime don't trigger night mode.",
+        "Turns off in letterboxed cutscenes so they aren't over-brightened.",
+        "Protects HDR highlights: shadows and midtones are lifted while the sun, the sky and specular highlights stay under your TV's peak (for example 1,000 nits), and OLED blacks are left untouched.",
+        "The ReShadePreset.ini preset also lowers the black floor, boosts shadows and midtones and rolls off the peak brightness (Lilium HDR shaders, qUINT Lightroom and sharpening).",
+        "Every parameter (edge lift, mask centre, shape, highlight knee, driving, night and letterbox detectors, debug bars) can be tuned in the ReShade menu."
+      ],
+      "installation": [
+        "Install Veyra and close it. Install ReShade on veyra.exe (DirectX 10/11/12) with Standard effects, Reshade_HDR_shaders by Lilium and qUINT by Marty McFly.",
+        "Create a permanent folder outside Veyra, for example C:\\ReShade\\Veyra, and move dxgi.dll, ReShade.ini and the reshade-shaders folder there. Put ReShadePreset.ini from the archive there, and AdaptiveInverseVignette-v9.fx into reshade-shaders\\Shaders.",
+        "Veyra 2.2.5 and newer removes untracked files from its app folder, so in an administrator Command Prompt create symbolic links to dxgi.dll and ReShade.ini in Veyra's app folder (the mklink commands are in the instructions in the archive).",
+        "Start Veyra, open ReShade (the Home key is shared with Veyra, so rebind it), set the effect and texture search paths with a trailing ** and select the preset.",
+        "Set the in-game peak brightness to your display, then set Hard Peak Ceiling (nits) in the shader and Target Luminance in Lilium's tone mapping.",
+        "With Veyra 2.2.6, Performance Optimized together with VFG Quality High can freeze and reconnect: switch VFG Quality to High + Medium or turn Performance Optimized off."
+      ],
+      "credits": [
+        "Adaptive Inverse Vignette is a project by CynicalCreator ; according to the author, the code and the guide were made with Google AI and edited by him."
+      ]
+    },
+    {
+      "id": "251054",
+      "url": "https://libertycity.net/files/gta-6/251054-disc-golf-a-9-hole-course-a-bag-of.html",
+      "name": "Disc Golf — a 9-Hole Course, a Bag of Seven Discs and a Phone App [VISE]",
+      "description": "Download Disc Golf — a 9-Hole Course, a Bag of Seven Discs and a Phone App [VISE] for GTA 6. Disc Golf is a single-player disc golf mod for GTA 6 (GTA VI) on PC, made with the VISE script extender. It adds a 9-hole course, Lost Disc Ridge (par 29), a bag of seven discs you buy on your phone, and real baskets with chains. You can also bui...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/disc-golf-a-9-hole-course-a-bag-of_1797998726_595449.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/disc-golf-a-9-hole-course-a-bag-of_1797998726_172653.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/disc-golf-a-9-hole-course-a-bag-of_1797998726_167467.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/disc-golf-a-9-hole-course-a-bag-of_1797998726_707639.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/disc-golf-a-9-hole-course-a-bag-of_1797998726_150474.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/disc-golf-a-9-hole-course-a-bag-of_1797998726_102173.webp"
+      ],
+      "notes": [
+        "Disc Golf is a single-player disc golf mod for GTA 6 (GTA VI) on PC, made with the VISE script extender. It adds a 9-hole course, Lost Disc Ridge (par 29), a bag of seven discs you buy on your phone, and real baskets with chains. You can also build your own courses in the game."
+      ],
+      "features": [
+        "A Disc Golf app on the phone with a shop, a course finder, a scorecard and a map that shows where you are and the next tee.",
+        "The Disc Golf Bag costs $500 from your bank (not cash), and you wear it from the app.",
+        "Seven discs: the Pocket Change putter, the Sunset Turn, Ocean Drive and Undertow midranges, and the Night Glide, Causeway and Hurricane drivers, each with its own speed, glide, turn and fade.",
+        "A throw counts when the disc leaves your hand; it is in when it goes through the chains or lands in the tray. Pick the disc out of the basket to move on to the next hole.",
+        "Water costs one penalty stroke, and your disc is put back on land near where it went in.",
+        "Putting: with the putter, within 66 ft of a basket, aim at it and a white ring sits on the chains; hold throw and a pink ring closes in — let go when it meets the white ring.",
+        "A course builder: place tees and baskets where you stand, with a top-down editor.",
+        "Controls (keyboard / controller)",
+        "Left arrow / D-pad left — set the bag down and open it, pick a disc (Up/Down, Enter takes, Backspace closes).",
+        "F7 / LB + A — next disc; F11 / LB + X — bring back your last disc or give you one; Home / LB + B — go to where you last had a disc.",
+        "F12 / LB + Y — start a new round from hole 1; F8 (phone out) — open or close the app.",
+        "Builder: End — tee here, F6 — basket here, PgDn / PgUp — next / previous hole, F1 — top-down course editor, Delete twice — delete the current hole."
+      ],
+      "installation": [
+        "You need GTA 6 build 1.0.2.1 on PC and VISE 0.6.0 installed (its folder is called Vodka below).",
+        "Unzip the archive into your Vodka folder so scripts, plugins and discgolf-basket land next to the ones already there, and say yes to merging folders.",
+        "Build the basket once: put vicerpf.exe in Vodka\\discgolf-basket and run make-basket.bat (Python 3 is required). It reads the shop skateboard rack from your own copy of the game, reshapes it into a disc golf basket and writes it to Vodka\\mods\\stream\\discgolf. If it can't find your game folder (the one with levels.rpf), it asks for it.",
+        "Start the game with VISE.",
+        "The basket file isn't included because it is made from the game's own files. While it is in place, the shop skateboard racks in the game look like baskets too.",
+        "Known limits: the basket has no collision, so a disc only counts through the chains or the tray; throws into trees and walls haven't been tested much; the disc label can't show custom art yet, so each disc has its own colour instead. Everything the mod does is written to Vodka\\vise.log on lines starting with \"Disc golf:\" — include them when you report a problem."
+      ],
+      "credits": [
+        "Disc Golf is a project by extralifemike (MIT License); the course design and app art are the author's. VISE is by letilav0 and contributors; the basket builder's file reading and writing comes from vise-skate by xdyujx (MIT)."
+      ]
+    },
+    {
       "id": "251047",
       "url": "https://libertycity.net/files/gta-6/251047-clearer-criminal-profile-distinct.html",
       "name": "Clearer Criminal Profile — Distinct Professional Icon and a Faded Reason Overlay [VISE]",
