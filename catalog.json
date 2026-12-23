@@ -1,6 +1,91 @@
 {
   "rows": [
     {
+      "id": "249663",
+      "url": "https://libertycity.net/files/gta-6/249663-quit-freaking-out-calmer-npc-vehicle.html",
+      "name": "Quit Freaking Out — Calmer NPC Vehicle Reactions",
+      "description": "Download Quit Freaking Out — Calmer NPC Vehicle Reactions for GTA 6. Quit Freaking Out adjusts pedestrian behavior in GTA VI, making reactions to nearby traffic less exaggerated. In the base game, pedestrians may suddenly dive or jump out of the way when a vehicle passes too close. This mod temporarily disables th...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/quit-freaking-out-bolee-spokojjnaja_1798039292_441517.webp"
+      ],
+      "notes": [
+        "Quit Freaking Out adjusts pedestrian behavior in GTA VI, making reactions to nearby traffic less exaggerated. In the base game, pedestrians may suddenly dive or jump out of the way when a vehicle passes too close. This mod temporarily disables that specific reaction for ambient NPCs near moving vehicles around the player. Its effect applies within approximately 8.5 metres (28 feet). Once the vehicle moves about 12 metres away, each pedestrian's previous reaction setting is restored. The modification does not disable normal walking, collision reactions, or other types of panic. Characters involved in missions are also left unaffected."
+      ],
+      "features": [
+        "Reduces sudden evasive dives by pedestrians when vehicles pass nearby.",
+        "Temporarily disables the Evasive Dive reaction for ambient NPCs within approximately 8.5 metres.",
+        "Restores each NPC's previous behavior setting when the vehicle moves about 12 metres away.",
+        "Does not affect normal walking or collision reactions.",
+        "Leaves other panic reactions enabled.",
+        "Does not affect mission characters.",
+        "Changes are temporary and applied automatically."
+      ],
+      "installation": [
+        "Close GTA VI.",
+        "Extract the mod ZIP archive.",
+        "Copy the scripts folder into your loader's bin directory and merge it with the existing folder.",
+        "Launch the game with VISE enabled. The mod loads automatically."
+      ]
+    },
+    {
+      "id": "251106",
+      "url": "https://libertycity.net/files/gta-6/251106-55-stanier-taxi-kit-classic-taxi-for.html",
+      "name": "’55 Stanier Taxi Kit — Classic Taxi for the Stanier ’55",
+      "description": "Download ’55 Stanier Taxi Kit — Classic Taxi for the Stanier ’55 for GTA 6. Turn the Vapid Stanier ’55 into a classic city taxi with this dedicated customization kit. It can be purchased at Lowballers Customs under Pro Builds → Full Kits . The Taxi kit is the fourth available option and costs $3,670. It features traditio...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/55-stanier-taxi-kit_1798036522_306523.webp"
+      ],
+      "notes": [
+        "Turn the Vapid Stanier ’55 into a classic city taxi with this dedicated customization kit. It can be purchased at Lowballers Customs under Pro Builds → Full Kits . The Taxi kit is the fourth available option and costs $3,670. It features traditional taxi styling, a checker stripe and logos along both sides of the vehicle, and a TAXI sign mounted on the roof. The build also includes lowrider wheels, a lowered suspension setup, curb feelers, and downward-facing exhaust pipes. Minor engine and transmission upgrades are included as well. With ViceHook installed, the roof sign can be illuminated while driving, and an additional menu lets you fit the kit to any Stanier ’55 or spawn a fully customized taxi."
+      ],
+      "features": [
+        "Complete classic taxi customization kit.",
+        "Taxi-style yellow body finish, checker stripe, and side logos.",
+        "TAXI roof sign.",
+        "Lowrider wheels and lowered suspension.",
+        "Curb feelers and downward-facing exhaust pipes.",
+        "Minor engine and transmission upgrades.",
+        "With ViceHook: switchable roof sign lighting and a dedicated customization menu.",
+        "Fit the kit to your current Stanier ’55 or spawn a finished taxi."
+      ],
+      "requirements": [
+        "GTA VI Xbox Series version 1.0.2.1 running on PC through VODKA. VIctory, larp, and darner should also work, but the author has only tested VODKA.",
+        "vicerpf version 0.9.7 or newer. Version 0.9.9 or later is recommended. ViceHook 0.31.0 and newer includes the required version.",
+        "Approximately 1 GB of free space on the drive containing your mods folder.",
+        "ViceHook 0.27.0 or newer with ViceMenu for roof sign lighting and the additional menu."
+      ],
+      "installation": [
+        "Back up your game save files before installing.",
+        "Close GTA VI.",
+        "If you do not have vicerpf installed, download and extract its Windows x64 archive.",
+        "Extract this mod next to the vicerpf folder.",
+        "Run install.bat. The installer will search for the required folders and ask you to provide any paths it cannot find. If the vicerpf mod loader is missing, type y to download it.",
+        "Wait for the Done message. The installation copies approximately 0.8 GB of files and does not modify your game folder.",
+        "Launch the game and visit Lowballers Customs → Pro Builds → Full Kits . Select the fourth option, Taxi .",
+        "ViceHook menu:",
+        "Open ViceMenu → Lua mods → Stanier 55 Taxi :",
+        "Fit taxi kit to this car — applies the kit to your current Stanier ’55 without visiting the workshop. Page Down performs the same action. If you are not in a Stanier ’55, it spawns a finished taxi instead.",
+        "Remove taxi kit — removes the kit and restores the vehicle's previous configuration. For a taxi purchased from the workshop, it also removes the roof sign and checker stripes.",
+        "Roof sign light on / off — turns the roof sign illumination on or off.",
+        "Check the Taxi kit on this car — checks which kit components are currently present on the vehicle.",
+        "Updating and uninstalling:",
+        "After a game update, run install.bat again before playing. If the mod is no longer compatible, the installer will notify you and will not proceed.",
+        "Run install.bat again after adding, updating, or removing other mods that affect vehicles.",
+        "To install a newer version of this mod, there is no need to uninstall the previous one. Simply run the new install.bat.",
+        "To remove the mod, close the game and run uninstall.bat. It removes all files installed by this mod but leaves the vicerpf mod loader in place, as other mods may depend on it.",
+        "Known issues:",
+        "The small green lamp on the roof sign flickers when viewed from behind.",
+        "Applying another livery to the taxi turns the roof sign grey.",
+        "The mod is designed to work alongside other vicerpf modifications, but the author has not yet tested it with other vehicle mods.",
+        "Troubleshooting:",
+        "If the installer stops, read the red error message. It explains the problem and suggests what to do.",
+        "If the Full Kits menu only shows three options, make sure the installer used the same mods folder as the one your game is loading. The installer displays the selected folder.",
+        "If the game fails to start or crashes, run uninstall.bat and try again.",
+        "If the problem persists, report the installer window text, your ViceHook.log file (if available), and the names of your other installed mods.",
+        "The mod's own files are released under the MIT License, allowing you to use, modify, and share them as long as the license text is retained. The download does not contain any game files. Please do not redistribute the files installed into your mods folder, as those contain game data. This mod requires vicerpf, its mod loader, and ViceHook by 0x000NULL. None of these dependencies are included."
+      ]
+    },
+    {
       "id": "251101",
       "url": "https://libertycity.net/files/gta-6/251101-yandex-music-radio-yandex-music-as-a.html",
       "name": "Yandex Music Radio — Yandex Music as a Radio Wheel Station and Phone App [VODKA RDNA]",
