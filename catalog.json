@@ -1,6 +1,105 @@
 {
   "rows": [
     {
+      "id": "251029",
+      "url": "https://libertycity.net/files/gta-6/251029-modesty-blur-or-censor-bars-over.html",
+      "name": "Modesty — Blur or Censor Bars over Nudists, Dancers and Women [ViceHook]",
+      "description": "Download Modesty — Blur or Censor Bars over Nudists, Dancers and Women [ViceHook] for GTA 6. Modesty is a censorship mod for GTA 6 (GTA VI) story mode on PC: it draws an on-screen blur or a solid censor bar over nudists, club dancers and female characters. It runs as an ASI plugin for ViceHook (Windows x64, game build 1.0.2.1) and does n...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/modesty-blur-or-censor-bars-over_1797984120_61894.webp"
+      ],
+      "notes": [
+        "Modesty is a censorship mod for GTA 6 (GTA VI) story mode on PC: it draws an on-screen blur or a solid censor bar over nudists, club dancers and female characters. It runs as an ASI plugin for ViceHook (Windows x64, game build 1.0.2.1) and does not change any models or game files: it is a screen overlay."
+      ],
+      "features": [
+        "Three groups with their own settings: State covers nudists and the dancers at the strip club and Nine1Nine, Women covers all other female pedestrians, and Lucia covers Lucia and the other female story models, including when Lucia is playable. You can leave Lucia alone while other women stay blurred, for example.",
+        "Each group accepts blur, bars or none; where they overlap, Lucia wins, then State, then Women.",
+        "The mask follows the character's pelvis and spine every frame. Up to 128 characters within 40 m are tracked at once; when the list is full, a character the camera sees takes the slot of whoever has been off screen or behind cover the longest.",
+        "A dense nearby scan plus a wider grid reaching about 69 m along each axis. In 0.22 one screen read samples every mask inside it, so a crowded club refreshes together instead of one person at a time.",
+        "Nothing is drawn on the pause menu or the map, blur never falls back to bars, and a mask that would overlap another app's window is skipped."
+      ],
+      "controls": [
+        "[ cycles the mode: INI settings, blur, off, bars.",
+        "Hold ] for a full-screen cover while the game is focused.",
+        "Insert reloads plugins after you change the settings."
+      ],
+      "installation": [
+        "Install ViceHook and enable its overlay.",
+        "Copy Modesty.asi and Modesty.ini from the archive into the mods folder next to ViceHook.dll. Keep your existing INI when upgrading.",
+        "In Modesty.ini set State, Women and Lucia to blur, bars or none.",
+        "This is a screen overlay, not a model change: coverage depends on the scene, fast camera turns can briefly outrun the masks, and the author gives no guarantee of complete coverage. The author says this build runs in-game without crashes, while coverage in the largest crowds still needs confirmation. It is a diagnostic build that logs model IDs and draw counts locally to ViceHook.log."
+      ],
+      "credits": [
+        "Modesty is a mod by KingofKFCJamal ."
+      ]
+    },
+    {
+      "id": "251028",
+      "url": "https://libertycity.net/files/gta-6/251028-royal-enfield-bullet-350-addon.html",
+      "name": "Royal Enfield Bullet 350 [ADDON]",
+      "description": "Download Royal Enfield Bullet 350 [ADDON] for GTA 6. The Royal Enfield Bullet 350 is an iconic Indian motorcycle, known for its classic design and distinctive single-cylinder engine sound. The Bullet 350 combines traditional styling with a straightforward construction that has become a signature fe...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/royal-enfield-bullet-350-addon_1797983529_799252.webp"
+      ],
+      "notes": [
+        "The Royal Enfield Bullet 350 is an iconic Indian motorcycle, known for its classic design and distinctive single-cylinder engine sound. The Bullet 350 combines traditional styling with a straightforward construction that has become a signature feature of the model range. This mod brings the motorcycle to GTA VI as a standalone add-on vehicle without replacing any of the game's original bikes. The model features classic Royal Enfield styling, including tank badges, a leather-look seat and additional lamps mounted on the crash bars. Special attention has been given to the engine audio, which is based on recordings of real Bullet motorcycles. The bike plays a kick-start sound when you get on, features the characteristic slow single-cylinder idle, and revs when you hold the brake and throttle. The engine note also changes through the gears while riding. A simple configuration file allows you to adjust engine volume and the kick-start sound. Several levels of detail are included for different viewing distances. Installation requires just one DLL file and does not modify the original game archives."
+      ],
+      "features": [
+        "Standalone add-on motorcycle that does not replace any existing vehicle.",
+        "Classic Royal Enfield Bullet 350 styling with tank badges, leather-look seat and crash-bar lamps.",
+        "Real Bullet engine audio: kick start, idle, revving and gear-dependent riding sounds.",
+        "Configuration options for engine volume and kick-start sound.",
+        "Multiple levels of detail for near and distant viewing.",
+        "Single DLL installation with no changes to original game files."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 (offline / single-player only).",
+        "VODKA Launcher.",
+        "s21's CarLoader version 1.2 or newer.",
+        "ViceHook.",
+        "A vehicle-spawning menu such as Kerosene or Menyoo."
+      ],
+      "installation": [
+        "Close the game and install all required components.",
+        "In VODKA, open Mods → Folders → Open folder .",
+        "Copy bullet350.dll into the folder that opens.",
+        "Launch the game through VODKA. The first launch may take slightly longer.",
+        "Spawn Information:",
+        "Model name: bullet350",
+        "Hash: 0xC89E9D256953F2AF",
+        "Known Limitations:",
+        "Handling is based on the game's Esskey motorcycle.",
+        "At close range, the wheels use the game's original rim and tyre components.",
+        "The rear shocks do not move.",
+        "The horn and some skid or crash sounds may be missing.",
+        "May conflict with other mods that modify vehicles_motorcycles.",
+        "Future GTA VI updates may break compatibility.",
+        "Troubleshooting and uninstallation instructions are provided in the included README file."
+      ]
+    },
+    {
+      "id": "249616",
+      "url": "https://libertycity.net/files/gta-6/249616-razblokirovka-ultimate-edition-dlja.html",
+      "name": "War of Survivors - Skin Collection",
+      "description": "Download War of Survivors - Skin Collection for GTA San Andreas. War of Survivors Skin Pack #5 is the fifth installment in a character collection for GTA San Andreas. The pack is intended to diversify the appearance of in-game characters and provide more options for customizing the game world. The skins can be...",
+      "images": [
+        "https://files.libertycity.net/download/gtasa_skinpacks/thumbs/2026-12/war-of-survivors-sbornik-skinov_1797980514_306735.webp",
+        "https://files.libertycity.net/download/gtasa_skinpacks/thumbs/2026-12/war-of-survivors-sbornik-skinov_1797980514_928826.webp",
+        "https://files.libertycity.net/download/gtasa_skinpacks/thumbs/2026-12/war-of-survivors-sbornik-skinov_1797980514_945467.webp",
+        "https://files.libertycity.net/download/gtasa_skinpacks/thumbs/2026-12/war-of-survivors-sbornik-skinov_1797980514_414949.webp"
+      ],
+      "notes": [
+        "War of Survivors Skin Pack #5 is the fifth installment in a character collection for GTA San Andreas. The pack is intended to diversify the appearance of in-game characters and provide more options for customizing the game world. The skins can be used to replace standard pedestrian models, creating a more varied population throughout Los Santos, San Fierro, and Las Venturas. This collection is suitable for players who enjoy experimenting with character models and refreshing the familiar surroundings of San Andreas. The exact number and selection of skins depend on the files included in the archive.",
+        "PC Installation:",
+        "Extract the downloaded archive.",
+        "Open gta3.img in the models folder using GTA SA Crazy IMG Editor .",
+        "Locate the character model and texture files you want to replace.",
+        "Back up the corresponding .dff and .txd files before replacing them.",
+        "Import the files from the archive and save your changes.",
+        "How to install skins, clothes, hairstyles and tattoos for GTA San Andreas"
+      ]
+    },
+    {
       "id": "251019",
       "url": "https://libertycity.net/files/gta-6/251019-tee-time-golf-bookings-and-cart-pickup.html",
       "name": "Tee Time — Golf Bookings and Cart Pickup",
@@ -23761,11 +23860,5 @@
       ]
     }
   ],
-  "missing": [
-    {
-      "id": "249616",
-      "url": "https://libertycity.net/files/gta-6/249616-razblokirovka-ultimate-edition-dlja.html",
-      "reason": "HTTP 404"
-    }
-  ]
+  "missing": []
 }
