@@ -1,6 +1,614 @@
 {
   "rows": [
     {
+      "id": "251135",
+      "url": "https://libertycity.net/files/gta-6/251135-mph-speedometer-for-vicehook.html",
+      "name": "MPH Speedometer for ViceHook",
+      "description": "Download MPH Speedometer for ViceHook for GTA 6. Simple Lua script that enables a MPH speedometer with some basic settings. Activates whenever you get in a car. Note: Requires ViceHook 0.7.0+ The speedometer option in Vicehook is only km/h. I couldn&#039;t seem to find a option to change it to the s...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mph-speedometer-for-vicehook_1798049501_571478.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mph-speedometer-for-vicehook_1798049501_507150.webp"
+      ],
+      "notes": [
+        "Simple Lua script that enables a MPH speedometer with some basic settings.",
+        "Activates whenever you get in a car.",
+        "Note: Requires ViceHook 0.7.0+",
+        "The speedometer option in Vicehook is only km/h.",
+        "I couldn't seem to find a option to change it to the system of measure used by countries whose flag is on the moon.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251134",
+      "url": "https://libertycity.net/files/gta-6/251134-vice-wheelie-balance-wheelies-stoppies.html",
+      "name": "Vice Wheelie – Balance Wheelies, Stoppies & Bunny Hop",
+      "description": "Download Vice Wheelie – Balance Wheelies, Stoppies & Bunny Hop for GTA 6. Vice Wheelie adds rideable wheelies, stoppies, bunny hops and kickstarts to motorcycles, quads and bicycles in GTA VI Story Mode. Wheelies use the game’s bike physics and are balanced with the throttle, brake and left stick. Features: Wheelies: C...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-wheelie-balance-wheelies-stoppies_1798049446_778820.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-wheelie-balance-wheelies-stoppies_1798049446_272877.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-wheelie-balance-wheelies-stoppies_1798049446_836360.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-wheelie-balance-wheelies-stoppies_1798049446_857487.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-wheelie-balance-wheelies-stoppies_1798049446_378934.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-wheelie-balance-wheelies-stoppies_1798049446_525217.webp"
+      ],
+      "notes": [
+        "Vice Wheelie adds rideable wheelies, stoppies, bunny hops and kickstarts to motorcycles, quads and bicycles in GTA VI Story Mode. Wheelies use the game’s bike physics and are balanced with the throttle, brake and left stick.",
+        "Story Mode only.",
+        "Wheelies are assisted up to 108 km/h. Above that speed, lift the front wheel manually.",
+        "Jumps end the wheelie; there is no air control or trick system.",
+        "The kickstart is required each time you get on a motorcycle or quad.",
+        "The mod was mainly tested on the Sanchez, FCR and a quad.",
+        "Source code, updates and bug reports: https://github.com/Claus-GS/ViceWheelie",
+        "Made by Claus. Built on ViceHook by Ethan Aldrich.",
+        "Fan-made and not affiliated with Rockstar Games or Take-Two Interactive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ],
+      "features": [
+        "Wheelies: Control the bike’s balance using a dial and green target marker. Adjust the difficulty or disable balance assistance.",
+        "Stoppies: Lift the rear wheel by braking while pushing the left stick forward.",
+        "Bunny hops: Flick the left stick up or hold and release R3. Adjust hop height in the menu.",
+        "Kickstarts: Motorcycles and quads need to be kickstarted after you get on.",
+        "Settings menu: Open with F11 or R1 + D-pad Down. Settings are saved between sessions.",
+        "Wheelie distance tracking: View each ride’s distance and your personal best."
+      ],
+      "controls": [
+        "Wheelie: Throttle + left stick back",
+        "Stoppie: Brake + left stick forward",
+        "Balance: Use throttle, brake and the left stick to keep the needle on the green marker",
+        "Bunny hop: Flick the left stick from bottom to top, or hold and release R3",
+        "Kickstart: Hold throttle, move the left stick up, then flick it down",
+        "Menu: Hold R1 + D-pad Down, or press F11",
+        "Controls can be changed in config.lua."
+      ],
+      "requirements": [
+        "GTA VI for PC, build 1.0.2.1, Story Mode",
+        "A controller",
+        "ViceHook 0.24.0 or newer, with ViceLua",
+        "A compatible runner: VODKA, larp, VIctory or darner",
+        "Keyboard users can use Guide Mode, but balance wheelies and kickstarts require a controller."
+      ],
+      "installation": [
+        "Install ViceHook, then close the game.",
+        "Copy asi\\ViceWheelie.asi into your mods folder—the folder containing ViceHook.dll.",
+        "Copy scripts\\vice-wheelie into your mods’ scripts folder.",
+        "Launch the game and get on a motorcycle or quad.",
+        "If you previously installed Vice Bike, remove ViceBike.asi and the scripts\\vice-bike folder first."
+      ]
+    },
+    {
+      "id": "251183",
+      "url": "https://libertycity.net/files/gta-6/251183-cage-nights-underground-night-time-cage.html",
+      "name": "Cage Nights — Underground Night-Time Cage Fights with Betting, a Referee and Survival Mode [PengVIn, Linux]",
+      "description": "Download Cage Nights — Underground Night-Time Cage Fights with Betting, a Referee and Survival Mode [PengVIn, Linux] for GTA 6. Cage Nights adds underground cage fights to GTA 6 (GTA VI): at night three pins appear on the map where you can step into the ring, fight for purses, bet and take on a survival mode. The mod is a plugin for PengVIn on Linux, made for game version...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cage-nights-underground-night-time-cage_1798063573_531463.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cage-nights-underground-night-time-cage_1798063573_815673.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cage-nights-underground-night-time-cage_1798063573_725292.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cage-nights-underground-night-time-cage_1798063573_201040.webp"
+      ],
+      "notes": [
+        "Cage Nights adds underground cage fights to GTA 6 (GTA VI): at night three pins appear on the map where you can step into the ring, fight for purses, bet and take on a survival mode. The mod is a plugin for PengVIn on Linux, made for game version 1.0.2.1, single player only."
+      ],
+      "features": [
+        "Between 22:00 and 04:00 there are three pins on the map: The Cage, B.A.M. Backyard and Under the Causeway. Go to one and talk to the host, Marguerite.",
+        "Fight card : a night of fights with a purse for each win, up to the main event. You can bet on yourself.",
+        "Undercard : two others fight first. Watch, or bet on one of them at the ring. Talk to Marguerite to skip it and fight yourself.",
+        "Survival ($100): six rounds, three opponents each. Take the pot after a round or go on.",
+        "Survival Hardcore ($250): no last round. Every round the opponents have more health, hit harder and come faster.",
+        "There is a referee, a count and rules: hit somebody who is down and you get a warning, then lose money, then the fight. Weapons stay out of the ring.",
+        "Its own eight-sided cage, the host Marguerite and the medic Stitches, a crowd around the ring, light from three sides, and an on-screen card with the opponent's name, record, your bet and the knockdown count."
+      ],
+      "controls": [
+        "Yes / next: E on the keyboard or D-pad right on a controller.",
+        "Other choice / leave: Q or D-pad left."
+      ],
+      "configuration": [
+        "Everything is under Mods > Cage Nights : difficulty from 1 to 100 (at 100 you cannot be knocked out), who you meet (mixed, men, women), damage, toughness, betting, referee, music, the size of the display and the colour of the map badge. Fights stay off your record keeps punches in the ring out of your criminal profile, and The game's own messages shows notices and subtitles the way the game does; with it off, the mod draws them itself."
+      ],
+      "installation": [
+        "Install PengVIn.",
+        "Copy the cage-nights folder from the archive into PengVIn's mods folder.",
+        "Switch the mod on in the PengVIn launcher (it is off by default).",
+        "The mod is young: the author says the latest changes (the club music and the way opponents get up after a knockdown) have not been played through yet. If something goes wrong, turn on Test log in the settings, let it happen again and send the author cage-nights.log from the mod's data folder."
+      ],
+      "credits": [
+        "Cage Nights is a project by burhan522 (GPL-3.0-or-later). The names and centre points of the three venues come from FIGHT CLUB VI by eyedeuh; the layout around them is the author's own. The code uses parts of Florinida FR by ItsMK1 and its PengVIn port, Mimi Police and PengVIn (GPL-3.0); how the game's message cards, prompts and subtitles are called follows VISE, ViceNet and larp. Teko font under the SIL Open Font License 1.1."
+      ]
+    },
+    {
+      "id": "251098",
+      "url": "https://libertycity.net/files/gta-6/251098-honest-races.html",
+      "name": "Honest Races",
+      "description": "Download Honest Races for GTA 6. Honest Races turns off rubber banding in GTA VI races. In the original game, opponents who fall behind get sped up and the ones far ahead get slowed down. With the mod a driver who drops back has to close the gap alone, the leader doesn&#039;t wait fo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/honest-races_1798029915_689564.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/honest-races_1798029915_594104.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/honest-races_1798029915_459858.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/honest-races_1798029915_122780.webp"
+      ],
+      "notes": [
+        "Honest Races turns off rubber banding in GTA VI races.",
+        "In the original game, opponents who fall behind get sped up and the ones far ahead get slowed down. With the mod a driver who drops back has to close the gap alone, the leader doesn't wait for anyone, and nobody goes faster than their vehicle's top speed.",
+        "Opponents in faster vehicles are still faster. Chases and missions play as before, and your game files and saves stay untouched."
+      ],
+      "configuration": [
+        "They are in honest-races.ini. Restart the game after changing them.",
+        "max_speed sets the opponents' speed limit, 1.00 is the top speed of their vehicle",
+        "game_speed_changes=1 brings back the game's speed-ups and slowdowns",
+        "enabled=0 turns the mod off"
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1 on VODKA",
+        "VISE 0.9.1 or newer",
+        "Offline play"
+      ],
+      "installation": [
+        "Install or update VISE (in the VODKA launcher, Mods -> VISE).",
+        "Close the game and extract the archive into the VODKA folder, the one with vodka.exe.",
+        "Start the game and enter a race. There is nothing to press.",
+        "To remove the mod, delete honest-races.asi and honest-races.ini from the plugins folder.",
+        "This is an unofficial fan mod, not affiliated with Rockstar Games or Take-Two Interactive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251136",
+      "url": "https://libertycity.net/files/gta-6/251136-southpaw.html",
+      "name": "Southpaw",
+      "description": "Download Southpaw for GTA 6. Jason keeps his own punches &amp; picks up Lucia&#039;s kicks, knees &amp; takedowns. No new animations, no menus. It uses the game&#039;s own fighting styles &amp; switches between them before each move starts, so nothing gets cut off mid swing. Features: Jason&#039;s own...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/southpaw_1798049638_380664.webp"
+      ],
+      "notes": [
+        "Jason keeps his own punches & picks up Lucia's kicks, knees & takedowns. No new animations, no menus. It uses the game's own fighting styles & switches between them before each move starts, so nothing gets cut off mid swing."
+      ],
+      "features": [
+        "Jason's own punches up close, Lucia's kicks when your target is a step away;",
+        "A chance of one of her kicks mid combo, so fights don't look the same every time;",
+        "Sprint into someone for her running attacks: dropkick, running knee, spear, clothesline;",
+        "Hold grab for her grapples: slams, suplexes, chokes, throws & takedowns;",
+        "Never switches in the middle of a move;",
+        "Works with your own binds. It reads the game's own melee, grab & sprint actions;",
+        "Only changes Jason. Lucia fights the way she always does;",
+        "No menus.",
+        "Install:",
+        "Put Southpaw.asi & the Southpaw folder in your mods folder, next to ViceHook",
+        "Requires ViceHook",
+        "Settings: All in Southpaw\\settings.ini. Changes take effect the next time you start the game.",
+        "kick_range: how far your target has to be (in meters) before Jason kicks instead of punching. Default 1.6. Set 0 for no kicks from range",
+        "kick_chance: up close, the chance (0 to 100) that a strike is one of her kicks. Default 40. Set 0 for punches only up close",
+        "strikes, running, grapple: whose moves Jason uses for each, jason or lucia. Defaults: strikes jason, running lucia, grapple lucia",
+        "enabled = 0 turns Southpaw off without removing it",
+        "Known issues:",
+        "Tested with keyboard & mouse. Controllers should work since it reads the game's own actions, but aren't fully tested yet",
+        "If something looks off, send your logs\\southpaw.log",
+        "Made by eyedeuh (Veil Studios). Do not re-upload or redistribute without permission.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251177",
+      "url": "https://libertycity.net/files/gta-6/251177-feffe-train-beta-drive-trains-and-trams.html",
+      "name": "FEFFE TRAIN (Beta) — Drive Trains and Trams in GTA 6",
+      "description": "Download FEFFE TRAIN (Beta) — Drive Trains and Trams in GTA 6 for GTA 6. FEFFE TRAIN allows you to take control of trains and trams in GTA VI. Instead of simply riding as a passenger, you can now operate railway vehicles yourself. Walk up to a train or tram and press F6 to take the controls. The modification features ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/feffe-train-beta-upravlenie-poezdami-i_1798059062_582459.webp"
+      ],
+      "notes": [
+        "FEFFE TRAIN allows you to take control of trains and trams in GTA VI. Instead of simply riding as a passenger, you can now operate railway vehicles yourself. Walk up to a train or tram and press F6 to take the controls. The modification features acceleration, braking and reverse, along with a speedometer, horn and several camera modes. Both keyboard and controller input are supported."
+      ],
+      "features": [
+        "Drive trains and trams.",
+        "Acceleration, braking and reverse.",
+        "Round speedometer displaying km/h, with a needle and colored arc.",
+        "Third-person camera, similar to the vehicle driving view.",
+        "Three camera modes.",
+        "Camera adjustment using the arrow keys or the controller's right stick.",
+        "Functional horn.",
+        "Keyboard and controller support."
+      ],
+      "controls": [
+        "Keyboard / Controller:",
+        "F6 — enter or exit the vehicle (keyboard only).",
+        "W / S or RT / LT — accelerate, slow down and reverse.",
+        "Space or B — brake.",
+        "H or A — horn.",
+        "C — change camera mode (keyboard only).",
+        "Arrow keys or Right Stick — adjust the camera position.",
+        "Important: this is a beta release. The author asks players to report any bugs or issues in the comments."
+      ]
+    },
+    {
+      "id": "251178",
+      "url": "https://libertycity.net/files/gta-6/251178-mandy-vicki-two-companions-for-gta-6.html",
+      "name": "Mandy & Vicki — Two Companions for GTA 6",
+      "description": "Download Mandy & Vicki — Two Companions for GTA 6 for GTA 6. This modification introduces two new companions for Jason — Mandy and Vicki. You can communicate with them, go on dates, spend time together, and explore the world of Leonida. Each woman has her own residence, phone contact, WhatUp conversations,...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mandy-vicki-dve-sputnicy-dlja-gta-6_1798059182_312069.webp"
+      ],
+      "notes": [
+        "This modification introduces two new companions for Jason — Mandy and Vicki. You can communicate with them, go on dates, spend time together, and explore the world of Leonida. Each woman has her own residence, phone contact, WhatUp conversations, and calling functionality. Incoming messages appear as regular in-game notifications with sound effects and an unread message counter. You can call either companion at any time. If Jason is at home, she will come to his door; if he is somewhere else, she will arrive by taxi. Mandy lives permanently at Key Lento, where her door is unlocked. Vicki lives in Room 10 of the Starlet Motel in Port Gellhorn. She follows her own schedule: from 8 PM to 4 AM, she works at Delights Cabaret, spending the rest of the day at home. Her room is accessible, and a map marker indicates the entrance. While at home, Vicki can independently find something to do. When you approach either woman, the Ask on a Date interaction becomes available. You can visit a venue together, spend time there, and end the date whenever you wish. If you call your companion during a date, she will ask whether you want to end the meeting or continue spending time together. The mod also features a dedicated clothing customization menu with options for tops, bottoms, dresses, footwear, headwear, accessories, and appearance. Original facial features and hairstyles remain unchanged, while selected outfits are saved with your game progress. Both companions can follow Jason, enter his vehicle if a passenger seat is available, and assist him during shootouts. You can also give them weapons, food, drinks, and other items. Relationships progress through different stages, unlocking special VISF scenes accessible by pressing F11 . The modification combines phone communication, dating, companion behavior, outfit customization, and additional interactions, making Mandy and Vicki active participants in Jason's adventures. Requires GTA VI version 1.0.2.1, VODKA, and VISE."
+      ],
+      "installation": [
+        "The package contains two separate archives:",
+        "VISF-RU / VISF-EN — the main mod core. It must be installed first.",
+        "VODKA-Companions-MandyVicki-RU / EN — the companion scripts, voice files, icons, and stream add-ons. No DLL files are included.",
+        "Make sure GTA VI version 1.0.2.1 is installed with VODKA and VISE configured.",
+        "Install the main VISF archive first, choosing your preferred language.",
+        "Install the VODKA-Companions-MandyVicki archive according to the instructions provided by your launcher.",
+        "Launch the game and check the companions through the phone and map markers."
+      ]
+    },
+    {
+      "id": "251151",
+      "url": "https://libertycity.net/files/gta-6/251151-audacity-6-modloader.html",
+      "name": "Audacity 6 Modloader",
+      "description": "Download Audacity 6 Modloader for GTA 6. Audacity 6 Modloader (a6modloader.dll) is a fault-isolating mod loader and Rust SDK for GTA VI (build 1.0.2.1).It discovers managed mod packages in mods\\a6\\\\, drives their per-frame tick, isolates faults (Rust panics and Windows access violations...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/audacity-6-modloader_1798052841_104847.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/audacity-6-modloader_1798052841_571695.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/audacity-6-modloader_1798052841_781834.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/audacity-6-modloader_1798052841_489675.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/audacity-6-modloader_1798052841_497288.webp"
+      ],
+      "notes": [
+        "Audacity 6 Modloader (a6modloader.dll) is a fault-isolating mod loader and Rust SDK for GTA VI (build 1.0.2.1).It discovers managed mod packages in mods\\a6\\\\, drives their per-frame tick, isolates faults (Rust panics and Windows access violations), and supports live hot reload in-game by pressing Insert — without restarting the game.It is independent of any specific emulation core and runs on top of any ViceHook-compatible hook (AudacityHook.dll or ViceHook.dll), including Audacity 6 , LarpCity , larp-amd , and VODKA builds."
+      ],
+      "features": [
+        "Managed Mod Discovery (mod.toml): Automatically scans mods\\a6\\ \\mod.toml and loads native DLL mods with structured per-mod config folders (mods\\a6config\\ \\config.toml).",
+        "Live Hot Reload (Insert): Press Insert in-game to unload and reload all reload = \"live\" mods on the fly without restarting the game.",
+        "Best-Effort Fault Isolation: Catches Rust panics and Windows access violations in individual mods so a crashing mod is disabled while the game keeps running (note: mods run in-process; stack overflows and heap corruption cannot be isolated).",
+        "Complete Rust SDK & References: Includes 6,829 translated natives (audacity6-natives), high-level Player / World / Ui / Audio / Nui wrappers (audacity6-sdk), build 1.0.2.1 offsets + AOB scanner (audacity6-offsets), and a minimal hello_mod example included in the archive.",
+        "Cross-Port Compatibility: Works alongside AudacityHook.dll or ViceHook.dll across Audacity 6 and compatible community ports."
+      ],
+      "requirements": [
+        "Windows x64, GTA VI build 1.0.2.1",
+        "A ViceHook-compatible hook (AudacityHook.dll or ViceHook.dll) loaded in the game process"
+      ],
+      "installation": [
+        "Extract a6modloader.dll into your \\mods\\ folder.",
+        "(Optional) Copy the included a6\\hello_mod\\ folder into \\mods\\a6\\hello_mod\\ to test the loader (press F8 in-game for a test notification, or Insert to hot-reload).",
+        "Launch the game through Audacity 6 Launcher or your preferred ViceHook-enabled port.",
+        "Important: Keep the filename as a6modloader.dll (not .asi) so the hook does not shadow-copy it into %TEMP% and break mods\\ path resolution. a6modloader.dll must load after AudacityHook.dll / ViceHook.dll. Note: Screenshots are taken from the official Audacity 6 Modloader repository and documentation portal.",
+        "Documentation & Source Code",
+        "Developer Docs, 6,829 Natives, 37,722 Hashes & 160,889 Voices: https://audacity6io.github.io/Audacity-6-Docs/",
+        "GitHub Repository (GPL-3.0): https://github.com/Audacity6L/Audacity-6-Modloader",
+        "Audacity 6 Launcher on LC: https://libertycity.net/files/gta-6/251149-audacity-6-launcher.html",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251171",
+      "url": "https://libertycity.net/files/gta-6/251171-lay-low-wanted-level-decay-and-tracker.html",
+      "name": "Lay Low — wanted level decay and tracker suppression in safehouses",
+      "description": "Download Lay Low — wanted level decay and tracker suppression in safehouses for GTA 6. Lay Low turns your owned properties and safehouses into places to lose a police wanted level. You can walk into your home during a chase, stay hidden, and lose wanted stars one at a time at an accelerated rate. Key Features: Works standalone and ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lay-low-sbros-rozyska-i-podavlenie_1798057916_511396.webp"
+      ],
+      "notes": [
+        "Lay Low turns your owned properties and safehouses into places to lose a police wanted level. You can walk into your home during a chase, stay hidden, and lose wanted stars one at a time at an accelerated rate.",
+        "Key Features:",
+        "Works standalone and includes 14 built-in safehouses in Leonida.",
+        "Supports reading the safehouse list from the Stash Spots mod when it is installed.",
+        "Allows you to enter your safehouses while having an active wanted level.",
+        "Lowers your wanted level at an accelerated rate while you are inside a safehouse.",
+        "Allows you to declare any location as a safehouse where you can lay low.",
+        "Matches interiors across the entire building, while using a radius for outdoor zones, driveways, and garages.",
+        "Softly suppresses a stolen car's tracker when you get close to home (always active and follows the lay-low zone).",
+        "Allows you to completely remove the tracker by switching the tracker suppression mode to permanent.",
+        "What's New in v0.2.0 (first public release):",
+        "Added 14 built-in safehouses in Leonida.",
+        "Added the ability to enter safehouses while wanted.",
+        "Added accelerated wanted level decay inside a safehouse.",
+        "Added two tracker options: temporary suppression and complete removal.",
+        "Added adjustable radii for the lay-low zone and safe area.",
+        "The folder name must be lay_low so that it matches the id field in vise.mod.json."
+      ],
+      "controls": [
+        "F4 — open the VISE menu and navigate to the Lay Low section."
+      ],
+      "configuration": [
+        "All parameters are configurable directly from the VISE menu (F4 -> Lay Low).",
+        "Adjustment of the lay-low zone radius.",
+        "Adjustment of the safe-area radius.",
+        "Switching the tracker suppression mode (soft suppression or permanent removal)."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "Installed VISE loader version 0.9.7 or newer."
+      ],
+      "installation": [
+        "Install VISE 0.9.7 or newer and make sure you are using GTA VI 1.0.2.1.",
+        "Close the game.",
+        "Extract the downloaded zip archive.",
+        "Copy the lay_low folder into your VISE directory so the structure looks like this: packages/lay_low/vise.mod.json, packages/lay_low/scripts/main.luau, packages/lay_low/scripts/lib/laylow_pure.luau, packages/lay_low/scripts/lib/laylow_env.luau, packages/lay_low/scripts/lib/laylow_entry.luau, packages/lay_low/README.md."
+      ]
+    },
+    {
+      "id": "251175",
+      "url": "https://libertycity.net/files/gta-6/251175-extras-menu-additional-mod-settings.html",
+      "name": "Extras Menu — Additional Mod Settings Menu for GTA 6",
+      "description": "Download Extras Menu — Additional Mod Settings Menu for GTA 6 for GTA 6. Extras Menu makes it easier to configure several GTA VI modifications without manually editing TXT files. It adds a dedicated Extras entry to the pause menu. Selecting it opens the game&#039;s own Settings screen, with a separate tab for each supporte...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extras-menu-dopolnitelnoe-menju_1798058464_775387.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extras-menu-dopolnitelnoe-menju_1798058464_12267.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extras-menu-dopolnitelnoe-menju_1798058464_987619.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extras-menu-dopolnitelnoe-menju_1798058464_305187.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extras-menu-dopolnitelnoe-menju_1798058464_182348.webp"
+      ],
+      "notes": [
+        "Extras Menu makes it easier to configure several GTA VI modifications without manually editing TXT files. It adds a dedicated Extras entry to the pause menu. Selecting it opens the game's own Settings screen, with a separate tab for each supported mod you have installed. The interface uses GTA VI's native controls, including switches, sliders and lists, all compatible with keyboard, mouse and controller. The regular Settings entry continues to open the standard game settings.",
+        "Supported Mods and Settings:",
+        "More Saved Outfits and Rename — change the number of saved outfits and enable or disable outfit renaming. You can use any name you like.",
+        "Extended Trunk Outfits — configure how many outfits, hats, masks and glasses can be stored in the vehicle trunk.",
+        "Hair Control — customize keyboard keys and controller buttons. Select an entry from the list or highlight a row and press the key or button you want to assign."
+      ],
+      "features": [
+        "Settings are displayed through GTA VI's familiar native interface.",
+        "Supports keyboard, mouse and controller.",
+        "Provides a separate tab for each of the three supported modifications.",
+        "Changes take effect after restarting the game, as the supported mods read their settings on startup.",
+        "Everything happens in memory while the game is running. No game files are modified.",
+        "Source code is included in the archive and released under the MIT license."
+      ],
+      "requirements": [
+        "GTA VI for PC, version 1.0.2.1.",
+        "A game runner capable of loading VISE.",
+        "VISE version 0.9.7 or 0.9.8 (tested by the author).",
+        "At least one of the three supported mods: More Saved Outfits and Rename, Extended Trunk Outfits or Hair Control.",
+        "Installation and Usage:",
+        "Install Extras Menu according to the archive structure and run it with VISE. To display the corresponding tabs, you must also install the supported modifications. Extras Menu does not include or replace those mods, so you only need to install the ones you want. Restart the game after changing any settings.",
+        "Known Limitations:",
+        "Supports game version 1.0.2.1 only.",
+        "All interface text is in English.",
+        "Incompatible with mods that modify the same Settings screen, such as Native Settings.",
+        "Lowering the number of saved outfits deletes outfits in the slots that are removed. The game asks for confirmation before deleting them.",
+        "Tested with LMB 0.8.1 using keyboard, mouse and controller. Only an earlier version was tested on VODKA, before the Hair Control tab was introduced.",
+        "Single-player only."
+      ]
+    },
+    {
+      "id": "251153",
+      "url": "https://libertycity.net/files/gta-6/251153-working-campers-roadtrip-scooby3.html",
+      "name": "Working Campers: Roadtrip (Scooby3)",
+      "description": "Download Working Campers: Roadtrip (Scooby3) for GTA 6. The camper life, done properly. Walk up to your motorhome, hold F on the handle and the door opens; tap F and you are in the driver&#039;s seat like anywhere else. Mark the bed once, sleep until morning with a proper fade, wake up rested and refilled....",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/working-campers-roadtrip-scooby3_1798055844_759978.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/working-campers-roadtrip-scooby3_1798055844_931733.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/working-campers-roadtrip-scooby3_1798053188_814382.webp"
+      ],
+      "notes": [
+        "The camper life, done properly. Walk up to your motorhome, hold F on the handle and the door opens; tap F and you are in the driver's seat like anywhere else. Mark the bed once, sleep until morning with a proper fade, wake up rested and refilled. Get up from the wheel inside the cabin and stand in the hallway like a real roadtriper. Everything you mark is saved per model, so every camper of the same kind inherits your setup.",
+        "Camper Basics:",
+        "Hold F at the handle: opens or shuts the door you stand at. The mod draws the game's own F key at the handle and hides the game's prompt meanwhile, so it looks like part of the game.",
+        "Tap F: the game's own \"get in\" button, driver's seat included.",
+        "Locked campers behave like the game wants: break in first, after that they are yours.",
+        "Beds: look at the mattress, press Home once, nudge yourself into place with arrows/WASD/QE/ZX, Enter saves it for every camper of that model. Built-in beds for the four stock campers ship with the mod.",
+        "Sleeping: hold F at the bed, the game offers \"Sleep until morning / noon / night\". Screen fades, the clock skips forward, health, stamina and Focus refill on wake. No sleeping during missions or with a wanted level, same rules the game itself uses.",
+        "From the wheel: hold F while parked and you step out into the cabin behind the seats instead of out the door. Mark your own standing spot with End.",
+        "Doors, beds and standing spots can all be re-marked by hand and are forgotten per action from the menu.",
+        "Spawn the '78 Osprey Journey, '83 Willard Moocher, '95 Willard",
+        "Trotter and the Voyager from the menu, or turn the vehicle you stand next to into a camper with one click."
+      ],
+      "installation": [
+        "Need:",
+        "GTA VI, story mode.",
+        "ViceHook 0.14.2 or newer (lying down on beds needs 0.16.0+).",
+        "Steps: (Auto by ViceHook)",
+        "F4 in game -> setup mod -> select .zip wth mod",
+        "Steps: (By hand)",
+        "Unzip the archive. You get two folders: mods and scripts.",
+        "Copy scripts\\campers-roadtrip into your scripts folder, the one that sits next to ViceHook.dll.",
+        "Copy mods\\ViceDrop.asi and mods\\ViceDrop.ini into your mods folder, next to ViceHook.dll as well.",
+        "Launch the game. Open the ViceHook menu: you should see \"Working Campers\" and the new \"Campers Toolbox\" plus \"ViceCore Sync\" pages.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251174",
+      "url": "https://libertycity.net/files/gta-6/251174-vice-appetite-hunger-and-thirst-system.html",
+      "name": "Vice Appetite — hunger and thirst system for story mode",
+      "description": "Download Vice Appetite — hunger and thirst system for story mode for GTA 6. Vice Appetite adds two depleting gauges, hunger and thirst, to GTA VI story mode. To refill them, you need to eat and drink the game&#039;s own food and drinks, otherwise the character tires faster and eventually loses health. Key Features: Hunger and...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-appetite-sistema-goloda-i-zhazhdy_1798058273_550568.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-appetite-sistema-goloda-i-zhazhdy_1798058273_616107.webp"
+      ],
+      "notes": [
+        "Vice Appetite adds two depleting gauges, hunger and thirst, to GTA VI story mode. To refill them, you need to eat and drink the game's own food and drinks, otherwise the character tires faster and eventually loses health.",
+        "Key Features:",
+        "Hunger and thirst gauges gradually decrease as you play.",
+        "Below one third, running tires the character faster and catching your breath takes longer.",
+        "At zero, health slowly drains and the character can die.",
+        "Uses the game's own food and drinks: burgers, hot dogs, pizza, tacos, fruit, coffee, water, and sodas.",
+        "Works bite by bite: every bite and every sip counts, so drinking half a can only gives half of its value.",
+        "A full hunger gauge lasts about 75 minutes and thirst about 45 minutes; running, sprinting, and swimming deplete them faster.",
+        "Alcohol does not quench thirst: beer, wine, and cocktails give nothing back.",
+        "Gauges appear with the map and when you eat or drink, then hide again.",
+        "Animated gauges fill up smoothly with a small sound for each bite or sip.",
+        "No message spam: at most three short messages appear per game session (hunger very low, thirst very low, first alcohol).",
+        "Nothing drains in the pause menu, during loading screens, or during story missions."
+      ],
+      "controls": [
+        "D-pad down or Down Arrow / Z on keyboard — show the gauges.",
+        "End — keep the gauges on screen or hide them again.",
+        "Page Up / Page Down or LB + RB + D-pad up / down — fill hunger / thirst without food (cheat keys)."
+      ],
+      "configuration": [
+        "All parameters are located in a single file, faim_soif_config.luau, which can be opened in Notepad (every line is explained).",
+        "You can adjust drain speed, damage, food values, gauge position, and sound.",
+        "Changes apply within 2 seconds without restarting the game.",
+        "You can turn off death from hunger and thirst, as well as disable the cheat refill buttons."
+      ],
+      "requirements": [
+        "GTA VI (story mode), game version 1.0.2.1.",
+        "VISE with its Luau script loader.",
+        "Tested with the larp-more-better 0.6.3 launcher (LMB) and VISE 0.9.8 (other launchers have not been tested)."
+      ],
+      "installation": [
+        "Download the English or French archive (only the language of texts and settings differs).",
+        "Extract the archive and copy the two .luau files and four .wav files into VISE's scripts folder (with LMB: bin/scripts) without creating a subfolder.",
+        "Start the game and press D-pad down to display the gauges.",
+        "Notes and Troubleshooting:",
+        "If the gauges do not appear on screen, frame generation may be stopping VISE from drawing them.",
+        "Close the game, open vise.ini (with LMB: in the bin folder), set frame_gen_compat = off or add this line at the end of the file, then restart the game.",
+        "A VISE update can undo this change."
+      ]
+    },
+    {
+      "id": "251167",
+      "url": "https://libertycity.net/files/gta-6/251167-lfs-handling-live-for-speed-style.html",
+      "name": "LFS Handling — Live for Speed-Style Driving for GTA 6",
+      "description": "Download LFS Handling — Live for Speed-Style Driving for GTA 6 for GTA 6. LFS the racing simulator Live for Speed. Instead of the usual keyboard controls, the mod uses the mouse: its horizontal position controls steering, the left mouse button operates the throttle, and the right mouse button controls the brake. The pl...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lfs-handling-upravlenie-avtomobilem-v_1798057219_442974.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lfs-handling-upravlenie-avtomobilem-v_1798057219_135456.webp"
+      ],
+      "notes": [
+        "LFS the racing simulator Live for Speed. Instead of the usual keyboard controls, the mod uses the mouse: its horizontal position controls steering, the left mouse button operates the throttle, and the right mouse button controls the brake. The plugin also features adjustable steering sensitivity, a manual gearbox with a clutch pedal, and customizable vehicle handling settings that can be changed while driving."
+      ],
+      "features": [
+        "Mouse steering: horizontal mouse movement determines the steering angle. A small dead zone and adjustable response curve are available.",
+        "Throttle and brake: LMB controls acceleration, while RMB operates the brake. Both inputs ramp up over approximately 0.17 seconds.",
+        "Manual gearbox: use the mouse wheel to change gears. Scroll up to shift higher and down to shift lower. Shifting below first gear selects reverse, while shifting up from the highest gear returns to automatic mode.",
+        "Clutch and engine starting: press Z to operate the clutch. With the manual gearbox enabled, the engine can stall. To start the car, hold the clutch and throttle together.",
+        "Informative HUD: displays the current gear, transmission mode, speed, tachometer, throttle, clutch and brake indicators, as well as a steering scale.",
+        "Camera controls: W/S tilt the camera up and down. Short presses of A/D rotate the camera in 25-degree steps, while holding either key for more than 0.25 seconds activates free look. B also enables free camera movement.",
+        "Customizable handling: the plugin clones the handling components of the vehicle the player is driving and applies multipliers from lfs_handling.ini. Adjustable parameters include peak and sliding tyre grip, mass, dampers, anti-roll bars, ride height, brake force and bias, drive bias, downforce and steering lock.",
+        "Live configuration: the settings file is reloaded once per second, allowing handling adjustments while driving.",
+        "Enable and disable: press P to toggle the plugin. Disabling it or setting enabled = 0 restores the vehicle's original handling."
+      ],
+      "installation": [
+        "Copy lfs_handling.asi and lfs_handling.ini into %LOCALAPPDATA%\\VODKA\\plugins.",
+        "Open bindings.ini in your VODKA folder and rebind VehicleAim from Mouse2 to T. This prevents the right mouse button from also activating vehicle aiming.",
+        "Launch the game and get into any vehicle."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1. On other builds, the plugin loads but does not function.",
+        "VODKA with VISE. This is the only configuration tested by the author.",
+        "Known Limitations:",
+        "Only ground vehicles are supported: cars, motorcycles and quads. Boats, aircraft, trains and bicycles are skipped.",
+        "While the engine is off, W/A/S/D are not captured, so S still starts the vehicle using the game's original controls.",
+        "Mouse clicks do not reach the game's pause menu while inside a vehicle. Keyboard controls continue to work.",
+        "The first time the handling preset is applied to a vehicle, a one-time hitch of approximately 0.3 seconds may occur.",
+        "While driving, the plugin writes debug messages to %LOCALAPPDATA%\\VODKA\\vise.log every 0.5 seconds."
+      ]
+    },
+    {
+      "id": "251070",
+      "url": "https://libertycity.net/files/gta-6/251070-combat-aim-assist.html",
+      "name": "Combat Aim Assist",
+      "description": "Download Combat Aim Assist for GTA 6. Combat Aim Assist makes the aim assist work from farther away in story mode. The reticle snaps to enemies at a longer range when you fire from the hip, and also as soon as you aim, without having to shoot first. Features: Separate range for hip f...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/combat-aim-assist_1798007549_18374.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/combat-aim-assist_1798007549_196519.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/combat-aim-assist_1798007549_184582.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/combat-aim-assist_1798007549_808493.webp"
+      ],
+      "notes": [
+        "Combat Aim Assist makes the aim assist work from farther away in story mode. The reticle snaps to enemies at a longer range when you fire from the hip, and also as soon as you aim, without having to shoot first."
+      ],
+      "features": [
+        "Separate range for hip fire (default 2x) and for aiming (default 6x), each from 1x to 10x",
+        "The reticle snaps as soon as you aim, and moves on to another enemy when you aim closer to them",
+        "Zooming in (R3) turns the snap off, so you can pick your shot by hand",
+        "Wider snap angle, 1x to 10x",
+        "Adjustable delay before the reticle switches to another enemy, 0.05 to 2 seconds",
+        "All settings are sliders in the VISE menu, with a Reset to default option",
+        "No pop-ups on screen while you play"
+      ],
+      "requirements": [
+        "Game build 1.0.2.1, offline story mode",
+        "VODKA with VISE",
+        "It was made and tested with a controller and free aim. On another game build it may do nothing."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the plugins folder from the archive into your VODKA folder.",
+        "Start the game. The settings are in the VISE menu under Extensions & Custom Menus > Combat Aim Assist.",
+        "To uninstall, delete CombatAimAssist.asi and CombatAimAssist.ini from the plugins folder.The mod only changes memory while the game runs and does not touch the game's files.",
+        "Credits: VISE by letilav0: the plugin system the mod runs on."
+      ]
+    },
+    {
+      "id": "251081",
+      "url": "https://libertycity.net/files/gta-6/251081-vi-persistence-keep-your-cars-with-a.html",
+      "name": "VI Persistence | Keep your cars, with a Garage app on your phone [VODKA, VISE]",
+      "description": "Download VI Persistence | Keep your cars, with a Garage app on your phone [VODKA, VISE] for GTA 6. Tired of losing your favorite car the second you look away? Not anymore. Park it anywhere in Leonida and it&#039;ll still be sitting there when you come back, even after you restart the game. Same paint, same mods, same half-empty tank. You also get a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-persistence-keep-your-cars-with-a_1798019343_24350.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-persistence-keep-your-cars-with-a_1798019343_193671.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-persistence-keep-your-cars-with-a_1798019343_972778.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-persistence-keep-your-cars-with-a_1798019343_725934.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-persistence-keep-your-cars-with-a_1798019343_574742.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-persistence-keep-your-cars-with-a_1798019343_18062.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-persistence-keep-your-cars-with-a_1798019343_84628.webp"
+      ],
+      "notes": [
+        "Tired of losing your favorite car the second you look away? Not anymore. Park it anywhere in Leonida and it'll still be sitting there when you come back, even after you restart the game. Same paint, same mods, same half-empty tank.",
+        "You also get a Garage app right on your in-game phone, with real photos of every car you own. Think Scooter Bros, but better. Pick a car and it's parked nearby, fixed up and ready to go. Wrecked it? Blew it up? Doesn't matter, just request it again."
+      ],
+      "features": [
+        "Save up to 60 cars, any car you can drive. They all come back after a restart, each in its own spot, with the same paint, wheels, body parts, fuel, dirt and condition.",
+        "Saving is automatic. Save a car once, and the mod keeps it up to date whenever you drive it, move it or modify it.",
+        "A Garage app on your phone's home screen lists every car with its photo, its condition and how far away it is.",
+        "Real photos of your own cars, with their actual paint and parts. They are taken automatically when you save a car or change its look, and your car is never moved for it.",
+        "Request any car and it is parked near you, fully repaired. It uses real parking spaces or the side of the road and arrives out of sight, so you don't see it pop in.",
+        "The car you requested turns yellow on the map until you get in.",
+        "Blown up is not gone. Request a destroyed car and you get it back with the same paint and parts, even right next to the wreck.",
+        "Your guns in every trunk. The game's own LOADOUT works at the trunk of all your saved cars, and of the last car you drove.",
+        "Key fob for modern cars. They lock when you walk away and unlock with a chirp when you walk up.",
+        "Older cars come back unlocked, so you never have to break into your own car.",
+        "Getting into a saved car never counts as stealing it.",
+        "A car you left running is still running after a restart, and convertibles remember if the top was down.",
+        "Repair a nearby car on the spot, set a destination to it, rename it, or retake its photo.",
+        "Stopped saving a car by mistake? The last three stay in the app so you can save them again.",
+        "Trackers are removed from your saved cars.",
+        "Map icons for all your cars.",
+        "The mod learns new parking spaces as you drive around, so it gets better at parking your cars the more you play.",
+        "A Settings page in the app explains every option and remembers what you change.",
+        "Works with a keyboard or a controller."
+      ],
+      "controls": [
+        "Phone, then Garage: the main way to use the mod.",
+        "Ctrl + F1: save the car you are sitting in.",
+        "Ctrl + F2: stop saving the car you are in or standing next to.",
+        "Ctrl + F3: save now and show how many cars you have.",
+        "Ctrl + F5: open or close the menu.",
+        "Controller: hold RB (R1) and press D-pad right to open or close the menu.",
+        "The shortcuts can be turned off in the app, and the keys can be changed in config.luau."
+      ],
+      "requirements": [
+        "GTA VI game build 1.0.2.1.",
+        "VODKA with VISE 0.9.1.",
+        "Nothing else to install."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the archive and copy the vi_persistence folder into the packages folder inside your VODKA folder (make the packages folder if it isn't there).",
+        "Start the game, open your phone and look for the Garage app.",
+        "Sit in a car, open the Garage app and choose Save This Car.",
+        "No game files are changed. The mod and its photo plugin stay in that one folder.",
+        "Updating and Uninstalling:",
+        "To update, close the game and copy the new vi_persistence folder over the old one. Don't delete the old folder first, because your car photos are in it.",
+        "Your saved cars and settings are stored separately and are kept when you update.",
+        "To uninstall, close the game and delete packages\\vi_persistence.",
+        "To delete your saved cars too, delete scripts\\.data\\vi_persistence.json in your VODKA folder.",
+        "Note:",
+        "Things lying in a saved car's trunk are cleared when the car comes back after a restart, because the game hides LOADOUT otherwise. Turn off Empty Trunks in Settings if you don't want this.",
+        "Damage is remembered, but the visible dents are not. You can also have cars come back fully fixed.",
+        "The photo plugin may switch itself off after a game update until the mod is updated.",
+        "On a slower PC, turn off Car Photos in Settings.",
+        "Back up your save folder before trying any new mod.",
+        "Something wrong? Post what happened together with vise.log from your VODKA folder."
+      ],
+      "credits": [
+        "phone-kit by dazacode, with vise-trailer and Palmshift by Piixell, for the way the app is drawn on the phone's screen.",
+        "ViceGaragePics, for the idea of photographing a copy of the car.",
+        "VODKA and VISE.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251166",
       "url": "https://libertycity.net/files/gta-6/251166-texture-quality-at-close-range-mod-vodka.html",
       "name": "Texture Quality at Close Range Mod — VODKA",
