@@ -1,6 +1,589 @@
 {
   "rows": [
     {
+      "id": "251022",
+      "url": "https://libertycity.net/files/gta-6/251022-18-visf-vise-compatible.html",
+      "name": "[+18] VISF - VISE Compatible",
+      "description": "Download [+18] VISF - VISE Compatible for GTA 6. VISF-VISE-Port is an unofficial fork of VISF (VI Sex Framework) by fxceless, based on v0.1.25-wip. It makes VISF work next to VISE and Custom Radio, and adds new options. 18+ ONLY. Explicit sexual content between fictional adult characters. What&#039;...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/837983ad6fa2a59754dfdcbfa141e135.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/7c7f7fff45a1d84c7f5a319d7c62797c.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/b414bb706ed59ac52e1b42f445fd1d1f.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/a463b31e69a74083ef156fb61aa11af4.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ff75690766e0039ccf113a790abcfac0.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/7b9ad6723ad3b38af6e5397e679b5e14.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/063e489ecf47b5d1aa562c24e83ed4f6.webp"
+      ],
+      "notes": [
+        "VISF-VISE-Port is an unofficial fork of VISF (VI Sex Framework) by fxceless, based on v0.1.25-wip. It makes VISF work next to VISE and Custom Radio, and adds new options.",
+        "18+ ONLY. Explicit sexual content between fictional adult characters.",
+        "What's New:",
+        "Works togetheonly: a check that is always on."
+      ],
+      "features": [
+        "Paired scenes for Jason and Lucia, together or with other adults: 142 positions in 15 animation packs, with smooth transitions and adjustable speed.",
+        "Many places: beds, couches, chairs, tables, counters, walls and parked cars (front seat, back seat, hood, trunk and side).",
+        "Meet people: as Jason, flirt on the street and in clubs, and invite them home.",
+        "Phone apps: Pester (dating) and Fappages (escorts, or paying clients as Lucia), plus contacts and WhatUp! messages.",
+        "Jack of Hearts job: work at the strip club as Lucia, with pole dances, tips and private dances.",
+        "Street and apartment work as Lucia, with paying clients.",
+        "Scene cameras: orbit, first person, close-up and the game camera.",
+        "Move, rotate and adjust the scene while it plays.",
+        "Body physics, facial expressions and voices.",
+        "Outfits come back when the scene ends.",
+        "Keyboard and controller support, with vibration, DualSense haptics over USB, and keys you can change.",
+        "Most of these features come from the original VISF by fxceless."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1",
+        "VODKA (tested with 0.9.0)",
+        "VISE (tested with 0.9.5)"
+      ],
+      "installation": [
+        "Close the game and VODKA.",
+        "Remove the original VISF (bbc_mods.dll), if you have it.",
+        "Copy everything in the zip into the folder with vodka.exe. If you already have a mods.ini, do not replace it: add the \"intimacy.\" lines to yours.",
+        "Start the game and open the pause menu. If you see \"VISF Settings\", the mod is installed.",
+        "How to use it:",
+        "Play as Jason and walk up to an adult woman on the street or in a club, with empty hands (no weapon).",
+        "Hold aim on her (right mouse button, or LT / L2). The options appear at the bottom right.",
+        "Keep aiming and choose: Smooth Flirt: E, or D-pad right, Bold Invite Home: C, or right stick click (R3).",
+        "She can say yes or no. If she says yes, she follows you: aim at her again to see the new options.",
+        "You can change the keys in Pause > VISF Settings."
+      ],
+      "credits": [
+        "Original mod: fxceless. Parts follow VISF-port-vise by QQxiaoming, Hot CofVIe, mod-appearance-menu and Custom Radio. The code is GPL-3.0-or-later.",
+        "The animations and pictures are not mine; the full credits are in the zip.",
+        "Source code: git.gtahub.st/froudump/VISF-VISE-Port",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "251066",
+      "url": "https://libertycity.net/files/gta-6/251066-play-n-mod-mod-manager-with-plugin.html",
+      "name": "Play 'n' Mod — Mod Manager with Plugin Checks, Save Backups and Crash Reports",
+      "description": "Download Play 'n' Mod — Mod Manager with Plugin Checks, Save Backups and Crash Reports for GTA 6. Play &#039;n&#039; Mod is a local mod manager for the PC version of GTA 6 (GTA VI) on Windows and on Linux with Wine / Proton. It keeps your mods in a separate library, checks .asi and .dll plugins before they go into the game folder, copies only the enabl...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/play-n-mod-mod-manager-with-plugin_1798005754_663734.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/play-n-mod-mod-manager-with-plugin_1798005754_545198.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/play-n-mod-mod-manager-with-plugin_1798005754_589009.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/play-n-mod-mod-manager-with-plugin_1798005754_296462.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/play-n-mod-mod-manager-with-plugin_1798005754_416846.webp"
+      ],
+      "notes": [
+        "Play 'n' Mod is a local mod manager for the PC version of GTA 6 (GTA VI) on Windows and on Linux with Wine / Proton. It keeps your mods in a separate library, checks .asi and .dll plugins before they go into the game folder, copies only the enabled mods into your mod layer right before launch, starts your usual launcher without changing its settings and can remove the copied files again when the game closes. It also makes save backups and reads ScriptHook VI crash reports. The app ships no game files, launchers or third-party mods."
+      ],
+      "features": [
+        "Mod library : import .zip, .asi, .dll, .lua, .luau, .ini and .json files (also by drag and drop) into an isolated library with SHA-256 checks; .luau scripts go to vise/scripts, plugins and configs to their folders, and your own .ini edits are kept on rescan.",
+        "Plugin check : a local static scan of .asi / .dll imports and exports with PASS, REVIEW and REJECT badges; REJECT files are not staged, WinRT-dependent plugins are marked Windows Only, and bundled .exe helper tools run only after you confirm. Flagged packs can still be imported with an explicit Import anyway.",
+        "Profiles and mod layers : mods are toggled per profile; 9 mod layers are supported (larp, CNF-Larp, LarpCity, Larp-AMD, VIctory, ReVIctory, FoxHound, darner, VODKA) with per-layer paths and WINEPREFIX settings.",
+        "Staging and Dry-Run : before anything is written, a preview lists every copy, .ini preservation, SVG-to-PNG conversion and cleanup step; copy or symlink mode; Unstage Scripts and Full Revert on demand; optional auto-revert when the game exits.",
+        "Save backups : an automatic snapshot before launching with save-touching mods, labelled manual backups and one-click restore that first snapshots your current saves.",
+        "Crash reports : reads ScriptHook VI crash logs from shvi/crashes and shows the faulting module, loaded plugins and the stack trace, so you can see which mod caused a crash.",
+        "Loader installer : installs or reinstalls ScriptHook VI, ViceHook and VISE from their official releases with checksum verification; on Linux / Proton it also manages the xinput1_4 override that VISE needs.",
+        "Command-line mode: play-n-mod --launch, --apply and --revert, for example as a non-Steam game shortcut in Steam."
+      ],
+      "installation": [
+        "Extract the archive into its own folder and run play-n-mod.exe (the bundled Node.js runtime is in the resources folder).",
+        "In Paths & Runtime choose your mod layer, point the app to the launcher you normally use and, if needed, install ScriptHook VI, ViceHook or VISE.",
+        "In My Mods import your mods, tick the ones you want in the active profile and press Launch Game (or Stage Enabled Mods Now if you start the game another way).",
+        "Version 0.1.4 adds drag-and-drop import, the Import anyway option for flagged packs and a fix for Windows ZIP archives with backslash paths that were wrongly rejected. The author says the app is tested mostly on Linux with Proton and asks Windows users for feedback. Builds for Linux (AppImage, deb, tar.gz) and a Windows installer are also available from the author."
+      ],
+      "credits": [
+        "Play 'n' Mod is a project by xirorz (MIT license)."
+      ]
+    },
+    {
+      "id": "251051",
+      "url": "https://libertycity.net/files/gta-6/251051-car-flipping-buy-restore-and-sell.html",
+      "name": "Car Flipping - Buy, Restore and Sell Classic Cars",
+      "description": "Download Car Flipping - Buy, Restore and Sell Classic Cars for GTA 6. Buy old cars, restore them in your own garage and sell them for more. Car Flipping adds a complete used-car business to GTA 6, with its own app on your in-game phone. Features: 4 garages to buy: Chip&#039;s Body Shop, Repair &amp; Salvage, Donnie&#039;s Auto R...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-flipping-buy-restore-and-sell_1797995014_889233.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-flipping-buy-restore-and-sell_1797995014_710600.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-flipping-buy-restore-and-sell_1797995014_434928.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-flipping-buy-restore-and-sell_1797995014_858257.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-flipping-buy-restore-and-sell_1797995014_660174.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-flipping-buy-restore-and-sell_1797995014_137355.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-flipping-buy-restore-and-sell_1797995014_201345.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-flipping-buy-restore-and-sell_1797995014_977767.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-flipping-buy-restore-and-sell_1797995014_286509.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-flipping-buy-restore-and-sell_1797995014_826847.webp"
+      ],
+      "notes": [
+        "Buy old cars, restore them in your own garage and sell them for more. Car Flipping adds a complete used-car business to GTA 6, with its own app on your in-game phone."
+      ],
+      "features": [
+        "4 garages to buy: Chip's Body Shop, Repair & Salvage, Donnie's Auto Repair and Emmanuel's Auto Body Shop. Pricier garages have more services and parking spots.",
+        "14 classic cars for sale around the map. Some will not start, so you bring them in with a tow truck you rent or buy.",
+        "Tuning screen inside your garage, with a preview on the car before you pay: repairs, paint, wheels and engine. The two most expensive garages also do bumpers, spoilers and tinted windows, and the top one does interiors too.",
+        "Lots that hold several cars. Put a car on display and wait for offers up to 30% higher.",
+        "Customer orders for a specific model and colour that pay extra.",
+        "5-level career and a collection of 14 classics with cash rewards.",
+        "English, Portuguese and Spanish.",
+        "Requirements (free, not included):",
+        "Windows 10 or 11, up to date, and GTA 6 already working on your PC",
+        "VISE 0.9.7: https://github.com/letilav0/VISE/releases/tag/v0.9.7",
+        "ViceHook 0.29.2: https://github.com/0x000NULL/vicehook/releases/tag/v0.29.2",
+        "Installation from scratch:",
+        "Start the game once, save and close it.",
+        "Extract the VISE zip and run Install-VISE.cmd. If it asks for a folder, pick the one with the program that starts the game.",
+        "Extract the ViceHook zip and run install.bat.",
+        "Extract this package and open the Revenda-0.6.0 folder, then motor-mods, then mods.",
+        "Copy the scripts and plugins folders into the folder that has vise_core.dll. Accept merging the folders.",
+        "Copy the other files (the .asi files and FagottiLauncher.exe) into the folder that has ViceHook.dll. It can be the same folder.",
+        "Start the game as usual. Open the phone and tap the Car Flipping app.",
+        "Fagotti Launcher opens with the game, shows whether the mod loaded and tells you about new versions. Always close the game from its menu. Full instructions in English, Portuguese and Spanish are inside the package.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251026",
+      "url": "https://libertycity.net/files/gta-6/251026-basim-menu.html",
+      "name": "BASIM Menu",
+      "description": "Download BASIM Menu for GTA 6. BASIM Menu is a mod menu for the PC build of the game, in Arabic and English, with its own look: five colours and three opening animations. Features: Player: health, money and bank, wanted level, clothes, body shape Weapons: give any weapon, no r...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/basim-menu_1797982051_302542.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/basim-menu_1797982051_669078.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/basim-menu_1797982051_703658.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/basim-menu_1797982051_701150.webp"
+      ],
+      "notes": [
+        "BASIM Menu is a mod menu for the PC build of the game, in Arabic and English, with its own look: five colours and three opening animations.",
+        "For story mode only.",
+        "The \"Skin tone\" option works only with the BASIM Core engine.",
+        "Rights and contact: (c) 2026 BASIM. Please do not re-upload the menu, change it or remove the credits.Developer on Discord: baslm_ab"
+      ],
+      "features": [
+        "Player: health, money and bank, wanted level, clothes, body shape",
+        "Weapons: give any weapon, no recoil, no spread",
+        "Legendary weapons: 108 coloured skins for 40 weapons, with pictures",
+        "Vehicles: spawn, repair, tuning, fuel, speed boost, tracker removal",
+        "Teleport , bodyguards, people near you, animations",
+        "Powers and chaos: super jump, force field, earthquake, car rain",
+        "Time and weather: white ground and falling snow",
+        "Search and favourites"
+      ],
+      "installation": [
+        "Close the game and turn off other mod menus.",
+        "Copy the \"mods\" folder from the archive into the folder of your PC build.",
+        "Start the game and press F4 .",
+        "The menu opens in Arabic. To use English, change the language on the Settings page.",
+        "Controls: Arrows to move and change, Enter to select, Backspace to go back, Tab for favourites, F4 to open and close."
+      ],
+      "credits": [
+        "Built on the open code of Kerosene by ACDevkit and the Kerosene contributors (MIT licence).",
+        "Uses ViceHook by Ethan Aldrich (MIT licence).",
+        "The snowflakes are a separate GPL-3.0 mod based on Dynamic Weather & Seasons by lagman (kGierek). Its source is in the archive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251050",
+      "url": "https://libertycity.net/files/gta-6/251050-tow-truck-run-your-own-towing-business.html",
+      "name": "Tow Truck - Run Your Own Towing Business",
+      "description": "Download Tow Truck - Run Your Own Towing Business for GTA 6. Work as a tow driver in GTA 6. Answer calls from your phone, rescue cars around the map, level up and earn the heavy tow truck. Features Pick a job by pay, distance and difficulty. Harder calls pay more, and some cars will not start. Load cars on...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tow-truck-run-your-own-towing-business_1797994946_256341.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tow-truck-run-your-own-towing-business_1797994946_299672.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tow-truck-run-your-own-towing-business_1797994946_685553.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tow-truck-run-your-own-towing-business_1797994946_42925.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tow-truck-run-your-own-towing-business_1797994946_560223.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tow-truck-run-your-own-towing-business_1797994946_978493.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tow-truck-run-your-own-towing-business_1797994946_86179.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tow-truck-run-your-own-towing-business_1797994946_807672.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tow-truck-run-your-own-towing-business_1797994946_965773.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tow-truck-run-your-own-towing-business_1797994946_789491.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tow-truck-run-your-own-towing-business_1797994946_201457.webp"
+      ],
+      "notes": [
+        "Work as a tow driver in GTA 6. Answer calls from your phone, rescue cars around the map, level up and earn the heavy tow truck."
+      ],
+      "features": [
+        "Pick a job by pay, distance and difficulty. Harder calls pay more, and some cars will not start.",
+        "Load cars on the trailer or lift them with the tow truck. Damaging the car costs you money.",
+        "3 vehicles: Bobcat XL, Bison 3800 and the Tow Truck, each with a better delivery bonus.",
+        "6 career levels, from Side Gig to Towing Legend, with a bonus for delivery streaks.",
+        "Business upgrades: electric winch, tow insurance, dispatch radio, your own yard and a hired driver who earns money for you.",
+        "Car album with a cash reward for completing it.",
+        "Everything is managed from its own app on your in-game phone.",
+        "English, Portuguese and Spanish.",
+        "Requirements (free, not included)",
+        "Windows 10 or 11, up to date, and GTA 6 already working on your PC",
+        "VISE 0.9.7: https://github.com/letilav0/VISE/releases/tag/v0.9.7",
+        "ViceHook 0.29.2: https://github.com/0x000NULL/vicehook/releases/tag/v0.29.2",
+        "Installation from scratch",
+        "Start the game once, save and close it.",
+        "Extract the VISE zip and run Install-VISE.cmd. If it asks for a folder, pick the one with the program that starts the game.",
+        "Extract the ViceHook zip and run install.bat.",
+        "Extract this package and open the Guincho-0.5.1 folder, then motor-mods, then mods.",
+        "Copy the scripts and plugins folders into the folder that has vise_core.dll. Accept merging the folders.",
+        "Copy the other files (the .asi files and FagottiLauncher.exe) into the folder that has ViceHook.dll. It can be the same folder.",
+        "Start the game as usual. Open the phone and tap the Tow Truck app.",
+        "Fagotti Launcher opens with the game, shows whether the mod loaded and tells you about new versions. Always close the game from its menu. Full instructions in English, Portuguese and Spanish are inside the package.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251058",
+      "url": "https://libertycity.net/files/gta-6/251058-better-atms-improved-atms.html",
+      "name": "Better ATMs — Improved ATMs",
+      "description": "Download Better ATMs — Improved ATMs for GTA 6. Better ATMs is a GTA VI mod that completely improves the ATM interface, making money management faster and more convenient. Instead of using the original slow menu, you can now select an exact amount to deposit or withdraw with just a few button ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-atms-uluchshennye-bankomaty_1798002496_782294.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-atms-uluchshennye-bankomaty_1798002496_352769.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-atms-uluchshennye-bankomaty_1798002496_283703.webp"
+      ],
+      "notes": [
+        "Better ATMs is a GTA VI mod that completely improves the ATM interface, making money management faster and more convenient. Instead of using the original slow menu, you can now select an exact amount to deposit or withdraw with just a few button presses. The original ATM appearance, interaction animation, sound effects, and approach prompt are preserved — only the on-screen interface is changed. The amount adjustment system offers six different increments: 1, 10, 100, 1,000, 10,000, and 100,000. You can increase or decrease the selected amount using the corresponding controls. Your remaining bank balance or available cash is displayed in real time while adjusting the amount, allowing you to check your available funds before confirming the transaction. The Transactions page uses the game's original transaction list, including its names and pictures. You can switch between the standard ATM interface and Better ATMs at any time by pressing Page Down . Pressing it once restores the original screen, while pressing it again enables the improved interface. The mod supports both controllers and keyboards, making it easier to navigate the menus and perform ATM transactions without wasting time."
+      ],
+      "features": [
+        "Quickly select exact deposit and withdrawal amounts.",
+        "Six amount adjustment increments: 1, 10, 100, 1,000, 10,000, and 100,000.",
+        "Live display of your remaining bank balance or available cash.",
+        "Original in-game transaction list with its names and pictures.",
+        "Preserves the original ATM appearance, animations, and sounds.",
+        "Switch between the original and modified ATM interfaces at any time."
+      ],
+      "controls": [
+        "Controller:",
+        "D-Pad — navigate the menu and adjust the amount.",
+        "LB / RB — change the amount increment.",
+        "A — confirm selection.",
+        "B — go back.",
+        "Keyboard:",
+        "Arrow keys — navigate the menu and adjust the amount.",
+        "Q / E — change the amount increment.",
+        "Enter — confirm selection.",
+        "Backspace — go back.",
+        "Page Down — toggle Better ATMs on or off."
+      ],
+      "requirements": [
+        "GTA VI PC version 1.0.2.1.",
+        "VISE version 0.9.7"
+      ],
+      "installation": [
+        "Install VISE version 0.9.7 or newer and launch the game once to make sure it works correctly.",
+        "Close the game and create a backup of your save file.",
+        "Extract the archive into your mod loader's folder, the one containing vise_core.dll. For VODKA, use the folder containing vodka.exe.",
+        "Confirm merging the plugins and scripts folders when prompted.",
+        "Launch the game and use any ATM.",
+        "Updating: Close the game and extract the new version over the previous installation.",
+        "Uninstallation: Close the game and delete the following files and folders:",
+        "plugins/atm-mod.asi",
+        "scripts/atm_mod.luau",
+        "All scripts/lib/atm_*.luau files.",
+        "The Better ATMs folder.",
+        "Troubleshooting",
+        "If the mod does not work, open vise.log in your loader's folder. It should contain the lines atm-mod: ready and ATM: custom ATM script loaded. If these lines are missing, check your VISE version and make sure all files are installed in the correct directories.",
+        "Important: This mod transfers in-game money between your wallet and bank account. Back up your game save before installing."
+      ]
+    },
+    {
+      "id": "251059",
+      "url": "https://libertycity.net/files/gta-6/251059-no-automatic-fix-hair-disable-automatic.html",
+      "name": "No Automatic Fix Hair — Disable Automatic Hair Fixing",
+      "description": "Download No Automatic Fix Hair — Disable Automatic Hair Fixing for GTA 6. No Automatic Fix Hair is a GTA VI mod that gives you control over Jason and Lucia&#039;s habit of automatically fixing their hair whenever it gets messy. You can now decide when this happens: manually using a hotkey, automatically after a selected amo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-automatic-fix-hair-otkljuchenie_1798002620_161443.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-automatic-fix-hair-otkljuchenie_1798002620_298784.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-automatic-fix-hair-otkljuchenie_1798002620_338099.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-automatic-fix-hair-otkljuchenie_1798002620_54630.webp"
+      ],
+      "notes": [
+        "No Automatic Fix Hair is a GTA VI mod that gives you control over Jason and Lucia's habit of automatically fixing their hair whenever it gets messy. You can now decide when this happens: manually using a hotkey, automatically after a selected amount of time, or not at all. The mod uses the game's original animation, so the characters actually perform the hair-fixing gesture rather than playing a separate visual animation. All other idle gestures remain unchanged. Manual activation is available while walking on foot, provided the character is not holding a weapon. Simply press H on the keyboard or hold R3 on the controller. An automatic mode is also available, although it is disabled by default. When enabled, Jason and Lucia will fix their hair after a configurable interval once it becomes messy. The delay can be adjusted from 30 seconds to 30 minutes. All settings are accessible through ViceMenu → F4 → Lua mods → Fix Hair . To ensure the mod works correctly, switching to the front-facing camera with a controller while on foot is disabled because it uses the same shortcut. If you want to restore that camera function, you can assign a different keyboard shortcut for the hair-fixing action.",
+        "The feature only works while walking on foot. Hair fixing is not available inside vehicles.",
+        "Story scenes may have their own hair animations; this mod does not change them.",
+        "A game update or reinstallation may restore the original common.rpf.",
+        "Compatibility with other mods that modify common.rpf is not guaranteed.",
+        "The mod was created using Larp More Better v0.6.2. Compatibility with other versions is expected but has not been confirmed."
+      ],
+      "features": [
+        "Manually fix hair using H or by holding R3.",
+        "Automatic hair fixing with a configurable delay of 30 seconds to 30 minutes.",
+        "Option to completely disable automatic hair fixing.",
+        "Uses the original in-game animation.",
+        "Preserves all other character idle gestures.",
+        "Configurable through ViceMenu."
+      ],
+      "controls": [
+        "H — fix hair on foot when not holding a weapon.",
+        "R3 — fix hair using a controller.",
+        "F4 → Lua mods → Fix Hair — open the mod settings through ViceMenu."
+      ],
+      "requirements": [
+        "GTA VI for Windows, Xbox Series version 1.0.2.1, with the original common.rpf.",
+        "ViceHook version 0.27.1 or newer.",
+        "ViceMenu.",
+        "Windows to run install.bat."
+      ],
+      "installation": [
+        "Install ViceHook with ViceMenu and close the game.",
+        "Extract the archive and copy the arrumar-cabelo folder into mods/scripts inside your Larp folder.",
+        "Run install.bat and enter the path to your game folder containing game_scarlett_master.exe.",
+        "Wait for the message Done: common.rpf is ready. Once it appears, launch the game.",
+        "Important: The installer modifies a small section of your original common.rpf file and keeps a backup of the original. No game files are included in the archive. To restore the original file, run uninstall.bat."
+      ]
+    },
+    {
+      "id": "251061",
+      "url": "https://libertycity.net/files/gta-6/251061-1world-dashboard-fully-modular-land-sea.html",
+      "name": "1World-Dashboard — Fully Modular Land, Sea, and Air Vehicle Instrument Suite",
+      "description": "Download 1World-Dashboard — Fully Modular Land, Sea, and Air Vehicle Instrument Suite for GTA 6. 1World-Dashboard is a fully modular and customizable vehicle instrument system for GTA VI (version 1.0.2.1), featuring dedicated dashboards for land, sea, and air vehicles. Each vehicle category has its own independent profile, allowing you to us...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1world-dashboard-polnostju-modulnaja_1798002783_735177.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1world-dashboard-polnostju-modulnaja_1798002783_867657.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1world-dashboard-polnostju-modulnaja_1798002783_779132.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1world-dashboard-polnostju-modulnaja_1798002783_83313.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1world-dashboard-polnostju-modulnaja_1798002783_990907.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1world-dashboard-polnostju-modulnaja_1798002783_326613.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1world-dashboard-polnostju-modulnaja_1798002783_245296.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1world-dashboard-polnostju-modulnaja_1798002783_741400.webp"
+      ],
+      "notes": [
+        "1World-Dashboard is a fully modular and customizable vehicle instrument system for GTA VI (version 1.0.2.1), featuring dedicated dashboards for land, sea, and air vehicles. Each vehicle category has its own independent profile, allowing you to use completely different themes and layouts for cars, boats, and aircraft. Every instrument module can be freely moved, snapped to an alignment grid, resized, hidden, or switched between Analog and Digital display modes. The mod features four structurally unique themes, each with its own visual style and instrumentation layouts. The Land dashboard includes a speedometer, RPM gauge, current gear, fuel level, engine health, a conditional nitrous meter, throttle and brake pressure indicators, and warning lights for headlights, parking brake, doors, and tire pressure. It also displays the current road speed limit, an odometer that saves mileage for player-owned vehicles, lateral G-load information, radio station, clock, compass heading, and ambient temperature. The Sea dashboard features a nautical speed indicator, engine RPM, fuel, engine and hull condition, throttle and trim gauges, a rotating marine compass, heel inclinometer, depth sonar with shallow-water warnings, wave height, wind speed, and live anchor and engine status indicators. The Air dashboard includes an aviation airspeed indicator, artificial horizon, altimeter, vertical speed indicator, navigation compass, landing gear or helicopter rotor status, and warning indicators for stalls and dangerous altitude conditions. All three dashboard types share an infotainment module displaying the current radio station, time, compass heading, and ambient temperature. Four themes are available: Default, featuring a clean monochrome design; Street Scene, with an aggressive racing and tactical appearance; Bauhaus GT, inspired by classic motorsport and vintage aviation instruments; and Coastline, featuring retro digital displays and neon-inspired elements. The built-in settings menu can be opened with PageDown and allows you to adjust themes, opacity, measurement units, maximum gauge speed, display styles, and other options. The interactive layout editor is one of the main features: it uses a 128×72 alignment grid and lets you reposition modules with the mouse, adjust their scale and opacity, switch themes and display styles, hide unwanted elements, and customize each vehicle category independently. The dashboard automatically hides when you are a passenger and during cutscenes, loading screens, map navigation, phone use, weapon selection, and other situations where the interface could obstruct the view. All settings are automatically saved in 1World-Dashboard.ini."
+      ],
+      "features": [
+        "Independent dashboard profiles for land, sea, and air vehicles.",
+        "Four unique visual themes.",
+        "Analog and Digital display modes.",
+        "Individual customization of dashboard modules.",
+        "Interactive layout editor with grid snapping.",
+        "Adjustable module scale, opacity, and visibility.",
+        "Automatic HUD hiding in unsuitable gameplay situations.",
+        "Automatic saving of settings and player-owned vehicle mileage."
+      ],
+      "installation": [
+        "Download and extract the archive.",
+        "Open the plugins folder inside the archive.",
+        "Copy 1World-Dashboard.asi and 1World-Dashboard.ini.",
+        "Paste both files into your VISE / ViceHook plugins directory. Depending on your setup, this may be bin/plugins/ or the folder containing ViceHook.dll.",
+        "Disable or remove any other speedometer mods to prevent overlapping HUD elements.",
+        "Launch the game, enter a car, boat, or aircraft, and press PageDown to open the settings menu.",
+        "Updating: Replace only 1World-Dashboard.asi with the new version. Do not delete or overwrite your existing 1World-Dashboard.ini or 1World-Dashboard-Odometer.ini files if you want to preserve your settings, layouts, keybinds, and saved vehicle mileage."
+      ],
+      "requirements": [
+        "GTA VI for Windows x64, Xbox Series build 1.0.2.1.",
+        "VISE and ViceHook.",
+        "Tested configuration: larp-more-better v0.8.1.",
+        "Additional Information",
+        "If the HUD does not appear or mouse and keyboard input stops working, open 1World-Dashboard.ini, change HardwareOverlay=1 to HardwareOverlay=0, and run the game in Borderless Windowed mode. If PageDown does not open the menu, assign another key using the QuickMenuKey= setting. Controller navigation currently uses XInput, so DualSense and other non-XInput controllers should use a keyboard or mouse to navigate the Quick Menu and Layout Editor."
+      ]
+    },
+    {
+      "id": "250807",
+      "url": "https://libertycity.net/files/gta-6/250807-load-where-saved-save-anywhere-load.html",
+      "name": "Load Where Saved - Save anywhere, load right there",
+      "description": "Download Load Where Saved - Save anywhere, load right there for GTA 6. Save anywhere, load right there. Normally, loading a save in GTA VI moves your character to one of the game&#039;s own spawn points, sometimes kilometres away, plays a wake-up scene and takes your weapons. With Load Where Saved you carry on where and ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/load-where-saved-save-anywhere-load_1797850670_700825.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/load-where-saved-save-anywhere-load_1797850670_467941.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/load-where-saved-save-anywhere-load_1797850670_999646.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/load-where-saved-save-anywhere-load_1797935265_522538.webp"
+      ],
+      "notes": [
+        "Save anywhere, load right there.",
+        "Normally, loading a save in GTA VI moves your character to one of the game's own spawn points, sometimes kilometres away, plays a wake-up scene and takes your weapons. With Load Where Saved you carry on where and how you saved.",
+        "What you get back:",
+        "Your position and the direction you were facing",
+        "Weapons and items",
+        "Health, armour, boosts, focus meter and the weapon in your hands",
+        "Your vehicles where you left them, with their damage. Stolen vehicles don't disappear",
+        "If you saved in a car, boat or aircraft, you continue in it",
+        "Map waypoint, time of day and weather",
+        "Works with manual saves, autosaves and story saves. Mission checkpoints and saving by sleeping at home work as usual. Features can be switched off in load-where-saved.ini. Saves stay normal, so you can remove the mod at any time."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1, run through VODKA",
+        "VISE 0.9.1 or newer",
+        "Offline single player"
+      ],
+      "installation": [
+        "Install or update VISE (VODKA launcher: Mods -> VISE).",
+        "Close the game and extract the archive into the VODKA folder (where vodka.exe is).",
+        "Start the game and make a new save once, so it stores everything the mod brings back.",
+        "Saves made before installing the mod also load in place, but health, vehicles, time and the other extras are restored only for saves made with the mod.",
+        "Uninstall: delete load-where-saved.asi and load-where-saved.ini from the plugins folder.",
+        "Unofficial fan mod, not affiliated with Rockstar Games or Take-Two Interactive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "250867",
+      "url": "https://libertycity.net/files/gta-6/250867-timerandplayerstats-playtime-tracker.html",
+      "name": "Timerandplayerstats - Playtime Tracker",
+      "description": "Download Timerandplayerstats - Playtime Tracker for GTA 6. Timerandplayerstats is a lightweight playtime tracker and session HUD for GTA VI story mode running under VODKA with ViceHook . It adds a compact top-right badge with a live session clock and lifetime play count, plus an expandable panel with det...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/timerandplayerstats_1797883100_584430.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/timerandplayerstats_1797883100_513465.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/timerandplayerstats_1797883100_995929.webp"
+      ],
+      "notes": [
+        "Timerandplayerstats is a lightweight playtime tracker and session HUD for GTA VI story mode running under VODKA with ViceHook . It adds a compact top-right badge with a live session clock and lifetime play count, plus an expandable panel with detailed statistics."
+      ],
+      "features": [
+        "Compact badge: live current-session timer in HH:MM:SS format and lifetime Plays: N.",
+        "Expanded stats panel: current session, total playtime, longest session, character split (Lucia / Jason / Other), activity split (Free Roam / Story Mission / Driving / Boating / Flying / Menus-Paused) and UTC daily streak.",
+        "Accurate active time: paused/menu, loading, out-of-world and AFK time do not count as playtime. Menu/pause time is logged separately as Menus/Paused.",
+        "Session qualification: Plays and the streak only increase after 120 seconds of active in-world play, once per launch, so quick test boots do not count.",
+        "Automatic saving: atomic, asynchronous saves every 45 seconds and on clean exit. If the game crashes, the next launch records the crash in session_history.csv.",
+        "Break reminder: a small top-center toast every 90 minutes of active play (configurable or disable with 0).",
+        "Auto-hide: the HUD hides while aiming, in active combat, while wanted, during loading and when no player ped is in the world.",
+        "Safe resets: resetting the current session is separate from the lifetime wipe. A lifetime wipe needs a 3-second arm hold followed by a second confirmation press, and cancels automatically after 10 seconds."
+      ],
+      "controls": [
+        "| Action | Controller | Keyboard (default) |",
+        "| Toggle detailed panel | A/Cross + D-pad Down | F8 |",
+        "| Reset current-session stats | Hold A/Cross + D-pad Right for 3 s | Hold End for 3 s |",
+        "| Arm lifetime reset | Hold A/Cross + D-pad Left for 3 s | Hold Delete for 3 s |",
+        "| Confirm lifetime reset | Press A/Cross again | Press Enter |",
+        "| Cancel lifetime reset | B/Circle | Backspace |View/Back is not used because the game opens the map on it.",
+        "All keyboard bindings can be changed in ViceHookPlayStats.ini (panel_key, reset_key, lifetime_key, confirm_key, cancel_key; use key names such as F6, Home, L, or hex virtual-key codes; none disables a binding)."
+      ],
+      "installation": [
+        "Close GTA VI and VODKA.",
+        "Extract the archive to a temporary folder.",
+        "Copy ViceHookPlayStats.asi into your VODKA mods folder (the folder that contains ViceHook.dll, for example E:\\port\\vodka-win64\\mods\\).",
+        "Optional: copy ViceHookPlayStats.ini.example into the same folder and rename it to ViceHookPlayStats.ini to configure timers, HUD scale and keyboard bindings. Defaults are used if the file is missing.",
+        "Start GTA VI through VODKA. The plugin loads automatically; look for the badge in the top-right corner.",
+        "To verify it loaded, open mods\\ViceHook.log and look for plugin ViceHookPlayStats.asi loaded and [ViceHookPlayStats] loaded; data=....",
+        "Statistics are stored in mods\\ViceHookPlayStats\\ (play_stats.json and session_history.csv). The archive keeps the development filenames ViceHookPlayStats.asi and ViceHookPlayStats.ini; the mod is published as Timerandplayerstats.",
+        "Requirements and compatibility:",
+        "GTA VI Xbox Series build 1.0.2.1 under VODKA.",
+        "ViceHook 0.9.1 or newer; tested live with ViceHook 0.13.0.",
+        "No extra runtime libraries or menus are required.",
+        "Configuration: ViceHookPlayStats.ini supports min_valid_seconds (120), afk_timeout_seconds (180), autosave_interval_seconds (45), break_reminder_interval_seconds (5400), break_toast_seconds, hold/confirm timings, ui_scale and the keyboard bindings listed above.",
+        "Known limitations:",
+        "In-world menu, cutscene and story-mission detection are currently placeholder hooks because ViceHook's SDK has no verified getters for them; the Story Mission counter may stay at 0 and the HUD may not auto-hide for cutscenes until those hooks are filled in.",
+        "Pause is detected through IS_PLAYER_PLAYING; a cutscene that clears that state can be logged as Menus/Paused.",
+        "ViceHook hot reloads are handled safely with session ownership, but if an older plugin copy is still loaded, close and restart the game before updating.",
+        "Source and credits: Source code, configuration reference and issue tracker: https://github.com/sifou1234-CLOUD/TimerandplayerstatsBuilt for ViceHook by 0x000NULL and tested under VODKA.",
+        "Thanks to the ViceHook and VODKA projects for making GTA VI script mods possible."
+      ]
+    },
+    {
+      "id": "251031",
+      "url": "https://libertycity.net/files/gta-6/251031-smooth-aim-zoom-re-requiem-inspired.html",
+      "name": "Smooth Aim Zoom - RE Requiem Inspired",
+      "description": "Download Smooth Aim Zoom - RE Requiem Inspired for GTA 6. The goal of this mod is to give you a closer, clearer view during gunplay. I often found the default aiming camera too distant, making targets harder to see and precise aiming less comfortable, especially with a mouse and keyboard. This mod autom...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/smooth-aim-zoom-re-requiem-inspired_1797985191_7940.webp"
+      ],
+      "notes": [
+        "The goal of this mod is to give you a closer, clearer view during gunplay. I often found the default aiming camera too distant, making targets harder to see and precise aiming less comfortable, especially with a mouse and keyboard.",
+        "This mod automatically applies a closer zoom whenever you aim, giving gunplay a feel inspired by Resident Evil Requiem. There is no need to press R3 or an additional key: simply aim, and the camera smoothly zooms in. Release aim, and it smoothly returns to the normal view.",
+        "Works with both controller and keyboard/mouse. Zoom strength and transition speeds are configurable. Press F3 to enable or disable the mod."
+      ],
+      "requirements": [
+        "Windows x64.",
+        "GTA VI build 1.0.2.1 .",
+        "VISE , with ASI plugin loading and Luau support, including vise-luau.asi.",
+        "ViceHook alone is not sufficient.",
+        "Tested and confirmed working on LarpMoreBetter 0.8.0 and VODKA , using VISE 0.7.1. Other runtimes may work with the same game build and VISE support, but have not been tested.",
+        "Installation: Close the game, then copy the files into the appropriate folders.",
+        "For LarpMoreBetter , relative to its main installation folder:",
+        "instant-aim.asi → bin/plugins/",
+        "instant-aim.ini → bin/plugins/",
+        "instant_aim.luau → bin/scripts/",
+        "For VODKA , relative to the folder containing vodka-launcher.exe:",
+        "instant-aim.asi → plugins/",
+        "instant-aim.ini → plugins/",
+        "instant_aim.luau → scripts/",
+        "Launch the game normally and aim to activate the zoom. Disable the previous Auto R3 helper if installed."
+      ],
+      "configuration": [
+        "Edit instant-aim.ini in the plugins folder:",
+        "[zoom] target_fov=29.487123 transition_ms=200 exit_transition_ms=200",
+        "target_fov: zoomed field of view. Lower values produce stronger zoom. Range: 10–80.",
+        "transition_ms: zoom-in duration. Range: 0–500 milliseconds.",
+        "exit_transition_ms: zoom-out duration. Range: 0–500 milliseconds.",
+        "Settings reload automatically. Restart the game after replacing the .asi file.",
+        "The mod changes camera zoom only; it does not alter weapon-raising animations. First-person aim is excluded.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251049",
+      "url": "https://libertycity.net/files/gta-6/251049-trucker-company-0-7-1-official-run-your.html",
+      "name": "Trucker Company 0.7.1 (Official) - Run Your Own Trucking Business",
+      "description": "Download Trucker Company 0.7.1 (Official) - Run Your Own Trucking Business for GTA 6. Build and run your own trucking company in GTA 6. Start with a rented office, haul freight across the map, hire drivers and grow until you become the King of the Road. Features: 8 offices and warehouses around the map: rent them first, buy them l...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trucker-company-0-7-1-official-run-your_1797994815_601883.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trucker-company-0-7-1-official-run-your_1797994815_320603.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trucker-company-0-7-1-official-run-your_1797994815_608227.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trucker-company-0-7-1-official-run-your_1797994815_78671.webp"
+      ],
+      "notes": [
+        "Build and run your own trucking company in GTA 6. Start with a rented office, haul freight across the map, hire drivers and grow until you become the King of the Road."
+      ],
+      "features": [
+        "8 offices and warehouses around the map: rent them first, buy them later.",
+        "Your own brand: company name, 12 symbols, 4 shapes and 8 colours.",
+        "4-stage career. Better cargo and trucks unlock with deliveries, reputation and the hazardous cargo course, and you spend points on 5 skills.",
+        "Up to 8 drivers, each with their own personality, pay and truck.",
+        "Truck and trailer deliveries, normal or urgent (+25%). Crashes damage the cargo; arriving intact and on time pays more.",
+        "Demand changes by region, and you can take a return load without leaving the truck.",
+        "Company cash box, bank, debts and rent.",
+        "5 uniform sets, male and female, with delivery bonuses.",
+        "Manage everything from the office laptop or the app on your in-game phone.",
+        "English, Portuguese and Spanish.",
+        "This is the current version, uploaded by the author. The older Trucker Company page on this site has version 0.5.0.",
+        "Requirements (free, not included):",
+        "Windows 10 or 11, up to date, and GTA 6 already working on your PC",
+        "VISE 0.9.7: https://github.com/letilav0/VISE/releases/tag/v0.9.7",
+        "ViceHook 0.29.2: https://github.com/0x000NULL/vicehook/releases/tag/v0.29.2",
+        "Installation from scratch:",
+        "Start the game once, save and close it.",
+        "Extract the VISE zip and run Install-VISE.cmd. If it asks for a folder, pick the one with the program that starts the game.",
+        "Extract the ViceHook zip and run install.bat.",
+        "Extract this package and open the Caminhoneiro-0.7.1 folder, then motor-mods, then mods.",
+        "Copy the scripts and plugins folders into the folder that has vise_core.dll. Accept merging the folders.",
+        "Copy the other files (the .asi files and FagottiLauncher.exe) into the folder that has ViceHook.dll. It can be the same folder.",
+        "Start the game as usual. Follow the office icon in Balsero and rent your first office, or open the Trucker app on the phone.",
+        "Fagotti Launcher opens with the game, shows whether the mod loaded and tells you about new versions. Always close the game from its menu. Full instructions in English, Portuguese and Spanish are inside the package.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "250290",
+      "url": "https://libertycity.net/files/gta-6/250290-real-florida-overhaul-realistic-florida.html",
+      "name": "Real Florida Overhaul — Realistic Florida: Weapons, Vehicles, Locations and Signs",
+      "description": "Download Real Florida Overhaul — Realistic Florida: Weapons, Vehicles, Locations and Signs for GTA 6. Real Florida Overhaul is a large mod collection for GTA VI designed to make the game&#039;s world feel closer to real-life Florida. The pack combines multiple open-source mods and changes many elements of the game environment, including the names of l...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-overhaul-realistichnaja_1797999953_100173.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-overhaul-realistichnaja_1797999953_755222.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-overhaul-realistichnaja_1797999953_187862.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-overhaul-realistichnaja_1797999953_998999.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-overhaul-realistichnaja_1797999953_699579.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-overhaul-realistichnaja_1797999953_48086.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-overhaul-realistichnaja_1797999953_636605.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-overhaul-realistichnaja_1797999953_214539.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-overhaul-realistichnaja_1797999953_493195.webp"
+      ],
+      "notes": [
+        "Real Florida Overhaul is a large mod collection for GTA VI designed to make the game's world feel closer to real-life Florida. The pack combines multiple open-source mods and changes many elements of the game environment, including the names of locations, roads, stores, phone apps, vehicles, and weapons. In total, it features 878 real-world names, bringing more recognizable references to Florida into the game. The road network has also been extensively updated with 1,879 highway and street signs featuring real names and route numbers, along with 42 billboards and signs displaying genuine brand names. Vehicle-related content includes 18 license plates based on authentic Florida designs and 121 police and civic vehicle decals representing various departments and regions, including Miami, Fort Lauderdale, Key Largo, Broward, Collier, Naples, and Fort Myers. The collection also features real car badges, Miami sports jerseys, and streetwear with logos from well-known brands such as Supreme, Nike, Adidas, Louis Vuitton, Gucci, Ferragamo, and Versace. In addition, the game map features logo markers for popular venues and locations, including E11EVEN, Club Space, Kaseya Center, and Hard Rock Stadium. By bringing together numerous changes in one package, this collection gives the game's world a more recognizable Florida-inspired atmosphere and updates many of its visual and textual details."
+      ],
+      "features": [
+        "878 real names for locations, roads, stores, phone apps, vehicles, and weapons.",
+        "1,879 highway and street signs featuring real names and route numbers.",
+        "42 billboards and signs displaying real brands.",
+        "18 license plates based on authentic Florida designs.",
+        "121 police and civic vehicle decals.",
+        "Real car badges.",
+        "Miami sports jerseys and streetwear featuring famous brand logos.",
+        "Map logo markers for E11EVEN, Club Space, Kaseya Center, and Hard Rock Stadium.",
+        "A collection of multiple open-source modifications."
+      ],
+      "installation": [
+        "Extract the archive to any convenient location.",
+        "Double-click Install.bat.",
+        "The installer will automatically detect your VODKA folder and install the pack.",
+        "Launch the game.",
+        "Uninstallation: Run Uninstall.bat from the extracted mod pack folder.",
+        "Important: You do not need to install the individual mods separately when using this collection."
+      ]
+    },
+    {
       "id": "251056",
       "url": "https://libertycity.net/files/gta-6/251056-leonidaid-indonesian-javanese-sundanese.html",
       "name": "LeonidaID — Indonesian, Javanese, Sundanese, Minang and Betawi Translation with an In-Game Language Switcher [Xbox build]",
