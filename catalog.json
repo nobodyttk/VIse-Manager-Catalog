@@ -1,6 +1,1064 @@
 {
   "rows": [
     {
+      "id": "251166",
+      "url": "https://libertycity.net/files/gta-6/251166-texture-quality-at-close-range-mod-vodka.html",
+      "name": "Texture Quality at Close Range Mod — VODKA",
+      "description": "Download Texture Quality at Close Range Mod — VODKA for GTA 6. A small GTA VI mod that improves texture quality at close range when using the VODKA loader. In the original VODKA configuration, texture quality is heavily reduced with distance, causing nearby objects to appear noticeably blurry. This modificat...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mod-na-kachestvo-tekstur-vblizi-vodka_1798056857_954534.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mod-na-kachestvo-tekstur-vblizi-vodka_1798056857_987947.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mod-na-kachestvo-tekstur-vblizi-vodka_1798056857_530390.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mod-na-kachestvo-tekstur-vblizi-vodka_1798056857_359356.webp"
+      ],
+      "notes": [
+        "A small GTA VI mod that improves texture quality at close range when using the VODKA loader. In the original VODKA configuration, texture quality is heavily reduced with distance, causing nearby objects to appear noticeably blurry. This modification slightly increases the distance at which sharper textures are maintained, reducing the distracting blurriness around nearby objects. The mod was tested with VODKA version 0.9.1 and is expected to be compatible with other modifications. Testing was performed on a graphics card with 8 GB of VRAM. More aggressive INI settings, including a multiplier value above 3 and the ignore_vodka_trim option, did not produce any noticeable improvement."
+      ],
+      "installation": [
+        "Download vodka_texture_distance.",
+        "Place it in the vodka\\\\mods folder.",
+        "If the mods folder does not exist, create it next to vodka.exe."
+      ]
+    },
+    {
+      "id": "251087",
+      "url": "https://libertycity.net/files/gta-6/251087-smoothpedals-smoother-driving.html",
+      "name": "SmoothPedals – Smoother Driving",
+      "description": "Download SmoothPedals – Smoother Driving for GTA 6. SmoothPedals makes acceleration and braking feel smoother and more natural when driving with a keyboard. Instead of applying full throttle or braking instantly, the mod gradually adjusts pedal input for better vehicle control and a more immersive...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/smoothpedals-smoother-driving_1798020985_10032.webp"
+      ],
+      "notes": [
+        "SmoothPedals makes acceleration and braking feel smoother and more natural when driving with a keyboard. Instead of applying full throttle or braking instantly, the mod gradually adjusts pedal input for better vehicle control and a more immersive driving experience."
+      ],
+      "features": [
+        "Smooth acceleration and braking.",
+        "Adjustable throttle and brake response times.",
+        "Adaptive pedal control.",
+        "In-game settings menu (F5).",
+        "Customizable settings saved to an INI file.",
+        "Usage:",
+        "Press and hold the acceleration key once to accelerate smoothly.",
+        "Quickly press the acceleration key twice and hold it to apply full throttle, just like driving without the mod.",
+        "This allows you to pull away smoothly and easily switch between relaxed driving and quick bursts of power when overtaking or crossing an intersection.",
+        "All features were tested using a keyboard on a fully upgraded vehicle."
+      ],
+      "installation": [
+        "Place SmoothPedals.asi in your mods folder (VODKA).",
+        "Launch the game and press F5 to customize your settings.",
+        "Requirements: A compatible version of ViceHook. VISE compatibility has not been confirmed yet.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251164",
+      "url": "https://libertycity.net/files/gta-6/251164-cash-for-guns-sell-weapons-for-cash.html",
+      "name": "Cash For Guns — Sell Weapons for Cash",
+      "description": "Download Cash For Guns — Sell Weapons for Cash for GTA 6. Cash For Guns allows you to sell unwanted weapons at gun stores in GTA VI and earn in-game money. Instead of letting collected and unused firearms clutter your inventory, you can turn them into cash. Simply walk up to a gun store clerk, look at t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cash-for-guns-prodazha-oruzhija-za-dengi_1798056380_816971.webp"
+      ],
+      "notes": [
+        "Cash For Guns allows you to sell unwanted weapons at gun stores in GTA VI and earn in-game money. Instead of letting collected and unused firearms clutter your inventory, you can turn them into cash. Simply walk up to a gun store clerk, look at them and press the corresponding button. A selling menu will appear, listing every weapon you are currently carrying along with the exact amount you will receive for each one.",
+        "The selling rate is dynamic and ranges from 50% to 120% of a weapon's value. It changes every 6 in-game hours, which is approximately 30 minutes of real time. This means you can sell immediately or wait for a better offer. Legendary weapons are especially valuable, selling for three times the price of their ordinary counterparts. The mod also prevents an endless money exploit by ensuring that purchased weapons cannot be sold for more than their original store price.",
+        "The mod supports both controller and keyboard input, as well as English and French. Controls, prices, payout rates and other options can be customized through a configuration file."
+      ],
+      "features": [
+        "Sell weapons directly to gun store clerks.",
+        "A Sell prompt appears when you approach and look at the clerk.",
+        "A dedicated selling menu lists every weapon you are carrying and its exact selling price.",
+        "Money is added to your wallet as soon as the sale is confirmed.",
+        "Dynamic selling rates ranging from 50% to 120% of a weapon's value.",
+        "Selling rates change every 6 in-game hours (approximately 30 minutes of real time).",
+        "Reloading your save does not change the current rate.",
+        "Legendary weapons are worth three times as much as their ordinary counterparts and are marked with a special gold tag.",
+        "A warning appears before you sell a unique legendary weapon.",
+        "Sell weapons found on the ground or taken from enemies, not just weapons purchased from stores.",
+        "Anti-exploit protection: purchased weapons can never be sold for more than their original store price.",
+        "Safe transaction handling: payment is processed first, and the weapon is removed only after the payment succeeds.",
+        "Fully customizable controls, prices, rates and language through a text configuration file.",
+        "English and French language support. The mod automatically uses French if Windows is set to French and English otherwise."
+      ],
+      "controls": [
+        "Controller:",
+        "D-Pad Left — open the selling menu.",
+        "D-Pad Up / Down — select a weapon.",
+        "A — confirm the sale.",
+        "B — close the menu.",
+        "Keyboard:",
+        "Y — open the selling menu.",
+        "Up / Down Arrows — select a weapon.",
+        "Enter — confirm the sale.",
+        "Backspace or Esc — close the menu."
+      ],
+      "requirements": [
+        "G TA VI version 1.0.2.1 .",
+        "LMB Launcher .",
+        "VISE installed and working.",
+        "The mod has only been tested with LMB Launcher and VISE. Other launchers are not officially supported."
+      ],
+      "installation": [
+        "Back up your game save.",
+        "Close the game and make sure VISE is installed in LMB Launcher.",
+        "Extract the downloaded .rar archive using Windows 11, 7-Zip or WinRAR.",
+        "Open the Mods tab in the launcher, click + Add Mod… and select VendreArmes.asi.",
+        "For manual installation, copy VendreArmes.asi into your runner's bin\\plugins folder.",
+        "Launch the game, enter a gun store and look at the clerk from less than 3 metres away.",
+        "Configuration: after the first game launch, the file bin\\plugins\\VendreArmes_config.ini is created. Open it with Notepad, change the settings you want, save the file and restart the game.",
+        "Updating: replace the old VendreArmes.asi with the new version. Your settings will be preserved.",
+        "Important Notes and Limitations",
+        "A sale is permanent: the weapon is removed from your inventory and cannot be recovered. Sold legendary weapons cannot be purchased again.",
+        "Only weapons you are currently carrying can be sold. Weapons stored in a vehicle or in storage must be taken out first.",
+        "When selling Molotovs or grenades, the entire stack is sold for the price of a single item.",
+        "Weapon attachments do not increase the selling price.",
+        "Tools, sports equipment and certain special items cannot be sold.",
+        "Selling is disabled during missions that temporarily provide weapons.",
+        "Your wallet can hold a maximum of $20,000 . If the payment would exceed this limit, the sale is cancelled and you keep the weapon.",
+        "Store prices are based on community-created lists. Weapons not sold in regular stores receive an estimated price from the mod. All prices can be customized.",
+        "Pawn & Gun shops are not recognized as gun stores.",
+        "Troubleshooting",
+        "The Sell prompt does not appear: look at the clerk and hold LB + A on a controller or Shift + E on a keyboard for approximately one and a half seconds. The mod will remember that clerk.",
+        "The menu does not appear: the launcher's frame generation may hide the interface. Open bin\\vise.ini, add frame_gen_compat = off under the [vise] section and restart the game.",
+        "The button conflicts with another mod: choose a different combination in the configuration file. Avoid assigning Y on a controller, as it is also used to open the store's own displays.",
+        "If you encounter a problem, post a comment and attach bin\\plugins\\VendreArmes-journal.txt. This file may contain folder paths from your PC, so remove your name first if it appears there. The setting names and log file are in French, but every setting is explained in English.",
+        "Uninstallation",
+        "Close the game and delete the following files from your runner's bin folder:",
+        "From plugins: VendreArmes.asi and any other files whose names begin with VendreArmes.",
+        "From scripts: vendre_armes.luau and vendre_armes.ttf.",
+        "From scripts.data: vendre_armes.json and vendre_armes.paye.",
+        "Important: deleting only VendreArmes.asi is not enough. You must also remove the files from the scripts and scripts.data folders. You keep the money you earned, but sold weapons will not be restored."
+      ]
+    },
+    {
+      "id": "251162",
+      "url": "https://libertycity.net/files/gta-6/251162-waink-scanner-full-vehicle-stats-in-the.html",
+      "name": "WAiNK Scanner — Full Vehicle Stats in the WAiNK Scanner, Comparison and In-Car Scanning [VISE]",
+      "description": "Download WAiNK Scanner — Full Vehicle Stats in the WAiNK Scanner, Comparison and In-Car Scanning [VISE] for GTA 6. WAiNK Scanner is a GTA 6 (GTA VI) mod that extends the game&#039;s built-in WAiNK vehicle scanner and the Pay &#039;n&#039; Spray stats panel. Everything works through the native game UI, with no custom overlays replacing it. The mod is made for VISE (VI Script...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-scanner-full-vehicle-stats-in-the_1798055866_785966.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-scanner-full-vehicle-stats-in-the_1798055866_706390.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-scanner-full-vehicle-stats-in-the_1798055866_256566.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-scanner-full-vehicle-stats-in-the_1798055866_240436.webp"
+      ],
+      "notes": [
+        "WAiNK Scanner is a GTA 6 (GTA VI) mod that extends the game's built-in WAiNK vehicle scanner and the Pay 'n' Spray stats panel. Everything works through the native game UI, with no custom overlays replacing it. The mod is made for VISE (VI Script Extender) on the PC build of the game, version 1.0.2.1, offline story mode only."
+      ],
+      "features": [
+        "Instant WAiNK stats : all 3 native stat pages (cycled with R3) and the nitrous/boost indicator unlock right on scan, without having to sit in the vehicle first. Whip It Good discovery progression stays intact.",
+        "Comparison against your last vehicle : native green and red deltas with arrows and numbers on the 5 upper stat bars (speed, acceleration, asphalt and off-road handling, strength) and on the bottom Road / Off-Road rating.",
+        "WAiNK from inside a car : the WAiNK app icon in the phone is unlocked while seated, plus a quick D-Pad Up + RB trigger (switchable to Up + RB, Hold Up, or the phone icon only). Handbrake and drive-by aim are suppressed only while the scanner is active, and targeting locks onto other vehicles instead of your own car.",
+        "Pay 'n' Spray Stored Vehicles : scrolling through stored vehicles updates the native bottom-right panel with the selected vehicle's stats, a comparison with your current car, and page 2 details (R3): vehicle class, era/segment, seats, specialty shop with its icon, and trunk capacity. Moving onto an empty slot or back to Services restores your current vehicle cleanly.",
+        "A mod menu in VISE: toggle features, trigger mode, scan range, language (English or Russian), cache reset and a verbose diagnostic log."
+      ],
+      "controls": [
+        "D-Pad Up + RB in a vehicle opens the WAiNK scanner (it stays open while you hold Up; B exits).",
+        "R3 cycles the 3 pages: Stats, Details, Collapsed.",
+        "F4 or Insert opens the VISE menu, WAiNK Scanner section."
+      ],
+      "requirements": [
+        "GTA 6 on PC, build 1.0.2.1.",
+        "VISE 0.9.7 or newer and any VISE-compatible runner (for example, VODKA).",
+        "Microsoft Visual C++ Redistributable 2022 (x64)."
+      ],
+      "installation": [
+        "Back up your save files.",
+        "Extract the archive into your runner's VISE folder, the one that contains vise.ini, plugins and scripts (for VODKA, the main folder next to vodka.exe), keeping the plugins and scripts structure.",
+        "Do not extract the mod into the game's .rpf folder: VISE loads plugins and scripts from the runner directory.",
+        "To uninstall, delete plugins/WainkScanner.asi, scripts/waink_scanner.luau and scripts/lib/ws_*.luau. If the mod does not load, check your VISE version and look for the [WAiNK Scanner] hooks active line in vise.log.",
+        "Known limitations",
+        "Stored vehicles are not spawned in the world, so their live body condition is shown as a dash.",
+        "Trunk capacity is cached per vehicle model the first time you open its page 2 (R3) in WAiNK or Pay 'n' Spray; until then it shows a dash."
+      ],
+      "credits": [
+        "WAiNK Scanner is a project by Says24 (MIT License)."
+      ]
+    },
+    {
+      "id": "251158",
+      "url": "https://libertycity.net/files/gta-6/251158-shoot-anyone-anywhere-shoot-anywhere.html",
+      "name": "Shoot Anyone Anywhere — Shoot Anywhere and Kill Any NPC",
+      "description": "Download Shoot Anyone Anywhere — Shoot Anywhere and Kill Any NPC for GTA 6. This mod lets you draw, aim, fire, and fight anywhere in GTA 6, including inside buildings and during missions that normally lock weapons. You can also kill any NPC and have shootouts with police indoors. Key Features: Draw, aim, fire, and fight ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shoot-anyone-anywhere-strelba-gde_1798054116_397072.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shoot-anyone-anywhere-strelba-gde_1798054116_874140.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shoot-anyone-anywhere-strelba-gde_1798054116_422423.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shoot-anyone-anywhere-strelba-gde_1798054116_465272.webp"
+      ],
+      "notes": [
+        "This mod lets you draw, aim, fire, and fight anywhere in GTA 6, including inside buildings and during missions that normally lock weapons. You can also kill any NPC and have shootouts with police indoors.",
+        "Key Features:",
+        "Draw, aim, fire, and fight in any location, including missions that normally restrict weapons.",
+        "Ability to kill any NPC and engage in police shootouts inside buildings.",
+        "Optional Dismemberment addon inside the optional folder that works alongside killanyone or standalone, with a default 25 percent chance adjustable via the chance setting in VI-Dismemberment.ini.",
+        "Optional No Movement Restrictions only addon inside the optional folder for running and sprinting indoors, used instead of killanyone."
+      ],
+      "requirements": [
+        "Tested on VODKA."
+      ],
+      "installation": [
+        "Copy killanyone.asi into the mods folder.",
+        "Optionally install the Dismemberment addon from the optional folder in the same way.",
+        "If you only want indoor running and sprinting, use the No Movement Restrictions only file from the optional folder instead of killanyone.asi.",
+        "Known Issues:",
+        "In some missions, the player character can draw a weapon but cannot aim or shoot.",
+        "A few walls refuse cover, such as walls next to a door."
+      ]
+    },
+    {
+      "id": "251095",
+      "url": "https://libertycity.net/files/gta-6/251095-storm-season.html",
+      "name": "Storm Season",
+      "description": "Download Storm Season for GTA 6. Leonida&#039;s weather just got dangerous. Hurricanes travel across the map, tornadoes touch down, the ground shakes, and once in a while the sea pulls back and comes for the city. Features: Thunderstorms, tropical storms and hurricanes that move acro...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/storm-season_1798027354_992471.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/storm-season_1798027354_666084.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/storm-season_1798027354_211331.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/storm-season_1798027354_893151.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/storm-season_1798027354_507543.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/storm-season_1798027354_768046.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/storm-season_1798027354_350029.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/storm-season_1798027354_341399.webp"
+      ],
+      "notes": [
+        "Leonida's weather just got dangerous. Hurricanes travel across the map, tornadoes touch down, the ground shakes, and once in a while the sea pulls back and comes for the city."
+      ],
+      "features": [
+        "Thunderstorms, tropical storms and hurricanes that move across the map, with warnings, wind speeds and a forecast track",
+        "Tornadoes with strong gusts, flying debris and warning sirens",
+        "Earthquakes from magnitude 5.0 to 9.3",
+        "Tsunamis: rare, and only after a magnitude 8.5 or stronger. The wave is 10–20 m high, floods the streets, then drains away",
+        "Storm Watch app on your phone",
+        "Simple menu for keyboard and controller"
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1",
+        "VISE 0.9.x with Luau scripts working",
+        "Microsoft Visual C++ 2015–2022 Redistributable (x64)"
+      ],
+      "installation": [
+        "Close the game.",
+        "Open the folder that has VISE's `scripts` and `plugins` folders.",
+        "Unzip the download and copy its `scripts` and `plugins` folders there. Say yes to merging.",
+        "Start the game, load story mode and press **F2**. You should see the KZIOX menu."
+      ],
+      "controls": [
+        "Keyboard: F2 opens the menu and turns the page",
+        "Controller: double-tap R3, or hold L3 + R3",
+        "To see the wave right away, pick Tsunami now. It arrives from the east in 69 seconds, so get up high!",
+        "Good to know:",
+        "Save first. A tsunami can kill you and wreck your car, and the game may autosave that.",
+        "Random earthquakes are off until you turn them on in the menu.",
+        "Tested on one PC only: RTX 4060 Ti, about 30 FPS, with a short dip when the wave hits.",
+        "How to uninstall: Follow the file list in `README.txt.",
+        "Credits: Made by kziox with help from Claude (AI). Uses work from Storm Chaser (A Nobody), VI-SeaLevel (IkBrian) and TsunamiMod (Ethan Aldrich), all MIT licensed. Runs on VISE.",
+        "Fan-made, for offline story mode. Not affiliated with Rockstar Games. Contains no game files.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251159",
+      "url": "https://libertycity.net/files/gta-6/251159-vicetv-youtube-and-twitch-on-phone-and.html",
+      "name": "ViceTV — YouTube and Twitch on Phone and In Game TVs",
+      "description": "Download ViceTV — YouTube and Twitch on Phone and In Game TVs for GTA 6. This mod by xolde brings YouTube and Twitch directly into GTA VI story mode. You can watch videos and live streams on your character phone, on in game televisions, in full screen, or in a corner while playing. Key Features: Native phone app with ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicetv-youtube-i-twitch-na-telefone-i_1798054436_742511.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicetv-youtube-i-twitch-na-telefone-i_1798054436_220124.webp"
+      ],
+      "notes": [
+        "This mod by xolde brings YouTube and Twitch directly into GTA VI story mode. You can watch videos and live streams on your character phone, on in game televisions, in full screen, or in a corner while playing.",
+        "Key Features:",
+        "Native phone app with its own icon placed alongside the other apps.",
+        "YouTube support with search, recommendations, and videos by topic.",
+        "Twitch support featuring live streams, channel search, VOD replays, and clips even when a channel is offline.",
+        "In game TVs displaying the video stream directly on the TV screen itself.",
+        "5 viewing modes: phone, landscape, full screen, TV, or corner of the screen.",
+        "Favorites, next video, volume control, and video quality from 360p to 1080p.",
+        "Full keyboard and controller support with a French interface."
+      ],
+      "controls": [
+        "Open app: F5 on keyboard or the ViceTV phone icon on controller.",
+        "Pause with app closed: press F5 twice or press LB and RB.",
+        "Exit video with app closed: hold F5 for 1 s or hold LB and RB for 1 s.",
+        "Full screen or landscape: F on keyboard or Y on controller.",
+        "Confirm or back: Enter and Backspace on keyboard or A and B on controller.",
+        "Switch tab: Tab on keyboard or LB and RB on controller.",
+        "While standing in front of an in game TV, press F5 to display ViceTV on it, or simply change channels when using the Homestead mod."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1.",
+        "ViceHook version 0.29.2 or newer, included inside the zip archive.",
+        "Windows 10 or 11.",
+        "Tested with VODKA 0.9.1, story mode only."
+      ],
+      "installation": [
+        "Close the game, download the zip archive, right click it, and select Extract All.",
+        "Double click Installer.bat so it locates your game, copies the mod, and offers to add ViceHook if missing.",
+        "Launch the game and press F5.",
+        "Notes and Uninstallation:",
+        "Twitch ads still play and subscriber only VODs remain restricted.",
+        "If YouTube stops working, replace ViceTV/tools/yt-dlp.exe with the latest release.",
+        "For troubleshooting, check the log file at mods/ViceTV/vicetv.log.",
+        "To uninstall, delete ViceTV.asi and the ViceTV folder inside mods."
+      ]
+    },
+    {
+      "id": "251161",
+      "url": "https://libertycity.net/files/gta-6/251161-brake-tuning-in-vehicle-workshops.html",
+      "name": "Brake Tuning in Vehicle Workshops",
+      "description": "Download Brake Tuning in Vehicle Workshops for GTA 6. Brake Tuning in Vehicle Workshops is a GTA VI mod that allows you to install upgraded braking systems on compatible vehicles through the game&#039;s standard vehicle workshop menu. It is designed for players who want better control over powerful cars ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tjuning-tormozov-v-masterskojj-brake_1798054924_814052.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tjuning-tormozov-v-masterskojj-brake_1798054924_577688.webp"
+      ],
+      "notes": [
+        "Brake Tuning in Vehicle Workshops is a GTA VI mod that allows you to install upgraded braking systems on compatible vehicles through the game's standard vehicle workshop menu. It is designed for players who want better control over powerful cars and shorter stopping distances, especially when dealing with unexpected NPC traffic at intersections. Even a fully upgraded supercar may struggle to stop in time, so improved brakes can make driving more predictable. Before purchasing an upgrade, the workshop displays its price and the percentage increase in deceleration. Four brake options are available: Street, Sport, Racing and Carbon Ceramic. Their effectiveness was tested on the Pfister Comet S2. When braking from 100 km/h, the stopping distance was 20.15 metres with the standard brakes and 10.12 metres with carbon-ceramic brakes. The percentages displayed in the menu refer to increased deceleration. Actual results may vary depending on the vehicle and road surface.",
+        "Available Brake Upgrades:",
+        "Street Brakes — $300, +10% deceleration.",
+        "Sport Brakes — $900, +25% deceleration.",
+        "Racing Brakes — $1,800, +50% deceleration.",
+        "Carbon Ceramic Brakes — $3,700, +85% deceleration."
+      ],
+      "features": [
+        "New Brake category in the vehicle workshop menu.",
+        "Four levels of braking system upgrades.",
+        "Displays the price and performance improvement before purchase.",
+        "Choose the brake package that suits your compatible vehicle.",
+        "Tested braking performance on the Pfister Comet S2."
+      ],
+      "installation": [
+        "For VODKA:",
+        "Close the game and launcher.",
+        "Install VISE version 0.7.1 if you haven't already.",
+        "Extract the mod archive.",
+        "Copy the plugins folder and Brakes.cmd file into the directory containing vodka.exe.",
+        "Launch the game.",
+        "If VISE is already installed:",
+        "Copy Brakes.asi into the plugins folder.",
+        "Copy Brakes.cmd into the directory containing vodka.exe.",
+        "Launch the game.",
+        "How to Use:",
+        "Drive a compatible vehicle into a vehicle workshop.",
+        "Open Power → Brakes → Brake Rotors .",
+        "Select and purchase the brake package you want.",
+        "Uninstallation:",
+        "Delete plugins\\\\Brakes.asi or plugins\\\\Brakes.asi.off.",
+        "Delete Brakes.cmd.",
+        "Compatibility and Requirements:",
+        "Game: GTA VI version 1.0.2.1.",
+        "Mod version: 0.1.3.",
+        "VODKA: 0.8.1.",
+        "VISE: 0.7.1 (installed separately).",
+        "Larp CNF compatibility has not been tested by the author. A compatible VISE loader is required"
+      ]
+    },
+    {
+      "id": "251157",
+      "url": "https://libertycity.net/files/gta-6/251157-vice-speedometer-native-style-vehicle.html",
+      "name": "Vice Speedometer — Native-Style Vehicle Dashboard",
+      "description": "Download Vice Speedometer — Native-Style Vehicle Dashboard for GTA 6. Vice Speedometer is a GTA VI mod featuring a clean, round speedometer designed to match the style of the game&#039;s original HUD. Instead of flashy and overloaded dashboard designs, it offers a simple and functional display that interacts with the ga...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-speedometer-realistichnyjj_1798054023_933544.webp"
+      ],
+      "notes": [
+        "Vice Speedometer is a GTA VI mod featuring a clean, round speedometer designed to match the style of the game's original HUD. Instead of flashy and overloaded dashboard designs, it offers a simple and functional display that interacts with the game's vehicle systems. The instrument shows speed, engine RPM, current gear, fuel level, nitrous, lights, turn signals and a check engine indicator. It also features an individual odometer for every vehicle. The first time you enter a car, it receives a random starting mileage appropriate for its age. Leave the vehicle, drive another one and return later — its mileage will still be there. Registering a vehicle as your own resets its odometer to zero. The display automatically hides during menus, cutscenes, cinematic camera views, D-pad menus, mod shops and Pay 'n' Sprays. You can customize the speedometer's position, size, background opacity and appearance. The mod is fully integrated with Kerosene, but Kerosene is optional. If you have version 0.13.5 or newer installed, the same settings will also appear in its menu."
+      ],
+      "features": [
+        "Round speedometer matching the original GTA VI HUD style.",
+        "Speed display in MPH or KPH.",
+        "Vehicle-specific RPM scale and redline.",
+        "Current gear read from the vehicle's own gearbox.",
+        "Fuel level indicator.",
+        "Nitrous indicator for vehicles equipped with NOS.",
+        "Turn signals, low beams and high beams indicators.",
+        "Check engine light.",
+        "Individual odometer for every vehicle.",
+        "Random initial mileage based on the vehicle's age.",
+        "Mileage is retained when switching between vehicles.",
+        "Registering a vehicle as your own resets its odometer to zero.",
+        "Customizable position, size and background opacity.",
+        "Nine color options.",
+        "Customizable keyboard keys and controller buttons for opening the settings.",
+        "Automatically hides during menus, cutscenes, cinematic cameras, D-pad menus, mod shops and Pay 'n' Sprays.",
+        "Controller driving remains functional while the settings menu is open: acceleration, braking and steering continue to work."
+      ],
+      "installation": [
+        "Completely close the game.",
+        "Press Win + R .",
+        "Paste the following path and press Enter:",
+        "%LOCALAPPDATA%\\\\VODKA\\\\plugins",
+        "Copy Speedometer.asi from the archive into the opened folder.",
+        "Start the game, load your Story Mode save and get into a vehicle.",
+        "Updating: Close the game and replace the old Speedometer.asi with the new version. Your settings and vehicle mileage will be preserved.",
+        "Good to Know:",
+        "Nitrous level is an estimate because the game does not provide the exact remaining amount. The ~ symbol indicates an estimated value. The NOS bar only appears on vehicles equipped with nitrous.",
+        "After a game update, gear display and RPM redline may temporarily return to estimated values, and all vehicles may share one odometer until the mod receives an update.",
+        "If the speedometer is not visible, switch from exclusive fullscreen to borderless window mode.",
+        "If you quit while driving, up to 30 seconds of distance may be lost.",
+        "If you use another speedometer mod at the same time, both displays will appear. Disable one of them.",
+        "The mod never modifies your game save.",
+        "Kerosene Compatibility: Kerosene is optional. If you have version 0.13.5 or newer installed, Vice Speedometer settings will also be available through its menu."
+      ]
+    },
+    {
+      "id": "251155",
+      "url": "https://libertycity.net/files/gta-6/251155-retrace-path-recording-and-map-replay.html",
+      "name": "Retrace — Path Recording and Map Replay",
+      "description": "Download Retrace — Path Recording and Map Replay for GTA 6. This mod brings a Zelda style Hero Path to Jason and Lucia in GTA VI story mode. It records everywhere you go on foot, by car, by boat, or in the air, draws your route on the pause menu map, and plays it back in order. Key Features: Draws your re...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/retrace-zapis-i-vosproizvedenie_1798053658_452031.webp"
+      ],
+      "notes": [
+        "This mod brings a Zelda style Hero Path to Jason and Lucia in GTA VI story mode. It records everywhere you go on foot, by car, by boat, or in the air, draws your route on the pause menu map, and plays it back in order.",
+        "Key Features:",
+        "Draws your recorded route on the pause menu map when you press a button and stays hidden the rest of the time.",
+        "Replays the route in the order you played it with a small character figure walking along the line.",
+        "Distinguishes Jason from Lucia using blue for Jason and peach for Lucia, each with their own figure.",
+        "Unplayed sections remain bright while already replayed sections turn see through.",
+        "When a character dies the figure blinks red and splits in two, teleports and respawns display rings, and switching characters shows one leaving as the other arrives.",
+        "Efficient point recording triggered on bends every 10 seconds and at breaks during fast travel, loading screens, character switches, or death, averaging about 1 253 points or 14 KB per simulated hour within 2.5 m accuracy.",
+        "Map labels appear in French when the game is set to French and in English for any other language."
+      ],
+      "controls": [
+        "Open the pause menu map to see the button hint at the bottom of the screen.",
+        "Y on controller, Triangle, or T on keyboard — show the whole route, then play or pause replay, hiding it once finished.",
+        "Hold Y, Triangle, or T during replay — speed up in steps shown on screen, releasing to keep the selected speed.",
+        "Hold Y, Triangle, or T outside replay — hide the route.",
+        "Hold X on controller, Square, or G on keyboard during replay — slow down toward normal game speed; on controller, X is reserved only during active replay and still places markers normally when paused or finished.",
+        "A circle around a button prompt means hold it until it fills to the next step."
+      ],
+      "configuration": [
+        "Optionally copy optional/ReglagesMods.ini from the zip into the mods folder and edit it or append its lines to an existing file; changes reload within 2 seconds.",
+        "trajet_actif, default 1 — setting to 0 stops recording.",
+        "trajet_trace, default 1 — setting to 0 never displays anything on the map.",
+        "trajet_personnage_joue, default 0 — 0 displays both characters, 1 shows only the character you are playing.",
+        "trajet_animation, default 0 — 1 starts replay automatically as soon as the route is displayed.",
+        "trajet_vitesse, default 0 — replay speed multiplier relative to game speed, where 0 fits the entire route within 45 seconds at most.",
+        "trajet_tolerance_pied and trajet_tolerance_vehicule, default 1 and 2.5 — allowed deviation from the real path in meters on foot and in vehicles."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1 with VODKA; nothing is drawn on any other version.",
+        "ViceHook 0.9.0 for the recorder and VISE 0.9.5 or newer for the map display.",
+        "An Xbox or compatible controller, or a keyboard; PlayStation controllers must appear as an Xbox controller through Steam or DS4Windows."
+      ],
+      "installation": [
+        "With the game closed, copy the mods and plugins folders from the zip next to vodka.exe, adding mods/Retrace.asi and plugins/RetraceMap.asi.",
+        "Add overlay_init_delay_ms = 0 to vise.ini so the map text uses the game native font; if the game hangs on startup, remove that line.",
+        "No further configuration is required.",
+        "Known Limitations and Uninstallation:",
+        "A single route file is shared across all saves, so loading an older save leaves later movement on the map.",
+        "Taxi rides and mission teleports appear as teleports, while jumps shorter than 15 m on foot or 50 m in a vehicle are connected with a straight line.",
+        "Points recorded before recorder version 0.5.0 do not store character identity and draw in blue.",
+        "Setting trajet_carte = 1 adds pink dots on the map as an older experiment and is disabled by default.",
+        "If something goes wrong, check Retrace entries in mods/ViceHook.log and RetraceMap entries in vise.log; logs are written in French.",
+        "To remove the mod, delete mods/Retrace.asi and plugins/RetraceMap.asi; delete mods/Retrace.trk to reset your saved route from scratch."
+      ]
+    },
+    {
+      "id": "251156",
+      "url": "https://libertycity.net/files/gta-6/251156-functional-darts-playable-darts-on-any.html",
+      "name": "Functional Darts — Playable Darts on Any Wall with Betting and AI",
+      "description": "Download Functional Darts — Playable Darts on Any Wall with Betting and AI for GTA 6. This mod lets you place a dartboard on any wall in GTA 6 and play solo, with a second player, or against pedestrians on the street. It supports 301, 501, Cricket, and free practice modes, along with optional in game betting. Key Features: 301, 50...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/functional-darts-igra-v-darts-na_1798053893_782976.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/functional-darts-igra-v-darts-na_1798053893_687437.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/functional-darts-igra-v-darts-na_1798053893_228746.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/functional-darts-igra-v-darts-na_1798053893_151821.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/functional-darts-igra-v-darts-na_1798053893_526902.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/functional-darts-igra-v-darts-na_1798053893_498378.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/functional-darts-igra-v-darts-na_1798053893_63463.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/functional-darts-igra-v-darts-na_1798053893_39189.webp"
+      ],
+      "notes": [
+        "This mod lets you place a dartboard on any wall in GTA 6 and play solo, with a second player, or against pedestrians on the street. It supports 301, 501, Cricket, and free practice modes, along with optional in game betting.",
+        "Key Features:",
+        "301, 501, Cricket, and free practice game modes.",
+        "Play solo, in two player turn based mode, against a friend, or against pedestrians encountered on the street.",
+        "Five opponent skill levels ranging from Novice to Ex Pro.",
+        "In game betting from 5 to 50 dollars using virtual currency only.",
+        "You can only challenge people within 120 meters of the dartboard you placed.",
+        "Guided three dart throwing lesson plus a comprehensive in game guide.",
+        "Two aiming difficulty settings.",
+        "Available in English and Spanish."
+      ],
+      "controls": [
+        "Ctrl, Shift, and J — open the mod menu while standing in front of a wall.",
+        "Right joystick — pull back then push forward to throw, where speed and direction matter, or use the RT trigger.",
+        "LT and A — challenge a nearby pedestrian within 120 meters of the dartboard.",
+        "D pad right — start playing while standing 2.4 m from the dartboard."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1.",
+        "ViceHook version 0.10.1 or newer.",
+        "Tested exclusively with VODKA; the mod does not function on any other version and displays an on screen message.",
+        "Optional: VISE with Luau scripts enabled for betting."
+      ],
+      "installation": [
+        "Close the game and copy the mods and scripts folders from the ZIP archive into your VODKA directory next to vodka.exe, merging folders if prompted by Windows.",
+        "Launch the game, stand in front of a wall, and press Ctrl, Shift, and J.",
+        "Go to Settings to place a dartboard, then open Tutorial and select Learn to Throw.",
+        "To play, position yourself 2.4 m from the dartboard and press D pad right.",
+        "Uninstallation:",
+        "Close the game, then delete mods/Dardos.asi, scripts/dardos_lt.luau, and the Dardos folder."
+      ]
+    },
+    {
+      "id": "251154",
+      "url": "https://libertycity.net/files/gta-6/251154-grand-bird-watch-wild-birds-in-gta-6.html",
+      "name": "Grand Bird Watch — Wild Birds in GTA 6",
+      "description": "Download Grand Bird Watch — Wild Birds in GTA 6 for GTA 6. Grand Bird Watch is a mod for GTA VI Story Mode focused on observing wild birds. The Common Kingfisher is the first species featured in the project. The other birds shown on the poster are part of the project&#039;s artwork and are not currently inclu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grand-bird-watch-dikie-pticy-v-gta-6_1798053481_968721.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grand-bird-watch-dikie-pticy-v-gta-6_1798053481_681194.webp"
+      ],
+      "notes": [
+        "Grand Bird Watch is a mod for GTA VI Story Mode focused on observing wild birds. The Common Kingfisher is the first species featured in the project. The other birds shown on the poster are part of the project's artwork and are not currently included in the in-game content. Kingfishers can be spotted near river bends, lakes and wetlands. Listen for their short, sharp calls and watch the water carefully. You may see a bird hover above the surface, dive for prey and return to a branch with a fish. Before swallowing its catch, the kingfisher stuns the fish by striking it against the branch. Males have an entirely dark bill, while females have an orange lower bill. The flight call and perched song are taken from field recordings. Installing the optional field guide card allows discovering a kingfisher to unlock its entry under Progress → Animals → Birds .",
+        "Features and Tools",
+        "Wild kingfishers appear in suitable locations near bodies of water.",
+        "Birds perform hunting behaviour, including hovering, diving and returning to a perch with their catch.",
+        "Flight calls and perched songs use field recordings.",
+        "Find Kingfisher — marks a nearby bird.",
+        "Wild KF (120 m) — displays the number of nearby wild kingfishers.",
+        "Spawn Kingfisher — spawns a bird facing the player at an available perch within the camera view.",
+        "Test Fishing — starts a hunting sequence from a shoreline perch.",
+        "Animation Preview — lets you select animations and numbered variants.",
+        "Refresh Nearby Birds — refreshes ambient birds within a 120-metre radius.",
+        "Bird Refill — displays how many birds appeared during the latest refresh.",
+        "Spawn Rate — the initial multiplier for the mod's perch spawns is set to 3x.",
+        "Perch Map — displays nearby native perches on the pause map. Disabled by default.",
+        "Auto Perch Scan — an automatic perch-scanning option available under More Tools. Disabled by default; native spawns and manual refresh continue to work when it is off.",
+        "Opening the Menu",
+        "Press F4 → Extensions & Custom Menus → Grand Bird Watch ."
+      ],
+      "installation": [
+        "The recommended method is the offline installer:",
+        "Download or build the complete Offline-Setup.zip archive and extract it outside the game folder.",
+        "Close GTA VI and VODKA, then run Install Grand Bird Watch.cmd . If prompted, select the folder containing vodka.exe."
+      ]
+    },
+    {
+      "id": "251150",
+      "url": "https://libertycity.net/files/gta-6/251150-sundial-slower-in-game-time-and-longer.html",
+      "name": "Sundial — Slower In Game Time and Longer Sunsets",
+      "description": "Download Sundial — Slower In Game Time and Longer Sunsets for GTA 6. This mod slows down the in game clock in GTA VI story mode so you can enjoy the best lighting for longer. You can slow time only at sunset, only during the day, only at night, or all the time, and out of the box sunsets last three times longer wh...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sundial-zamedlenie-igrovogo-vremeni-i_1798052733_410610.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sundial-zamedlenie-igrovogo-vremeni-i_1798052733_476551.webp"
+      ],
+      "notes": [
+        "This mod slows down the in game clock in GTA VI story mode so you can enjoy the best lighting for longer. You can slow time only at sunset, only during the day, only at night, or all the time, and out of the box sunsets last three times longer while nothing else changes.",
+        "Key Features:",
+        "Longer sunsets — Off, 1.5x to 4x, default 3x, slowing time down from 18:00 to 21:00.",
+        "Slow down time — Off, 1.5x to 20x, where 2x makes time pass half as fast.",
+        "Slow down — choose when the slowdown applies: Day and night, day only, or night only, with day running from 06:00 to 21:00 and night from 21:00 to 06:00.",
+        "Stop time — toggle to freeze the clock at the current hour.",
+        "Changes apply within 2 seconds without restarting the game.",
+        "The first two settings multiply together, so 3x and 1.5x give 4.5x at sunset.",
+        "Dedicated Sundial tab inside the game Settings when paired with Native Settings."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1 with VODKA.",
+        "ViceHook version 0.9.0.",
+        "Story mode only.",
+        "For the recommended in game menu settings, Native Settings VISE edition is required, which itself needs VISE."
+      ],
+      "installation": [
+        "With the game closed, copy the mods folder from the downloaded archive next to vodka.exe.",
+        "To configure inside the game menu, install Native Settings VISE edition, open its NativeSettings.xml in a text editor, paste the contents of menu/NativeSettings-sundial.en.xml from the archive right above the final closing native-settings line, and save.",
+        "Start the game and open Settings then Sundial.",
+        "Without Native Settings, copy menu/ReglagesMods.ini from the archive into the mods folder and edit it there, or append its lines if you already have that file.",
+        "Notes and Uninstallation:",
+        "Choices made in the game menu override ReglagesMods.ini, and the menu does not display values from that file, so use one method or the other.",
+        "The game has its own time rhythm where nights pass faster than evenings, and Sundial slows that rhythm down rather than replacing it.",
+        "The mod stays active during missions, so turn off slowdowns if a mission waits for a specific hour.",
+        "Anything counted in game hours takes longer in real time, and the clock may step back by a few game seconds when speed changes.",
+        "To remove the mod, delete mods/Sundial.asi."
+      ]
+    },
+    {
+      "id": "251152",
+      "url": "https://libertycity.net/files/gta-6/251152-outfit-order-fixed-trunk-outfit-order.html",
+      "name": "Outfit Order — Fixed Trunk Outfit Order on the Item Wheel",
+      "description": "Download Outfit Order — Fixed Trunk Outfit Order on the Item Wheel for GTA 6. This mod keeps your trunk outfits in the exact order you placed them on the item wheel in GTA VI story mode. Normally wearing outfit 3 of 5 shifts the wheel to 3, 1, 2, 4, 5, whereas with Outfit Order it stays 1, 2, 3, 4, 5. Key Features: The whe...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/outfit-order-sokhranenie-porjadka_1798053081_480759.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/outfit-order-sokhranenie-porjadka_1798053081_257495.webp"
+      ],
+      "notes": [
+        "This mod keeps your trunk outfits in the exact order you placed them on the item wheel in GTA VI story mode. Normally wearing outfit 3 of 5 shifts the wheel to 3, 1, 2, 4, 5, whereas with Outfit Order it stays 1, 2, 3, 4, 5.",
+        "Key Features:",
+        "The wheel still opens directly on the outfit you are currently wearing.",
+        "Follows the trunk order: removing outfit 2 and adding another places the new outfit in the second slot.",
+        "Display only memory patch changing six bytes in two places 5 seconds after the script loads, verifying the entire function before and after.",
+        "Save files and game files are never modified, and the wardrobe and trunk outfit count remain unchanged.",
+        "Requires no configuration and works automatically after installation."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1 with VODKA.",
+        "VISE installed.",
+        "Story mode only."
+      ],
+      "installation": [
+        "With the game closed, copy the plugins folder from the downloaded archive next to vodka.exe.",
+        "Start the game; there are no settings to configure.",
+        "Notes and Uninstallation:",
+        "If it does not work, open plugins/outfit_order.log: checked OK confirms the change is active.",
+        "If the game script differs due to another game version or conflicting mod, Outfit Order changes nothing and notes it in the log.",
+        "To uninstall, delete outfit_order.asi and outfit_order.log from the plugins folder."
+      ]
+    },
+    {
+      "id": "251148",
+      "url": "https://libertycity.net/files/gta-6/251148-liverpool-kit-briggs-49-jersey-home-kit.html",
+      "name": "Liverpool Kit — Briggs 49 Jersey Home Kit Replacer",
+      "description": "Download Liverpool Kit — Briggs 49 Jersey Home Kit Replacer for GTA 6. This mod replaces Jason Briggs 49 Jersey in white and blue from the Endzone store with a red Liverpool home kit. An automated script handles installation by locating your game port and checking for the mod loader. Key Features: Replaces the white...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/liverpool-kit-zamena-futbolki-briggs-49_1798052352_185748.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/liverpool-kit-zamena-futbolki-briggs-49_1798052352_670960.webp"
+      ],
+      "notes": [
+        "This mod replaces Jason Briggs 49 Jersey in white and blue from the Endzone store with a red Liverpool home kit. An automated script handles installation by locating your game port and checking for the mod loader.",
+        "Key Features:",
+        "Replaces the white and blue Briggs 49 Jersey from the Endzone store with a red Liverpool home kit.",
+        "Automatic detection of your game port via Setup.cmd with a prompt to choose if multiple installs exist.",
+        "Automatic prompt to download the mod loader if it is missing during setup."
+      ],
+      "requirements": [
+        "Game port folder containing vodka.exe or larp.exe and game folder containing game_scarlett_master.exe."
+      ],
+      "installation": [
+        "Double click Setup.cmd and type 1 so the script locates your port automatically and asks which one to use if several exist.",
+        "If automatic detection fails, pick your port folder containing vodka.exe or larp.exe in the window that opens, followed by the game folder containing game_scarlett_master.exe.",
+        "If the mod loader is missing, type y when prompted to download it.",
+        "Launch the game and buy the white and blue Briggs 49 Jersey at Endzone or spawn it with your trainer."
+      ]
+    },
+    {
+      "id": "251147",
+      "url": "https://libertycity.net/files/gta-6/251147-hairyjason-thicker-3d-body-hair-for.html",
+      "name": "HairyJason — Thicker 3D Body Hair for Jason",
+      "description": "Download HairyJason — Thicker 3D Body Hair for Jason for GTA 6. This mod gives Jason noticeably thicker body hair across his chest, belly, arms, back, and legs in GTA 6. It uses native 3D strand hair from the game so it catches the light and shows in his silhouette rather than looking painted on. Key Features...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hairyjason-bolee-gustye-3d-volosy-na_1798051909_738027.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hairyjason-bolee-gustye-3d-volosy-na_1798051909_673084.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hairyjason-bolee-gustye-3d-volosy-na_1798051909_761572.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hairyjason-bolee-gustye-3d-volosy-na_1798051909_597943.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hairyjason-bolee-gustye-3d-volosy-na_1798051909_268621.webp"
+      ],
+      "notes": [
+        "This mod gives Jason noticeably thicker body hair across his chest, belly, arms, back, and legs in GTA 6. It uses native 3D strand hair from the game so it catches the light and shows in his silhouette rather than looking painted on.",
+        "Key Features:",
+        "Body hair is reapplied automatically whenever the game redresses Jason.",
+        "Head hair, beard, and eyebrows are left untouched.",
+        "Alternative styles such as curly, regular, and lighter leg hair can be selected in HairyJason.ini.",
+        "Includes no game files and modifies none, simply equipping hair items already present in the game."
+      ],
+      "requirements": [
+        "ViceHook version 0.12.0 or newer.",
+        "Game build 1.0.2.1; other builds may require an update."
+      ],
+      "installation": [
+        "Install ViceHook.",
+        "Unzip the download and copy HairyJason.asi and HairyJason.ini into the mods folder containing ViceHook.dll.",
+        "Start the game and play as Jason; the body hair appears a few seconds after he spawns.",
+        "To change the style, edit wear_items inside HairyJason.ini and restart the game.",
+        "Known Limitations:",
+        "Jason only.",
+        "No hair on the neck or buttocks."
+      ]
+    },
+    {
+      "id": "251030",
+      "url": "https://libertycity.net/files/gta-6/251030-vodka-first-person-hotkey-changer.html",
+      "name": "VODKA First Person Hotkey Changer + Controller Support (ViceHook)",
+      "description": "Download VODKA First Person Hotkey Changer + Controller Support (ViceHook) for GTA 6. After realizing that VODKA doesn’t have an option to change the F7 hotkey for its First-Person toggle and that controller support is entirely missing, I’ve decided to develop a mod that sends fake F7 inputs to VODKA whenever you press the key or ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vodka-first-person-hotkey-changer_1797984843_462025.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vodka-first-person-hotkey-changer_1797984843_788830.webp"
+      ],
+      "notes": [
+        "After realizing that VODKA doesn’t have an option to change the F7 hotkey for its First-Person toggle and that controller support is entirely missing, I’ve decided to develop a mod that sends fake F7 inputs to VODKA whenever you press the key or controller button combination specified in it’s .ini config file.",
+        "Default Keyboard Toggle Key: Numpad 0",
+        "Default Controller Combo: LB / L1 + L3."
+      ],
+      "requirements": [
+        "VODKA (Obviously)",
+        "ViceHook",
+        "Discord: https://discord.gg/gGkrsWZGhQ"
+      ],
+      "installation": [
+        "Install ViceHook",
+        "Drag and drop the contents of the downloaded .zip from THIS mod page into your mods folder (e.g. C:Gamesvodka-win64mods)",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251144",
+      "url": "https://libertycity.net/files/gta-6/251144-mod-team-11-claude-ai-agents-plugin-for.html",
+      "name": "Mod Team — 11 Claude AI Agents Plugin for Creating Mods",
+      "description": "Download Mod Team — 11 Claude AI Agents Plugin for Creating Mods for GTA 6. This Claude plugin combines 11 AI agents that collaborate to create .asi mods for GTA VI offline story mode, each with its own page in the Kerosene menu. It bundles the ViceHook SDK, a mod template, documentation, and a notebook of findings from ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mod-team-plagin-s-11-agentami-claude_1798051542_815249.webp"
+      ],
+      "notes": [
+        "This Claude plugin combines 11 AI agents that collaborate to create .asi mods for GTA VI offline story mode, each with its own page in the Kerosene menu. It bundles the ViceHook SDK, a mod template, documentation, and a notebook of findings from the game, and the agents reply in the language you write in.",
+        "The 11 Agents:",
+        "mod-designer — turns your idea into a plan.",
+        "mod-function-finder — finds the right game or SDK function.",
+        "mod-researcher — figures out what unknown functions do.",
+        "mod-programmer — writes and builds the mod.",
+        "mod-kerosene-menu — builds the mod page inside the Kerosene menu.",
+        "mod-reviewer — searches for bugs before testing in game.",
+        "mod-tester — tests the mod in game only with your approval.",
+        "mod-diagnostics — finds why the game closes or a mod fails to load.",
+        "mod-writer — handles story, characters, and dialogue.",
+        "mod-mission-programmer — implements mission logic.",
+        "mod-characters-voice — handles looks, voices, gestures, and subtitles."
+      ],
+      "requirements": [
+        "GTA VI Xbox Series build 1.0.2.1 on PC through a compatibility layer, with findings derived from VODKA.",
+        "ViceHook 0.27 or newer and Kerosene 0.13.5 or newer.",
+        "For building: Windows, Visual Studio 2022 with C Plus Plus, CMake 3.21, and Python 3.8.",
+        "Agents are instructed not to install anything or open the game unless you ask, and no game files are included."
+      ],
+      "installation": [
+        "In Claude Code, recommended on Windows, run /plugin marketplace add vilaherba-design/gta6-mod-team and /plugin install gta6-mod-team@gta6-mods, then restart it.",
+        "To try a local copy without installing, run claude --plugin-dir path/to/gta6-mod-team.",
+        "In the Claude app using Cowork, go to Customize, Plugins, Add, Upload plugin and upload a zip of the repository files with .claude-plugin at the top level; agents do not run in regular chat.",
+        "Getting Started:",
+        "Open Claude in a new folder for your mods rather than the game folder.",
+        "Run /gta6-mod-team:setup to copy the kit and report anything missing.",
+        "Describe your idea after /gta6-mod-team:create-mod, for example asking for a street vendor on the beach.",
+        "You can also invoke a single agent directly, such as calling mod-diagnostics when the game closes during loading."
+      ]
+    },
+    {
+      "id": "251145",
+      "url": "https://libertycity.net/files/gta-6/251145-sit-anywhere-sit-on-any-surface-and.html",
+      "name": "Sit Anywhere — Sit on Any Surface and Pass Time While Resting",
+      "description": "Download Sit Anywhere — Sit on Any Surface and Pass Time While Resting for GTA 6. This mod lets Jason sit down on roads, pavements, and rooftops where GTA 6 normally only allows a standing rest. While resting anywhere, you can also speed up the clock to pass time from day into night. Key Features: Sit where the game normally f...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sit-anywhere-sidet-gde-ugodno-i_1798051699_747272.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sit-anywhere-sidet-gde-ugodno-i_1798051699_352325.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sit-anywhere-sidet-gde-ugodno-i_1798051699_102527.webp"
+      ],
+      "notes": [
+        "This mod lets Jason sit down on roads, pavements, and rooftops where GTA 6 normally only allows a standing rest. While resting anywhere, you can also speed up the clock to pass time from day into night.",
+        "Key Features:",
+        "Sit where the game normally forces a standing rest using the standard rest button.",
+        "Pass time while resting by holding a button to speed up the clock and releasing it when you reach your preferred hour.",
+        "Original resting spots on sand, grass, ledges, walls, and benches keep working and support passing time as well.",
+        "Single script that makes no changes to original game files."
+      ],
+      "controls": [
+        "PlayStation controller: hold Circle — sit or rest, hold D pad Left while resting — pass time, Left stick or Circle — stand up.",
+        "Xbox controller: hold B — sit or rest, hold D pad Left while resting — pass time, Left stick or B — stand up.",
+        "Keyboard: hold R — sit or rest, hold T while resting — pass time, W, A, S, D, or R — stand up."
+      ],
+      "requirements": [
+        "VISE launcher setup containing vise.ini inside your VODKA or larp folder."
+      ],
+      "installation": [
+        "Download the latest zip archive and close the game.",
+        "Extract the archive into your launcher folder containing vise.ini and vodka.exe or larp.exe so the script ends up at scripts/sit_anywhere.luau.",
+        "Start the game."
+      ]
+    },
+    {
+      "id": "251143",
+      "url": "https://libertycity.net/files/gta-6/251143-vr-for-quest-3-first-person-view-hand.html",
+      "name": "VR for Quest 3 — First Person View, Hand Tracking and VR Shooting",
+      "description": "Download VR for Quest 3 — First Person View, Hand Tracking and VR Shooting for GTA 6. This mod lets you play GTA 6 in first person with a VR headset, tracking your head for the camera and your hands for the character arms and fingers. It is built for the Meta Quest 3 using Virtual Desktop. Key Features: First person view following...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vr-for-quest-3-vid-ot-pervogo-lica_1798051345_940174.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vr-for-quest-3-vid-ot-pervogo-lica_1798051345_325141.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vr-for-quest-3-vid-ot-pervogo-lica_1798051345_961857.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vr-for-quest-3-vid-ot-pervogo-lica_1798051345_937631.webp"
+      ],
+      "notes": [
+        "This mod lets you play GTA 6 in first person with a VR headset, tracking your head for the camera and your hands for the character arms and fingers. It is built for the Meta Quest 3 using Virtual Desktop.",
+        "Key Features:",
+        "First person view following your head with 3D depth.",
+        "Both arms and fingers follow the Quest controllers.",
+        "Weapons shoot where you aim, with two handed holding and manual reloading.",
+        "Draw and holster weapons from your hips, shoulders, and chest.",
+        "Crouch, lean, and take real steps in your room and the character matches your movement.",
+        "First person view inside cars with driving mapped to the left stick.",
+        "Native game HUD displayed on its own floating panel in front of you.",
+        "In game VR settings menu in English."
+      ],
+      "controls": [
+        "Numpad 0 — toggle VR on or off.",
+        "Numpad 5 with NumLock on — recenter view.",
+        "Hold both thumbsticks or press Ctrl, Alt, and M — open VR menu.",
+        "Grips — draw and put away weapons.",
+        "All controls are listed inside GUIDE.md inside the archive."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1 running on larp or VODKA.",
+        "Meta Quest 3 with Virtual Desktop using VDXR; other OpenXR headsets are untested.",
+        "DLSS enabled as the upscaler to generate 3D depth."
+      ],
+      "installation": [
+        "Close the game, extract the archive, and copy everything inside its mods folder into the mods folder next to vodka.exe for VODKA or into bin/mods for larp, creating the folder if needed.",
+        "Turn off frame generation and HDR.",
+        "Connect your headset with Virtual Desktop before starting the game.",
+        "Start the game; on VODKA use play_vr_vodka.cmd as explained in INSTALL.txt.",
+        "Once in game, press Numpad 0 to turn VR on and Numpad 5 to recenter; on first launch open the VR menu and select Body then Calibrate.",
+        "Known Issues:",
+        "Not tested on VODKA 0.9.0 yet; developed and tested on VODKA 0.7.1, with earlier builds tested on larp 1.3.1-rc.4.",
+        "The headset picture can freeze about a minute after VR starts, requiring toggling VR off and on or restarting the game.",
+        "Long sleeves may stretch, so a short sleeved top looks best.",
+        "Button prompts display Xbox icons.",
+        "If the Quest controllers do nothing on VODKA, launch using the included play_vr_vodka.cmd script."
+      ]
+    },
+    {
+      "id": "251142",
+      "url": "https://libertycity.net/files/gta-6/251142-lucia-new-look-new-face-blonde-hair-and.html",
+      "name": "Lucia New Look — New Face, Blonde Hair and Updated Body",
+      "description": "Download Lucia New Look — New Face, Blonde Hair and Updated Body for GTA 6. This character mod updates the appearance of Lucia in GTA 6 with a redesigned face, lighter skin, blue eyes, new hair, and updated body proportions. Every data block is hash checked before writing, so nothing is changed on another game build or w...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lucia-new-look-novoe-lico-svetlye_1798051081_82799.webp"
+      ],
+      "notes": [
+        "This character mod updates the appearance of Lucia in GTA 6 with a redesigned face, lighter skin, blue eyes, new hair, and updated body proportions. Every data block is hash checked before writing, so nothing is changed on another game build or when a conflicting mod is detected.",
+        "Key Features:",
+        "New sharper and younger face featuring a slim jaw and smooth skin.",
+        "Pale blonde long wavy hair from root to tip with matching brows and lashes.",
+        "Lighter skin tone and blue eyes.",
+        "170 cm body with a D cup, slim waist, and fuller hips and thighs.",
+        "Hash verification on every block before writing changes."
+      ],
+      "requirements": [
+        "Supported launcher: LoserWays, VODKA, or LARP.",
+        "The recommended installation method is tested in game on LoserWays 1.5.0."
+      ],
+      "installation": [
+        "Unzip the archive, close both the game and the launcher, and run 1-Install.cmd.",
+        "Select LoserWays, VODKA, or LARP, then choose your installation method.",
+        "Option 1, into the game files, recommended: a single install serves every launcher using the same game folder, and original data is backed up first to lucia-mod-backup.dat which you should keep.",
+        "Option 2, mods folder, experimental and not yet tested in game: game files stay untouched while VODKA-CarPacks serves the modified data only for the selected launcher.",
+        "If Lucia does not change with the second option, check mods/VODKA-CarPacks.log and use Option 1 instead.",
+        "If the hair keeps its old color, dye it once at an in game barber.",
+        "Uninstallation and Notes:",
+        "To uninstall, run 2-Uninstall.cmd and choose the same launcher.",
+        "To check status in read only mode, run 3-Check.cmd.",
+        "A few assets are shared with other characters, so the cutscene deputy face skin, some NPC eye colors, a few barber hairstyles, and one dark brown hair color option also change.",
+        "Some tops may not fit the larger bust properly."
+      ]
+    },
+    {
+      "id": "251062",
+      "url": "https://libertycity.net/files/gta-6/251062-furry-battle.html",
+      "name": "Furry Battle",
+      "description": "Download Furry Battle for GTA 6. Furry Battle is a single-player mod for GTA VI that allows you to stage battles between teams of furries and other characters. Select participants, weapons, and battle locations; customize the rules; or create your own arenas. You can watch the m...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/furry-battle_1798004472_541369.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/furry-battle_1798004472_127113.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/furry-battle_1798004472_960712.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/furry-battle_1798004472_218900.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/furry-battle_1798004472_213792.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/furry-battle_1798005793_423937.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/furry-battle_1798005793_750994.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/furry-battle_1798005793_932213.webp"
+      ],
+      "notes": [
+        "Furry Battle is a single-player mod for GTA VI that allows you to stage battles between teams of furries and other characters. Select participants, weapons, and battle locations; customize the rules; or create your own arenas. You can watch the matches, enable slow motion, and place bets on the outcome."
+      ],
+      "features": [
+        "Four modes: Team Deathmatch, Wave-based combat, an eight-team tournament, and Free-for-all.",
+        "Up to 12 fighters per team, with a maximum of 20 participants in a team battle.",
+        "20 available teams, with customizable weapon loadouts for each.",
+        "Options for difficulty, reinforcements, and automatic progression to the next battle.",
+        "10 pre-built locations and an arena editor, including walls, obstacles, light towers, and object placement.",
+        "Save up to five custom locations.",
+        "Betting on battles and tournament results using in-game currency or mod-specific points.",
+        "Weather and time-of-day settings, spectator mode, and a free-roam camera.",
+        "Experimental costumes for Jason."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1",
+        "VISE Mod Loader 0.9.0",
+        "No other mods are required. For graphics cards with 8 GB of VRAM, it is recommended to start with 4–6 fighters per team and disable spectators."
+      ],
+      "installation": [
+        "Install VISE and launch the game once.",
+        "Close the game and extract the Furry Battle archive.",
+        "Copy the contents of the `scripts` folder from the archive into the `scripts` folder within your GTA VI directory.",
+        "Launch the game and load a save file.",
+        "Press the `End` key to open the menu.",
+        "To begin a battle, select your teams, the number of participants, and their weapons, then press `Page Down`. Pressing it again will clear the battlefield.",
+        "Important:",
+        "Save your game before using the mod. Bets involve only in-game currency—no real money is used. If you have used the outfit-changing feature, restore the original costume before saving or exiting the game; this feature is experimental.",
+        "Settings and custom arenas can be preserved when updating: simply move the `.data` folder from your previous `scripts` directory. To uninstall the mod, restore the original outfits and delete `furry_battle.luau` along with the `fonts` folder (if it is no longer needed).",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251139",
+      "url": "https://libertycity.net/files/gta-6/251139-scuba-anywhere-scuba-gear-anywhere-and.html",
+      "name": "Scuba Anywhere — Scuba Gear Anywhere and Unlimited Air",
+      "description": "Download Scuba Anywhere — Scuba Gear Anywhere and Unlimited Air for GTA 6. This script lets you put on the native scuba gear in GTA 6 anywhere, whether on land, on the beach, or on any boat. Pressing the key again restores your previous clothes, and the script does nothing during missions and cutscenes. Key Features: Re...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/scuba-anywhere-vodolaznoe-snarjazhenie_1798050703_263832.webp"
+      ],
+      "notes": [
+        "This script lets you put on the native scuba gear in GTA 6 anywhere, whether on land, on the beach, or on any boat. Pressing the key again restores your previous clothes, and the script does nothing during missions and cutscenes.",
+        "Key Features:",
+        "Real scuba gear with 30 minutes of air.",
+        "Stays equipped until you remove it or change clothes.",
+        "Unlimited Air toggle in the VISE Menu, off by default.",
+        "Ability to place down or pack away the dive bag.",
+        "English and German language support."
+      ],
+      "controls": [
+        "Tap K — toggle scuba gear on or off.",
+        "Hold K — place the dive bag or pack it away.",
+        "The key can be changed in the VISE Menu or inside the script."
+      ],
+      "requirements": [
+        "VISE installed in your VODKA folder.",
+        "Tested with Lucia on game build 1.0.2.1 using VISE 0.9.0.",
+        "Jason, vehicles, changing clothes in a shop, and the prompt at a placed bag have not been specifically tested."
+      ],
+      "installation": [
+        "Install VISE into your VODKA folder if not already installed.",
+        "Extract the ZIP archive into your VODKA folder containing vodka.exe so the script ends up at scripts/scuba-anywhere.luau.",
+        "Start the game through VODKA, or if it is already running, the script loads automatically.",
+        "Tap K to equip the scuba gear.",
+        "Uninstallation:",
+        "Take off the scuba gear using K, then delete scripts/scuba-anywhere.luau."
+      ]
+    },
+    {
+      "id": "251141",
+      "url": "https://libertycity.net/files/gta-6/251141-aviator-realistic-helicopter-physics.html",
+      "name": "AVIator — Realistic Helicopter Physics, TCAS and Failures",
+      "description": "Download AVIator — Realistic Helicopter Physics, TCAS and Failures for GTA 6. This mod replaces the default helicopter handling in GTA 6 story mode with a realistic rotor flight model. It simulates mass, momentum, torque, wind, and engine failures. Key Features: Flight model for all nine helicopters with presets ranging fr...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistichnaja-fizika_1798050929_553720.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistichnaja-fizika_1798050929_841495.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistichnaja-fizika_1798050929_541864.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistichnaja-fizika_1798050929_805154.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistichnaja-fizika_1798050929_803374.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistichnaja-fizika_1798050929_461651.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistichnaja-fizika_1798050929_447377.webp"
+      ],
+      "notes": [
+        "This mod replaces the default helicopter handling in GTA 6 story mode with a realistic rotor flight model. It simulates mass, momentum, torque, wind, and engine failures.",
+        "Key Features:",
+        "Flight model for all nine helicopters with presets ranging from arcade to real life.",
+        "Glass cockpit or a display matching the game native style.",
+        "Cockpit voice callouts, obstacle radar, and TCAS traffic warnings.",
+        "Landing guidance to your map waypoint with a landing score.",
+        "15 failure types such as tail rotor, engine, hydraulics, and fire, plus assistance for landing without an engine.",
+        "Fuel, engine heat, wind, rain, ice, and birds, each toggleable individually.",
+        "Auto hover on a key, turned off until you press it.",
+        "Every setting accessible inside an in game menu."
+      ],
+      "controls": [
+        "F1 — settings menu.",
+        "F2 — cycle flight display between both panels, left only, and off.",
+        "F3 — toggle AVIator physics on or off.",
+        "B — auto hover.",
+        "End — test the next failure, press again to repair.",
+        "Home — practice an engine failure from 80 m up."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1.",
+        "ViceHook version 0.3.2 or newer.",
+        "Use in offline story mode only."
+      ],
+      "installation": [
+        "Install ViceHook.",
+        "Unpack the archive into the folder containing ViceHook.dll so that AVIator.asi and the AVIator folder sit next to it.",
+        "Start the game, get into a helicopter, and press F1 to open the settings."
+      ]
+    },
+    {
+      "id": "251138",
+      "url": "https://libertycity.net/files/gta-6/251138-status-hud-criminal-profile-and.html",
+      "name": "Status HUD — Criminal Profile and Relationship Meters",
+      "description": "Download Status HUD — Criminal Profile and Relationship Meters for GTA 6. This mod displays two hidden game scores on screen: the criminal profile of Jason and Lucia and their relationship meter. An included menu lets you customize how the meters appear, edit exact values, and lock them. Requirements: VISE installed in...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/status-hud-indikatory-kriminalnogo_1798050518_745567.webp"
+      ],
+      "notes": [
+        "This mod displays two hidden game scores on screen: the criminal profile of Jason and Lucia and their relationship meter. An included menu lets you customize how the meters appear, edit exact values, and lock them."
+      ],
+      "requirements": [
+        "VISE installed in your VODKA folder.",
+        "Game build 1.0.2.1, story mode only.",
+        "Do not use together with HUD Meters, Honor Editor, or Love Lock.",
+        "Key Features:",
+        "Live meters featuring an icon, level, numeric value, and progress bar that flash green or red when a score changes.",
+        "Display modes for always shown, after a change only, or hidden, plus five screen positions and three sizes.",
+        "Pick a level or exact value and lock it so the game does not change it.",
+        "Remembers the original game value from before your first edit so it can be restored.",
+        "Keyboard and D pad navigation while still letting you walk and drive with the menu open.",
+        "English, German, and Russian language support.",
+        "Nothing is modified or locked until you change it in the menu, and relationship cannot be edited during missions."
+      ],
+      "controls": [
+        "F12 — open or close the menu, rebindable in the menu, in VISE Menu, or in the script."
+      ],
+      "installation": [
+        "Back up your saves because changed scores can end up in your next save file.",
+        "Install VISE into your VODKA folder if not already installed.",
+        "Extract the ZIP archive into your VODKA folder containing vodka.exe so the files are placed inside the scripts folder.",
+        "Launch the game through VODKA, load your story save, and press F12 to open the menu.",
+        "Optional check: vise.log should contain a line starting with status-hud: loaded 1.0.",
+        "Uninstallation:",
+        "Restore the original game values inside the menu if you want them back.",
+        "Delete scripts/status-hud.luau, the scripts/status-hud folder, and scripts/lib/status_hud_glyphs.luau."
+      ]
+    },
+    {
+      "id": "250801",
+      "url": "https://libertycity.net/files/gta-6/250801-yn-simulator.html",
+      "name": "YN Simulator",
+      "description": "Download YN Simulator for GTA 6. YN Simulator — a major overhaul of street life in GTA 6. This package combines 18 mods into a single, pre-configured application designed for seamless integration. Craft your own street-level narrative: make enemies, engage in turf wars, deal dru...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yn-simulator-read-descripton_1797836083_754287.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yn-simulator-read-descripton_1797836083_249316.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yn-simulator-read-descripton_1797836083_216856.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yn-simulator-read-descripton_1797836083_922953.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yn-simulator-read-descripton_1797836083_134059.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yn-simulator-read-descripton_1797836083_786472.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yn-simulator-read-descripton_1797836083_355004.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yn-simulator-read-descripton_1797836083_763361.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yn-simulator-read-descripton_1797836083_543131.webp"
+      ],
+      "notes": [
+        "YN Simulator — a major overhaul of street life in GTA 6.",
+        "This package combines 18 mods into a single, pre-configured application designed for seamless integration. Craft your own street-level narrative: make enemies, engage in turf wars, deal drugs, carry out contract killings, purchase property, and customize your character. Be warned: if you die, you’ll lose your money and weapons.",
+        "Each mod can be toggled on or off individually, and extensive settings allow you to tailor the gameplay to your preferences.",
+        "Key features of the collection:",
+        "Opps — enemies remember your actions, grow stronger, and may seek revenge. Track them down, recover stolen items, and participate in gang conflicts.",
+        "ZoeLife — a comprehensive street-trading system featuring goods, clients, gangs, territory control, and an in-game mobile phone.",
+        "The Contractor — a hitman career path with 28 unique contracts, diverse objectives, and a disguise mechanic.",
+        "Hurt and Self Defense — realistic injury, bleeding, and medical treatment systems, plus the ability to defend yourself from attacks without immediate police intervention.",
+        "Broke Mode — death and arrest carry real consequences: you may lose cash and weapons, and a hospital bill might be waiting for you after a brush with death.",
+        "Robbery — random street robberies that you can fight back against.",
+        "Homestead — buy and furnish homes, store cash in a safe, park your vehicles, and keep pets.",
+        "Agii’s Euphoria — more varied NPC reactions to injuries and physical altercations.",
+        "Sorry Officer and Speed ​​Limit Sign — traffic stops, fines, and visible speed limit indicators.",
+        "Our Radio — listen to your own music via the \"My Station\" radio channel.",
+        "Variable Weather — dynamic weather conditions, including clouds, fog, rain, thunderstorms, and heavy storms. — ModMee and Extended Shops — a character editor and an expanded selection of hairstyles, tattoos, clothing, and accessories.",
+        "Vibrant, Prone Firing, and Better Money Transfer — enhancements for police lights, the ability to fire weapons while prone, and the option to enter an exact amount when transferring money.",
+        "The mods are interconnected: money from *ZoeLife* can be lost during a robbery; stolen items can be recovered; and funds stored in a *Homestead* safe can be protected from the consequences of *Broke Mode*. Detailed instructions, configuration settings, and controls can be found in the 63-page manual."
+      ],
+      "requirements": [
+        "A personal copy of *GTA 6* (version 1.0.2.1), running on PC via VODKA.",
+        "Windows 10 or 11.",
+        "An internet connection to download the mods.",
+        "The game and VODKA are not included. Please ensure that *GTA 6* launches correctly via VODKA before installing any mods. The installer does not require administrator privileges; it automatically creates backups of any modified files and allows you to revert changes.",
+        "Free of charge. For use in Story Mode only. Not for resale or redistribution. This is not an official Rockstar Games product, nor is it endorsed by Rockstar Games or Take-Two.",
+        "The mods were created by various authors; all copyrights and credits belong to their respective creators. The developer of this collection handled the concept, configuration, and testing, while the application code and manual were produced with the assistance of Claude (by Anthropic).",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251132",
       "url": "https://libertycity.net/files/gta-6/251132-better-atms.html",
       "name": "Better ATMs",
