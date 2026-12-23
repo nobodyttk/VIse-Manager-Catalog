@@ -1,6 +1,257 @@
 {
   "rows": [
     {
+      "id": "250302",
+      "url": "https://libertycity.net/files/gta-6/250302-context-menu-like-fivem.html",
+      "name": "Context Menu (Like FiveM)",
+      "description": "Download Context Menu (Like FiveM) for GTA 6. Context Menu is a script mod for GTA VI Story Mode, inspired by Kiminaze&#039;s ContextMenu for FiveM. It provides a convenient way to interact with your character, vehicles, pedestrians, objects and the surrounding world through a dynamic context men...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/context-menu-like-fivem-kontekstnoe_1798013368_667352.webp"
+      ],
+      "notes": [
+        "Context Menu is a script mod for GTA VI Story Mode, inspired by Kiminaze's ContextMenu for FiveM. It provides a convenient way to interact with your character, vehicles, pedestrians, objects and the surrounding world through a dynamic context menu. To open it, hold Alt and right-click. The available options automatically adapt to whatever you are aiming at, while the camera remains locked during interaction. When targeting your character, you can restore health or activate invincibility. Vehicle options include boosting, stopping, jumping, extinguishing fires, enabling indestructibility and freezing the vehicle. When targeting pedestrians, you can bring them to your character, restore their health, freeze them or make them invisible. Objects can be moved, rotated, placed on the ground, duplicated or deleted. When aiming at the sky or scenery, you can spawn a Banshee or a clone of it and change the time of day. The interface can be customized in-game, with adjustable size, corner rounding, color and opacity. You can also modify the menu entries through the Main.lua file. A keyboard and mouse are required."
+      ],
+      "features": [
+        "Dynamic context menu with options based on the targeted object.",
+        "Interactions with your character, vehicles, pedestrians and objects.",
+        "Ability to change the time of day and spawn vehicles.",
+        "Adjustable interface size, corner rounding, color and opacity.",
+        "Menu customization through Main.lua.",
+        "Keyboard and mouse controls."
+      ],
+      "installation": [
+        "Install recent versions of ViceHook and ViceMenu.",
+        "Close the game.",
+        "Copy contextmenu.asi into the mods folder.",
+        "Copy main.lua into scripts/contextmenu. Create the folders manually if they do not exist.",
+        "Launch the game, hold Alt and right-click to open the menu."
+      ]
+    },
+    {
+      "id": "251077",
+      "url": "https://libertycity.net/files/gta-6/251077-addon-opel-corsa-b-gsi-16v-1993.html",
+      "name": "[Addon] Opel Corsa B GSI 16v 1993",
+      "description": "Download [Addon] Opel Corsa B GSI 16v 1993 for GTA 6. Opel Corsa B GSi 16v 1993 is a small, lightweight performance hatchback that became a dream car for many European enthusiasts during the 1990s. The GSi version stood out with its sportier styling and 16-valve engine, giving this compact car plent...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/addon-opel-corsa-b-gsi-16v-1993_1798012127_93450.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/addon-opel-corsa-b-gsi-16v-1993_1798012127_813651.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/addon-opel-corsa-b-gsi-16v-1993_1798012127_525143.webp"
+      ],
+      "notes": [
+        "Opel Corsa B GSi 16v 1993 is a small, lightweight performance hatchback that became a dream car for many European enthusiasts during the 1990s. The GSi version stood out with its sportier styling and 16-valve engine, giving this compact car plenty of character when going up against larger vehicles. Now this classic from the nineties has found its way to the streets of Vice City in GTA VI.",
+        "This model features the proper GSi specification, including its distinctive bumpers with fog lamps, side skirts, roof spoiler and matching badges. Under the bonnet sits the 16-valve engine, while the rear features a large RC Racing-style exhaust silencer, inspired by the aftermarket setups commonly seen on these cars. The doors, bonnet and boot can be opened, the windows can be rolled down, and the windscreen wipers can be switched on when it rains."
+      ],
+      "features": [
+        "Standalone Add-On model — does not replace any vehicle in the original game.",
+        "Front-wheel drive and left-hand drive.",
+        "GSi-specific exterior styling.",
+        "Openable doors, bonnet and boot.",
+        "Working windows and windscreen wipers.",
+        "Spawn name: corsagsi.",
+        "Menyoo code: 0xF078E41C194A12A2.",
+        "Known limitations:",
+        "Uses the game's original wheels instead of Corsa-specific ones.",
+        "Low and high beams illuminate the same bulb.",
+        "The interior, engine and badges use in-game materials rather than original textures.",
+        "Sound and base handling are taken from the game's Futo."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VODKA launcher.",
+        "Latest version of s21’s CarLoader:"
+      ],
+      "installation": [
+        "Install the latest version of s21’s CarLoader.",
+        "Copy the mods folder from the downloaded archive into your VODKA launcher directory.",
+        "Start the game and spawn the vehicle using the model name corsagsi or the Menyoo code 0xF078E41C194A12A2."
+      ]
+    },
+    {
+      "id": "251078",
+      "url": "https://libertycity.net/files/gta-6/251078-bmw-m-1000rr.html",
+      "name": "BMW M 1000RR",
+      "description": "Download BMW M 1000RR for GTA 6. BMW M 1000 RR 2021 is a high-performance sports motorcycle developed by BMW M, with a strong focus on speed, handling and aerodynamics. Its engineering and design draw inspiration from racing motorcycles, while its streamlined bodywork gives it a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-m-1000rr_1798012452_469370.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-m-1000rr_1798012452_883455.webp"
+      ],
+      "notes": [
+        "BMW M 1000 RR 2021 is a high-performance sports motorcycle developed by BMW M, with a strong focus on speed, handling and aerodynamics. Its engineering and design draw inspiration from racing motorcycles, while its streamlined bodywork gives it a distinctive sporting appearance. This modification replaces the Principe Alvino V1 in GTA VI with the BMW M 1000 RR.",
+        "The motorcycle features its own BMW wheels and tyres, along with revised body details. This revision improves the surface geometry and close-up finish, featuring 4K textures, matte tyres and more pronounced tread grooves. The curves of the seat, fuel tank and fairings have also been smoothed. The bike comes with a dedicated digital dashboard powered by a VISE script. It displays speed in km/h, engine RPM and gear information, with each reading positioned to match the BMW's display. The dashboard is best viewed from the first-person camera while looking directly at it. Turn signal indicators are also included and can be controlled using the controller's directional pad."
+      ],
+      "features": [
+        "Replaces the Principe Alvino V1.",
+        "Custom BMW M 1000 RR 2021 model.",
+        "Revised wheels and tyres, with the original overlapping Alvino parts removed.",
+        "Digital dashboard displaying speed, RPM and gear.",
+        "Turn signals controlled using the controller's directional pad.",
+        "Lighting adapted for the PMESP profile.",
+        "The original in-game menu name remains unchanged: alvinov1.",
+        "Spawn a new Alvino V1 to use the BMW."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VODKA 0.9.0.",
+        "PMESP profile.",
+        "VISE and Kerosene.",
+        "vise-luau.asi plugin and BMW-M1000RR-RDTK.luau script.",
+        "Python 3.11 or newer and the py launcher, if the Python environment included with the package is unavailable.",
+        "Installation and setup:",
+        "Close the game before installing. If you received a ZIP archive, extract the entire folder. Keep BMW.py, all three .cmd commands, and the models, dashboard and lights folders together. If using OneDrive, make sure the files are available locally.",
+        "Check the paths to VODKA, VISE, the dashboard script, model files and PMESP lighting file. The PMESP profile must use an independent copy of levels.rpf.",
+        "Run Verificar.cmd. This command only checks the files and does not install anything. If the BMW models, BMW lighting sections and VISE dashboard are all detected as active, proceed to the next step.",
+        "If installation or an update is required, run Instalar BMW.cmd. Wait for the completion message and run Verificar.cmd again.",
+        "Launch VODKA, select the PMESP profile and make sure VISE and Kerosene are active.",
+        "Open the following menu in Kerosene: Vehicles > Motorcycles & Bicycles > Alvino V1. Alternatively, use the spawn code alvinov1.",
+        "If the command files cannot access the included Python environment, you can run the commands from a terminal opened in the mod folder, provided Python 3.11 or newer and the py launcher are installed:",
+        "Verify: py -3 -I -B BMW.py verificar",
+        "Install: py -3 -I -B BMW.py instalar",
+        "Restore: py -3 -I -B BMW.py restaurar",
+        "Dashboard and turn signals:",
+        "For the digital dashboard to work, keep VISE Overlay, the vise-luau.asi plugin and the BMW-M1000RR-RDTK.luau script active. The script must be placed in VODKA's scripts folder. Do not keep two copies of the script in that directory. To see all readings, mount the motorcycle, switch to first-person view and look directly at the dashboard. Speed is displayed in km/h, while the RPM bar follows engine speed. Gear information is estimated from the relationship between RPM and speed, so it may be inaccurate during hard launches, wheelspin or when the script starts while the motorcycle is already moving. For a more reliable check, start with the bike stationary.",
+        "Turn signals are controlled using the controller's directional pad. Pressing left or right once activates the corresponding indicator, while pressing the same direction again switches it off. Dismounting and mounting the motorcycle again resets the indicators.",
+        "Restoring the original Alvino V1:",
+        "Close the game and run Restaurar Alvino.cmd. The program restores the previous PMESP lighting and moves the BMW models and script into an inactive folder ending in .reserva in the VODKA root directory. Run Verificar.cmd afterwards. The expected result is active Alvino models, original Alvino PMESP lighting sections and no VISE dashboard installation.",
+        "If duplicate wheels appear, run the verification and installation commands again, then spawn a new Alvino V1 and wait nearby for a few seconds. Check vise.log for the [BMW-Rodas] Conferencia entry. Once the original parts have been removed correctly, all four items should show as livre.",
+        "If the dashboard remains blank, check that VISE, the plugin and the script are active. Look for [BMW-RDTK] entries in vise.log to check loading and the first readings. Motorcycle images are available in Guia.html, and contributor information can be found in CRÉDITOS.txt."
+      ]
+    },
+    {
+      "id": "250296",
+      "url": "https://libertycity.net/files/gta-6/250296-put-stash-bags-in-the-back-seat.html",
+      "name": "Put Stash Bags in the Back Seat",
+      "description": "Download Put Stash Bags in the Back Seat for GTA 6. This GTA VI mod allows you to place stash bags on the rear seats instead of keeping them exclusively in the trunk. You can now use both sides of the back seat, with one bag on each side. To place a second bag, walk around to the opposite side of ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/put-stash-bags-in-the-back-seat-sumki-s_1798013021_585703.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/put-stash-bags-in-the-back-seat-sumki-s_1798013021_695463.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/put-stash-bags-in-the-back-seat-sumki-s_1798013021_814541.webp"
+      ],
+      "notes": [
+        "This GTA VI mod allows you to place stash bags on the rear seats instead of keeping them exclusively in the trunk. You can now use both sides of the back seat, with one bag on each side. To place a second bag, walk around to the opposite side of the vehicle and press F near the rear door. Pressing F again at the same door lets you take the bag back. The interaction prompt only appears at the rear doors, leaving the front doors available for entering the vehicle. If a passenger needs the seat, the bag will be moved to another seat or placed on the ground beside the car. The mod never deletes a bag, even if the vehicle catches fire. A small window in the VISE menu displays how many bags are currently on the rear seats and lets you move all of them beside the vehicle."
+      ],
+      "features": [
+        "Place stash bags on both rear seats.",
+        "One bag per side of the back seat.",
+        "Interact using F near the rear doors.",
+        "Bags automatically move if a passenger needs the seat.",
+        "Bags are never deleted, even if the vehicle catches fire.",
+        "VISE menu window showing the number of bags and allowing you to move them all beside the car.",
+        "Notes: The character does not physically reach for the door yet; it opens automatically. An interaction animation is planned for a future update. Bags placed on the seats are not included in saved games, so remember to remove them before saving and quitting."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the archive anywhere.",
+        "Double-click Install.bat. It will automatically locate your VODKA folder.",
+        "For manual installation, copy the scripts folder from the bin directory into your VISE folder.",
+        "Start the game, carry a bag to a rear door and press F.",
+        "Uninstallation: Double-click Uninstall.bat. Alternatively, open the VODKA launcher and disable back_seat_bags.luau under Mods."
+      ]
+    },
+    {
+      "id": "251076",
+      "url": "https://libertycity.net/files/gta-6/251076-faths-bullet-impacts.html",
+      "name": "Fath’s Bullet Impacts",
+      "description": "Download Fath’s Bullet Impacts for GTA 6. Fath’s Bullet Impacts is a GTA VI modification that makes bullet impacts more varied and convincing. In the original game, a pistol and a .50-calibre weapon can produce very similar impact effects, while dust particles disappear almost immediatel...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-bullet-impacts-realistichnye_1798011482_339438.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-bullet-impacts-realistichnye_1798011482_820046.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-bullet-impacts-realistichnye_1798011482_406976.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-bullet-impacts-realistichnye_1798011482_285607.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-bullet-impacts-realistichnye_1798011482_890438.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-bullet-impacts-realistichnye_1798011482_209864.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-bullet-impacts-realistichnye_1798011482_329776.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-bullet-impacts-realistichnye_1798011482_89092.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-bullet-impacts-realistichnye_1798011482_968118.webp"
+      ],
+      "notes": [
+        "Fath’s Bullet Impacts is a GTA VI modification that makes bullet impacts more varied and convincing. In the original game, a pistol and a .50-calibre weapon can produce very similar impact effects, while dust particles disappear almost immediately. This mod changes the behaviour of the game's existing effects, taking the weapon's calibre and impact power into account. Smaller rounds produce subtle chips, rifle rounds create more pronounced bursts, and heavy-calibre shots throw up much larger clouds of dust. The dust remains suspended for a moment, gradually responds to the direction and strength of the wind, and slowly disperses. Indoors, where there is no wind, it lingers for longer. The mod also introduces ricochets from metal, concrete, stone and asphalt, debris and dust emerging from the opposite side of penetrated surfaces, and brief glowing effects with sparks when bullets hit cars or steel objects. These effects apply not only to the player's shots but also to bullets fired by police officers, gang members and pedestrians. The modification uses effects already present in the game and does not replace any game files."
+      ],
+      "features": [
+        "Different bullet impact effects depending on weapon calibre.",
+        "Pistol rounds create small chips, rifle rounds produce more pronounced impacts, and heavy-calibre rounds generate large dust clouds.",
+        "Shotgun buckshot is treated as a single impact.",
+        "Dynamic dust behaviour: particles rise, linger in the air and gradually disperse in the wind.",
+        "Wind strength affects dust movement: a gentle breeze carries it away slowly, while stronger winds disperse it faster.",
+        "Dust lingers longer indoors, where there is no wind.",
+        "Ricochets from metal, concrete, stone and asphalt when bullets hit at shallow angles.",
+        "Through-and-through effects with dust and debris emerging from the far side of penetrated surfaces.",
+        "Brief glowing effects and sparks when hitting cars and steel objects.",
+        "Effects also apply to shots fired by police, gangs and pedestrians.",
+        "Uses existing in-game effects without replacing game files."
+      ],
+      "configuration": [
+        "After the first launch, BulletImpacts.ini automatically appears next to the .asi file. It contains explanations for every available setting:",
+        "caliber — calibre-based impact effects.",
+        "ricochet — ricochet effects.",
+        "blow_through — penetration effects.",
+        "dust — dust effects.",
+        "dust_time — how long dust remains in the air.",
+        "wind — wind influence.",
+        "hot_metal — glowing metal and sparks.",
+        "npcs — effects for NPC gunfire.",
+        "range — effect range.",
+        "A value of 1 represents the normal intensity, 0 disables the corresponding feature, and 3 sets its maximum level. Changes take effect while the game is running.",
+        "Known limitations:",
+        "Tested on GTA VI Xbox Series version 1.0.2.1. On other versions, the mod only works for the player's own shots, estimates wind direction and leaves the game's original dust behaviour unchanged.",
+        "Bullet hole sizes remain unchanged.",
+        "If something goes wrong, check BulletImpacts.log in the mods folder."
+      ],
+      "installation": [
+        "Close the game.",
+        "Open the VODKA launcher, click Mods , then select Open folder .",
+        "If ViceHook.dll is not already present, install version 0.3.2 or newer.",
+        "Copy BulletImpacts.asi from the archive into the same folder.",
+        "Start the game.",
+        "Uninstallation: delete BulletImpacts.asi and BulletImpacts.ini."
+      ]
+    },
+    {
+      "id": "251075",
+      "url": "https://libertycity.net/files/gta-6/251075-garage-leonida-yamaha-tmax-560-tech-max.html",
+      "name": "Garage Leonida — Yamaha TMAX 560 Tech MAX & Sur-Ron Light Bee X [Add-On Pack]",
+      "description": "Download Garage Leonida — Yamaha TMAX 560 Tech MAX & Sur-Ron Light Bee X [Add-On Pack] for GTA 6. Garage Leonida is a public beta vehicle pack for GTA VI Story Mode, bringing together three Yamaha TMAX 560 Tech MAX variants and a Sur-Ron Light Bee X in one in-game garage. The included selection system lets you choose your motorcycle directly ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/garage-leonida-yamaha-tmax-560-tech-max_1798010826_765516.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/garage-leonida-yamaha-tmax-560-tech-max_1798010826_899550.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/garage-leonida-yamaha-tmax-560-tech-max_1798010826_973929.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/garage-leonida-yamaha-tmax-560-tech-max_1798010826_518731.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/garage-leonida-yamaha-tmax-560-tech-max_1798010826_915251.webp"
+      ],
+      "notes": [
+        "Garage Leonida is a public beta vehicle pack for GTA VI Story Mode, bringing together three Yamaha TMAX 560 Tech MAX variants and a Sur-Ron Light Bee X in one in-game garage. The included selection system lets you choose your motorcycle directly during gameplay without using the usual vehicle spawning menu.",
+        "To open the garage, get out of your vehicle and press Ctrl + T . Use the left and right arrow keys to browse the available motorcycles, then press Enter to confirm your choice. Jason will automatically get on the selected bike.",
+        "Available vehicles:",
+        "Yamaha TMAX 560 Tech MAX",
+        "Ceramic Grey — tmax561.",
+        "Icon Blue — tmax562.",
+        "Black MAX 25th Anniversary — tmax566.",
+        "All three variants feature the DEADSH PERFORMANCE signature on the muffler.",
+        "Sur-Ron Light Bee X",
+        "Model name: srlbx.",
+        "Electric drivetrain with a dedicated battery indicator.",
+        "DEADSH marking on the swingarm.",
+        "Purple and green styling.",
+        "Beta information:",
+        "Garage Leonida is released as Public Beta 1.0.0.0. The files have been checked outside the game, but the appearance of the new logos and markings still needs to be confirmed in-game. If you encounter an issue, please report the motorcycle model, your game version and the steps required to reproduce the problem in the comments. Logo creation and marking integration were assisted by AI."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "A clean profile for offline Story Mode, without other vehicle packs.",
+        "VODKA 0.8.1.",
+        "VISE VFS.",
+        "ViceHook 0.15.0.",
+        "Python 3.11 or newer."
+      ],
+      "installation": [
+        "Close the game and VODKA. Back up your mods and scripts folders.",
+        "Extract the ZIP archive into a new separate folder outside the game directory.",
+        "Place the two original, decompressed and unmodified files — lights_and_vehicleinfo.zmt and vehiclehandling.zmt — inside the Originals folder. These files are not included in the download.",
+        "Open a terminal in the folder containing Preparer.py and run python -I Preparer.py. The script checks the required files and generates a VODKA folder without modifying the game installation.",
+        "Copy the mods and scripts folders from the generated VODKA directory into your VODKA folder. If a conflict is detected, stop the copy operation. This pack does not merge vehicle catalogues from other vehicles.",
+        "Launch the game. While on foot in an open area, press Ctrl + T to open the garage and select your motorcycle."
+      ]
+    },
+    {
       "id": "251022",
       "url": "https://libertycity.net/files/gta-6/251022-18-visf-vise-compatible.html",
       "name": "[+18] VISF - VISE Compatible",
