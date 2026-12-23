@@ -1,6 +1,262 @@
 {
   "rows": [
     {
+      "id": "251132",
+      "url": "https://libertycity.net/files/gta-6/251132-better-atms.html",
+      "name": "Better ATMs",
+      "description": "Download Better ATMs for GTA 6. The ATMs that we use in GTA VI Bucking suck. Better ATMs replaces the slow GTA VI ATM screen with one where you pick the exact amount in a few presses. Same machine, same look, same animation, much less hassle. What it does: Exact amounts, fast: ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-atms_1798049532_846641.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-atms_1798049532_387831.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-atms_1798049532_229988.webp"
+      ],
+      "notes": [
+        "The ATMs that we use in GTA VI Bucking suck. Better ATMs replaces the slow GTA VI ATM screen with one where you pick the exact amount in a few presses. Same machine, same look, same animation, much less hassle.",
+        "What it does:",
+        "Exact amounts, fast: Choose a digit (1, 10, 100, 1K, 10K or 100K) and count the amount up or down by it. Controllable using LB and RB.",
+        "See what you have left: Your remaining bank balance or cash updates while you change the amount, before you confirm.",
+        "Your real transactions: The Transactions page shows the game’s own list, with its names and pictures.",
+        "Feels like the original: The screen is drawn on the ATM itself. The prompt, walk-up, animation and sounds are the game’s own.",
+        "Switch any time: Press Page Down to go back to the original ATM, and again to return to Better ATMs."
+      ],
+      "controls": [
+        "Controller: D-pad to move and change the amount, LB / RB to change the digit, A to select, B to go back.",
+        "Keyboard: arrow keys, Q / E, Enter, Backspace.",
+        "Page Down: Better ATMs on or off."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1 on PC. On another build the plugin does nothing.",
+        "VISE 0.9.7 or newer",
+        "Back up your save before installing. This mod moves in-game money between your wallet and bank.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251133",
+      "url": "https://libertycity.net/files/gta-6/251133-vistancer-full-suspension-wheel-size.html",
+      "name": "VIStancer — Full Suspension, Wheel Size & Stance Tuner",
+      "description": "Download VIStancer — Full Suspension, Wheel Size & Stance Tuner for GTA 6. VIStancer is a comprehensive real-time suspension, wheel size and stance adjustment tool for GTA VI. Built natively using the VI Script Extender (VISE), it works with VODKA and any other GTA VI runner that supports VISE. The mod provides independ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vistancer-polnaja-nastrojjka-podveski_1798048407_198194.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vistancer-polnaja-nastrojjka-podveski_1798048407_407439.webp"
+      ],
+      "notes": [
+        "VIStancer is a comprehensive real-time suspension, wheel size and stance adjustment tool for GTA VI. Built natively using the VI Script Extender (VISE), it works with VODKA and any other GTA VI runner that supports VISE. The mod provides independent front and rear suspension controls, allowing you to adjust ride height, air ride settings, suspension travel, spring stiffness and shock damping. It also offers extensive wheel customization, including tyre radius, rim diameter, sidewall profile, wheel width and physical dimensions. You can create staggered setups, adjust camber from -45° to +45°, change track width and modify hub or spacer offsets. All adjustments are applied directly to the selected vehicle. A dedicated saving system lets you store individual setups for personal vehicles using their model and license plate. Saved configurations are automatically restored when entering the corresponding vehicle or approaching your last vehicle on foot. The mod also includes eight built-in presets, optional model-wide settings and five custom slots. A dedicated telemetry tab displays live information for each wheel, including radius, rim size, width, camber, height and suspension compression. While the menu is open, vehicle controls, combat, weapon and radio wheels, phone and pause controls are locked, while mouse and right-stick camera movement remain fully available. The interface supports keyboard, Xbox controllers, PlayStation DualSense, DualShock and Switch controllers through SDL3."
+      ],
+      "features": [
+        "Full front and rear suspension control:",
+        "Ride height adjustment for lowering or lifting the vehicle.",
+        "Hydraulic air ride and slam offset.",
+        "Suspension travel and droop extension.",
+        "Individual spring stiffness adjustment.",
+        "Shock damping multiplier.",
+        "Front and rear axle synchronization and vehicle settling.",
+        "Full stance and fitment control:",
+        "Track width and wheel poke adjustment.",
+        "Hub and spacer offset settings.",
+        "Camber adjustment from -45° to +45°.",
+        "Copy front axle settings to the rear.",
+        "Complete vehicle reset to factory settings.",
+        "Vehicle-specific saving:",
+        "Individual configurations saved by vehicle model and license plate.",
+        "Automatic restoration when entering a saved vehicle.",
+        "Restoration when approaching your last vehicle on foot.",
+        "Eight built-in presets, optional model-wide presets and five custom slots."
+      ],
+      "controls": [
+        "F6 or LB/L1 + D-Pad Down — open or close the menu.",
+        "Q / E or LB / RB — switch tabs.",
+        "Arrow Keys / Numpad or D-Pad / Left Stick — navigate and adjust settings.",
+        "Shift / Ctrl or LT / RT — fine or fast adjustment.",
+        "Enter / Space or A / Cross — confirm or toggle.",
+        "R or X / Square — reset the selected parameter.",
+        "Mouse / Right Stick — free camera orbit."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VI Script Extender (VISE) version 0.9.7+ / 0.9.8+.",
+        "VODKA or another GTA VI runner compatible with VISE.",
+        "Make sure enable_overlay = true is set under the [vise] section in your vise.ini file.",
+        "Installation — Option 1: Automatic (VODKA)",
+        "Extract VIStancer-v1.0.1-windows-x64.zip to any folder.",
+        "Run Install-VIStancer.cmd.",
+        "The installer will automatically place VIStancer in your VODKA plugins folder.",
+        "When updating, your existing VIStancer.ini and VIStancerpresets.ini files, including settings and saved presets, will be preserved.",
+        "Installation — Option 2: Manual (VODKA or any VISE-compatible runner)",
+        "Extract VIStancer-v1.0.1-windows-x64.zip.",
+        "Open the plugins folder inside the extracted archive.",
+        "Copy its contents into your runner's plugins folder.",
+        "Make sure the following files are present:",
+        "VIStancer.asi",
+        "VIStancer.ini",
+        "VIStancerpresets.ini",
+        "How to Use:",
+        "Launch GTA VI with VISE enabled.",
+        "Wait approximately two seconds after spawning into the game world.",
+        "Enter any vehicle and press F6 or LB/L1 + D-Pad Down to open VIStancer.",
+        "Use the menu to customize the suspension, wheels and vehicle stance.",
+        "Saved vehicle configurations and custom presets are stored in plugins\\VIStancerpresets.ini. You can change the menu toggle key in plugins\\VIStancer.ini."
+      ]
+    },
+    {
+      "id": "251129",
+      "url": "https://libertycity.net/files/gta-6/251129-all-businesses-close-at-night-nighttime.html",
+      "name": "All Businesses Close at Night — Nighttime Business Closures",
+      "description": "Download All Businesses Close at Night — Nighttime Business Closures for GTA 6. All Businesses Close at Night makes the daily routine of commercial locations in GTA VI more realistic. Mapped shops and businesses, including banks, close overnight: their entrance doors are locked, nearby shop NPCs disappear, and interior light...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/all-businesses-close-at-night-zakrytie_1798047007_132184.webp"
+      ],
+      "notes": [
+        "All Businesses Close at Night makes the daily routine of commercial locations in GTA VI more realistic. Mapped shops and businesses, including banks, close overnight: their entrance doors are locked, nearby shop NPCs disappear, and interior lights are switched off. Certain locations have different schedules: bars in Vice City and Vice Beach remain open until 3:00 AM, while gas stations operate around the clock. The mod temporarily pauses its changes during missions and restores the normal schedule once the missions are over. This gives the city a more noticeable day-and-night rhythm, with commercial areas changing their appearance depending on the time of day."
+      ],
+      "features": [
+        "Shops and businesses close during nighttime hours.",
+        "Banks also close overnight.",
+        "Doors of closed businesses are locked.",
+        "Nearby shop NPCs disappear.",
+        "Interior lights are turned off.",
+        "Bars in Vice City and Vice Beach remain open until 3:00 AM.",
+        "Gas stations stay open all night.",
+        "Mod changes are temporarily paused during missions.",
+        "The regular schedule resumes after missions are completed."
+      ],
+      "installation": [
+        "Close GTA VI and LARP More Better.",
+        "Extract the mod ZIP archive.",
+        "Copy the scripts folder into C:\\\\GTA IVPort\\\\LarpMoreBetter-0.8.1\\\\bin.",
+        "Merge it with the existing scripts folder and replace files if Windows asks for confirmation.",
+        "Launch GTA VI through LARP More Better with VISE enabled. The mod loads automatically.",
+        "If you encounter any problems, the author asks you to leave a comment so they can fix the issue as soon as possible."
+      ]
+    },
+    {
+      "id": "251130",
+      "url": "https://libertycity.net/files/gta-6/251130-dynamicfps-vi-automatic-fps-stabilizer.html",
+      "name": "DynamicFPS-VI — Automatic FPS Stabilizer",
+      "description": "Download DynamicFPS-VI — Automatic FPS Stabilizer for GTA 6. DynamicFPS-VI is a script-based modification for GTA VI designed to help maintain a more stable frame rate while playing. When FPS drops, the mod first reduces draw distance, then detail quality, while crowd and traffic density are adjusted only ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dynamicfps-vi-avtomaticheskaja_1798047536_408094.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dynamicfps-vi-avtomaticheskaja_1798047536_554974.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dynamicfps-vi-avtomaticheskaja_1798047536_645742.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dynamicfps-vi-avtomaticheskaja_1798047536_440980.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dynamicfps-vi-avtomaticheskaja_1798047536_172213.webp"
+      ],
+      "notes": [
+        "DynamicFPS-VI is a script-based modification for GTA VI designed to help maintain a more stable frame rate while playing. When FPS drops, the mod first reduces draw distance, then detail quality, while crowd and traffic density are adjusted only as a last resort. Once performance improves, the settings are gradually restored. Two profiles are available: Standard for regular systems and Low-end PC, an experimental option for less powerful computers. You can set your target frame rate anywhere between 25 and 60 FPS. An on-screen panel in the top-left corner displays the current FPS and graphics quality settings. While active, the mod also disables Bloom, Lens Flares, Chromatic Aberration and Screen-Space Reflections on opaque surfaces. The built-in menu lets you change the profile and target FPS, with your selections saved automatically. The modification consists of a single script and does not alter any game files.",
+        "Test Results:",
+        "The test was conducted in downtown Vice City with a 32 FPS cap, using three runs for each configuration. Version 0.5.1 was used, with the same settings as the current Standard profile:",
+        "Fixed maximum quality without the mod: 27.6 FPS average, with performance below 29 FPS for 92% of the time.",
+        "With DynamicFPS-VI: 31.8 FPS average, with performance below 29 FPS for 0.3% of the time.",
+        "Testing was performed on a single PC with a Ryzen 5 5600 CPU, RTX 5060 GPU and 32 GB of RAM. Results may vary depending on your hardware."
+      ],
+      "features": [
+        "Two profiles: Standard and experimental Low-end PC.",
+        "Adjustable target FPS from 25 to 60.",
+        "Automatic draw distance and detail quality adjustments.",
+        "Crowd and traffic density are reduced only as a last resort.",
+        "Gradual quality restoration when performance improves.",
+        "On-screen panel displaying FPS and current quality settings.",
+        "Saved profile and target FPS preferences.",
+        "Single script with no changes to game files."
+      ],
+      "controls": [
+        "F7 — open the DynamicFPS-VI menu.",
+        "F9 — show or hide the information panel.",
+        "Changelog — Version 0.6.1 Beta:",
+        "Added Standard and Low-end PC profiles.",
+        "Faster response to FPS drops.",
+        "Profile and target FPS settings are now saved.",
+        "Disabled the LB + RB controller shortcut for opening the menu to prevent accidental activation.",
+        "Important:",
+        "This modification is currently in beta.",
+        "The Low-end PC profile has only been tested during a few minutes of regular gameplay.",
+        "Some objects may pop in at close range when driving fast.",
+        "Very demanding scenes may remain below the target FPS even at minimum quality.",
+        "Conflicts may occur with other modifications that change draw distance, LOD or crowd density.",
+        "If you use an FPS cap, set the target at or slightly below that limit.",
+        "The last two screenshots show the same location with the mod enabled and disabled. They are separate gameplay moments with different traffic conditions, not benchmark results.",
+        "Requirements: GTA VI version 1.0.2.1, VODKA 0.9.0 and VISE 0.8.0 or newer. Tested on an unofficial PC version of the game. The official PC version has not been tested."
+      ],
+      "installation": [
+        "Install VISE version 0.8.0 or newer.",
+        "Open the downloaded ZIP archive.",
+        "Copy scripts/dynamic_fps_vi.luau into the scripts folder of your VISE installation.",
+        "Launch the game. The information panel will appear in the top-left corner.",
+        "Press F7 , open the DynamicFPS-VI menu and select your preferred profile and target frame rate.",
+        "Uninstallation: delete dynamic_fps_vi.luau from the scripts folder."
+      ]
+    },
+    {
+      "id": "251126",
+      "url": "https://libertycity.net/files/gta-6/251126-more-photos-0-4-1-beta-increased-photo.html",
+      "name": "More Photos 0.4.1 (Beta) — Increased Photo Limit",
+      "description": "Download More Photos 0.4.1 (Beta) — Increased Photo Limit for GTA 6. More Photos expands the standard camera functionality in GTA VI, allowing you to store up to 63 photos for Jason and another 63 for Lucia in the game&#039;s own Gallery. The original limit is only 32 pictures per character. No additional application o...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/more-photos-0-4-1-beta-uvelichenie_1798046096_953753.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/more-photos-0-4-1-beta-uvelichenie_1798046096_813887.webp"
+      ],
+      "notes": [
+        "More Photos expands the standard camera functionality in GTA VI, allowing you to store up to 63 photos for Jason and another 63 for Lucia in the game's own Gallery. The original limit is only 32 pictures per character. No additional application or separate menu is required: taking and viewing pictures works through the phone's regular Camera and Gallery features. The complete photo list is saved separately with each save slot and restored when that save is loaded. Once the limit is reached, the mod does not overwrite your existing pictures. It also creates backups of your saves and photos the first time it starts. Version 0.4.1 is a Beta release, so making your own backup before installation is recommended."
+      ],
+      "features": [
+        "Increases the limit to 63 photos for each character.",
+        "Uses the game's standard phone Camera and Gallery.",
+        "Saves the complete photo list with each save slot.",
+        "Restores photos when loading a saved game.",
+        "Does not automatically overwrite existing pictures when the limit is reached.",
+        "Creates backups of saves and photos on the first launch."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "Story Mode only.",
+        "VISE version 0.9.7:",
+        "ViceHook alone is not sufficient; the mod requires VISE.",
+        "Installation via ViceMenu:",
+        "Download the ZIP archive to your Downloads folder and leave it compressed.",
+        "Launch the game and open ViceMenu → Mods → Install from a zip .",
+        "Select the downloaded archive.",
+        "Completely close the game and launch it again.",
+        "Manual installation:",
+        "Close the game.",
+        "Open the mod archive.",
+        "Copy asiMorePhotos.asi into the VISE loader's plugins folder.",
+        "Launch the game and load your save.",
+        "Before taking new pictures, make sure your existing photos are visible in the Gallery.",
+        "Important notes:",
+        "Do not reload mods while playing, for example by pressing Scroll Lock or installing another mod through the menu. If you do, restart the game before taking photos.",
+        "Without this mod, the game only supports 32 photos per character. If you remove the mod and save your game, the extra photos will disappear from the Gallery list, although the actual image files will remain in the data folder.",
+        "Deleting photos through the in-game Gallery while at the limit has not been tested.",
+        "Using this mod alongside other modifications that change the Gallery is not recommended."
+      ]
+    },
+    {
+      "id": "251120",
+      "url": "https://libertycity.net/files/gta-6/251120-better-speedometer-enhanced-speedometer.html",
+      "name": "Better Speedometer — Enhanced Speedometer",
+      "description": "Download Better Speedometer — Enhanced Speedometer for GTA 6. Better Speedometer replaces Kerosene’s basic speed display with a complete racing dashboard. It shows your current gear, engine RPM and redline, giving you more detailed information while driving. Five visual themes are available: Gran Turismo, C...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-speedometer-uluchshennyjj_1798044732_678626.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-speedometer-uluchshennyjj_1798044732_528263.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-speedometer-uluchshennyjj_1798044732_316826.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-speedometer-uluchshennyjj_1798044732_645510.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-speedometer-uluchshennyjj_1798044732_547567.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-speedometer-uluchshennyjj_1798044732_24629.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-speedometer-uluchshennyjj_1798044732_528495.webp"
+      ],
+      "notes": [
+        "Better Speedometer replaces Kerosene’s basic speed display with a complete racing dashboard. It shows your current gear, engine RPM and redline, giving you more detailed information while driving. Five visual themes are available: Gran Turismo, Cyber, Street, Minimal and Midnight. Each theme comes in analog and digital versions, with nine accent colors to choose from. The dashboard displays real in-game vehicle data, including gear, RPM, fuel level, electric vehicle battery charge, and nitrous or KERS charge. Additional features include shift lights, warning indicators, turn signals, and a cracked-glass effect that appears as your vehicle takes damage. A launch timer lets you measure acceleration from 0 to 100 km/h or 0 to 60 mph. Aircraft and helicopters use a dedicated flight display. You can also adjust the dashboard’s size and position, as well as change the speed units through the menu. Version 1.0.1 fixes stuttering when using ViceHook and introduces real KERS and battery charge readings."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the downloaded archive and copy BetterSpeedometer.asi into your mods folder, next to Kerosene.asi.",
+        "Launch the game in windowed or borderless mode. The dashboard appears when you enter a vehicle.",
+        "Customize its appearance through Kerosene → Better Speedometer .",
+        "Disable Kerosene’s built-in speedometer under Vehicle → Speedometer to avoid displaying two dashboards at once.",
+        "Updating: replace the old BetterSpeedometer.asi file with the new version. Your settings will be preserved.",
+        "Requirements: GTA VI version 1.0.2.1, ViceHook and Kerosene. Exclusive fullscreen mode is not supported; use windowed or borderless mode."
+      ]
+    },
+    {
       "id": "249663",
       "url": "https://libertycity.net/files/gta-6/249663-quit-freaking-out-calmer-npc-vehicle.html",
       "name": "Quit Freaking Out — Calmer NPC Vehicle Reactions",
