@@ -1,6 +1,377 @@
 {
   "rows": [
     {
+      "id": "251086",
+      "url": "https://libertycity.net/files/gta-6/251086-panic-spread-contagious-crowd-panic.html",
+      "name": "Panic Spread — Contagious Crowd Panic Script",
+      "description": "Download Panic Spread — Contagious Crowd Panic Script for GTA 6. This script for GTA 6 makes fear ripple through a crowd whenever a pedestrian flees. Nearby people start running in the same direction while leaving police, armed NPCs, and mission characters untouched. Requirements: VISE with Luau scripts enable...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/panic-spread-cepnaja-panika-peshekhodov_1798020895_135401.webp"
+      ],
+      "notes": [
+        "This script for GTA 6 makes fear ripple through a crowd whenever a pedestrian flees. Nearby people start running in the same direction while leaving police, armed NPCs, and mission characters untouched."
+      ],
+      "requirements": [
+        "VISE with Luau scripts enabled, built using VISE 0.6.2.",
+        "Game build 1.0.2.1.",
+        "Key Features:",
+        "Panic spreads from person to person up to 3 steps from the initial runner.",
+        "Pedestrians copy the direction of whoever triggered their panic.",
+        "Works alongside native game reactions, letting the game decide who panics while the script only spreads it further.",
+        "Police officers, armed NPCs, mission characters, animals, and people inside vehicles are left alone.",
+        "Lightweight single script with a limit on how many pedestrians it affects at once.",
+        "No game files are modified."
+      ],
+      "configuration": [
+        "Open panic-spread.luau in Notepad and edit the values at the top of the file.",
+        "spread_m — how close someone must be to join in, default 12 m.",
+        "spread_steps — how many steps the panic spreads, default 3.",
+        "run_m — how far pedestrians run, default 40 m.",
+        "max_active — maximum number of people running due to the mod at once, default 20."
+      ],
+      "installation": [
+        "Copy panic-spread.luau into the scripts folder next to vodka.exe.",
+        "Launch the game, as there is no menu or hotkey and the mod stays always active.",
+        "Optional check: vise.log should contain the line panic-spread: v1.1 loaded.",
+        "Uninstallation:",
+        "Delete panic-spread.luau from the scripts folder.",
+        "Known Limitations:",
+        "Only about the 23 closest people and animals around you are covered, so panic will not spread through a distant crowd.",
+        "Because pedestrians copy the direction of whoever they follow, some may run toward you.",
+        "If there is nowhere walkable in that direction, a pedestrian will not join in."
+      ]
+    },
+    {
+      "id": "251083",
+      "url": "https://libertycity.net/files/gta-6/251083-leonida-news-your-police-chases-and.html",
+      "name": "Leonida News — Your Police Chases and Shootouts in the Phone News App [Audacity6]",
+      "description": "Download Leonida News — Your Police Chases and Shootouts in the Phone News App [Audacity6] for GTA 6. Leonida News is a single-player mod for GTA 6 (GTA VI) on PC that makes the news react to what you do. Normally the News app on your in-game phone ignores your crimes. With this mod a police chase or shootout ends up in the news: a short while la...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-news-your-police-chases-and_1798020130_620177.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-news-your-police-chases-and_1798020130_68055.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-news-your-police-chases-and_1798020130_914567.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-news-your-police-chases-and_1798020130_277472.webp"
+      ],
+      "notes": [
+        "Leonida News is a single-player mod for GTA 6 (GTA VI) on PC that makes the news react to what you do. Normally the News app on your in-game phone ignores your crimes. With this mod a police chase or shootout ends up in the news: a short while later the app has an article about it, with a photo taken at the scene. It uses the game's own News app, with no overlay and no replacement phone. It is made for Audacity6 and game build 1.0.2.1.",
+        "How it works",
+        "You get into trouble with the police.",
+        "During the chase the mod takes photos, for example from a police bodycam, a helicopter or a security camera.",
+        "You get away, get arrested or die.",
+        "About 15 to 30 seconds later the article is in the News app. It mentions what really happened, such as the shots fired, your escape or the time."
+      ],
+      "features": [
+        "One article per chase, once you got away, were arrested or died.",
+        "21 scenarios : drunk driving, pedestrians hit, a stolen emergency vehicle, escape by parachute, by water or on foot, high speed, five stars and more.",
+        "More than 120 articles with random animals, snacks, witnesses and culprits. Around 40% are plain absurd, and you can change that.",
+        "Photos of the scene from police bodycams, dashcams, helicopters, security cameras or a witness, taken in the game while you are wanted.",
+        "Your own articles: all texts sit in one news.txt file with random word pools; street names go into streets.tsv. Replace camera.wav to use your own camera click."
+      ],
+      "configuration": [
+        "mods\\a6config\\news\\news.txt is created on the first start; press Insert after changing it: delay_min and delay_max (15 and 30) are the seconds until the article appears; weird (40) is the percent of absurd articles, 0 to 100; photos (on) toggles photos of the scene; flash (on) toggles the camera click and white flash.",
+        "Important",
+        "Photosensitivity warning : every photo comes with a short white flash across the whole screen, and the view switches to another camera for about a third of a second. flash = off turns off the flash and the click, photos = off turns off all of it.",
+        "Early version: written for game build 1.0.2.1 only (on any other build the mod leaves the News app alone), single player only. Whether every scenario is recognised reliably is still being tested; after each chase the log says what the mod saw.",
+        "Photos stay in memory only: nothing is saved to disk or sent anywhere. Articles are gone after a restart or after pressing Insert.",
+        "Photos wait until you stop aiming, so there is no crosshair in them. If the game closes within ten seconds of a photo, the next start runs without photos once."
+      ],
+      "installation": [
+        "You need Windows 10 or 11, a CPU with AVX2, your own copy of the game at build 1.0.2.1 running with Audacity6, and AudacityHook.dll plus the package loader a6modloader.dll (Audacity-6-Modloader) in the game's mods folder.",
+        "Unpack the archive into the game folder, so that you get mods\\a6\\news\\news.dll.",
+        "Start the game, or press Insert if it is already running.",
+        "To update, do the same again; your settings are kept. New articles only reach you if you delete mods\\a6config\\news\\news.txt first (keep a copy if you changed it). To uninstall, delete mods\\a6\\news and mods\\a6config\\news."
+      ],
+      "credits": [
+        "Leonida News is a mod by the Audacity6L team (GPL-3.0-or-later). All articles are fiction."
+      ]
+    },
+    {
+      "id": "251085",
+      "url": "https://libertycity.net/files/gta-6/251085-vichievements-xbox-achievements-inside.html",
+      "name": "Vichievements — Xbox Achievements Inside the Game",
+      "description": "Download Vichievements — Xbox Achievements Inside the Game for GTA 6. Vichievements brings all 55 Xbox achievements (1000 Gamerscore) into GTA VI Xbox Series build 1.0.2.1 when played on PC through VODKA or another compatibility layer. Built as a Rust plugin for VISE, it adds an Achievements entry to the Pause Menu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vichievements-dostizhenija-xbox-prjamo_1798020457_76199.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vichievements-dostizhenija-xbox-prjamo_1798020457_522730.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vichievements-dostizhenija-xbox-prjamo_1798020457_541930.webp"
+      ],
+      "notes": [
+        "Vichievements brings all 55 Xbox achievements (1000 Gamerscore) into GTA VI Xbox Series build 1.0.2.1 when played on PC through VODKA or another compatibility layer. Built as a Rust plugin for VISE, it adds an Achievements entry to the Pause Menu, unlock toast notifications and an F7 overlay panel.",
+        "Panel and controls:",
+        "Pause Menu, Achievements: move with Up and Down (D pad or stick), switch All, Unlocked and Locked with LB and RB (L1 and R1), and go back with B (Circle); Xbox pads use XInput while DualSense, DualSense Edge and DualShock 4 read directly via HID (USB or Bluetooth).",
+        "F7: open the panel anywhere over the running game using keyboard arrows, Page Up and Page Down, Home and End, Left and Right or Tab for filters, and Backspace or F7 to close.",
+        "The header shows total Gamerscore and unlocked count with newest unlocks first and dates; the footer describes how the selected achievement is detected.",
+        "Automatically tracked achievements (15):",
+        "Chapters 1 to 4 (Paradise Lost, T Ass Drug Money, Vice City Baby, Top Of The World Ma): unlock when a main mission in the next chapter becomes active.",
+        "Story missions (Just Like Paradise, Trust, Break the Bank, Family Matters, DWNFALL, Hi Jacked, Snow Storm): unlock after leaving the mission story nodes when a later main mission is active; reaching a later chapter also credits all earlier missions.",
+        "Final mission (You Gotta Know When to Get Off): unlocks when an ending is active and no main story missions remain.",
+        "Positive Mental Attitude: counts each of the 8 meditation spots (Jutting Cliff, Red Rocks, Seaside, Smooth Sand, Swamp, Water Wheel, Waterfall, Worn Stone).",
+        "Hot Together: drop a wanted level of 4 or more to zero and stay there for 5 seconds alive and in control (partner presence is not checked).",
+        "Vice Got a Price: unlocks once every other achievement is unlocked.",
+        "Prior story progress counts upon loading your save, and loading an older save never removes earned achievements.",
+        "Manual marks (remaining 40 achievements):",
+        "Stunts, races, collectibles, stranger strands, robberies and 100 percent depend on counters not yet mapped in build 1.0.2.1.",
+        "Hold A or Enter for a second to mark an achievement as earned (hold again to clear), showing Marked and the date; set bManualMarks = 0 to disable manual marking (tracked achievements cannot be marked manually).",
+        "Progress, settings and logs:",
+        "Vichievements.dat beside the plugin stores unlocks per profile rather than per save; back it up with your saves or delete it to start over.",
+        "Vichievements.ini is created on first run to configure the Pause Menu label (sPauseMenuLabel), toggle hotkey (sToggleKey), scale (fScale), toasts, tracking toggles and accent color (read at game launch).",
+        "Vichievements.log records active story nodes, unlocks and Pause Menu commands."
+      ],
+      "requirements": [
+        "GTA VI Xbox Series build 1.0.2.1 under VODKA.",
+        "VISE 0.7 or newer."
+      ],
+      "installation": [
+        "Place Vichievements.asi inside the plugins folder beside vodka.exe (or your layer executable)."
+      ]
+    },
+    {
+      "id": "251084",
+      "url": "https://libertycity.net/files/gta-6/251084-fukany1-dating-app-dates-and-partners.html",
+      "name": "FukAny1 — Dating App, Dates and Partners in Vice City [ViceHook] (Beta)",
+      "description": "Download FukAny1 — Dating App, Dates and Partners in Vice City [ViceHook] (Beta) for GTA 6. FukAny1 puts a full dating app on the in-game phone in GTA 6 (GTA VI): swipe through profiles, match, go on dates and grow relationships with the people of Vice City from Just met to Ride or die. Partners live their own lives, drive with you and ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fukany1-dating-app-dates-and-partners_1798020174_24264.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fukany1-dating-app-dates-and-partners_1798020174_42981.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fukany1-dating-app-dates-and-partners_1798020174_798510.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fukany1-dating-app-dates-and-partners_1798020174_234148.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fukany1-dating-app-dates-and-partners_1798020174_80785.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fukany1-dating-app-dates-and-partners_1798020174_912571.webp"
+      ],
+      "notes": [
+        "FukAny1 puts a full dating app on the in-game phone in GTA 6 (GTA VI): swipe through profiles, match, go on dates and grow relationships with the people of Vice City from Just met to Ride or die. Partners live their own lives, drive with you and fight beside you. Play as Jason or Lucia and date women, men or both. It is a mod for the PC port (game version 1.0.2.1) and runs through an ASI loader with ViceHook. This is a beta, so expect some bugs."
+      ],
+      "features": [
+        "The FukAny1 app on your phone : your own profile (name, age, bio, who you are into and photos from the in-game phone camera) and 499 people, each with their own photo, bio, job, interests and personality. You see the real person from the city as you swipe.",
+        "Chat with your matches, flirt and ask them out; say the wrong thing and they lose interest.",
+        "FukAny1 Gold for $15,000 of in-game cash: unlimited likes, see who likes you and +25% match chance for 7 in-game days.",
+        "Meet people in person : walk up to any NPC, story characters included, aim at them unarmed and flirt. If they like you, they join your matches with a photo taken on the spot.",
+        "70 date spots : bars, clubs, restaurants, cafes, the zoo and more. Plan a date, call them, or pick them up at their place; talk, joke, compliment, dance, have a drink, take a selfie or give a gift, then go to theirs or yours. Get wanted by the police and they run.",
+        "10 relationship levels with new things to do: hug, kiss, dance, fist bump and more, using the game's own animations. Each partner has their own mood, personality and memory, with no limit on how many you can have.",
+        "Hang outs (level 5): your partner stays with you, comes back if you die or get arrested, fights with their own gun and copies your hat, mask, glasses and armour.",
+        "Partner cars : give a partner a copy of your car, mods and all, let them ride with you, follow you or wait in the car.",
+        "Cheating : partners can spot you with someone else, which leads to arguments, slaps, fights or getting dumped; apologise by text or talk about an open relationship.",
+        "Jason and Lucia notice flirting in front of them too. Optionally this lowers their story relationship in your save (off by default).",
+        "Settings inside the app (Config): on/off switches for almost everything, your own keys and buttons, a partner editor (level, mood, status) and a way to bring back partners who dumped you."
+      ],
+      "controls": [
+        "Aim at someone unarmed, then 1 (controller: A): flirt.",
+        "Aim at your partner: the partner menu (hug, kiss, dance, car options and more); keys 1 to 9 pick, 0 is the next page.",
+        "Controller: hold L2, D-pad to move, A to pick."
+      ],
+      "installation": [
+        "Install an ASI loader with ViceHook from Kerosene (for example through VODKA) and check that it works. The mod is built against ViceHook 0.3.5.",
+        "Close the game and extract the archive (it is large because of the 499 profile photos).",
+        "Copy FukAny1.asi, FukAny1.ini and the whole FukAny1 folder into your mods folder (for VODKA that is Vodka/mods, the one with ViceHook.dll). Copy the folder as a whole.",
+        "Start the game and open FukAny1 on your phone.",
+        "Back up your save before turning on \"Affects the story relationship\". To uninstall, delete FukAny1.asi, FukAny1.ini and the FukAny1 folder (your matches and partners are stored there). If something breaks, the author asks for ViceHook.log."
+      ],
+      "credits": [
+        "FukAny1 is a mod by Kingy420 . It uses MIT-licensed code from Kerosene (ACDevkit and contributors) and ViceHook (Ethan Aldrich); the body size work builds on Kerosene's Body Shape (credits to Modmee Character Editor, KLVS and Z-ROX), and location data comes from gtadb.org (CC BY 4.0)."
+      ]
+    },
+    {
+      "id": "251082",
+      "url": "https://libertycity.net/files/gta-6/251082-hair-control-tie-up-or-untie-your-hair.html",
+      "name": "Hair Control — Tie Up or Untie Your Hair at Any Time [VISE]",
+      "description": "Download Hair Control — Tie Up or Untie Your Hair at Any Time [VISE] for GTA 6. Hair Control is a VISE plugin that lets you choose whether the hero&#039;s hair in GTA 6 (GTA VI) is worn loose or tied up. Many hairstyles in the game have two versions, loose and tied up, but the game picks one for you. With this mod you choose, at ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hair-control-tie-up-or-untie-your-hair_1798020106_354751.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hair-control-tie-up-or-untie-your-hair_1798020106_967999.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hair-control-tie-up-or-untie-your-hair_1798020106_304625.webp"
+      ],
+      "notes": [
+        "Hair Control is a VISE plugin that lets you choose whether the hero's hair in GTA 6 (GTA VI) is worn loose or tied up. Many hairstyles in the game have two versions, loose and tied up, but the game picks one for you. With this mod you choose, at any time while you are on foot. Single-player only, PC game version 1.0.2.1."
+      ],
+      "features": [
+        "In the wheel, on the ITEMS tab, put the cursor on Outfits: a native prompt offers Tie Up Hair or Untie Hair , with the game's own sound and animation.",
+        "Press L anywhere on foot to do the same without opening the wheel.",
+        "Every button can be changed, keyboard and controller, and the prompt shows the button you picked.",
+        "The hair stays as you left it after a change of clothes, a night's sleep, or a save and reload. If the game unties it, the mod ties it again.",
+        "Made for Lucia and Jason: the mod knows 41 compatible hairstyles for Lucia and 20 for Jason.",
+        "It uses the game's own hair, so nothing is unlocked and no hairstyle is added. Everything happens in memory and no game file is modified.",
+        "Controls and settings",
+        "plugins\\tie_up_hair.txt: key=L is the keyboard key on foot; pad=none is the controller button on foot (example: pad=R3+DOWN); wheel_key and wheel_pad set the buttons for the wheel prompt (none keeps the game's own button, the one that drops a weapon: B / Circle, or Ctrl on LMB's keyboard). The file lists every button name you can use. Restart the game after changing it.",
+        "Good to know",
+        "If a hairstyle has only one version, the prompt does not show, and L tells you so.",
+        "With a hat on you may see no difference.",
+        "It does nothing in a vehicle or during a mission: missions keep the hair they want.",
+        "The key is ignored in the pause menu, shops and the wardrobe, so you can type there safely.",
+        "The prompt and messages are in English, and the wheel prompt takes one button only, no combinations.",
+        "Mods that change the same wheel prompts or button icons may conflict; the log says so. Tested together with Extended Trunk Outfits, More Saved Outfits and Rename, Persistent Makeup and Kerosene.",
+        "Tested by the author on LMB with Lucia, keyboard and DualSense. Jason, right after a mission, VODKA and other runners are not tested yet."
+      ],
+      "installation": [
+        "You need game version 1.0.2.1 on PC with a runner that loads VISE with its ViceHook.dll (tested with VISE 0.9.0; the Luau runtime is not needed).",
+        "Close the game and extract the whole archive anywhere.",
+        "Run Install.cmd : it finds your LMB and VODKA installs (and other VISE runners) and installs into the one you choose. If yours is not listed, pick and select the folder with vise_core.dll (VODKA: the vodka.exe folder; LMB: the bin folder). The installer is a plain PowerShell script that copies only the two mod files and keeps your settings on update.",
+        "By hand: copy the plugins folder from the archive into your VISE folder, so you get plugins\\tie_up_hair.asi and plugins\\tie_up_hair.txt.",
+        "To uninstall, run Install.cmd, pick your install and choose [R]emove, or delete every plugins\\tie_up_hair* file. If the hair is still tied up afterwards, change hairstyle at the mirror. If something does not work, check plugins\\tie_up_hair.log: the plugin checks the game's code before touching it and leaves alone anything that does not match the expected version. The C++ source is included in the source folder."
+      ],
+      "credits": [
+        "Hair Control is a mod by [b]Vausito (MIT license). ViceHook SDK parts are MIT, native names CC BY 4.0, and the key pictures are Input Prompts by Kenney (CC0)."
+      ]
+    },
+    {
+      "id": "250375",
+      "url": "https://libertycity.net/files/gta-6/250375-combat-aim-assist-expanded-aim-assist.html",
+      "name": "Combat Aim Assist — Expanded Aim Assist",
+      "description": "Download Combat Aim Assist — Expanded Aim Assist for GTA 6. Combat Aim Assist is a GTA VI mod that expands the game&#039;s aiming assistance features and makes combat more comfortable. It increases the hip-fire aim assist range, allowing the reticle to snap toward enemies from a greater distance. The feature a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/combat-aim-assist-rasshirennaja-pomoshh_1798014808_218413.webp"
+      ],
+      "notes": [
+        "Combat Aim Assist is a GTA VI mod that expands the game's aiming assistance features and makes combat more comfortable. It increases the hip-fire aim assist range, allowing the reticle to snap toward enemies from a greater distance. The feature also works while aiming normally. In addition, the mod lets you switch between two weapon aiming styles: one-handed and two-handed. All settings are available directly through the VISE menu. Scroll to the bottom of the menu to find the installed scripts. The author created this mod to make shooting more enjoyable, especially when playing with low FPS, where aiming accurately at enemies can be difficult. The expanded aim assistance helps reduce this frustration and makes firefights easier to handle."
+      ],
+      "features": [
+        "Increased enemy lock-on range when hip firing.",
+        "Aim assist also works while aiming normally.",
+        "Manual aiming support through R3 / Zoom In / Focus Shot.",
+        "Switch between one-handed and two-handed aiming styles.",
+        "Configure the mod through the VISE menu."
+      ],
+      "installation": [
+        "Install VISE if you haven't already.",
+        "Copy the .asi file into the plugins folder inside your VISE installation directory.",
+        "Launch the game and open the VISE menu.",
+        "Find Combat Aim Assist near the bottom of the menu, among the installed scripts."
+      ]
+    },
+    {
+      "id": "251079",
+      "url": "https://libertycity.net/files/gta-6/251079-total-pain-mod.html",
+      "name": "Total Pain MOD",
+      "description": "Download Total Pain MOD for GTA 6. Total Pain brings Max Payne 3-inspired shootdodging to GTA VI single-player. You can dive sideways, keep aiming and firing while airborne, then land on your side and rotate through 360 degrees while staying on the ground. You decide how long to r...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-mod-shootdodge-v-stile-max_1798013970_588839.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-mod-shootdodge-v-stile-max_1798013970_352622.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-mod-shootdodge-v-stile-max_1798013970_356991.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-mod-shootdodge-v-stile-max_1798013970_918654.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-mod-shootdodge-v-stile-max_1798013970_542458.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-mod-shootdodge-v-stile-max_1798013970_435274.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-mod-shootdodge-v-stile-max_1798013970_545900.webp"
+      ],
+      "notes": [
+        "Total Pain brings Max Payne 3-inspired shootdodging to GTA VI single-player. You can dive sideways, keep aiming and firing while airborne, then land on your side and rotate through 360 degrees while staying on the ground. You decide how long to remain down and choose the direction in which your character gets back up. The mod also features rolling while moving, slow motion and adjustable camera settings. For even more cinematic shootouts, you can wield two pistols at once, with separate ammunition counts and individual firing controls for each hand. You can also select a shotgun and try shooting while lying on your back. The in-game menu provides access to the main features and customisation options."
+      ],
+      "features": [
+        "Max Payne 3-style shootdodging and sideways dives.",
+        "Aim and shoot while airborne.",
+        "Stay down after landing and rotate through 360 degrees.",
+        "Choose when and in which direction to get back up.",
+        "Rolling while moving; a single press of Q or R1/RB still takes cover.",
+        "Adjustable slow motion, camera height, distance and easing.",
+        "Rapid Fire enabled by default, with an option to disable it.",
+        "Dual-wielding pistols with separate ammunition for each hand.",
+        "Shotgun support, including aiming and firing while lying down.",
+        "Keyboard and controller support for controls and menu navigation."
+      ],
+      "controls": [
+        "Dive: while moving, double-tap Space or Cross / A. Release the movement input to stay down. Aim with the mouse or right stick.",
+        "Roll: while moving, double-tap Q or R1 / RB. A single tap still takes cover.",
+        "Mod menu: press F4, or hold L1 / LB and click both sticks.",
+        "Dual pistols: select a pair under Give Weapons. Draw one pistol, reopen the weapon wheel with Tab or L1 / LB, highlight the second pistol and press the Up Arrow or D-pad Up. Fire the right pistol with left mouse button or RT / R2, and the left pistol with right mouse button or LT / L2.",
+        "The second pistol is stowed when taking cover and returns when you leave cover, provided the same pair remains selected.",
+        "R61 Beta:",
+        "The mod menu may finish loading after the game world appears. The developers are also investigating a reported leg-kick animation when standing up from a face-down dive. LarpCity 1.3.1 may reopen its window when exiting the game; if this happens, avoid starting a second instance. The modification requires the single-player game.",
+        "Requirements and compatibility:",
+        "GTA VI single-player.",
+        "VODKA versions 0.7.5, 0.7.6, 0.7.7, 0.8.1 and 0.9.0 are checked by the installer.",
+        "LarpCity Community NVIDIA 1.3.1 and 1.4-rc.3 are also recognised by the installer.",
+        "Full gameplay testing on LarpCity 1.4-rc.3 is still pending."
+      ],
+      "installation": [
+        "Close the game and extract the ZIP archive. The installer is unsigned. Compare its SHA-256 checksum with the one published",
+        "Run Total-Pain-R61-Setup.exe and select the VODKA or LarpCity installation you use to launch the game. Americas Launcher users can select their runner in Setup. If browsing manually, choose the folder containing vodka.exe or bin/larp.exe.",
+        "Click Install and allow Setup to verify the files.",
+        "Launch the game normally. When TOTAL PAIN · READY appears, press F4 or hold L1 / LB and click both sticks. A fresh installation starts with the mod enabled.",
+        "Updating: select the same folder in Setup, choose Uninstall , keep your settings when prompted, then click Install .",
+        "Troubleshooting: if F4 does nothing, close the F10 overlay and click inside the game window. If TOTAL PAIN · READY never appears, close the game and run Verify in Setup."
+      ]
+    },
+    {
+      "id": "250373",
+      "url": "https://libertycity.net/files/gta-6/250373-bumper-stickers-custom-vehicle-bumper.html",
+      "name": "Bumper Stickers! — Custom Vehicle Bumper Stickers",
+      "description": "Download Bumper Stickers! — Custom Vehicle Bumper Stickers for GTA 6. Bumper Stickers! is a GTA VI Story Mode mod that lets you place stickers on the rear of your vehicle and choose exactly where each one goes. While inside your car or standing near the last vehicle you drove, press the key next to ]. The camera mo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bumper-stickers-naklejjki-na-bampery_1798014543_334166.webp"
+      ],
+      "notes": [
+        "Bumper Stickers! is a GTA VI Story Mode mod that lets you place stickers on the rear of your vehicle and choose exactly where each one goes. While inside your car or standing near the last vehicle you drove, press the key next to ]. The camera moves to the rear of the vehicle, allowing you to select stickers and preview them directly on the car. The mod features 90 original designs from the game itself, including individual stickers, pairs and small clusters. You can move each sticker, resize it, remove it or choose a random design. You can also return to the menu later and change your vehicle's decoration. Stickers are saved for each vehicle and automatically reappear when you approach it, including after restarting the game. The mod supports 84 vehicle models. Most cars have between two and six sticker positions, while the Banshee supports up to eight. Many vehicles also feature two different sticker layouts. The mod uses its own artwork and does not add any new game assets. This is the first test release, currently tested on the Sultan, Banshee, Buffalo and Reclaimer."
+      ],
+      "features": [
+        "90 original sticker designs from GTA VI.",
+        "Individual stickers, pairs and small clusters.",
+        "Support for 84 vehicles.",
+        "Between 2 and 6 sticker positions on most cars, and up to 8 on the Banshee.",
+        "Two sticker layouts for many vehicles.",
+        "Move, resize, remove or randomly select stickers.",
+        "Live preview directly on the vehicle.",
+        "Stickers remain saved after restarting the game and reappear when approaching the car.",
+        "Customizable menu activation key through BumperStickers.ini."
+      ],
+      "controls": [
+        "Up / Down — select sticker position.",
+        "Left / Right — select sticker.",
+        "Tab — switch between singles, pairs and clusters.",
+        "R — random sticker.",
+        "Del — remove sticker.",
+        "WASD — move sticker.",
+        "+ / - — resize sticker.",
+        "Home — restore original position.",
+        "Q / E — rotate the camera.",
+        "Enter — confirm changes.",
+        "Backspace — cancel.",
+        "On a controller, use the D-pad, A, B and the shoulder buttons. A keyboard is required to open the menu.",
+        "Good to Know: Owned vehicles are recognized using the game's own vehicle ID, so upgrades and customizations do not cause their stickers to disappear. Other vehicles are identified by their model and installed parts. Since this is an early test release, the author welcomes reports of incorrect sticker placement on other vehicles."
+      ],
+      "installation": [
+        "Requirement: ViceHook version 0.12 or newer.",
+        "Close the game before installation. Choose one of the following methods:",
+        "Using the ViceHook installer: Place the mod archive next to install.bat and run:",
+        "install.bat -Mod bumper-stickers-0.1.0.zip",
+        "Manual installation: Extract the archive and copy asiBumperStickers.asi into your launcher's mods folder, next to ViceHook.dll.",
+        "For VISE: Copy asiBumperStickers.asi into VISE's plugins folder, next to vise_core.dll.",
+        "Uninstallation: To remove the mod through the ViceHook installer, use:",
+        "install.bat -RemoveMod bumper-stickers"
+      ]
+    },
+    {
+      "id": "250311",
+      "url": "https://libertycity.net/files/gta-6/250311-fair-profile-no-criminal-profile-loss.html",
+      "name": "Fair Profile — No Criminal Profile Loss for Knockouts, Snitches & Cyclists",
+      "description": "Download Fair Profile — No Criminal Profile Loss for Knockouts, Snitches & Cyclists for GTA 6. Fair Profile is a GTA VI mod that makes the Criminal Profile system fairer for Jason and Lucia. Not every encounter with a pedestrian will now result in a reputation penalty. If the victim survives after being hit, struck or shot, the incident do...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fair-profile-spravedlivaja-kriminalnaja_1798013940_383290.webp"
+      ],
+      "notes": [
+        "Fair Profile is a GTA VI mod that makes the Criminal Profile system fairer for Jason and Lucia. Not every encounter with a pedestrian will now result in a reputation penalty. If the victim survives after being hit, struck or shot, the incident does not count against your Criminal Profile. This rule also applies to bystanders who attempt to call the police after an incident: their report does not result in a penalty as long as the victim survives. A separate exception applies to people using two-wheeled vehicles. Hitting or running over cyclists, e-bike riders, scooter users and motorcyclists does not reduce your Criminal Profile, even if the incident results in their death. The mod also includes an optional ACAB setting, disabled by default. Once enabled, killing police officers no longer results in a reputation penalty either. All other kills still count normally, and rewards for clean play remain intact. Version 0.5.1 introduces the ability to toggle ACAB directly through ViceMenu or Kerosene. It also changes the game's sudden whole-tier reputation drop: this penalty now only applies if another penalty-triggering offence has been recorded within the previous five minutes."
+      ],
+      "features": [
+        "Non-lethal encounters and knockouts do not reduce Criminal Profile.",
+        "Bystanders reporting you to the police do not trigger a penalty if the victim survives.",
+        "Cyclists, e-bike riders, scooter users and motorcyclists are excluded, even in fatal collisions.",
+        "Optional ACAB setting removes penalties for killing police officers.",
+        "ACAB is disabled by default and remembers your chosen setting.",
+        "Other kills continue to count normally.",
+        "Rewards for clean play are preserved."
+      ],
+      "installation": [
+        "Requirements: ViceHook version 0.10.1 or newer, or VISE. If you use Kerosene or ViceMenu, ViceHook is already installed.",
+        "Close the game before installation. Choose one of the following methods:",
+        "Automatic installation: If you have ViceHook 0.30 or newer, drag the fair-profile-0.5.1.zip archive, without extracting it, onto install.bat in your ViceHook folder.",
+        "Manual installation: Extract the archive and copy asiFairProfile.asi into your launcher's mods folder, next to ViceHook.dll.",
+        "VISE installation: Copy asiFairProfile.asi into VISE's plugins folder, next to vise_core.dll.",
+        "Start the game once installation is complete.",
+        "ACAB Setting:",
+        "ViceMenu: Plugins → Fair Profile.",
+        "Kerosene: Addons → Fair Profile.",
+        "If the menu option is unavailable, a FairProfile.ini file will appear next to the plugin after the first launch. Change acab=no to acab=yes to enable the setting. The default no value keeps the game's normal rules, where killing police officers still counts against you. Changes take effect immediately, even while playing.",
+        "Uninstallation: Delete FairProfile.asi from the installation folder."
+      ]
+    },
+    {
       "id": "250302",
       "url": "https://libertycity.net/files/gta-6/250302-context-menu-like-fivem.html",
       "name": "Context Menu (Like FiveM)",
