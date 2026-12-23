@@ -1,6 +1,196 @@
 {
   "rows": [
     {
+      "id": "251047",
+      "url": "https://libertycity.net/files/gta-6/251047-clearer-criminal-profile-distinct.html",
+      "name": "Clearer Criminal Profile — Distinct Professional Icon and a Faded Reason Overlay [VISE]",
+      "description": "Download Clearer Criminal Profile — Distinct Professional Icon and a Faded Reason Overlay [VISE] for GTA 6. Clearer Criminal Profile is an ASI plugin for GTA 6 (GTA VI) on PC that makes the Criminal Profile icons easy to tell apart and shows why your profile changed. In the vanilla game the Professional (warm yellow) and Hardened (orange) icons share n...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/clearer-criminal-profile-distinct_1797991494_504455.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/clearer-criminal-profile-distinct_1797991494_305368.webp"
+      ],
+      "notes": [
+        "Clearer Criminal Profile is an ASI plugin for GTA 6 (GTA VI) on PC that makes the Criminal Profile icons easy to tell apart and shows why your profile changed. In the vanilla game the Professional (warm yellow) and Hardened (orange) icons share nearly identical silhouettes and colors, so they are easy to confuse during a getaway. The mod moves Professional to a cool color and adds a badge, without touching any game archive on disk."
+      ],
+      "features": [
+        "HD Professional icons : Ice Blue (#38BDF8) or optional Emerald Green (#34D399) instead of yellow, with a circular checkmark badge, soft shadow and glass sheen. The Scaleform vector shapes are upgraded in memory to DefineShape3 (full RGBA) with no curve loss.",
+        "Faded reason overlay : whenever the Criminal Profile icon pops up (automatically or while holding D-pad Right), a small faded list above the bottom-right icon explains why: stealth, evading the law, witnesses, gunfire, an escalated wanted level and so on.",
+        "No RPF replacement : data.rpf is left untouched; hud.gfx, generic_movie.gfx and map_scripted_movie.gfx are patched once in RAM as they load.",
+        "Keeps the vanilla head-nod animation, DoABC bytecode, input_icons.gfx (TrueKeys-compatible) and the Hardened, Violent, Psycho and Irredeemable icons.",
+        "Presets in settings.json: color_only, color_plus_pip (default, Ice Blue with badge), emerald_green and custom with your own colors; circle or diamond badge.",
+        "Overlay timing, opacity, screen corner and offsets, a keyboard trigger key and custom reason labels; these settings hot-reload in game within 2 seconds."
+      ],
+      "installation": [
+        "Drop ClearerCriminalProfile.asi into your runner's plugins folder: %LOCALAPPDATA%\\VODKA\\plugins\\ for VODKA, \\bin\\plugins\\ for LarpMoreBetter.",
+        "On first launch the recommended preset (Ice Blue with badge plus the reason overlay) is enabled and plugins\\ClearerCriminalProfile\\settings.json is created.",
+        "To change the preset, colors or badge style, edit settings.json (settings.example.json is a template) and restart the game.",
+        "To uninstall, delete the ASI. It is safe to install, update or remove mid-playthrough; saves are never touched.",
+        "Compatibility: game build 1.0.2.1 (Xbox Series), VODKA and LarpMoreBetter 0.8.1+ with VISE ABI 1.6+ (tested with VISE 0.9.1). It may conflict with plugins that hook the same Scaleform header reader. Version 0.5.0 fixes loading on VISE 0.9.1."
+      ],
+      "credits": [
+        "Clearer Criminal Profile is a project by Observe-1 (MIT License): concept, vector redesign, plugin and previews. It uses the public VISE C ABI header (MIT)."
+      ]
+    },
+    {
+      "id": "251045",
+      "url": "https://libertycity.net/files/gta-6/251045-back-seat-cam-drive-from-the-back-seat.html",
+      "name": "Back Seat Cam — Drive From the Back Seat Camera [VISE]",
+      "description": "Download Back Seat Cam — Drive From the Back Seat Camera [VISE] for GTA 6. Back Seat Cam is a camera mod for GTA 6 (GTA VI) story mode on PC that lets you drive from the middle of the back seat. It is a Luau script for VISE : the camera glides into the car when you get in, looks out of the windshield while you drive and...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/back-seat-cam-drive-from-the-back-seat_1797991480_342562.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/back-seat-cam-drive-from-the-back-seat_1797991480_54309.webp"
+      ],
+      "notes": [
+        "Back Seat Cam is a camera mod for GTA 6 (GTA VI) story mode on PC that lets you drive from the middle of the back seat. It is a Luau script for VISE : the camera glides into the car when you get in, looks out of the windshield while you drive and glides back to third person when you get out. It checks each car for a clear spot, so it keeps off the roof, the rear window and the seats."
+      ],
+      "features": [
+        "Since 0.2.0 the back seat is part of the game's own camera button: close, medium, far, back seat. If another mod adds a first-person view after far, the back seat comes after that.",
+        "F3 jumps straight into the back seat or back out.",
+        "Automatic Positioning finds a clear spot in each car, near the distance and height you picked.",
+        "Separate View For This Car saves a view for the model you are in without changing other cars.",
+        "Adjustable distance, height, left and right offset, tilt, field of view, look speed, glide time, return to center and invert.",
+        "Cars without a back seat get a closer, wider view from behind the seats (optional).",
+        "The next car you get into keeps the view you used last.",
+        "Bikes and quads are skipped; deaths, cutscenes and stunt jumps cut straight to the game's camera, and the camera flies back inside when the stunt camera ends."
+      ],
+      "controls": [
+        "V / the View button on a controller: go through the camera views, the back seat comes after the last one.",
+        "F3: go straight to the back seat, or back out.",
+        "Right stick: look around, the view drifts back to the road when you let go; hold the right stick click to look behind the car.",
+        "Settings are in the game under Settings > Display, at the bottom, under Back Seat Cam (camera on by default, use in two-seaters, add to camera button), and in the VISE menu under F4 > Extensions & Custom Menus > Back Seat Cam. Everything is saved between sessions."
+      ],
+      "installation": [
+        "Install VISE 0.7.1 (the guide calls its folder Vodka).",
+        "Unzip the archive into your Vodka folder so backseat_cam.luau lands in Vodka\\scripts.",
+        "Start the game with VISE and get in a car. To update, just replace the old file; your settings are kept.",
+        "To remove it, delete Vodka\\scripts\\backseat_cam.luau and the Vodka\\backseat-cam folder. Requires game build 1.0.2.1, single-player only.",
+        "Known issues: the clear-view check can't see every part of a car, so a mirror or roll bar can still get in the way; save a separate view for that model. Shooting from the car and mouse look have not been tested with this camera, and leaving the back seat with V has only been tested on a controller. If another mod uses F3 or V, change VK_TOGGLE and VK_VIEW near the top of the script. The mod writes lines starting with \"Backseat cam:\" to Vodka\\vise.log."
+      ],
+      "credits": [
+        "Back Seat Cam is a project by extralifemike (MIT License). VISE by letilav0 and contributors."
+      ]
+    },
+    {
+      "id": "251044",
+      "url": "https://libertycity.net/files/gta-6/251044-spotify-car-radio-menfaman-your-spotify.html",
+      "name": "Spotify Car Radio (MenfaMAN) — Your Spotify Library, Podcasts and Lyrics in the Radio Menu [VODKA, VISE]",
+      "description": "Download Spotify Car Radio (MenfaMAN) — Your Spotify Library, Podcasts and Lyrics in the Radio Menu [VODKA, VISE] for GTA 6. Spotify for GTA VI puts Spotify on the car radio in GTA 6 (GTA VI): its own station on the radio wheel and, under the radio bar, your library with covers, playlists, albums and podcasts. It runs on the PC version of the Xbox Series build 1.0.2.1 ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/spotify-car-radio-menfaman-your-spotify_1797991438_676789.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/spotify-car-radio-menfaman-your-spotify_1797991438_316937.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/spotify-car-radio-menfaman-your-spotify_1797991438_872668.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/spotify-car-radio-menfaman-your-spotify_1797991438_906469.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/spotify-car-radio-menfaman-your-spotify_1797991438_930762.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/spotify-car-radio-menfaman-your-spotify_1797991438_898629.webp"
+      ],
+      "notes": [
+        "Spotify for GTA VI puts Spotify on the car radio in GTA 6 (GTA VI): its own station on the radio wheel and, under the radio bar, your library with covers, playlists, albums and podcasts. It runs on the PC version of the Xbox Series build 1.0.2.1 under VODKA through the VISE loader, Windows only, single player only."
+      ],
+      "features": [
+        "Nothing to set up : with the Spotify app open on the PC, the station plays whatever the app plays. The app is turned down on your speakers while you listen in the car and gets its volume back when you tune away, switch the radio off or leave the game. The radio menu shows the cover and lets you pause and skip.",
+        "A Spotify station on the radio wheel , played through the game's radio engine with the car's acoustics and the game's radio volume.",
+        "A Spotify-like Home page : recently played albums and playlists as tiles, then shelves of your playlists, shows and albums.",
+        "Your library in the radio menu (with your account connected): playlists, Liked Songs, saved podcasts and albums as a grid of covers; open one for its songs or episodes with Play and Shuffle, next to a now-playing card with progress.",
+        "Podcasts , newest episodes first, with length and how far you got.",
+        "Song lyrics line by line in time on the game's own subtitle line. They come from the free LRCLIB collection: only the title, first artist and length are sent when a song starts. Off by default.",
+        "Podcast subtitles from your own .srt files, with a coloured speaker name like the game's characters.",
+        "An in-game settings page: step-by-step account connection, subtitles, volume boost, panel transparency and colour.",
+        "The panel is drawn by the game itself, so DLSS frame generation and frame pacing are left alone. No browser runs next to the game."
+      ],
+      "controls": [
+        "Everything works while the radio menu is held open on the Spotify station (D-pad Left).",
+        "LT / RT or the , and . keys move the highlight; X or P opens or plays, and pauses on the now-playing card; Y or Home goes back and switches section (Home, Playlists, Podcasts, Albums, Settings).",
+        "Hold X + LT / RT (PageUp / PageDown) for previous / next track; hold Y + LT / RT ([ and ]) for volume.",
+        "With the menu closed: P pauses, , and . seek ten seconds, End tunes your car to the station. Every key can be changed in plugins\\spotify_radio.ini."
+      ],
+      "installation": [
+        "Close the game. The VISE loader (runner bundle 0.9.5) must be in the folder that has vodka.exe.",
+        "Unpack the archive into the folder that has vodka.exe so the plugin lies at plugins\\spotify_radio.asi. It writes plugins\\spotify_radio.ini with defaults on first start.",
+        "If you play with DLSS or FSR frame generation, set enable_overlay = false and frame_gen_compat = safe under [vise] in vise.ini.",
+        "Open the Spotify app on the PC, start the game, get in a car, hold the radio button and go to the Spotify tile.",
+        "For your library inside the game open Settings in the panel: its first two rows walk you through connecting (you need Spotify Premium, Spotify's official Soloist player and your own Spotify developer key).",
+        "To update, unpack the new archive over the old files; settings and login stay. For a look without an account, set demo = yes in plugins\\spotify_radio.ini. The plugin checks the game build and switches itself off on any other build. The author warns that this is an unofficial mod and Spotify's developer terms do not allow a player like this, so using it with your account is at your own risk. Soloist builds expire after about three months; the library login lasts about half a year."
+      ],
+      "credits": [
+        "Spotify for GTA VI is a project by MenfaMAN (mat.nikola) under AGPL-3.0. The radio layer is forked from ViceRadio by EmberReD; the loader is VISE by letilav0. The screenshots show the mod's demo mode with its demo library."
+      ]
+    },
+    {
+      "id": "251046",
+      "url": "https://libertycity.net/files/gta-6/251046-gameplay-tools-quick-meditation-map.html",
+      "name": "Gameplay Tools — Quick Meditation, Map Rides and Extra Headlight Range [ViceHook]",
+      "description": "Download Gameplay Tools — Quick Meditation, Map Rides and Extra Headlight Range [ViceHook] for GTA 6. Gameplay Tools is a small ASI plugin for GTA 6 (GTA VI) on the PC build that combines three handy features: quick meditation, RydeMe rides requested straight from the map and extra headlight range at night. It runs through ViceHook ; press Ctrl +...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gameplay-tools-quick-meditation-map_1797991488_885805.webp"
+      ],
+      "notes": [
+        "Gameplay Tools is a small ASI plugin for GTA 6 (GTA VI) on the PC build that combines three handy features: quick meditation, RydeMe rides requested straight from the map and extra headlight range at night. It runs through ViceHook ; press Ctrl + 8 to open its settings."
+      ],
+      "features": [
+        "Ride from the map (RydeMe) : set a waypoint and hold T (Xbox Y, PlayStation △) for one second. The map closes automatically and RydeMe requests a standard ride without opening your phone. If a driver is already on the way, a new request cancels the previous booking first and uses your current waypoint. Map rides are on by default; turn them off under RydeMe → Enable map rides.",
+        "Extra lighting (beta) : lights up more of the road and both shoulders at night. It works with low and high beams and turns off when you switch off the headlights or leave the driver's seat. It is off by default: under Vehicle Lights set Extra lighting to a level from 1 to 10; higher levels shine brighter and farther. Active from 19:00 to 06:00 game time.",
+        "Quick Meditation : enter a meditation spot, wait for Quick Finish in the lower-right corner and hold E (Xbox X, PlayStation □) for one second, or press Ctrl + 0. The game plays the ending animation and grants the usual rewards.",
+        "The menu lets you change shortcuts, move the meditation prompt or restore defaults. Settings are saved to mods/gameplay-tools.ini.",
+        "Menu controls",
+        "Ctrl + 8: open the menu.",
+        "Up and down arrows to select, left and right to adjust (D-pad on a controller).",
+        "Enter (A / ×): confirm, expand or collapse a group; Esc (B / ○): back or close.",
+        "The menu starts in Simplified Chinese: press Ctrl + 8, expand 通用设置 (General), select 语言 / Language and press left or right to switch to English. RydeMe and Quick Meditation prompts use Xbox button labels; on PlayStation controllers press □ for X and △ for Y."
+      ],
+      "installation": [
+        "Install ViceHook following its guide and enable native mods in your launcher.",
+        "Extract gameplay-tools.asi from the archive into the launcher's mods folder.",
+        "Start the game and look for the Gameplay Tools notification.",
+        "To update, replace the ASI file; your configuration is kept. Tested on Windows x64 with GTA VI Xbox Series 1.0.2.1, Vodka and ViceHook 0.20.0.",
+        "If the extra lighting flickers, open and close the radio wheel without changing stations; if it continues, turn Extra lighting off."
+      ],
+      "credits": [
+        "Gameplay Tools is a project by Rxdey . ViceHook provides plugin loading, input and rendering; vehicle and lighting IDs come from the ScriptHook VI NativeDB (CC BY 4.0) via the ViceHook SDK. SixNG helped the author verify game scripts."
+      ]
+    },
+    {
+      "id": "251042",
+      "url": "https://libertycity.net/files/gta-6/251042-lpd-police-bodycam-mod.html",
+      "name": "LPD Police Bodycam Mod",
+      "description": "Download LPD Police Bodycam Mod for GTA 6. A standalone VISE plugin that brings realistic police body-camera footage to GTA VI. Features: Multiple camera mounts — chest, helmet, and shoulder-mounted perspectives, each with different positioning and field of view. Realistic fisheye lens — ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lpd-police-bodycam-mod_1797989308_212946.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lpd-police-bodycam-mod_1797989751_839451.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lpd-police-bodycam-mod_1797989308_366787.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lpd-police-bodycam-mod_1797989308_911610.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lpd-police-bodycam-mod_1797989308_356512.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lpd-police-bodycam-mod_1797989751_11482.webp"
+      ],
+      "notes": [
+        "A standalone VISE plugin that brings realistic police body-camera footage to GTA VI."
+      ],
+      "features": [
+        "Multiple camera mounts — chest, helmet, and shoulder-mounted perspectives, each with different positioning and field of view.",
+        "Realistic fisheye lens — wide-angle distortion modeled after real police body cameras.",
+        "Analog video effects — grain, scanlines, signal interference, glitches, image tearing, snow, and video roll.",
+        "Recording overlay — timestamp, police unit identification, and yellow body-camera emblem.",
+        "Dynamic signal loss — gunfire, damage, wanted levels, and environmental interference affect video quality.",
+        "Customizable settings — adjust fisheye strength, corner shading, signal intensity, glitches, overlays, and camera types.",
+        "In-game menu — configure camera settings without leaving the game."
+      ],
+      "controls": [
+        "F2 | Toggle body camera",
+        "M | Open / close settings menu",
+        "Arrow Keys | Navigate settings",
+        "Enter | Toggle or reset",
+        "Esc | Close menu",
+        "Controls can be customized through bodycam.ini."
+      ],
+      "compatibility": [
+        "GTA VI",
+        "VODKA / ViceHook / VISE",
+        "DX12 receiver component",
+        "LeonidaFPV drone mod compatibility",
+        "Note: This is a work in progress. Expect bugs.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251029",
       "url": "https://libertycity.net/files/gta-6/251029-modesty-blur-or-censor-bars-over.html",
       "name": "Modesty — Blur or Censor Bars over Nudists, Dancers and Women [ViceHook]",
