@@ -1,6 +1,169 @@
 {
   "rows": [
     {
+      "id": "251090",
+      "url": "https://libertycity.net/files/gta-6/251090-vipers-tattoos-for-lucia.html",
+      "name": "Viper’s Tattoos for Lucia",
+      "description": "Download Viper’s Tattoos for Lucia for GTA 6. Viper’s Tattoos for Lucia is a GTA VI mod that allows you to apply Viper’s tattoos to Lucia. The script has been tested using Vodka and ViceHook. The mod can be enabled or disabled with a single press, while Lucia’s existing tattoos are preserved...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tatuirovki-vajjper-dlja-ljusii_1798021767_880602.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tatuirovki-vajjper-dlja-ljusii_1798021767_315353.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tatuirovki-vajjper-dlja-ljusii_1798021767_616100.webp"
+      ],
+      "notes": [
+        "Viper’s Tattoos for Lucia is a GTA VI mod that allows you to apply Viper’s tattoos to Lucia. The script has been tested using Vodka and ViceHook. The mod can be enabled or disabled with a single press, while Lucia’s existing tattoos are preserved and can be layered underneath the new ones. Press F8 to apply the tattoos. If you prefer a different key, you can change the hotkey at the bottom of main.lua. Additional options are available through ViceMenu → Lua mods → Viper’s Tattoos . The Read keys (calibration) option reads the equipped parts and records the exact tattoo key. Apply tattoos to Lucia applies the tattoos, while Remove tattoos removes them. This gives you convenient control over the tattoos without permanently losing Lucia’s original ones."
+      ],
+      "installation": [
+        "Install ViceHook through your Vodka launcher and make sure ViceMenu is also installed.",
+        "Extract the archive and move the viper-tattoos-lucia folder into the mods directory inside your Vodka folder. It should be placed alongside ViceMenu.asi.",
+        "Alternatively, you can install the script directly from the ZIP archive through ViceMenu.",
+        "Launch the game. The mod will appear in ViceMenu under the Lua mods section."
+      ],
+      "controls": [
+        "F8 — apply tattoos to Lucia.",
+        "Read keys (calibration) — read the equipped tattoo keys.",
+        "Apply tattoos to Lucia — apply the tattoos.",
+        "Remove tattoos — remove the tattoos."
+      ]
+    },
+    {
+      "id": "251089",
+      "url": "https://libertycity.net/files/gta-6/251089-fire-without-screen-shake-no-firing.html",
+      "name": "Fire without screen shake — No Firing Shake or Bullet Spread",
+      "description": "Download Fire without screen shake — No Firing Shake or Bullet Spread for GTA 6. Fire without screen shake is a standalone GTA VI mod that removes unwanted visual effects and improves shooting accuracy. It disables firing camera recoil, HUD reticle shake, reticle bloom and bullet spread. All functions are divided into three i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fire-without-screen-shake-udalenie_1798023921_882842.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fire-without-screen-shake-udalenie_1798023921_844028.webp"
+      ],
+      "notes": [
+        "Fire without screen shake is a standalone GTA VI mod that removes unwanted visual effects and improves shooting accuracy. It disables firing camera recoil, HUD reticle shake, reticle bloom and bullet spread. All functions are divided into three independent modules, each of which can be enabled or disabled separately. The first module, Super Accuracy, removes muzzle climb during sustained fire, keeps the reticle at its minimum size and prevents bullets from scattering randomly away from the aiming point. The second module, No Screen Shake, removes camera kick and sway caused by firing while keeping the field of view stable. The third module, No Reticle Shake, eliminates horizontal and vertical HUD reticle movement, preventing the crosshair from bouncing during sustained fire. All three modules are enabled by default. The mod works independently through the LMB launcher's built-in mods directory and does not require Menyoo or any additional files from other modifications. The in-game menu and startup notification automatically follow the Windows display language: Simplified and Traditional Chinese are supported, while English and all other system languages use the English interface.",
+        "The mod was built for GTA VI 1.0.2.1 with LMB 0.8.1. Game or launcher updates may change function addresses and break compatibility. Remove the mod before updating.",
+        "Works alongside vanilla Menyoo DX12 4.3.2. Menyoo uses F7, while this mod uses Space + T.",
+        "Menyoo's no_recoil_perfect_acc partially overlaps with the Super Accuracy module. If the combined effect feels unnatural, disable one of the features.",
+        "Intended for single-player and offline use only. Do not use in online or competitive environments.",
+        "Back up your saves and the mods directory before installation.",
+        "If the menu does not open, make sure the game window is in the foreground and hold Space + T together for approximately 0.2 seconds. Check FireWithoutScreenShake.log for hook failures.",
+        "Uninstallation: Close the game and delete the following files from the mods directory:",
+        "FireWithoutScreenShake.dll",
+        "FireWithoutScreenShake.ini",
+        "FireWithoutScreenShake.log"
+      ],
+      "features": [
+        "Removes muzzle climb during sustained fire.",
+        "Prevents reticle bloom while shooting.",
+        "Eliminates bullet spread and random deviation from the aiming point.",
+        "Removes firing camera kick, sway and shake.",
+        "Keeps the field of view (FOV) stable while firing.",
+        "Eliminates horizontal and vertical HUD reticle movement.",
+        "Three independent modules with individual toggles.",
+        "All modules enabled by default.",
+        "Saves settings to an INI configuration file.",
+        "Automatically loads saved settings on the next launch.",
+        "Compatible with vanilla Menyoo DX12 4.3.2."
+      ],
+      "controls": [
+        "Space + T — open or close the mod menu.",
+        "Up / Down — select a module.",
+        "Left / Right or Enter — toggle the selected module.",
+        "1 / 2 / 3 — quickly toggle the corresponding module.",
+        "Esc — close the menu."
+      ],
+      "configuration": [
+        "Settings are stored in mods\\FireWithoutScreenShake.ini:",
+        "recoil_spread=true — Super Accuracy: removes muzzle climb, reticle bloom and bullet spread.",
+        "screen_shake=true — No Screen Shake: removes camera shake and stabilizes FOV.",
+        "reticle_shake=true — No Reticle Shake: removes HUD reticle sway.",
+        "Set a value to true to enable the feature or false to disable it. If the INI file is missing, the mod automatically generates a default configuration with all three modules enabled. Changes are saved immediately."
+      ],
+      "installation": [
+        "Requirements: GTA VI version 1.0.2.1 and LMB 0.8.1.",
+        "Completely close the game, launcher and larp.exe process.",
+        "Extract the archive.",
+        "Copy both files into your launcher's mods directory:",
+        "FireWithoutScreenShake.dll",
+        "FireWithoutScreenShake.ini",
+        "Launch the game and enter the game world.",
+        "On the first run, a startup notification will appear at the top of the screen for approximately 8 seconds, displaying the author information and menu shortcut.",
+        "Hold Space + T to open the mod menu.",
+        "On the first launch, FireWithoutScreenShake.log will also be created in the mods directory."
+      ]
+    },
+    {
+      "id": "251094",
+      "url": "https://libertycity.net/files/gta-6/251094-carsleep-sleep-on-the-back-seat-of-your.html",
+      "name": "CarSleep — Sleep on the Back Seat of Your Car and Pick a Wake-Up Time [ViceHook]",
+      "description": "Download CarSleep — Sleep on the Back Seat of Your Car and Pick a Wake-Up Time [ViceHook] for GTA 6. CarSleep is a lightweight C++ ASI plugin for the GTA 6 (GTA VI) PC build under VODKA or larp with ViceHook that lets you rest and sleep on the back seat of your car. Walk up to a rear door, get in the back, pick the time to sleep until, and your ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsleep-sleep-on-the-back-seat-of-your_1798027225_633619.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsleep-sleep-on-the-back-seat-of-your_1798027225_626888.webp"
+      ],
+      "notes": [
+        "CarSleep is a lightweight C++ ASI plugin for the GTA 6 (GTA VI) PC build under VODKA or larp with ViceHook that lets you rest and sleep on the back seat of your car. Walk up to a rear door, get in the back, pick the time to sleep until, and your character wakes up rested. This is the first release, 0.1.0."
+      ],
+      "features": [
+        "Rear-seat detection : works at either rear door of a stationary, unlocked, driverless vehicle that has a back seat (3+ seats and 2+ doors).",
+        "Your own cars only : your registered and personal vehicles plus your last-used vehicle (the one the game marks with the grey stolen-vehicle map marker). Locked and random parked NPC cars are ignored.",
+        "Animations : your character takes the nearest free rear seat with the real door-opening animation, falls asleep seated (both Jason and Lucia) and sits back upright on waking.",
+        "A game-styled sleep dialog : a bottom-right clock with the live in-game time, the game's own context prompts and an ALARM switcher with gamepad or keyboard key icons. The default wake-up time follows the time of day: Morning 07:00, Noon 12:00, Evening 19:00, Night 00:00. The dialog hides when you open the pause menu, settings or map and closes right after you wake up.",
+        "Time skip and recovery : the clock advances to the chosen time and your health, stamina and focus are restored.",
+        "All 13 game languages built in: the mod detects the game language live, including 12h/24h clock format, with no separate language files.",
+        "A single .asi file with no external dependencies."
+      ],
+      "controls": [
+        "Get in the back seat (standing at a rear door): A / Cross on a gamepad, E on the keyboard.",
+        "Change the wake-up time (ALARM): D-Pad Up / Down or Arrow Up / Down.",
+        "Go to sleep (SLEEP UNTIL…): A / Cross, E, Enter or the key shown in the game prompt.",
+        "Cancel and leave the back seat (BACK): B / Circle, Backspace or the prompt key."
+      ],
+      "installation": [
+        "Install ViceHook 0.16.0 or newer (the author tested it on 0.29.2).",
+        "Copy CarSleep.asi into your mods folder next to ViceHook.dll (for example %LOCALAPPDATA%\\vodka\\mods or %LOCALAPPDATA%\\larp\\mods).",
+        "Start the game, or press Insert in game to hot-reload plugins.",
+        "The mod writes a log to CarSleep.log next to ViceHook.log, which helps if a car is not detected. The author plans a sky camera transition during the time skip, a sleep-deprivation reset like sleeping in a bed, and an .ini for hotkeys and detection radius."
+      ],
+      "credits": [
+        "CarSleep is a project by eeoonf (MIT License). It uses the ViceHook SDK (MIT) and the GTA VI NativeDB (CC BY 4.0)."
+      ]
+    },
+    {
+      "id": "251088",
+      "url": "https://libertycity.net/files/gta-6/251088-rubber-ammo-rubber-rounds-in-freeroam.html",
+      "name": "Rubber Ammo — Rubber Rounds in Freeroam",
+      "description": "Download Rubber Ammo — Rubber Rounds in Freeroam for GTA 6. Rubber Ammo is a GTA VI mod that allows you to use rubber rounds in Freeroam. In the original game, this ammunition is only available during certain story missions, but this modification makes it accessible during regular gameplay. Switching betw...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rubber-ammo-rezinovye-patrony-v_1798021393_491748.webp"
+      ],
+      "notes": [
+        "Rubber Ammo is a GTA VI mod that allows you to use rubber rounds in Freeroam. In the original game, this ammunition is only available during certain story missions, but this modification makes it accessible during regular gameplay. Switching between lethal and rubber ammunition is handled through the game's standard weapon wheel using its built-in ammo selection feature. The mod uses native game functions and never overrides your selection on the weapon wheel. Both Jason and Lucia are supported. You can choose which weapons receive rubber rounds, configure the amount of ammunition or enable an unlimited supply. Manual ammunition switching through the mod menu is also available, along with an optional hotkey. This is a useful option for players who want to deal with enemies non-lethally while keeping the familiar weapon controls."
+      ],
+      "features": [
+        "Use rubber rounds in Freeroam.",
+        "Switch between lethal and rubber ammunition through the standard weapon wheel.",
+        "Uses the game's built-in ammunition switching functionality.",
+        "Never overrides your selected ammunition type.",
+        "Works with both Jason and Lucia.",
+        "Choose which weapons receive rubber rounds.",
+        "Configure the amount of available ammunition.",
+        "Optional unlimited rubber ammunition.",
+        "Manual switching through the menu, with an optional hotkey.",
+        "Supported Weapons:",
+        "Pistols: Girardi ES9, Klose K17, Scorpio Nipper .38.",
+        "Rifles: Duke 556, Laird 350.",
+        "Additional compatibility: Girardi ES18 and Klose K17 MCD should also work, but this has not been fully confirmed."
+      ],
+      "installation": [
+        "Requirements: Kerosene version 0.13.5 or later. ViceHook is included with the Kerosene download.",
+        "Install Kerosene and make sure ViceHook is installed.",
+        "Extract the mod archive.",
+        "Copy RubberAmmo.asi into your mods folder, next to Kerosene.asi and ViceHook.dll.",
+        "Start the game. If it is already running, press Insert to reload plugins.",
+        "Open the Kerosene menu and navigate to Addons > Rubber Ammo .",
+        "Enable Rubber Rounds in Wheel .",
+        "Equip a supported weapon, open the weapon wheel and use the on-screen prompt to switch ammunition.",
+        "Uninstallation: Select lethal ammunition through the weapon wheel before closing the game and deleting RubberAmmo.asi."
+      ]
+    },
+    {
       "id": "251086",
       "url": "https://libertycity.net/files/gta-6/251086-panic-spread-contagious-crowd-panic.html",
       "name": "Panic Spread — Contagious Crowd Panic Script",
