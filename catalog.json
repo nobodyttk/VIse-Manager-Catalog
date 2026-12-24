@@ -1,6 +1,108 @@
 {
   "rows": [
     {
+      "id": "251199",
+      "url": "https://libertycity.net/files/gta-6/251199-gta-6-mod-manager-install-and-update.html",
+      "name": "GTA 6 Mod Manager — Install and Update Mods from GitHub, Profiles and Broken Mod Finder [Windows, Linux]",
+      "description": "Download GTA 6 Mod Manager — Install and Update Mods from GitHub, Profiles and Broken Mod Finder [Windows, Linux] for GTA 6. GTA 6 Mod Manager is a desktop app for Windows and Linux that finds, installs and updates GTA 6 (GTA VI) mods hosted on GitHub. It works with the mod folders of the PC build: the launcher&#039;s root, mods , plugins and scripts , including launchers t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-mod-manager-install-and-update_1798084870_830299.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-mod-manager-install-and-update_1798084870_535408.webp"
+      ],
+      "notes": [
+        "GTA 6 Mod Manager is a desktop app for Windows and Linux that finds, installs and updates GTA 6 (GTA VI) mods hosted on GitHub. It works with the mod folders of the PC build: the launcher's root, mods , plugins and scripts , including launchers that keep mods in bin/mods ."
+      ],
+      "features": [
+        "Add a mod by pasting a link to its repository (or owner/name), then install, update, roll back, disable or uninstall it.",
+        "Install mods you downloaded yourself: .zip, .7z, .rar and other packed files, loose files or a whole folder; these can be disabled, updated, rolled back and uninstalled too.",
+        "Find mods you already have installed: files that belong together are grouped, and the app checks whether they need updates.",
+        "Automatic checks for mod and app updates every half hour and when you come back to the window, without pop-ups; can be turned off in Settings.",
+        "If you update a mod by hand, the app compares its files with the releases and corrects the version by itself.",
+        "Skip an update you don't want and bring it back later.",
+        "Choose which folder each file goes into.",
+        "Turn all off switches every mod off with one press (for example after a game update) and back on again; mods that were off stay off.",
+        "Profiles save sets of mods you can switch between.",
+        "Find broken mod helps when the game crashes: the app turns off part of your mods, you try the game and say whether it's fixed, and after a few rounds it knows which mod is to blame.",
+        "Share saves your mod list as a small file a friend can open to install the same mods (private mods and mods added from your PC are left out).",
+        "Play opens the launcher you picked and tells you first if mods have updates.",
+        "Drag packed files, files, folders or shared lists onto the window, read each mod's release notes in the app, and update the app itself with one click.",
+        "The app only copies files: it never runs anything it downloads apart from its own updates, and Play only opens the launcher you chose. Neither the launcher nor the game is included."
+      ],
+      "installation": [
+        "Windows: extract GTA6ModManager.exe anywhere and double-click it.",
+        "Linux: extract GTA6ModManager-linux.tar.gz and run GTA6ModManager inside it (64-bit Intel and AMD PCs).",
+        "On first start, pick your launcher's main folder.",
+        "Portable use: create a folder named GTA6ModManager-data next to the program before you first open it, and everything is saved there. Otherwise data is kept in %LOCALAPPDATA%\\GTA6ModUpdater (Windows) or ~/.local/share/gta6-mod-updater (Linux).",
+        "Optionally add a GitHub token in Settings (or set GITHUB_TOKEN): it raises the limit from 60 to 5,000 checks an hour, is stored only on your computer and is sent only to GitHub. Settings > Help fills in a bug report for you and first removes your token, user name, folder locations and the names of private mods from the log; nothing is sent until you submit it."
+      ],
+      "credits": [
+        "GTA 6 Mod Manager is a project by wildhalfling22 (MIT license). The app includes 7-Zip by Igor Pavlov (GNU LGPL with the unRAR restriction) for opening .7z and .rar files, and tkdnd by George Petasis from the tkinterdnd2 package for dropping files on the window."
+      ]
+    },
+    {
+      "id": "251124",
+      "url": "https://libertycity.net/files/gta-6/251124-aviator-realistic-helicopter-physics.html",
+      "name": "AVIator: Realistic Helicopter Physics Engine, TCAS & Failures",
+      "description": "Download AVIator: Realistic Helicopter Physics Engine, TCAS & Failures for GTA 6. AVIator is a realistic helicopter mod for GTA 6. It replaces the game&#039;s helicopter handling with a rotor flight model: mass, momentum, torque, wind and engine failures. New in 0.19.2: - Fixed: in big helicopters like the Cargobob, the field of vi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistic-helicopter-physics_1798045626_345118.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistic-helicopter-physics_1798045626_108352.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistic-helicopter-physics_1798045626_787541.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistic-helicopter-physics_1798045626_694257.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistic-helicopter-physics_1798045626_730813.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistic-helicopter-physics_1798045626_70727.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviator-realistic-helicopter-physics_1798045626_94771.webp"
+      ],
+      "notes": [
+        "AVIator is a realistic helicopter mod for GTA 6. It replaces the game's helicopter handling with a rotor flight model: mass, momentum, torque, wind and engine failures.",
+        "New in 0.19.2:",
+        "- Fixed: in big helicopters like the Cargobob, the field of view and the eye position now work in first person",
+        "- Fixed: after a plugin reload in first person, the phone can switch to first person again",
+        "- The preset \"Real life\" also switches on first person and the cold start (since 0.19.1)",
+        "If the outside view shakes with AVIator's camera vibration at 0 %, that is the game's own camera shake. You can switch it off in the game's camera settings, under Comfort.",
+        "New in 0.19.0:",
+        "- First person from the pilot's seat, with adjustable field of view and eye position",
+        "- Full gamepad support: sticks and triggers are read directly",
+        "- Rotors and tails really come off, and gunfire can break the helicopter's systems",
+        "- Cold start and shutdown by hand, if you switch it on",
+        "- Vibration in the camera and the gamepad, thin air at height, passenger weight"
+      ],
+      "features": [
+        "- Flight model for all nine helicopters, with presets from arcade to real life",
+        "- Glass cockpit, metric or in knots and feet",
+        "- Cockpit voice, obstacle radar and traffic warnings (TCAS)",
+        "- Landing guidance to your map waypoint, with a score",
+        "- Failures such as tail rotor, engine, hydraulics and a real engine fire, and help with landing without an engine",
+        "- Fuel, engine heat, wind, rain, ice and birds; each can be switched off",
+        "- Auto hover on a key, off until you press it",
+        "- Every setting in an in-game menu, with a switch for every sound"
+      ],
+      "requirements": [
+        "- GTA 6, build 1.0.2.1",
+        "- ViceHook 0.3.2 or newer: https://github.com/0x000NULL/vicehook"
+      ],
+      "installation": [
+        "1. Install ViceHook.",
+        "2. Unpack the archive into the folder that contains ViceHook.dll, so that AVIator.asi and the AVIator folder are next to it.",
+        "3. Start the game, get into a helicopter and press F1 for the settings.",
+        "Updating: keep your own AVIator/AVIator.ini to keep your settings.",
+        "To uninstall, delete AVIator.asi and the AVIator folder.",
+        "Keys:",
+        "F1 — settings menu",
+        "F2 — flight display: both panels, left only, off",
+        "F3 — AVIator physics on or off",
+        "B — auto hover",
+        "N — first person",
+        "End — test the next failure, press again to repair",
+        "Home — practise an engine failure (from 80 m up)",
+        "Page Up — next step of the cold start, if switched on",
+        "Gamepad — hold LB + RB, then A for auto hover, B for first person, d-pad down for the menu. LB and RB alone are the pedals, so LB doesn't open the weapon wheel.",
+        "Source code and bug reports: https://github.com/larrys-systems/AVIator",
+        "AVIator is an unofficial fan project and contains no game files. ViceHook is by Ethan Aldrich.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251194",
       "url": "https://libertycity.net/files/gta-6/251194-volumetric-drift-smoke-true-3d.html",
       "name": "Volumetric Drift Smoke — True 3D-Simulated Tyre Smoke for Drifts and Burnouts [LMB, VISE]",
