@@ -1,6 +1,176 @@
 {
   "rows": [
     {
+      "id": "251268",
+      "url": "https://libertycity.net/files/gta-6/251268-leonida-forge-ps5-save-editor-without-a.html",
+      "name": "Leonida Forge — PS5 Save Editor Without a Jailbreak: Money, Guns, Clothes, Cars and Garages",
+      "description": "Download Leonida Forge — PS5 Save Editor Without a Jailbreak: Money, Guns, Clothes, Cars and Garages for GTA 6. Leonida Forge is a story save editor for GTA 6 (GTA VI) on PS5: fill the bank, own every gun and every garment, change plates and rims, and add cars to your garages. The PS5 doesn&#039;t need a jailbreak: saves are moved and decrypted with the free Ga...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-forge-ps5-save-editor-without-a_1798127914_551698.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-forge-ps5-save-editor-without-a_1798127914_519359.webp"
+      ],
+      "notes": [
+        "Leonida Forge is a story save editor for GTA 6 (GTA VI) on PS5: fill the bank, own every gun and every garment, change plates and rims, and add cars to your garages. The PS5 doesn't need a jailbreak: saves are moved and decrypted with the free GarlicTransfer and the GarlicSaves service. The editor runs on a PC (Windows, or macOS and Linux with Python) and opens in your browser."
+      ],
+      "features": [
+        "Money and items : set the bank balance (up to $500,000, the most the account holds), fill health items and ammo to the limit for Lucia and Jason, change a single item.",
+        "Cars : change plates and parts, rims, remove trackers, park new cars in free garage spots, get garages.",
+        "Guns : add guns and attachments, change finishes, fit parts.",
+        "Clothes : own every garment in every color in the wardrobes and shops, make and save outfits, change hair, add tattoos.",
+        "Look inside : search every item and stat, and compare two saves.",
+        "Every edit goes into a copy, is listed and can be undone. A health check runs after each one and refuses an edit that would leave the save in a state the game never writes.",
+        "Each edit is marked tested on a PS5, writes the same data as Save Garage's PS5-tested edit, or not tested yet. The bank, health items and ammo, plates, rims, finishes, garments, hair, tattoos and gun parts are tested on a PS5; adding cars, garages and some other edits are not tested yet.",
+        "An example save to try it on without your own."
+      ],
+      "installation": [
+        "Windows: unpack the archive and double-click Start Leonida Forge . It opens in your browser; Python is inside, nothing to install. The exe isn't signed, so Windows may warn you: choose More info, then Run anyway.",
+        "In GarlicTransfer, sign in to GarlicSaves (the PS5 and the PC must be on the same network), download every GTA VI save under PS5 to PC and keep a copy: this is your way back.",
+        "Under Encrypt / Decrypt, decrypt the slot you want (SARC0013 is slot 13) and open the zip you get in Leonida Forge.",
+        "When done, press Save for PS5 , encrypt the zip in GarlicTransfer (Save & encrypt), delete every GTA VI save on the PS5, upload the slots under PC to PS5 (leave out Player), then start Data Transfer from GarlicTransfer on the PS5.",
+        "Story mode only; it can't touch GTA Online. An edited save can fail to load, so keep your backup. Don't share your saves: they hold your PlayStation account ID. The only thing the editor asks the internet is the length of the GarlicSaves queue, and only when you press that button."
+      ],
+      "credits": [
+        "Leonida Forge is a project by Arelian (GNU GPL 3), a modified version of Save Garage by NotHGM, whose tables of cars, parts, guns and clothes it ships. The PS5 commands follow GarlicTransfer by earthonion, some car builds come from the SaveRift contributors and Neon Tide, and the Barlow typeface is by Jeremy Tribby."
+      ]
+    },
+    {
+      "id": "251266",
+      "url": "https://libertycity.net/files/gta-6/251266-chapter-1-forever-stay-in-chapter-1.html",
+      "name": "Chapter 1 Forever — stay in Chapter 1 with unlocked content",
+      "description": "Download Chapter 1 Forever — stay in Chapter 1 with unlocked content for GTA 6. Chapter 1 Forever lets you stay in Chapter 1 of GTA VI story mode and live in Jason&#039;s house in Key Lento while using features normally locked until much later in the story. It also comes with the optional VC Network: The Vice City Phone Overhaul ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chapter-1-forever-igra-v-glave-1-s_1798127343_173752.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chapter-1-forever-igra-v-glave-1-s_1798127343_391082.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chapter-1-forever-igra-v-glave-1-s_1798127343_853958.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chapter-1-forever-igra-v-glave-1-s_1798127343_171003.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chapter-1-forever-igra-v-glave-1-s_1798127343_373690.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chapter-1-forever-igra-v-glave-1-s_1798127343_432878.webp"
+      ],
+      "notes": [
+        "Chapter 1 Forever lets you stay in Chapter 1 of GTA VI story mode and live in Jason's house in Key Lento while using features normally locked until much later in the story. It also comes with the optional VC Network: The Vice City Phone Overhaul 1.4 beta mod.",
+        "Key Features:",
+        "The main story stops in Chapter 1 on purpose: the Feng Shui mission is removed, so Lucia never calls or moves in, and later story missions do not trigger.",
+        "Confirmed working in game: banks and ATMs are open.",
+        "Confirmed working in game: your BuckMe account works, and you start with $5,000 in cash.",
+        "Confirmed working in game: BuckMe, RydeMe, Scooter Bros, and Vice City Real Estate appear on your phone (with garages listed in Vice City Real Estate).",
+        "Confirmed working in game: strangers and side missions open up as you explore.",
+        "Confirmed working in game: Jason's house stays the way it is in Chapter 1, including Dolores and her tank.",
+        "Included but not yet confirmed in game: every gun for sale at gun stores (you still pay for them).",
+        "Included but not yet confirmed in game: taking a RydeMe ride or using Scooter Bros.",
+        "Included but not yet confirmed in game: fences, robberies, and later tools.",
+        "Included but not yet confirmed in game: races and better prices from Mo and Randy.",
+        "Included but not yet confirmed in game: Lucia staying away permanently (nobody has played past that point yet).",
+        "VC Network (optional): buy homes, cars, boats, and businesses, hire bodyguards, text friends, change the weather, gamble, and more (includes a built-in Help app)."
+      ],
+      "requirements": [
+        "Your own copy of GTA VI build 1.0.2.1 (1794606036) — on any other build the phone apps and bank account will not work.",
+        "VODKA with native mods turned on.",
+        "ViceHook 0.31.0 (a copy is included in the zip).",
+        "A save in Chapter 1 (on a later chapter the mod does nothing useful).",
+        "Offline story mode only."
+      ],
+      "installation": [
+        "Close the game and back up your saves.",
+        "Remove any other PandaMart file (phonemod*.dll or phonemod.asi) from your mods folder so two copies do not conflict.",
+        "Copy the mods folder from the zip into the folder containing vodka.exe and merge folders when prompted (if you already have VC Network, skip pandamart.ini to keep your own prices).",
+        "Check ViceHook.dll in your mods folder: if missing, copy it from «ViceHook 0.31.0»; if older than 0.31.0, replace it; if the same or newer, keep yours (you should only have one ViceHook.dll).",
+        "In VODKA's Mods tab, enable FakeChapter5.dll, ViceHook.dll, phonemod-v7.dll, and casino.dll.",
+        "If you only want Fake Chapter 5 without VC Network, copy only FakeChapter5.dll, FakeChapter5.ini, and ViceHook.dll.",
+        "Load your spare Chapter 1 save, wait about 30 seconds, open and close your phone, wait a few seconds, and open it again so the new apps appear.",
+        "Drive around to unlock strangers and missions, then save the game to keep everything.",
+        "Notes and Known Issues:",
+        "Use a spare Chapter 1 save: this mod modifies your save permanently, and removing it later does not undo the change or bring back Feng Shui and later story missions on the same save.",
+        "If the apps are missing after loading a save, close the phone and open it again.",
+        "This is a beta release and some features have not been tested in game yet.",
+        "If «Meet Cal» shows up on your map, do not start it and please report it."
+      ]
+    },
+    {
+      "id": "251267",
+      "url": "https://libertycity.net/files/gta-6/251267-vc-network-the-vice-city-phone-overhaul.html",
+      "name": "VC Network: The Vice City Phone Overhaul — expanded phone network",
+      "description": "Download VC Network: The Vice City Phone Overhaul — expanded phone network for GTA 6. This mod adds the VC Network to the in-game phone in GTA VI story mode, letting you manage a wide range of city activities directly from the device. It is made exclusively for the unofficial VODKA PC port and is intended for offline play only. Ke...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vc-network-the-vice-city-phone-overhaul_1798127553_950657.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vc-network-the-vice-city-phone-overhaul_1798127553_398481.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vc-network-the-vice-city-phone-overhaul_1798127553_328980.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vc-network-the-vice-city-phone-overhaul_1798127553_989161.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vc-network-the-vice-city-phone-overhaul_1798127553_200953.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vc-network-the-vice-city-phone-overhaul_1798127553_128738.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vc-network-the-vice-city-phone-overhaul_1798127553_267330.webp"
+      ],
+      "notes": [
+        "This mod adds the VC Network to the in-game phone in GTA VI story mode, letting you manage a wide range of city activities directly from the device. It is made exclusively for the unofficial VODKA PC port and is intended for offline play only.",
+        "Key Features:",
+        "Texting characters: Mandy, Cal, Dunk, and Vicki reply, come hang out, and fight beside you; insulting Lucia makes her come looking for you.",
+        "Drug runs for Pete through the swamp at night, with cops and airboats chasing you.",
+        "Drug businesses: buy the location, keep it supplied, and sell the goods at the Key Lento garage.",
+        "Hiring Merryweather, ranging from a single watchman to a black ops team.",
+        "Weather control, including hurricanes that flood the streets.",
+        "Buying, renting out, and selling property on Shillow.",
+        "Buying cars and boats, with the option to have your boats placed in the water near you.",
+        "Casino gambling: slots, roulette, cards, and horses.",
+        "Banking at the Bank of Hialeah, where your earnings are deposited and your purchases are paid from.",
+        "Made for VODKA only; it has not been tested on LARP or other builds, where the phone pages may look different or fail to appear."
+      ],
+      "configuration": [
+        "Prices and toggles are located in mods/pandamart.ini."
+      ],
+      "requirements": [
+        "Your own copy of GTA VI build 1794606036 (offline story mode only).",
+        "VODKA with native mods turned on.",
+        "The built mod files (phonemod-v7.dll, casino.dll, pandamart.ini, and the catalog folder), as the source repository alone is not ready to play."
+      ],
+      "installation": [
+        "Close the game and back up your saves.",
+        "Turn on native mods in VODKA.",
+        "Remove any other PandaMart DLL from the mods folder.",
+        "Copy the mod's mods folder into the directory containing vodka.exe.",
+        "Enable phonemod-v7.dll and casino.dll in VODKA's Mods tab.",
+        "Start story mode, open the phone, and choose VC Network."
+      ]
+    },
+    {
+      "id": "251263",
+      "url": "https://libertycity.net/files/gta-6/251263-revolt-bank-app-v1-advanced-banking.html",
+      "name": "Revolt Bank App V1 — Advanced Banking & Savings",
+      "description": "Download Revolt Bank App V1 — Advanced Banking & Savings for GTA 6. Revolt Bank App is a separate banking application for GTA VI, accessible directly through the in-game smartphone. It provides additional financial features alongside the existing BuckMe banking system, allowing you to keep money in an independent...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/revolt-bank-app-v1-prodvinutoe_1798122963_149138.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/revolt-bank-app-v1-prodvinutoe_1798122963_882471.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/revolt-bank-app-v1-prodvinutoe_1798122963_478280.webp"
+      ],
+      "notes": [
+        "Revolt Bank App is a separate banking application for GTA VI, accessible directly through the in-game smartphone. It provides additional financial features alongside the existing BuckMe banking system, allowing you to keep money in an independent account, transfer funds between banks and manage personal savings.",
+        "The application lets you create up to three individually named savings vaults, set financial goals and track your progress. Account statistics display deposits, withdrawals and your highest recorded balance. You can also review recent transactions and use the custom HUD to display your current Revolt balance directly on the screen while playing.",
+        "As your wealth increases, new account tiers with exclusive designs become available. There are five tiers in total:",
+        "Standard — starting tier, from $0.",
+        "Plus — from $10,000.",
+        "Premium — from $100,000.",
+        "Metal — from $500,000.",
+        "The application features a minimalist black-and-white interface. It works alongside the existing banking system without replacing BuckMe.",
+        "HUD Controls:",
+        "F9 — toggle the Revolt HUD.",
+        "Hold F9 + Arrow Keys — adjust the HUD position on the screen."
+      ],
+      "requirements": [
+        "VODKA 1.0.2.1.",
+        "VISE 0.9.7 or newer.",
+        "Phone Kit 0.3.0 and all required dependencies.",
+        "VISE Luau — must be enabled."
+      ],
+      "installation": [
+        "Install all required dependencies.",
+        "Extract the downloaded archive.",
+        "Copy the archive contents into the vodka-win64/scripts directory.",
+        "Merge folders when prompted.",
+        "Enable the required scripts in your VODKA launcher.",
+        "Launch the game and open your character's smartphone.",
+        "Important Information: This is an experimental release intended for single-player use. Back up your game saves before installation. Save persistence, HUD compatibility and the latest features are still undergoing in-game testing.",
+        "This is an unofficial fan-made modification using fictional in-game currency. It is not affiliated with Revolut or Rockstar Games."
+      ]
+    },
+    {
       "id": "251262",
       "url": "https://libertycity.net/files/gta-6/251262-enhanced-gore-bullet-dents-open-bodies.html",
       "name": "Enhanced Gore — Bullet Dents, Open Bodies with Organs and Real Dismemberment [Kerosene, vodka-rdna]",
