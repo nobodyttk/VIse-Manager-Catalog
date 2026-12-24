@@ -1,6 +1,132 @@
 {
   "rows": [
     {
+      "id": "251202",
+      "url": "https://libertycity.net/files/gta-6/251202-lamborghini-revuelto-replaces-vitello.html",
+      "name": "Lamborghini Revuelto (Replaces Vitello)",
+      "description": "Download Lamborghini Revuelto (Replaces Vitello) for GTA 6. Lamborghini Revuelto is a GTA VI vehicle replacement that swaps the original Vitello for a Lamborghini Revuelto supercar. The model features the Revuelto&#039;s body, interior, engine, and lighting. The doors, front hood, and engine cover are separate...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lamborghini-revuelto-replaces-vitello_1798088946_719133.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lamborghini-revuelto-replaces-vitello_1798088946_930067.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lamborghini-revuelto-replaces-vitello_1798088946_999561.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lamborghini-revuelto-replaces-vitello_1798088946_675832.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lamborghini-revuelto-replaces-vitello_1798088946_271081.webp"
+      ],
+      "notes": [
+        "Lamborghini Revuelto is a GTA VI vehicle replacement that swaps the original Vitello for a Lamborghini Revuelto supercar. The model features the Revuelto's body, interior, engine, and lighting. The doors, front hood, and engine cover are separate parts that can be opened and closed. The original Vitello body kit has also been adapted to fit the Revuelto body. The close-up model uses approximately 23% fewer polygons than the game's original vehicle.",
+        "Spawn name: vitello."
+      ],
+      "compatibility": [
+        "GTA VI version 1.0.2.1.",
+        "LoserWays, VODKA and LARP.",
+        "Features and limitations:",
+        "The Ducktail spoiler (spoiler_01) has been removed.",
+        "Some body kit parts may not fit perfectly against the body.",
+        "The wheels are from the original game.",
+        "Every Vitello in the city is replaced as well."
+      ],
+      "installation": [
+        "Extract the ZIP archive first. Do not run the installer from inside the archive.",
+        "Close the game and all launchers.",
+        "Double-click 1-Install.cmd.",
+        "Select the launcher you use: LoserWays, VODKA or LARP.",
+        "Choose an installation method:",
+        "[1] Game files (recommended) — writes the changes directly to the game files.",
+        "[2] Mods folder (experimental) — an alternative method that is still experimental.",
+        "Start the game and spawn the vehicle using vitello.",
+        "Uninstallation: Close the game and launcher, then double-click 2-Uninstall.cmd.",
+        "Status check: Run 3-Check.cmd.",
+        "Important: Do not delete the revuelto-backup.dat file created after installation. It is required to uninstall the modification."
+      ]
+    },
+    {
+      "id": "251203",
+      "url": "https://libertycity.net/files/gta-6/251203-mercedes-amg-c43-replaces-schafters.html",
+      "name": "Mercedes-AMG C43 (Replaces SchafterS)",
+      "description": "Download Mercedes-AMG C43 (Replaces SchafterS) for GTA 6. Mercedes-AMG C43 is a GTA VI vehicle replacement that swaps the Schafter S for a modern Mercedes-AMG C43 sedan based on the W206 generation. The car features a complete exterior and interior, distinctive AMG styling, and a panoramic sunroof. The ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mercedes-amg-c43-replaces-schafters_1798089133_474360.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mercedes-amg-c43-replaces-schafters_1798089133_425387.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mercedes-amg-c43-replaces-schafters_1798089133_867019.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mercedes-amg-c43-replaces-schafters_1798089133_787759.webp"
+      ],
+      "notes": [
+        "Mercedes-AMG C43 is a GTA VI vehicle replacement that swaps the Schafter S for a modern Mercedes-AMG C43 sedan based on the W206 generation. The car features a complete exterior and interior, distinctive AMG styling, and a panoramic sunroof. The headlights and taillights work, the front and rear glass remain clear, and the vehicle supports the game's paint colors.",
+        "Tuning parts and liveries have been refitted to the C43 body, while detail distances are matched to the original vehicle. The mod includes an installer with automatic backup and uninstall support. The installer interface is available in English and Thai.",
+        "Spawn name: schafters."
+      ],
+      "compatibility": [
+        "GTA VI version 1.0.2.1.",
+        "LoserWays, VODKA and LARP.",
+        "Tested in-game with LoserWays 1.5.0.",
+        "Known limitations:",
+        "Not all tuning parts and liveries have been tested in-game.",
+        "Liveries do not appear on the sunroof or mirrors.",
+        "All tuned bonnet options display the standard C43 bonnet.",
+        "The factory lip spoiler and off-road bumper inserts are not displayed.",
+        "The wheels, steering wheel and multimedia screen pictures remain from the Schafter.",
+        "Every Schafter S in the city is replaced as well."
+      ],
+      "installation": [
+        "Extract the ZIP archive. Do not run the installer from inside the archive.",
+        "Close the game and launcher.",
+        "Run 1-Install.cmd.",
+        "Select your launcher: LoserWays, VODKA or LARP.",
+        "Choose an installation method:",
+        "[1] Game file (recommended) — modifies the game files directly. One installation works with every launcher using the same game folder.",
+        "[2] Mods folder (experimental) — leaves the original game files untouched. This method has not yet been tested in-game.",
+        "Start the game and spawn the vehicle using schafters.",
+        "Uninstallation: Close the game, run 2-Uninstall.cmd, and select the same launcher used during installation.",
+        "Status check: Run 3-Check.cmd. This utility checks the installation status without modifying any game files.",
+        "Important:",
+        "When using method [1] Game file , keep c43-backup.dat. It is required for uninstallation.",
+        "Method [1] only works if levels.rpf is exactly 76,155,065,056 bytes . If the file size differs, the installer will stop without making any changes.",
+        "If an older version of the mod is installed, run its own 2-Uninstall.cmd before installing the new version."
+      ]
+    },
+    {
+      "id": "251205",
+      "url": "https://libertycity.net/files/gta-6/251205-2021-dodge-durango-police-interceptor.html",
+      "name": "2021 Dodge Durango Police Interceptor [Add-On]",
+      "description": "Download 2021 Dodge Durango Police Interceptor [Add-On] for GTA 6. 2021 Dodge Durango Police Interceptor is a police SUV for GTA VI based on the 2021 Dodge Durango. It is provided as a standalone vehicle and is designed for police-related gameplay. The vehicle features functional emergency lighting, police siren...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2021-dodge-durango-police-interceptor_1798089419_489065.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2021-dodge-durango-police-interceptor_1798089419_63412.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2021-dodge-durango-police-interceptor_1798089419_385314.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2021-dodge-durango-police-interceptor_1798089419_351721.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2021-dodge-durango-police-interceptor_1798089419_192388.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2021-dodge-durango-police-interceptor_1798089419_300568.webp"
+      ],
+      "notes": [
+        "2021 Dodge Durango Police Interceptor is a police SUV for GTA VI based on the 2021 Dodge Durango. It is provided as a standalone vehicle and is designed for police-related gameplay. The vehicle features functional emergency lighting, police sirens, and responsive AI traffic. These features make it suitable for patrols, emergency response scenarios, and other situations involving law enforcement vehicles."
+      ],
+      "features": [
+        "Fully functional police vehicle.",
+        "Working emergency lights.",
+        "Supported police sirens.",
+        "Responsive AI traffic.",
+        "Standalone vehicle installation using S21 Car Loader."
+      ],
+      "requirements": [
+        "VODKA.",
+        "VISE.",
+        "S21 Car Loader.",
+        "Known issues:",
+        "Occasional visual imperfections may appear after collisions.",
+        "Minor lighting and vehicle deformation issues."
+      ],
+      "installation": [
+        "Install VODKA, VISE and S21 Car Loader.",
+        "Extract the downloaded ZIP archive.",
+        "Open the Install folder.",
+        "Drag the mods, plugins and scripts folders into {Your GTA 6 Folder}/game/vodka.",
+        "Merge the folders if prompted.",
+        "Enable s21carloader.dll and dur21um.dll in VODKA.",
+        "Launch Story Mode and spawn the vehicle using a compatible mod menu.",
+        "Vehicle hash: 0xA18D1F6E2A0DF9C1."
+      ]
+    },
+    {
       "id": "251199",
       "url": "https://libertycity.net/files/gta-6/251199-gta-6-mod-manager-install-and-update.html",
       "name": "GTA 6 Mod Manager — Install and Update Mods from GitHub, Profiles and Broken Mod Finder [Windows, Linux]",
