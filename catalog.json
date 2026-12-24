@@ -1,6 +1,754 @@
 {
   "rows": [
     {
+      "id": "251241",
+      "url": "https://libertycity.net/files/gta-6/251241-camera-offset.html",
+      "name": "Camera Offset",
+      "description": "Download Camera Offset for GTA 6. Move the third-person camera wherever you want. Shift it left or right, raise or lower it, and move it closer or farther away. Jason and Lucia each have their own independent camera settings. The mod only affects the third-person camera while on ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nastrojjka-polozhenija-kamery-ot_1798107077_726565.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nastrojjka-polozhenija-kamery-ot_1798107077_308078.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nastrojjka-polozhenija-kamery-ot_1798107077_321832.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nastrojjka-polozhenija-kamery-ot_1798107077_80726.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nastrojjka-polozhenija-kamery-ot_1798107077_676659.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nastrojjka-polozhenija-kamery-ot_1798107077_119882.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nastrojjka-polozhenija-kamery-ot_1798107077_615558.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nastrojjka-polozhenija-kamery-ot_1798107077_36564.webp"
+      ],
+      "notes": [
+        "Move the third-person camera wherever you want. Shift it left or right, raise or lower it, and move it closer or farther away. Jason and Lucia each have their own independent camera settings.",
+        "The mod only affects the third-person camera while on foot. First-person view, vehicle cameras and cinematic cameras remain unchanged."
+      ],
+      "configuration": [
+        "All options are available in the pause menu: Pause Menu > VISE Plugins > Camera Offset .",
+        "Camera Offset — enables or disables the entire mod.",
+        "Offset While Aiming — keeps your selected camera offset while aiming. Disabled by default because the crosshair may no longer match the actual direction of your shots.",
+        "Jason and Lucia each have their own settings:",
+        "Left / Right — moves the camera sideways, up to 2 metres in either direction.",
+        "Down / Up — lowers or raises the camera by up to 1.5 metres in either direction.",
+        "In / Out — moves the camera up to 2 metres closer or 4 metres farther away.",
+        "Reset Jason / Reset Lucia — resets all three camera offsets for the selected character to their default values.",
+        "Additional Information",
+        "Supports controllers, keyboards and mice.",
+        "Settings are saved when you leave the configuration page.",
+        "You can also edit CameraOffset.ini while the game is running.",
+        "Excessively large offsets can push the camera through walls.",
+        "Offset While Aiming affects both the crosshair position and where bullets land."
+      ],
+      "requirements": [
+        "GTA VI.",
+        "VISE version 0.9.8 or newer."
+      ],
+      "installation": [
+        "Copy CameraOffset.asi into your plugins/ folder.",
+        "Launch the game."
+      ]
+    },
+    {
+      "id": "251196",
+      "url": "https://libertycity.net/files/gta-6/251196-realistic-trunks.html",
+      "name": "Realistic Trunks",
+      "description": "Download Realistic Trunks for GTA 6. This mod adjusts the trunk capacity of 178 vehicles based on the cargo space of their real-life counterparts. Capacity is calculated at one stash bag per 100 litres of trunk space. The vanilla game uses only five fixed trunk capacities shared acr...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-trunks_1798078568_804861.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-trunks_1798078568_589502.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-trunks_1798078568_729495.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-trunks_1798078568_710952.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-trunks_1798078568_967749.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-trunks_1798078568_312264.webp"
+      ],
+      "notes": [
+        "This mod adjusts the trunk capacity of 178 vehicles based on the cargo space of their real-life counterparts. Capacity is calculated at one stash bag per 100 litres of trunk space. The vanilla game uses only five fixed trunk capacities shared across all vehicles, meaning a 1959 Albany Devanity can hold the same number of bags as a Tempesta. This mod makes storage more realistic: the Devanity can now carry 6 bags, while vans such as the Vapid Speedo can hold up to 25. If a vehicle's calculated capacity is lower than its vanilla value, the original capacity is retained."
+      ],
+      "features": [
+        "Adjusted trunk capacity for 178 vehicles;",
+        "Capacity based on the cargo space of real-life counterparts;",
+        "One stash bag per 100 litres of cargo space;",
+        "Maximum capacity of 25 bags;",
+        "Works with stolen vehicles too;",
+        "Individual vehicle capacities can be edited in RealisticTrunks.ini;",
+        "Original capacity is retained whenever the calculated value would be lower.",
+        "Capacity examples (vanilla → modded):",
+        "1968 Classique Stallion: 2 → 4;",
+        "1959 Albany Devanity: 2 → 6;",
+        "Declasse Granger 3600LX: 6 → 11;",
+        "Vapid Speedo: 10 → 25."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "ViceHook version 0.31.0 or newer."
+      ],
+      "installation": [
+        "Install ViceHook;",
+        "Close the game and back up your save;",
+        "Open the game folder inside the archive and copy RealisticTrunks.asi and RealisticTrunks.ini into the directory containing ViceHook.dll;",
+        "Launch the game.",
+        "Installation via Overshee: make sure the Runner mods folder points to the directory containing ViceHook.dll, then add the ZIP archive.",
+        "Important:",
+        "Extra bags can only be stored while the mod is running. Before disabling or uninstalling it, remove all bags exceeding the vanilla capacity from your vehicles and save the game. Otherwise, you risk losing the extra loot."
+      ],
+      "compatibility": [
+        "Tested on VODKA;",
+        "According to the author, it should work on any port that supports ViceHook and game build 1.0.2.1.",
+        "Source code and full vehicle list:",
+        "https://github.com/Tokochev23/realistic-trunks"
+      ]
+    },
+    {
+      "id": "251239",
+      "url": "https://libertycity.net/files/gta-6/251239-kingys-gta-6-phone-unlock-scrollable.html",
+      "name": "Kingys GTA 6 Phone Unlock — scrollable phone home screen and 1000+ app limit",
+      "description": "Download Kingys GTA 6 Phone Unlock — scrollable phone home screen and 1000+ app limit for GTA 6. Kingys GTA 6 Phone Unlock makes the in-game phone home screen scrollable so that all installed app mods can appear on a single screen. It does not add any apps by itself and only makes room for the ones you install. Key Features: The phone home s...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kingys-gta-6-phone-unlock-prokrutka_1798106495_495211.webp"
+      ],
+      "notes": [
+        "Kingys GTA 6 Phone Unlock makes the in-game phone home screen scrollable so that all installed app mods can appear on a single screen. It does not add any apps by itself and only makes room for the ones you install.",
+        "Key Features:",
+        "The phone home screen scrolls using a keyboard or a controller.",
+        "Tested in game with 1,000 test apps on one phone at once.",
+        "Apps added through ViceHook work without any changes to those mods.",
+        "VISE apps also work out of the box (tested with VISE 0.9.9) with no page turning, keeping everything on one screen.",
+        "No menu, no hotkeys, and nothing to set up."
+      ],
+      "requirements": [
+        "A loader with ASI plugin support and ViceHook, such as VODKA (VISE is not needed)."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the zip archive to a normal folder.",
+        "Double-click install.bat so the installer automatically finds your game and mods folders.",
+        "Start the game, take out the phone, and scroll through the app list.",
+        "Uninstallation:",
+        "Run uninstall.bat to restore the original bytes of the modified game file exactly.",
+        "Notes and Known Issues:",
+        "Copying only the .asi file is not enough because scrolling relies on a small change to one of the game's own files, which install.bat applies after saving the original bytes.",
+        "Compatible with the author's weapon mods (Grand Theft Star Wars 6, Glowing Katanas, Add-On Weapon Pack): if you install, update, or remove one of them after Phone Unlock, run install.bat once more.",
+        "With several hundred apps installed, some may be missing the first time — open the phone once, then restart the game.",
+        "Images far down a very long list (500+) can take a moment to load."
+      ]
+    },
+    {
+      "id": "251240",
+      "url": "https://libertycity.net/files/gta-6/251240-vice-business-business-ownership.html",
+      "name": "Vice Business — Business Ownership & Passive Income",
+      "description": "Download Vice Business — Business Ownership & Passive Income for GTA 6. Vice Business is a GTA VI mod that lets you build your own business empire across Leonida. Manage your companies through a custom application on the in-game phone. Purchase businesses, monitor their finances, hire employees, upgrade your properti...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/biznes-imperija-vajjs-siti-vice-business_1798106735_499898.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/biznes-imperija-vajjs-siti-vice-business_1798106735_487031.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/biznes-imperija-vajjs-siti-vice-business_1798106735_299723.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/biznes-imperija-vajjs-siti-vice-business_1798106735_612573.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/biznes-imperija-vajjs-siti-vice-business_1798106735_640957.webp"
+      ],
+      "notes": [
+        "Vice Business is a GTA VI mod that lets you build your own business empire across Leonida. Manage your companies through a custom application on the in-game phone. Purchase businesses, monitor their finances, hire employees, upgrade your properties and earn passive income while playing.",
+        "Start with a small café and gradually work your way up to owning multimillion-dollar companies. Keep track of profits and expenses, manage your workforce and deal with unexpected events, property damage and maintenance costs."
+      ],
+      "features": [
+        "Eight purchasable businesses — acquire different properties and expand your business network.",
+        "Passive income — earn money automatically while playing.",
+        "Automatic cash payments — receive $100 every two minutes of active free roam while owning a business.",
+        "Business valuation — monitor company values and growth through charts.",
+        "Employee management — manage your workforce and salary expenses.",
+        "Upgrades and reputation — improve your businesses and build their reputation.",
+        "Random events — deal with unexpected situations, property damage and repair expenses.",
+        "BuckMe financial management — deposit and withdraw money directly through the application.",
+        "Financial reports — review reports and transaction history.",
+        "Business locations — assign physical locations to your companies and navigate to them using GPS.",
+        "Persistent progress — business ownership and financial progress are saved between sessions.",
+        "Business Empire Update — Development Roadmap",
+        "The project description also outlines an agreed development scope for expanding the economic systems and technical infrastructure.",
+        "Planned gameplay systems:",
+        "Business marketplace for purchasing and selling companies.",
+        "Business valuation graphs.",
+        "Revenue and expense tracking.",
+        "Employee and manager management.",
+        "Business upgrades and marketing.",
+        "Reputation and customer demand systems.",
+        "Property condition and repair costs.",
+        "Random business events.",
+        "Financial reports and transaction history.",
+        "Persistent business ownership and financial progress.",
+        "Business progression system.",
+        "Technical plans:",
+        "Custom Phone Kit application integration.",
+        "Modular Luau architecture.",
+        "Optional Revolut integration.",
+        "Independent save storage.",
+        "Runtime diagnostics and automated testing.",
+        "Installation manifest and checksum verification.",
+        "Dry-run installation mode, backup and recovery system.",
+        "Manual installation support.",
+        "The developer also specifies several project restrictions: no modifications to core game files, no physical NPC or vehicle spawning, no mandatory modifications to other mods, no undocumented API assumptions and no public release without approval."
+      ],
+      "requirements": [
+        "GTA VI.",
+        "VODKA .",
+        "VISE with Luau support.",
+        "Phone Kit ."
+      ],
+      "installation": [
+        "Download and extract the Vice Business ZIP archive.",
+        "Close the game and the VODKA launcher.",
+        "Open the extracted scripts folder.",
+        "Copy everything inside it into your existing vodka-win64/scripts folder.",
+        "Allow the lib and phone_kit folders to merge. Do not overwrite unrelated mod files.",
+        "Open VODKA and navigate to the Mods tab.",
+        "Make sure the following components are enabled:",
+        "vise-luau.asi",
+        "phone-kit.asi",
+        "phone_kit_runtime.luau",
+        "ViceBusiness.luau",
+        "Launch the game and open your in-game phone.Select the Vice Business application and purchase your first business.",
+        "Updating",
+        "If you already have Vice Business installed, back up your saves first, then replace the existing Vice Business files with the latest versions.",
+        "Important Information",
+        "Revolut is not required.",
+        "No PowerShell or external installer is needed.",
+        "Do not delete your .data folder, as it contains mod data.",
+        "The mod is currently in Alpha . The developer asks users to report any bugs they encounter."
+      ]
+    },
+    {
+      "id": "251182",
+      "url": "https://libertycity.net/files/gta-6/251182-vicki-without-tattoos.html",
+      "name": "Vicki Without Tattoos",
+      "description": "Download Vicki Without Tattoos for GTA 6. This mod completely removes Vicki&#039;s tattoos from her chest, back, belly, thighs, calves, arms, knees, forearms, shoulders, and hands. It replaces 23 tattoo (decoration) textures with blank ones. No scripts, DLLs, or other game files are modified....",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicki-no-tattoos_1798063257_781876.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicki-no-tattoos_1798063257_643985.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicki-no-tattoos_1798063257_811426.webp"
+      ],
+      "notes": [
+        "This mod completely removes Vicki's tattoos from her chest, back, belly, thighs, calves, arms, knees, forearms, shoulders, and hands. It replaces 23 tattoo (decoration) textures with blank ones. No scripts, DLLs, or other game files are modified."
+      ],
+      "features": [
+        "Removes all 23 of Vicki's tattoo textures;",
+        "Only tattoo textures are affected;",
+        "Makeup and other skin details remain unchanged, as they are generated by the game at runtime;",
+        "Compatible with Vicki character mods that use the game's original cs_vicki model."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "vicerpf version 0.5.0 or newer."
+      ],
+      "installation": [
+        "Close the game;",
+        "Back up the four files decorations_0_3.ttpf through decorations_3_3.ttpf from \\data\\ttdb\\peds\\;",
+        "Build the patched files using the following command:.",
+        "vicerpf mod pack --out build \"\" vicki-no-tattoos",
+        "Copy build\\data\\ttdb\\peds\\*.ttpf over the four original files in \\data\\ttdb\\peds\\.",
+        "Uninstallation:",
+        "Restore the four files from your backup.",
+        "Note: Texture names may change after game updates, so compatibility with newer versions is not guaranteed."
+      ]
+    },
+    {
+      "id": "251237",
+      "url": "https://libertycity.net/files/gta-6/251237-kingys-keybinds-to-radial-menu-radial.html",
+      "name": "Kingys Keybinds to Radial Menu — radial wheel for mod menus",
+      "description": "Download Kingys Keybinds to Radial Menu — radial wheel for mod menus for GTA 6. This mod puts the menu hotkeys of your installed mods onto a single radial wheel so you do not have to remember each key separately. It automatically finds keys in your mods&#039; settings files, assigns hidden keys to them, and lets you open their me...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kingys-keybinds-to-radial-menu_1798106338_225714.webp"
+      ],
+      "notes": [
+        "This mod puts the menu hotkeys of your installed mods onto a single radial wheel so you do not have to remember each key separately. It automatically finds keys in your mods' settings files, assigns hidden keys to them, and lets you open their menus with keyboard, mouse, or controller support.",
+        "Key Features:",
+        "Up to three radial wheels: 10 + 10 + 8 slots.",
+        "Automatically finds keys in your mods' settings files and fills the first wheel by itself.",
+        "Supports keyboard and mouse, as well as controller input.",
+        "Customize slots, names, pictures, colors, size, and keys.",
+        "Remembers your old keys and can restore every one of them.",
+        "The mod assigns hidden keys to the menus it finds, so their old menu keys stop working and you open them from the wheel.",
+        "To restore the old keys, go to Radial Menu > Old keys.",
+        "A backup copy of every settings file from before the first change is kept in RadialMenu/backup."
+      ],
+      "controls": [
+        "Keyboard: hold \\, move the mouse to a slot, and let go.",
+        "Controller: hold RB + D-pad Right (R1 + right), point with the right stick, and let go.",
+        "Cancel: let go in the middle, right-click, or press B on a controller.",
+        "All controls can be changed."
+      ],
+      "requirements": [
+        "A loader with ASI plugin support and ViceHook, such as VODKA.",
+        "No game files are included or modified."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy RadialMenu.asi and the RadialMenu folder into your mods folder (the one containing ViceHook.dll).",
+        "Start the game and hold \\ to open the radial menu."
+      ]
+    },
+    {
+      "id": "251236",
+      "url": "https://libertycity.net/files/gta-6/251236-reinforced-vehicle-parts.html",
+      "name": "Reinforced Vehicle Parts",
+      "description": "Download Reinforced Vehicle Parts for GTA 6. Your car shouldn&#039;t fold like a lawn chair at the first palm tree. This mod adds a new DURABILITY tab to the mod shop (Bodywork &gt; Durability), featuring six upgrades for drivers who treat red lights as a suggestion: Reinforced Front Bumper ($30,00...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/usilennye-detali-avtomobilja-reinforced_1798106316_306958.webp"
+      ],
+      "notes": [
+        "Your car shouldn't fold like a lawn chair at the first palm tree.",
+        "This mod adds a new DURABILITY tab to the mod shop (Bodywork > Durability), featuring six upgrades for drivers who treat red lights as a suggestion:",
+        "Reinforced Front Bumper ($30,000): For meeting walls head-on.",
+        "Reinforced Rear Bumper ($30,000): For when the wall meets you.",
+        "Reinforced Panels ($40,000): For everyone who ignores the stop sign.",
+        "Bulletproof Windows ($25,000): Keep the breeze out, and the bullets.",
+        "Bulletproof Tyres ($25,000): Leave the shootout on four tyres.",
+        "Reinforced Chassis ($50,000): Significantly reduces engine damage in crashes and provides additional protection from gunfire.",
+        "The full set costs $200,000 .",
+        "NOT A GOD MODE",
+        "The reinforced bumpers and panels improve the durability of the metal itself, allowing the vehicle to crumple less during collisions. Nothing gets magically repaired, and no vehicle health is restored. Hit something hard enough and you can still lose bumpers, bend wheels, and suffer other damage. It just takes more effort.",
+        "GOOD TO KNOW",
+        "Tested with LMB and VODKA. LMB currently requires a special build of the mod loader that the installer cannot download for you. See GitHub for details. VODKA works natively.",
+        "VISE: The mod requires the actual ViceHook and will not run with VISE alone. Having both should work from VISE 0.9.9 onward, but this has not been tested. If the VISE installer offers to move your mods and put ViceHook aside, decline.",
+        "Crash-tested mainly in head-on collisions using the Emerus and Comet. Hard side and rear crashes still need volunteers.",
+        "On very large vehicles such as the Contender, Marshall, Sandking, vans, trucks, and buses, the reinforced bumpers and panels are currently much less effective."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "12 GB of free space for installation, approximately 5 GB after installation.",
+        "ViceHook and the vicerpf mod loader. If you don't have them, the installer will offer to download and install both."
+      ],
+      "installation": [
+        "Back up your game saves.",
+        "Close the game and your launcher.",
+        "Extract the archive and run install.bat.",
+        "Let the installer scan for your game and launchers, or enter the folder paths manually. If you have more than one launcher, it will ask which one to use.",
+        "If ViceHook or the mod loader is missing, agree to download and install them.",
+        "Visit the mod shop, open Bodywork > Durability, and spend irresponsibly.",
+        "The installer patches copies of your own game files. The original files are never modified, and no game files are included in the download. To remove the mod, close the game and run uninstall.bat."
+      ]
+    },
+    {
+      "id": "251234",
+      "url": "https://libertycity.net/files/gta-6/251234-vicce-in-game-map-editor-and-loader.html",
+      "name": "VICCE — in-game map editor and loader",
+      "description": "Download VICCE — in-game map editor and loader for GTA 6. VICCE (VI Custom Creation Engine) lets you edit the world directly from inside GTA VI, allowing you to turn an empty lot into a car meet, furnish a hideout, or clear clutter around your favorite spot. The included Loader automatically brings crea...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicce-vnutriigrovojj-redaktor-i_1798106024_256180.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicce-vnutriigrovojj-redaktor-i_1798106024_110448.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicce-vnutriigrovojj-redaktor-i_1798106024_189743.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicce-vnutriigrovojj-redaktor-i_1798106024_269236.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicce-vnutriigrovojj-redaktor-i_1798106024_141568.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicce-vnutriigrovojj-redaktor-i_1798106024_222690.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicce-vnutriigrovojj-redaktor-i_1798106024_665206.webp"
+      ],
+      "notes": [
+        "VICCE (VI Custom Creation Engine) lets you edit the world directly from inside GTA VI, allowing you to turn an empty lot into a car meet, furnish a hideout, or clear clutter around your favorite spot. The included Loader automatically brings created and published .viccemap files into the game as you approach them.",
+        "Key Features:",
+        "Search the Asset Browser, filter for previews, and place props using the mouse.",
+        "Move, rotate, scale, duplicate, hide, and group objects.",
+        "Snap objects to surfaces (using the «To surface» option) and adjust their coordinates in the Outliner.",
+        "Place vehicles and NPCs, and move or disable individual spawns.",
+        "Save editable projects, recover earlier work, and publish playable .viccemap files to share.",
+        "Built-in Loader automatically streams maps into the game as you approach the edited area."
+      ],
+      "controls": [
+        "F2 — open or close the editor during gameplay.",
+        "B — place a barrel (for a quick first test).",
+        "Ctrl+S — save the project.",
+        "Ctrl+O — reopen a project.",
+        "Ctrl+P — review a map before publishing it locally."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 (build 1794606036).",
+        "VISE for game version 1.0.2.1 (build 1794606036) with its matching ViceHook compatibility bridge.",
+        "Enabled VISE overlay (required for editing)."
+      ],
+      "installation": [
+        "Close the game and back up your saves along with any existing VICCE projects, maps, and buildings.",
+        "Install VISE for game version 1.0.2.1 (build 1794606036) with its matching ViceHook compatibility bridge and enable the VISE overlay.",
+        "Extract the Editor archive into your active VISE plugins folder so that VICCE-Editor.asi, VICCE-Loader.asi, and the VICCE folder sit side by side (the Editor archive already includes the Loader).",
+        "If your launcher recreates the plugins folder on startup, install the files to its persistent plugin source.",
+        "Make sure the VICCE folder is writable; if your launcher sets VICCE_DATA_DIR, merge the contents of the supplied VICCE folder into that directory while keeping your existing work.",
+        "Start the game, enter gameplay, and press F2.",
+        "Open File > Check setup to verify the installation (a fresh editor session starts with a blank project).",
+        "To play a shared map, put the .viccemap file into VICCE/Maps and visit the edited area.",
+        "Use File > Manage files to move a project or published map to Trash or restore it (open a different project first if the title is currently in use).",
+        "Notes and Limitations:",
+        "Tested on Vodka 0.9.0 under Proton with VISE for game version 1.0.2.1 (build 1794606036).",
+        "Other ports and native Windows are unverified.",
+        "The editor and loaded maps share a limit of 320 live placements.",
+        "Large builds may need to keep some decorations as drafts.",
+        "Copying stock buildings and interiors and selecting some small debris require a matching local world index, which is not included.",
+        "You can build with catalog assets and play published maps without the local world index.",
+        "Collision and visibility vary by model."
+      ]
+    },
+    {
+      "id": "251231",
+      "url": "https://libertycity.net/files/gta-6/251231-holocatts-honda-nr750-v1-0-90s.html",
+      "name": "HoloCatt’s Honda NR750 (v1.0) — 90s sportbike with full fairing",
+      "description": "Download HoloCatt’s Honda NR750 (v1.0) — 90s sportbike with full fairing for GTA 6. This mod adds the Honda nr750 motorcycle to GTA VI as a true add-on that replaces nothing in the game and uses its own spawn name. The model features a full fairing, twin tail exhausts, and a single-sided rear end, and is installed using the Bike...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/holocatts-honda-nr750-v1-0-kultovyjj_1798105661_118067.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/holocatts-honda-nr750-v1-0-kultovyjj_1798105661_618447.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/holocatts-honda-nr750-v1-0-kultovyjj_1798105661_588375.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/holocatts-honda-nr750-v1-0-kultovyjj_1798105661_75764.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/holocatts-honda-nr750-v1-0-kultovyjj_1798105661_949168.webp"
+      ],
+      "notes": [
+        "This mod adds the Honda nr750 motorcycle to GTA VI as a true add-on that replaces nothing in the game and uses its own spawn name. The model features a full fairing, twin tail exhausts, and a single-sided rear end, and is installed using the Bike Installer utility.",
+        "Key Features:",
+        "Works as a true add-on and replaces nothing in the game.",
+        "Custom spawn name: h750.",
+        "Working paint.",
+        "Working tire swap.",
+        "Working window tint.",
+        "Functioning lights.",
+        "Exhaust effects.",
+        "Proper hand placement.",
+        "Converted using the author's own software, and the installer will support all future bikes.",
+        "To spawn it, open your mod menu, choose to spawn a vehicle by name, and type h750.",
+        "The author plans to add more features and more bikes in future updates."
+      ],
+      "requirements": [
+        "GTA VI on PC, version 1.0.2.1.",
+        "larp-more-better or Vodka (tested on larp-more-better; Vodka should work but is untested).",
+        "vicerpf 0.4.0.",
+        "carloader.dll 0.3.0, which comes with Czft.",
+        "A mod menu that can spawn vehicles by name, such as VISE."
+      ],
+      "installation": [
+        "Close the game.",
+        "Unzip H750 v1.0.zip into a normal folder, such as one on your desktop.",
+        "Copy vicerpf.exe and carloader.dll into that same folder.",
+        "Open Bike Installer.exe.",
+        "Choose your game folder containing data.rpf.",
+        "Choose your mods folder: Vodka’s mods folder, or your larp-more-better folder.",
+        "Press Install and wait for «H750 is installed»."
+      ]
+    },
+    {
+      "id": "251233",
+      "url": "https://libertycity.net/files/gta-6/251233-brazilian-portuguese-gps-voice-pt-br.html",
+      "name": "Brazilian Portuguese GPS Voice (PT-BR)",
+      "description": "Download Brazilian Portuguese GPS Voice (PT-BR) for GTA 6. Brazilian Portuguese GPS Voice (PT-BR) is a GTA VI modification that replaces the standard GPS voice guidance with Brazilian Portuguese voice lines. Set a destination on the map and start driving: a female voice will announce upcoming turns and n...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/golos-gps-na-brazilskom-portugalskom-pt_1798106009_233804.webp"
+      ],
+      "notes": [
+        "Brazilian Portuguese GPS Voice (PT-BR) is a GTA VI modification that replaces the standard GPS voice guidance with Brazilian Portuguese voice lines. Set a destination on the map and start driving: a female voice will announce upcoming turns and navigation instructions along the route. The voice pack includes warnings about approaching turns, directions to keep left or right, instructions to continue straight or make a U-turn, as well as route-start, arrival, and recalculation announcements.",
+        "Voice announcements include:",
+        "Turn right or left in 300 meters.",
+        "Turn right or left.",
+        "Keep right or left.",
+        "Go straight or make a U-turn.",
+        "Route started and destination reached."
+      ],
+      "controls": [
+        "End — toggle GPS voice on or off.",
+        "= — increase voice volume (inside the vehicle).",
+        "- — decrease voice volume (inside the vehicle).",
+        "The modification only reads the route displayed on the map. It does not change the selected destination or alter the navigation path. This is a beta release, so the voice may occasionally give incorrect instructions or fail to announce a maneuver at overpasses, roundabouts, and complicated intersections. Users are encouraged to report these locations in the comments.",
+        "The voice was generated using AI with ElevenLabs (elevenlabs.io)."
+      ],
+      "requirements": [
+        "VISE."
+      ],
+      "installation": [
+        "Install VISE.",
+        "Copy the scripts folder from the ZIP archive into the directory where VISE is installed. It should contain scriptsGpsPT.luau and the scriptsgpsbr folder.",
+        "In the game, go to Settings → Audio and set GPS Voice to Tones to prevent the original English voice from playing at the same time.",
+        "Mark a destination on the map and start driving.",
+        "Uninstallation: Delete scriptsGpsPT.luau and the scriptsgpsbr folder."
+      ]
+    },
+    {
+      "id": "251226",
+      "url": "https://libertycity.net/files/gta-6/251226-sea-of-the-maldives.html",
+      "name": "Sea of the Maldives",
+      "description": "Download Sea of the Maldives for GTA 6. This mod brings the bioluminescent plankton effect to Leonida, inspired by Vaadhoo Beach in the Maldives, where the sea sometimes glows bright blue at night. During a plankton bloom, breaking waves and sea foam light up, footprints glow on wet sa...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sea-of-the-maldives_1798104451_733942.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sea-of-the-maldives_1798104451_356670.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sea-of-the-maldives_1798104451_924496.webp"
+      ],
+      "notes": [
+        "This mod brings the bioluminescent plankton effect to Leonida, inspired by Vaadhoo Beach in the Maldives, where the sea sometimes glows bright blue at night. During a plankton bloom, breaking waves and sea foam light up, footprints glow on wet sand, and moving through the water or travelling by boat leaves a trail of light behind."
+      ],
+      "features": [
+        "Glowing waves and sea foam along the shore;",
+        "Light trails when moving through the water;",
+        "Glowing footprints on wet sand;",
+        "Glowing wakes behind boats;",
+        "Seasonal plankton blooms: 2–4 glowing nights followed by 5–9 in-game days without a bloom;",
+        "Notification when a new bloom begins;",
+        "Low performance impact: according to the author's test on an RTX 4060 Ti, FPS was nearly identical with the effect enabled or disabled."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "VISE 0.9.x with Luau script support."
+      ],
+      "installation": [
+        "Close the game;",
+        "Copy the scripts folder from the archive into the directory containing VISE's scripts folder and merge the folders;",
+        "Launch the game and visit a beach after 20:00."
+      ],
+      "controls": [
+        "Keyboard: F2 opens the menu;",
+        "Controller: double-tap R3 or hold L3 + R3;",
+        "Glowing sea can be toggled on or off on any night;",
+        "Night modes: seasonal, every night, or off.",
+        "Your first night starts with a full plankton bloom."
+      ],
+      "compatibility": [
+        "Works standalone or alongside Storm Season;",
+        "Story Mode only;",
+        "Contains no original game files.",
+        "Author — kziox.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251230",
+      "url": "https://libertycity.net/files/gta-6/251230-unmarked-slick-top-21-dodge-durango.html",
+      "name": "Unmarked Slick Top 21′ Dodge Durango",
+      "description": "Download Unmarked Slick Top 21′ Dodge Durango for GTA 6. Unmarked Slick Top 21&#039; Dodge Durango is a GTA VI police vehicle based on the 2021 Dodge Durango. This version features an unmarked Slick Top configuration without an external roof lightbar, giving it the appearance of an undercover law enforcemen...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-21-dodge-durango_1798105618_380930.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-21-dodge-durango_1798105618_526144.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-21-dodge-durango_1798105618_157705.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-21-dodge-durango_1798105618_33853.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-21-dodge-durango_1798105618_989592.webp"
+      ],
+      "notes": [
+        "Unmarked Slick Top 21' Dodge Durango is a GTA VI police vehicle based on the 2021 Dodge Durango. This version features an unmarked Slick Top configuration without an external roof lightbar, giving it the appearance of an undercover law enforcement SUV. The vehicle supports emergency lighting, police sirens, and responsive AI traffic. Its emergency light sequence can also be customized using the included Light Studio tool."
+      ],
+      "features": [
+        "Unmarked 2021 Dodge Durango in Slick Top configuration.",
+        "Functional emergency lighting.",
+        "Police siren support.",
+        "Responsive AI traffic.",
+        "Customizable emergency light sequences using Durango XT Light Studio.html.",
+        "Export of custom lighting configurations directly into the game."
+      ],
+      "requirements": [
+        "VODKA.",
+        "VISE with Luau support.",
+        "S21 Car Loader."
+      ],
+      "installation": [
+        "Close GTA VI and VODKA.",
+        "Extract the downloaded ZIP archive.",
+        "Open the Install folder.",
+        "Drag the mods, plugins and scripts folders into {YOUR GAME FOLDER}\\game\\vodka. Merge the folders if prompted.",
+        "Enable s21carloader.dll and dur21um.dll in VODKA.",
+        "Launch Story Mode and spawn the vehicle using a mod menu.",
+        "Once inside the vehicle, remain seated for 20 seconds with the siren switched off before activating the emergency lights.",
+        "Customizing Emergency Lights:",
+        "Open Durango XT Light Studio.html.",
+        "Customize your preferred emergency light sequence.",
+        "Select Export to game .",
+        "Make sure the game is closed.",
+        "Move the exported DurangoXT.xtlights file into {YOUR GAME FOLDER}\\game\\vodka\\plugins."
+      ]
+    },
+    {
+      "id": "251191",
+      "url": "https://libertycity.net/files/gta-6/251191-angus-speedo-real-gauge-speedometer.html",
+      "name": "Angus Speedo: Real-Gauge Speedometer",
+      "description": "Download Angus Speedo: Real-Gauge Speedometer for GTA 6. Angus Speedo adds a round tachometer and digital speedometer with smooth animations that imitate real vehicle gauges. The display appears when entering a vehicle and gradually fades out when leaving. Engine RPM is estimated from speed, gear, and ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/angus-speedo-real-gauge-speedometer_1798075520_642388.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/angus-speedo-real-gauge-speedometer_1798075520_469978.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/angus-speedo-real-gauge-speedometer_1798075520_509010.webp"
+      ],
+      "notes": [
+        "Angus Speedo adds a round tachometer and digital speedometer with smooth animations that imitate real vehicle gauges. The display appears when entering a vehicle and gradually fades out when leaving. Engine RPM is estimated from speed, gear, and throttle input because the game does not provide scripts with direct access to actual RPM values."
+      ],
+      "features": [
+        "Animated tachometer needle that swings, settles, drops during upshifts, and bounces off the rev limiter;",
+        "Speed display in mph or km/h;",
+        "Current gear indicator;",
+        "Fuel level, engine health, and nitrous indicators;",
+        "Automatically appears when entering a vehicle and fades out when exiting;",
+        "Version 4.2 introduces a lighter needle and glow that use fewer sprites per frame."
+      ],
+      "requirements": [
+        "GTA 6, Xbox Series build 1.0.2.1, running through VODKA;",
+        "VISE 0.7.1 or newer."
+      ],
+      "installation": [
+        "Open the archive;",
+        "Copy the scripts folder into your VISE directory, the one containing vise_core.dll."
+      ],
+      "configuration": [
+        "To change speed units, position, or size, edit the OPT block at the beginning of scripts\\angus_speedo.luau.",
+        "Additional information:",
+        "Engine RPM is estimated from speed, gear, and throttle input;",
+        "Other HUD elements shown in screenshots, such as the speed limit sign, are not included in this mod.",
+        "The Inter typeface used for the digits is by Rasmus Andersson (SIL Open Font License 1.1).",
+        "Coming soon from the same author: HustleCity — a mod about building a street empire, managing fronts, and keeping dirty money moving."
+      ]
+    },
+    {
+      "id": "251201",
+      "url": "https://libertycity.net/files/gta-6/251201-instavice.html",
+      "name": "InstaVice",
+      "description": "Download InstaVice for GTA 6. InstaVice for GTA 6 InstaVice adds a custom social media experience to the in-game iFruit phone, complete with a social feed, comments, likes, followers, and notifications. NPC witnesses can photograph the player during criminal activities and au...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/instavice-a-gta-vi-instagram-mod_1798088465_593847.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/instavice-a-gta-vi-instagram-mod_1798088465_480500.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/instavice-a-gta-vi-instagram-mod_1798088465_835216.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/instavice-a-gta-vi-instagram-mod_1798088465_636232.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/instavice-a-gta-vi-instagram-mod_1798088465_163909.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/instavice-a-gta-vi-instagram-mod_1798088465_903924.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/instavice-a-gta-vi-instagram-mod_1798088465_214558.webp"
+      ],
+      "notes": [
+        "InstaVice for GTA 6",
+        "InstaVice adds a custom social media experience to the in-game iFruit phone, complete with a social feed, comments, likes, followers, and notifications. NPC witnesses can photograph the player during criminal activities and automatically publish posts featuring captions, comments, and reactions. Players can also create their own posts using photos from the Snapmatic gallery, receive likes and reactions, and gain followers. The mod is still in a very early stage of development and is currently available as a demo."
+      ],
+      "features": [
+        "Automatic crime posts: detects assaults, shootings, robberies, and vehicle thefts;",
+        "Witness photography: captures an actual in-game frame from an NPC witness's perspective, showing the player;",
+        "Dynamic social feed: generates posts with character-aware captions, NPC comments, likes, shares, and popularity metrics;",
+        "Social network interface with Home, Explore, Reels, Activity, Profile, inbox, and direct messages;",
+        "Character-aware content: post language adapts to whether the player is controlling Jason, Lucia, or an unknown character;",
+        "In-game gallery integration: create personal posts using photographs from GTA 6's existing phone gallery;",
+        "Notifications and followers: simulates likes, comments, follows, trending activity, and follower growth;",
+        "Customizable account name, crime-post probability, and minimum interval between witness posts;",
+        "Controller navigation with directional controls, selection, back navigation, and LB/RB tab switching;",
+        "Persistent settings and generated photos saved between sessions.",
+        "Additional information:",
+        "Witness posts depend on visibility requirements and randomized capture chances;",
+        "NPC comments are read-only; players cannot submit their own comments;",
+        "The InstaVice capture plugin and patched phone-kit runtime are required for full functionality."
+      ],
+      "requirements": [
+        "GTA 6, version 1.0.2.1;",
+        "VODKA / VISE plugin hosting and Luau runtime environment;",
+        "DXGI / Direct3D 12 Capture Receiver for in-game frame capture and image processing;",
+        "Git Bash for installation."
+      ],
+      "installation": [
+        "Close GTA 6;",
+        "Run sh scripts/install.sh from the InstaVice project directory using Git Bash;",
+        "Launch GTA 6;",
+        "Open the in-game iFruit phone and select Instagram.",
+        "Compatibility: Designed for GTA 6 build 1.0.2.1 with the VODKA/VISE environment."
+      ],
+      "credits": [
+        "phone-kit 0.3.0 — dazacode (MIT OR Apache-2.0);",
+        "Grand Hotel and Roboto fonts — SIL Open Font License 1.1.",
+        "InstaVice's application code, interface, icons, and demo assets are original. This is an independent community modification and is not affiliated with, endorsed by, or an official product of Rockstar Games or Meta.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251172",
+      "url": "https://libertycity.net/files/gta-6/251172-ostimgta-v5-0-0.html",
+      "name": "OStimGTA v5.0.0",
+      "description": "Download OStimGTA v5.0.0 for GTA 6. OStimGTA v5.0.0 for GTA 6 OStimGTA brings the OStim Standalone scene system to GTA 6, adding support for animated scenes, smooth pose transitions, realistic body physics, redesigned facial expressions, spatial audio, and an automatic cinematic di...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/3ce4c2d05f4c5bdbc54c882773f9cb6a.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/e8aea4138d048ef49e09759922ad6fce.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/85d7e8078cfe88386f3b452a4e0ef824.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/44ef707864a72747a8580df158c695e5.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/593e487db1f45ba5ecac01b26e557282.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/9a64cb33cb8b7fa1b2004674368cd957.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/65808b53c9856ea43dfabad0144c27d3.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bd76cb9a8cc7fa7cc3562f9f2563d985.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/a24263af64801ea9fcfc7b83038f2ddc.webp"
+      ],
+      "notes": [
+        "OStimGTA v5.0.0 for GTA 6",
+        "OStimGTA brings the OStim Standalone scene system to GTA 6, adding support for animated scenes, smooth pose transitions, realistic body physics, redesigned facial expressions, spatial audio, and an automatic cinematic director. The mod includes an appearance and anatomy editor with 37 morph channels, the ability to save NPCs with their exact appearance, configure actor lineups, and launch scenes with one, two, or multiple characters. The included installer downloads the base OStimNG package and allows additional animation packs to be imported from GitHub, Nexus Mods, or local archives.",
+        "Important: Installers for versions 1.0.0–1.5.1 are no longer supported. To upgrade from version 1.5.x, download the new OStimGTA_v5.0.0.zip archive and run the new OStimGTA_Installer.exe. If version 2.0.0 or later is already installed, simply update using the new installer or replace OStimGTA.asi."
+      ],
+      "features": [
+        "Support for scenes with one, two, or three or more characters;",
+        "Built-in OStimNG package and universal importer for additional OStim Standalone packs via GitHub / Nexus Mods links or .zip and .7z archives;",
+        "Smooth pose transitions, speed adjustment, automatic mode, and animation alignment with nearby furniture and surfaces;",
+        "Natural contact and animation alignment for kissing, oral scenes, manual interactions, and other activities;",
+        "Realistic 3D soft-body physics accounting for inertia, gravity, and body morphs;",
+        "Procedural PPA anatomy physics with a six-segment solver and responses to arousal, depth, and movement speed;",
+        "Redesigned facial expressions with three climax phases, natural facial asymmetry, procedural breathing, body tremors, and automatic eye contact for up to eight characters;",
+        "EDGE mode with arousal held at 96%, animation slowdown at the peak, and Afterglow state;",
+        "Spatial 3D audio;",
+        "Automatic cinematic director with six shot types, close-ups, and obstacle avoidance;",
+        "First-person view with the ability to switch between characters, plus FreeCam with FreeFly and Orbit modes;",
+        "Appearance and anatomy menu with 37 morph channels: 36 native controls across eight groups and a separate breast-lift control;",
+        "Ability to undress and dress characters and preserve morph settings for Jason and Lucia;",
+        "\"Stay Clean\" option that automatically removes street dirt and wear during scenes;",
+        "Save any NPC with their exact appearance and skin overlays;",
+        "Actor lineup presets for quickly launching saved combinations;",
+        "Smart scene search by keywords, categories, packs, and scene stages;",
+        "Compact interface, UI hiding, and blind scene switching;",
+        "12 interface languages with automatic selection based on the game language;",
+        "Six settings tabs, actor position and angle editor, and in-game key remapping;",
+        "Compatibility with VISF, BBC Mods, and VicePeds (F3);",
+        "Hot reload using the Insert key;",
+        "Minors, animals, and dead NPCs are automatically excluded from actor selection."
+      ],
+      "requirements": [
+        "GTA 6, Xbox Series build 1.0.2.1, running with VODKA / Larp / VIctory / Darner;",
+        "ViceHook version 0.3.2 or newer. Supports official ViceHook 0.9.x and version 0.3.4 included with Kerosene;",
+        "The OStimGTA plugin and patched phone-kit runtime are required for full functionality;",
+        "BodyDetails and Kerosene are optional: the mod is standalone but compatible with them."
+      ],
+      "installation": [
+        "Extract OStimGTA_v5.0.0.zip to any convenient folder;",
+        "Run OStimGTA_Installer.exe;",
+        "Check the automatically detected mods folder (usually %LOCALAPPDATA%\\VODKA\\mods) and make sure OStimGTA.asi installation is selected;",
+        "Click \"Install / Update\". The installer will install the plugin and the base OStimNG package;",
+        "To add animation packs, paste a GitHub / Nexus Mods link or select a local .zip / .7z archive at the top of the installer;",
+        "Launch the game. OStimGTA.ini will be created automatically.",
+        "Upgrading from version 1.5.x:",
+        "Use only the new OStimGTA_v5.0.0.zip archive and the new OStimGTA_Installer.exe;",
+        "Click \"Install / Update\" without enabling \"Rebuild from scratch\";",
+        "The installer will update the mod to version 5.0.0, preserve existing packs, and automatically calculate their contact maps;",
+        "A full rebuild is only necessary when adding new packs through the universal importer or updating older animations to the new format.",
+        "Default controls:",
+        "Outside scenes: ; — open the main menu; hold for one second to start a solo scene;",
+        "During scenes: ; — scene menu, End — end the scene;",
+        "C — switch between cinematic camera and first-person view;",
+        "' — FreeCam;",
+        "Tab / O — switch camera shot or actor;",
+        "WASD, Space, E, Ctrl, Q — FreeCam movement;",
+        "Z / X or [ / ] — adjust FOV;",
+        "Mouse wheel — camera zoom;",
+        ", / . — animation speed;",
+        "/ — adjust actor positions and angle;",
+        "K — scene search, R — select stage, X — view scene chain;",
+        "L — automatic mode;",
+        "P — final stage;",
+        "H / — — hide or show the interface;",
+        "Arrow keys and Enter — menu navigation and confirmation;",
+        "Backspace / Esc — go back or close the menu.",
+        "Changelog:",
+        "v5.0.0:",
+        "Completely redesigned facial expressions with three climax phases, pre-climax tension, facial asymmetry, breathing, and eye contact;",
+        "Added procedural PPA physics for six segments, accounting for gravity, arousal, and movement;",
+        "Added procedural breathing and body tremors;",
+        "Implemented EDGE mode, animation slowdown, and actor stamina;",
+        "Added automatic cinematic camera and first-person view;",
+        "Updated the interface, actor lineup presets, and hidden-UI scene switching;",
+        "Expanded body morph settings to 37 channels;",
+        "Added custom VicePeds model support and Nexus Mods links in the installer catalog.",
+        "v2.1.5:",
+        "Fixed bald spots appearing in loose hairstyles when the head is tilted sharply or placed in inverted poses, without disabling GPU hair physics.",
+        "v2.1.0:",
+        "Added realistic 3D soft-body physics accounting for inertia, gravity, and body morphs;",
+        "Added one-click removal of individual imported packs in the installer.",
+        "v2.0.0:",
+        "Completely redesigned the installer and added a universal OStim Standalone pack importer;",
+        "Reworked contact alignment and interaction animations for GTA 6 proportions;",
+        "Expanded facial expression support to eight characters;",
+        "Added smart scene search and the \"Stay Clean\" option.",
+        "v1.5.1 / v1.5.0:",
+        "v1.5.1 — added compatibility with VISF, BBC Mods, and other mods using inline hooks;",
+        "v1.5.0 — redesigned facial expressions, fixed some animations, expanded FreeCam functionality, and added automatic scene recovery when actors fall through the ground.",
+        "Author and source code:",
+        "GitHub: https://github.com/charleskleinman/OStimGTA;",
+        "License: GNU GPL v3.0 (see LICENSE and NOTICE.md inside the archive).",
+        "Thanks to the developers of ViceHook, GTA VI NativeDB, Kerosene, and the creators of openly licensed animation packs OStim Standalone (OStimNG) and OARE — acepleiades and Frolique.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251202",
       "url": "https://libertycity.net/files/gta-6/251202-lamborghini-revuelto-replaces-vitello.html",
       "name": "Lamborghini Revuelto (Replaces Vitello)",
