@@ -1,6 +1,360 @@
 {
   "rows": [
     {
+      "id": "251285",
+      "url": "https://libertycity.net/files/gta-6/251285-recast-play-gta-6-as-any-character.html",
+      "name": "ReCast — Play GTA 6 as Any Character",
+      "description": "Download ReCast — Play GTA 6 as Any Character for GTA 6. What if someone else lived the story of GTA VI? ReCast lets you experience the game as a wide range of other characters: 84 female characters can take Lucia’s place, while 224 male characters can replace Jason. You can choose each character from ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/recast-igrajjte-za-ljubogo-personazha_1798135414_822248.webp"
+      ],
+      "notes": [
+        "What if someone else lived the story of GTA VI? ReCast lets you experience the game as a wide range of other characters: 84 female characters can take Lucia’s place, while 224 male characters can replace Jason. You can choose each character from a dedicated menu featuring portraits.",
+        "Every character comes with their own appearance and outfits suited to the different story scenes. These include work clothes, formal wear, sleepwear, disguises and everyday outfits, allowing your selected character to appear appropriately dressed throughout the story.",
+        "The project grew out, a modification that allowed players to experience the game as Mandy. ReCast expands that concept to a much larger selection of characters."
+      ],
+      "features": [
+        "84 female characters available to replace Lucia and 224 male characters available to replace Jason.",
+        "Individual face, body, facial animations and walking style for each character.",
+        "Story outfits tailored to the corresponding scenes.",
+        "Custom hairstyles, plus makeup for female characters and beards for male characters. Additional options vary depending on the character.",
+        "Body changes reflecting the muscle and weight progression of Lucia or Jason.",
+        "Individual phone portraits, map initials and, where supported by the game, character names in text messages.",
+        "Independent character selection for Lucia and Jason. You can replace either one or both.",
+        "Option to restore the original Lucia and Jason through the menu."
+      ],
+      "controls": [
+        "F3 — open the menu using the keyboard.",
+        "LB + Left on the D-pad — open the menu using a controller.",
+        "After selecting a character, save your game and reload the save to apply the changes.",
+        "Important Details and Limitations:",
+        "Only female characters can replace Lucia, and only male characters can replace Jason. Other combinations will break story outfits.",
+        "Original voices and subtitles remain unchanged. No audio files have been modified.",
+        "Tight clothing may reveal parts of the body incorrectly when a character's physique differs significantly from Lucia's or Jason's.",
+        "Do not reload VISE scripts while another character is occupying Lucia's or Jason's role. Restart the game instead.",
+        "Do not simply delete the mod files to uninstall it. This may cause Lucia or Jason to become invisible in your save. Follow the Removing the mod instructions in the README first.",
+        "Early Version",
+        "This is an early release. Many functions have not yet been tested with most characters. Some characters may look incorrect, and the game may crash. Back up your saves before trying the mod.",
+        "Requirements and Compatibility:",
+        "GTA VI Xbox version 1.0.2.1.",
+        "VODKA.",
+        "VISE 0.4.0.",
+        "Story Mode only.",
+        "The author has tested the mod on only one computer with an NVIDIA graphics card. On other game versions, the mod automatically stays disabled."
+      ],
+      "installation": [
+        "Back up your saves and close the game.",
+        "If you previously used Mandy’s ReLove or an older version of ReCast, delete mandy-love.asi from the plugins folder, and mandys-relove.luau and mandys-relove-reset.luau from the scripts folder.",
+        "Copy the plugins and scripts folders from the ZIP archive into your VODKA directory. VISE is required for the menu.",
+        "Launch the game, load your save and open the mod menu.",
+        "Important: Do not use ReCast and Mandy’s ReLove together. Completely remove Mandy’s ReLove files before installing ReCast.",
+        "Bug Reports: If you encounter an issue, provide the character's name and describe what you were doing when it happened. Include a screenshot and the protagonist-swap.log file from the plugins folder."
+      ]
+    },
+    {
+      "id": "251282",
+      "url": "https://libertycity.net/files/gta-6/251282-bmw-m4-competition-cypher-v1-0.html",
+      "name": "BMW M4 Competition (แทน Cypher) v1.0",
+      "description": "Download BMW M4 Competition (แทน Cypher) v1.0 for GTA 6. The BMW M4 Competition is a high-performance coupe from BMW&#039;s M division, combining a powerful engine, aggressive styling and modern technology. This GTA VI modification replaces the original Cypher with a 2025 BMW M4 Competition, featuring exter...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-m4-competition-cypher-v1-0_1798134494_122799.webp"
+      ],
+      "notes": [
+        "The BMW M4 Competition is a high-performance coupe from BMW's M division, combining a powerful engine, aggressive styling and modern technology. This GTA VI modification replaces the original Cypher with a 2025 BMW M4 Competition, featuring exterior details inspired by the M4 GT3 EVO race car and an interior styled after the M4 CS.",
+        "The headlights and taillights incorporate design elements from the BMW M4 GT3 EVO. Inside, the car features bucket seats, a center console and carbon-fibre components from the M4 CS, along with a BMW-style dashboard. The doors, hood and trunk can be opened. At the mod shop, you can change the colors of the body, roof and side mirrors. The original Cypher body kit has also been adapted to fit the BMW's body.",
+        "The model is optimized and uses approximately 20% fewer polygons than the original vehicle, while retaining distinctive exterior and interior details."
+      ],
+      "features": [
+        "Replaces the Cypher.",
+        "Headlights and taillights inspired by the BMW M4 GT3 EVO.",
+        "BMW M4 CS-style interior with bucket seats and carbon-fibre details.",
+        "Functional opening doors, hood and trunk.",
+        "Customizable body, roof and side mirror colors.",
+        "Adapted Cypher body kit.",
+        "Optimized model with approximately 20% fewer polygons.",
+        "Spawn name: cypher",
+        "Compatibility: GTA VI 1.0.2.1, LoserWays, VODKA and LARP.",
+        "Limitations:",
+        "The spoiler_01 and front/rear off-road bumpers have been removed. Selecting these parts will display nothing.",
+        "Some body kit components may not fit the body perfectly.",
+        "The BMW badge is black and silver, without the blue section.",
+        "The center screen image is static, and the wheels are taken from the original in-game model.",
+        "All Cypher vehicles throughout the game world will be replaced."
+      ],
+      "installation": [
+        "If you have another mod that replaces the Cypher, remove it first.",
+        "Close the game and launcher.",
+        "Extract the ZIP archive. Do not run the installer from inside the archive.",
+        "Run 1-Install.cmd.",
+        "Select your game setup: LoserWays, VODKA or LARP.",
+        "Choose option [1] to install directly into the game files — recommended by the author.",
+        "Launch the game and spawn the vehicle using the name cypher.",
+        "Uninstallation: close the game and launcher, then run 2-Uninstall.cmd.",
+        "Installation status: run 3-Check.cmd.",
+        "Important: Do not delete the m4-backup.dat file created during installation. It is required for uninstallation. If your game version is not supported, the installer will stop automatically without modifying any files.",
+        "Tip: Select red as the interior color at the mod shop to get the BMW M4 CS-style interior.",
+        "Mod author: Kagasaki.",
+        "Original models used:",
+        "2025 BMW M4 Competition — Ddiaz Design (CC BY-NC-SA 4.0).",
+        "2025 BMW M4 GT3 EVO G82 — Ddiaz Design (CC BY-NC-SA 4.0).",
+        "2025 BMW M4 CS — BMW’S Lost Proxy (CC BY 4.0)."
+      ]
+    },
+    {
+      "id": "251283",
+      "url": "https://libertycity.net/files/gta-6/251283-nuclear-horn.html",
+      "name": "Nuclear Horn",
+      "description": "Download Nuclear Horn for GTA 6. Turn an ordinary car horn into a weapon of absolute chaos! Nuclear Horn is a fun GTA VI modification that lets you unleash powerful and unusual attacks using your vehicle&#039;s horn. Arm the ability, charge your attack and choose between different de...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nuclear-horn-jadernyjj-gudok_1798135022_518740.webp"
+      ],
+      "notes": [
+        "Turn an ordinary car horn into a weapon of absolute chaos! Nuclear Horn is a fun GTA VI modification that lets you unleash powerful and unusual attacks using your vehicle's horn. Arm the ability, charge your attack and choose between different devastating effects.",
+        "The mod features several spectacular abilities, including a Mega Tron transformer, airstrike, black hole, nuclear explosion and much more. Simply activate Nuclear Horn, hold the charge button and release it to unleash your selected attack."
+      ],
+      "controls": [
+        "N — arm or disarm Nuclear Horn.",
+        "Hold Q — charge the attack. A full charge takes 5 seconds.",
+        "Release Q — unleash the charged attack.",
+        "B — switch weapons."
+      ],
+      "installation": [
+        "Extract the archive and place the mod files into the mods folder of your VODKA launcher or another compatible mod loader. If you use a different launcher, follow its installation requirements."
+      ]
+    },
+    {
+      "id": "251284",
+      "url": "https://libertycity.net/files/gta-6/251284-mangrove-mod-manager-with-a-5-site.html",
+      "name": "Mangrove — Mod Manager with a 5-Site Catalog, One-Click Install, Auto-Updates and Undo",
+      "description": "Download Mangrove — Mod Manager with a 5-Site Catalog, One-Click Install, Auto-Updates and Undo for GTA 6. Mangrove is a small mod manager for GTA 6 (GTA VI) story mode on PC: one Windows program with no installer, about 8 MB, free and open source. It works with the runner you already use to start the game, brings about 1,000 mods from five catalogs i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mangrove-mod-manager-with-a-5-site_1798135314_619568.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mangrove-mod-manager-with-a-5-site_1798135314_406461.webp"
+      ],
+      "notes": [
+        "Mangrove is a small mod manager for GTA 6 (GTA VI) story mode on PC: one Windows program with no installer, about 8 MB, free and open source. It works with the runner you already use to start the game, brings about 1,000 mods from five catalogs into one window, installs them in one click, keeps them updated and can undo any change."
+      ],
+      "features": [
+        "One catalog : about 1,000 mods from five lists: aVIary, PortWatch, GitHub, GTA6-Mods.io and GTA6-Mods.fr. A mod that is on several sites shows up once. Filters by section, search, sorting and a \"Reviewed\" mark for mods checked by aVIary's reviewers.",
+        "Knows your runner : mods known not to work on it are hidden, \"Works on\" shows only what reviewers or players confirmed, and files go into the folders that runner reads.",
+        "Several runners: each keeps its own mods and undo history; switch between them in Settings.",
+        "One-click install that shows which files it will add before copying anything.",
+        "Updates install when Mangrove starts; you can switch to asking first, or keep a single mod at its version.",
+        "Undo : every file replaced by an install, update or removal can be put back.",
+        "Copies your saves before each install and update and keeps the last ten copies.",
+        "Switch mods on and off one by one, or all at once to play the plain game.",
+        "Warns about missing requirements, known conflicts and two mods on the same key.",
+        "Starts the game with one button, through your runner or a launcher you choose in Settings.",
+        "Dark and daylight themes, full keyboard control, and Ctrl with + or — changes the size of everything.",
+        "A command line: list, check, update, install, on, off, remove, undo, find, version.",
+        "Download safety",
+        "HTTPS only; the SHA-256 is compared whenever the author's release or aVIary publishes one.",
+        "Archives that try to write outside their folder are refused.",
+        "Microsoft Defender scans the archive and its contents; without a clean result nothing is installed (the check can be switched off in Settings).",
+        "Mods that unlock paid content (GTA+, the Ultimate Edition, the Vintage Vice City pack) are not listed and cannot be installed; 18+ mods are hidden until you switch them on.",
+        "No account and no telemetry: it only contacts the five lists, the pages hosting the mods and their pictures, and its own release page. Settings, downloads and undo copies stay in the data folder beside the program."
+      ],
+      "installation": [
+        "You need Windows 10 or 11 (64-bit), your own copy of the game and a runner that already starts it. Mangrove does not include, download or update either one.",
+        "Unzip the archive into a folder of its own.",
+        "Start Mangrove.exe. It looks for a runner in the usual place; if it finds none, press \"Choose your runner\" and pick the program that runs the game.",
+        "The program is not signed, so Windows may show a warning the first time.",
+        "To update, press \"Update Mangrove\" in the menu on the left; your mods, settings and undo copies stay. To remove it, delete its folder; your mods stay installed.",
+        "Known limits",
+        "This is an early version, tested on one computer with Windows 11; in the game itself Mangrove has only been used with one runner. Some runners only read their mods folder, so mods that need the plugins or scripts folder (such as those for VISE) cannot be installed there. VISE itself is installed by its own installer, and for Real Car Logos Mangrove only tells you about new versions. Saves are copied only when the runner keeps them in a data folder Mangrove can find."
+      ],
+      "credits": [
+        "Mangrove is a project by BlackPaw21 (MIT licence). The mod lists belong to aVIary, PortWatch, GTA6-Mods.io and GTA6-Mods.fr, and the mods belong to their authors. Built with egui."
+      ]
+    },
+    {
+      "id": "251273",
+      "url": "https://libertycity.net/files/gta-6/251273-sleeping-around-rv-camper.html",
+      "name": "Sleeping Around: RV Camper",
+      "description": "Download Sleeping Around: RV Camper for GTA 6. Normally, you can&#039;t own a camper. Pay &#039;n&#039; Spray turns them away, and getting in puts you straight in the driver&#039;s seat, so you never get to use the inside. This mod lets you register and customize the Moocher and the Trotter, walk around inside, ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sleeping-around-rv-camper_1798130869_451595.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sleeping-around-rv-camper_1798130869_146473.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sleeping-around-rv-camper_1798130869_509772.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sleeping-around-rv-camper_1798130869_930120.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sleeping-around-rv-camper_1798130869_842013.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sleeping-around-rv-camper_1798130869_397246.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sleeping-around-rv-camper_1798130869_758989.webp"
+      ],
+      "notes": [
+        "Normally, you can't own a camper. Pay 'n' Spray turns them away, and getting in puts you straight in the driver's seat, so you never get to use the inside. This mod lets you register and customize the Moocher and the Trotter, walk around inside, and use the bed, a wardrobe and your loadout.",
+        "What this mod does:",
+        "Lets you register and customize the Moocher and the Trotter. Normally, Pay 'n' Spray turns campers away. Now you can drive in, register one as your own vehicle and customize it with the game's own menus.",
+        "Lets you walk around inside. Normally, the game takes you straight to the driver's seat. Now you stop inside the side door and can move freely.",
+        "Makes the bed work. It uses the game's own sleep scene. You lie down, pick a wake-up time, the clock moves forward and your character wakes up rested, with a stamina buff.",
+        "Shows the camper from outside while you sleep, from different angles.",
+        "Lets Jason and Lucia share the bed. If you're together, your partner gets in too. This works in the Moocher and the Trotter.",
+        "Lets you use your phone in bed. Lie down and choose Phone.",
+        "Adds the game's own wardrobe, with the same menu and clothes as at a safehouse.",
+        "Adds a loadout spot in the Moocher and the Trotter. It opens the game's own vehicle loadout.",
+        "Shuts the side door behind you once you've walked away.",
+        "Which campers work:",
+        "Moocher: register, customize, walk inside, bed, wardrobe and loadout",
+        "Trotter: register, customize, walk inside, bed, wardrobe and loadout",
+        "Voyager (trailer): walk inside, bed and wardrobe",
+        "Where everything is:",
+        "Moocher: bed at the back, wardrobe on the left across from the side door, loadout on the right just behind the front seats",
+        "Trotter: bed at the back, wardrobe at the foot of the bed, loadout on the right just behind the front seats",
+        "Voyager: bed at the back, wardrobe between the door and the bed",
+        "Left and right are as you face the front of the camper.",
+        "How to use it:",
+        "To get in or use anything inside, the camper has to be standing still.",
+        "Register and customize it. Drive a Moocher or a Trotter into a Pay 'n' Spray and choose Register. You can customize it too. If the game doesn't offer Register for normal cars yet, play further in the story first.",
+        "Get in. Use the side door on the right. At the Voyager, walk up to the door and use the prompt.",
+        "Sleep. Walk to the bed and use the prompt. Choose Sleep and a time, Phone or Get Up. In the Trotter, Jason's prompt is on the left side of the bed and Lucia's is on the right.",
+        "Change clothes. Walk to the wardrobe and use the prompt.",
+        "Pick your loadout. Walk to the loadout spot and use the prompt.",
+        "Get out. Walk to the side door. It opens for you.",
+        "Drive. In the Moocher, use the driver's door. In the Trotter, get in by the side door, then press the same button again to take the wheel.",
+        "Coming next:",
+        "I'm working on stash bags, so you can store them in your camper. They aren't in this version yet."
+      ],
+      "configuration": [
+        "rvcamp.ini lets you change the view of the bed in the Trotter. trotter_scene=1 is from the corner, 2 is from the middle and higher up. You can edit it while the game is running.",
+        "Known issues:",
+        "When your character wakes up and gets out of bed, they pop outside the camper for a second. The mod then puts them back inside.",
+        "The campers are a tight fit for the Pay 'n' Spray. They do fit, but they're big and may scrape the sides. I can't fix that.",
+        "Registering a camper removes the loose props inside it.",
+        "When you play Lucia, Jason may not get into bed with her.",
+        "The wardrobe shows your character outdoors instead of inside.",
+        "You may see some clipping around the beds.",
+        "You can't store stash bags in the campers yet. I'm working on it.",
+        "What you need:",
+        "GTA VI Xbox 1.0.2.1 (build 1794606036) on Windows, and a launcher that loads native .dll mods.",
+        "You don't need ViceHook or VISE.",
+        "I tested it on Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2. Other launchers haven't been tested.",
+        "This is an independent mod with no affiliation with the makers of GTA VI.",
+        "INSTALL:",
+        "Open your mods folder:",
+        "Vodka: turn on Native mods, then click Open folder next to Mods folder.",
+        "larp-more-better and LarpCity: open the mods folder next to the bin folder.",
+        "Close the game if it's running.",
+        "Unzip the download and copy rvcamp.dll into that folder.",
+        "Start the game and load your save.",
+        "Remove the camper, close the game and delete rvcamp.dll, rvcamp.ini and rvcamp.log from your mods folder.",
+        "CHANGELOG:",
+        "v0.9.0",
+        "First release.",
+        "Register the Moocher and the Trotter as your own at Pay 'n' Spray, and customize them.",
+        "Walk around inside the Moocher, the Trotter and the Voyager.",
+        "Sleep in the bed and wake up rested, with the game's stamina buff.",
+        "Jason and Lucia can share the bed in the Moocher and the Trotter.",
+        "Use your phone in bed.",
+        "Change clothes at the game's own wardrobe.",
+        "Pick your loadout in the Moocher and the Trotter.",
+        "Coming next: I'm working on stash bags, so you can store them in your camper.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251276",
+      "url": "https://libertycity.net/files/gta-6/251276-car-slots-phone-app-to-save-vehicles.html",
+      "name": "Car Slots (phone app to save vehicles)",
+      "description": "Download Car Slots (phone app to save vehicles) for GTA 6. Car Slots is a convenient GTA VI mod that lets you store up to 100 additional vehicles in Story Mode without purchasing extra garages. Vehicle storage is managed through the dedicated Car Slots app on the in-game phone. You can save your current ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-slot-sokhranenie-avtomobilejj_1798132887_257658.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-slot-sokhranenie-avtomobilejj_1798132887_186349.webp"
+      ],
+      "notes": [
+        "Car Slots is a convenient GTA VI mod that lets you store up to 100 additional vehicles in Story Mode without purchasing extra garages. Vehicle storage is managed through the dedicated Car Slots app on the in-game phone. You can save your current vehicle, request delivery of a previously stored ride, or put a vehicle away for later use. The mod provides extra storage space for your car collection and allows you to manage your saved vehicles directly from the game."
+      ],
+      "installation": [
+        "Close the game and back up your Story Mode save before testing the mod.",
+        "Extract GarageLibre.asi into the mods folder of your active Vodka installation, next to ViceHook.dll. Make sure there is only one copy of the ASI file.",
+        "Launch Story Mode. Open the in-game phone and select the red car icon next to Settings, or press End ."
+      ]
+    },
+    {
+      "id": "251277",
+      "url": "https://libertycity.net/files/gta-6/251277-individual-accessories-separate.html",
+      "name": "Individual Accessories — Separate Accessories for Jason and Lucia",
+      "description": "Download Individual Accessories — Separate Accessories for Jason and Lucia for GTA 6. Individual Accessories is a useful GTA VI mod that allows you to control Jason&#039;s and Lucia&#039;s hats and glasses independently. Instead of automatically applying the same accessory to both characters, you can now equip or remove an item only for the...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/individual-accessoris-razdelnoe_1798132915_803061.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/individual-accessoris-razdelnoe_1798132915_692602.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/individual-accessoris-razdelnoe_1798132915_25687.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/individual-accessoris-razdelnoe_1798132915_901538.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/individual-accessoris-razdelnoe_1798132915_433752.webp"
+      ],
+      "notes": [
+        "Individual Accessories is a useful GTA VI mod that allows you to control Jason's and Lucia's hats and glasses independently. Instead of automatically applying the same accessory to both characters, you can now equip or remove an item only for the character you are currently playing as. If you want both characters to have the same accessory change, simply select the Both mode. The mod works with the original in-game accessory wheel, keeping the familiar selection interface intact."
+      ],
+      "features": [
+        "Separate hat controls for Jason and Lucia.",
+        "Independent equipping and removal of glasses for each character.",
+        "Individual mode — applies the accessory change only to the currently controlled character.",
+        "Both mode — applies the selected change to both characters.",
+        "Uses the original in-game accessory wheel.",
+        "English and Brazilian Portuguese language options. Install only one language version."
+      ],
+      "controls": [
+        "Open the accessory wheel.",
+        "Press D-pad Right to select hats.",
+        "Press D-pad Left to select glasses.",
+        "Press D-pad Up for Individual mode or D-pad Down for Both mode.",
+        "Press A to confirm."
+      ],
+      "requirements": [
+        "GTA VI.",
+        "VISE 0.9.1 .",
+        "A controller.",
+        "Version 1.1.0 was tested on:",
+        "LMB 0.8.1 — Xbox Series X.",
+        "Vodka 0.8.1 — Xbox Series S and Xbox Series X.",
+        "Compatibility with accessories added by other mods has not been confirmed."
+      ],
+      "installation": [
+        "Install the mod according to the instructions included in the archive. Choose only one language version: English or Brazilian Portuguese. A controller is required to use the mod's features."
+      ]
+    },
+    {
+      "id": "251271",
+      "url": "https://libertycity.net/files/gta-6/251271-ayla-interactive-map-vise-only.html",
+      "name": "Ayla - Interactive Map [VISE only]",
+      "description": "Download Ayla - Interactive Map [VISE only] for GTA 6. Ayla adds 14,798 spots in 75 categories to the game&#039;s map and minimap: collectibles, easter eggs, safes, shops, unique vehicles, stunt jumps, and more. No browser or second screen is needed. Features: Markers move and zoom with the in-game map Tu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-interactive-map-vise-only_1798129406_605283.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-interactive-map-vise-only_1798129406_182988.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-interactive-map-vise-only_1798129713_32793.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-interactive-map-vise-only_1798129713_739486.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-interactive-map-vise-only_1798129713_380765.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-interactive-map-vise-only_1798129713_82416.webp"
+      ],
+      "notes": [
+        "Ayla adds 14,798 spots in 75 categories to the game's map and minimap: collectibles, easter eggs, safes, shops, unique vehicles, stunt jumps, and more. No browser or second screen is needed."
+      ],
+      "features": [
+        "Markers move and zoom with the in-game map",
+        "Turn each category on or off, or show everything with one button",
+        "Mark spots as found: they disappear from the map and your progress is saved",
+        "A message appears when something is within 40 meters (can be turned off)",
+        "Range from 250 m to the whole map",
+        "Menu on the right or at the bottom of the screen"
+      ],
+      "controls": [
+        "N — open or close the menu",
+        "J — mark the nearest spot as found",
+        "F4 > Addons > Ayla — all settings, including changing the N and J keys",
+        "Requirements: VISE 0.9.10 or newer with Kerosene. Offline story mode only."
+      ],
+      "installation": [
+        "Install VISE and choose Kerosene in the installer.",
+        "Close the game.",
+        "Copy Ayla.asi and the Ayla folder into the plugins folder, next to Kerosene.asi.",
+        "Start the game, load story mode, and press N.",
+        "Special thanks:",
+        "jeanropke, the author of GTAVIMap , for the map data and icons.",
+        "Note:",
+        "If you, like me, enjoy finding things nearby instead of driving across the whole map, change the display range with + and — in the menu. Set it to 250 or 500 m, and only the spots around you will show up.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251268",
       "url": "https://libertycity.net/files/gta-6/251268-leonida-forge-ps5-save-editor-without-a.html",
       "name": "Leonida Forge — PS5 Save Editor Without a Jailbreak: Money, Guns, Clothes, Cars and Garages",
