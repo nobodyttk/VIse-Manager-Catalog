@@ -1,6 +1,47 @@
 {
   "rows": [
     {
+      "id": "251194",
+      "url": "https://libertycity.net/files/gta-6/251194-volumetric-drift-smoke-true-3d.html",
+      "name": "Volumetric Drift Smoke — True 3D-Simulated Tyre Smoke for Drifts and Burnouts [LMB, VISE]",
+      "description": "Download Volumetric Drift Smoke — True 3D-Simulated Tyre Smoke for Drifts and Burnouts [LMB, VISE] for GTA 6. Volumetric Drift Smoke brings true volumetric tyre smoke to GTA 6 (GTA VI) on PC: when you drift or do a burnout, the game&#039;s stock particles are replaced with smoke simulated as a 3D fluid that lingers on the road. The mod is a VISE plugin for LM...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-drift-smoke-true-3d_1798077606_647879.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-drift-smoke-true-3d_1798077606_701201.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-drift-smoke-true-3d_1798077606_446827.webp"
+      ],
+      "notes": [
+        "Volumetric Drift Smoke brings true volumetric tyre smoke to GTA 6 (GTA VI) on PC: when you drift or do a burnout, the game's stock particles are replaced with smoke simulated as a 3D fluid that lingers on the road. The mod is a VISE plugin for LMB (LarpMoreBetter) 0.8.1 or newer and hooks into DLSS, so it needs an NVIDIA RTX graphics card."
+      ],
+      "features": [
+        "3D fluid simulation around the car on a 12.5 cm grid, plus a world trail of up to 160 m that stays on the track and slowly fades.",
+        "Smoke curls out of the rear tyres, thickens gradually and rises with the heat.",
+        "A small swirl on the tyre sidewall, on the inner side of the turn.",
+        "The smoke is pushed by your car and by nearby traffic; it flows around parked cars and never passes through the bodywork.",
+        "Lit by the scene: day, night and ambient colour.",
+        "The game's own tyre smoke is removed (this can be turned off).",
+        "Works with motorcycles too.",
+        "Settings in fumee_drift.ini are reloaded live in game: smoke amount and opacity, lifetime near the ground and higher up, swirl strength, simulation resolution, render distance and more."
+      ],
+      "requirements": [
+        "The PC version of the game with LMB (LarpMoreBetter) 0.8.1 or newer; Vodka 0.8.1 should work too (same codebase), but the author has not tried it. Other launchers are untested.",
+        "VISE : bundled with LMB, installed separately on Vodka. Tested with VISE 0.9.1.",
+        "An NVIDIA RTX graphics card, with DLSS and Ray Reconstruction enabled in the game settings (without Ray Reconstruction LMB does not pass the camera to DLSS, so the stock smoke stays and nothing breaks).",
+        "No ReShade or Visual C++ runtime needed. Tested alongside OptiScaler, DLSS 5 NR and MFG Unlocker."
+      ],
+      "installation": [
+        "Close the game.",
+        "Run INSTALLER.bat : it finds your LMB or Vodka folder on its own, or asks you to drop the game folder into the window and press Enter. Manually: copy the contents of the fichiers folder into the VISE plugins folder (LMB\\bin\\plugins for LMB).",
+        "Start the game, get in a car and drift.",
+        "To remove it, run DESINSTALLER.bat or delete the fumee_drift.* files from the plugins folder.",
+        "Performance and troubleshooting",
+        "On an RTX 4090 the mod costs about 2-3 ms per frame while there is smoke and almost nothing otherwise: the simulation sleeps 20 seconds after the last drift. If you need more performance, lower Resolution in the ini. The log is fumee_drift.log in the plugins folder: lines saying it hooked LMB's DLSS and the smoke engine is ready mean it works; a message about no camera in the DLSS call means Ray Reconstruction is off. On any error the mod switches itself off and the game's smoke comes back. The mod's files and settings are in French."
+      ],
+      "credits": [
+        "Volumetric Drift Smoke is a project by robin00795 , the author of Real Car Logos . The simulation is ported from the Volumetric Drift Smoke mod for Cyberpunk 2077. Uses MinHook (BSD license)."
+      ]
+    },
+    {
       "id": "251071",
       "url": "https://libertycity.net/files/gta-6/251071-aviary-mod-manager.html",
       "name": "aVIary - Mod Manager",
