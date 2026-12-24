@@ -1,6 +1,387 @@
 {
   "rows": [
     {
+      "id": "251311",
+      "url": "https://libertycity.net/files/gta-6/251311-pear-music-desktop-radio-phone.html",
+      "name": "Pear Music – Desktop Radio & Phone",
+      "description": "Download Pear Music – Desktop Radio & Phone for GTA 6. Pear Music is a GTA VI mod that integrates YouTube Music through Pear Desktop with the game&#039;s vehicle radio and smartphone. It creates a custom radio station that plays audio through the game&#039;s standard radio system and adds a phone app for contr...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pear-music-desktop-radio-phone_1798143312_365231.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pear-music-desktop-radio-phone_1798143312_865202.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pear-music-desktop-radio-phone_1798143312_512720.webp"
+      ],
+      "notes": [
+        "Pear Music is a GTA VI mod that integrates YouTube Music through Pear Desktop with the game's vehicle radio and smartphone. It creates a custom radio station that plays audio through the game's standard radio system and adds a phone app for controlling playback. You can play or pause music and skip tracks using Xbox, PlayStation or keyboard prompts.",
+        "Before using the mod, start a playlist in Pear Desktop at least once. This allows Windows to expose its active media session, which Pear Music can then control directly from the game through the vehicle radio or phone app."
+      ],
+      "requirements": [
+        "GTA VI with a compatible game installation.",
+        "VISE.",
+        "Pear Desktop.",
+        "Windows 11 x64.",
+        "This beta was tested with VODKA and GTA VI build 1.0.2.1. Other VISE runners and game builds require additional community testing. The mod is intended for single-player use."
+      ],
+      "installation": [
+        "Close the game and its launcher. Locate the VISE folder containing vise_core.dll, plugins and scripts. Depending on your setup, this may be the game directory or a separate runner folder.",
+        "Back up any existing Pear Music files. Extract the release ZIP into the VISE folder and allow the plugins and scripts folders to merge. The archive includes both the radio plugin and phone app, so no separate installer is required.",
+        "Remove or disable any older ytm_radio.asi, vi_radio.asi, Spotify Radio forks or previous YouTube Music phone scripts. Only one implementation of the radio station should be active at a time.",
+        "Open Pear Desktop and play a YouTube Music playlist once. Launch the game, enter a vehicle, turn on the radio and select Pear Music from the radio wheel or through the phone app.",
+        "Troubleshooting: If the station is silent, make sure Pear Desktop is running and exposing an active Windows media session. Check the project's README for further details and known limitations."
+      ]
+    },
+    {
+      "id": "251306",
+      "url": "https://libertycity.net/files/gta-6/251306-junkyard-vicetools-vrchat-sims-4-and.html",
+      "name": "JUNKYARD + ViceTools — VRChat, Sims 4 and Custom Clothes for Lucia and Jason",
+      "description": "Download JUNKYARD + ViceTools — VRChat, Sims 4 and Custom Clothes for Lucia and Jason for GTA 6. JUNKYARD + ViceTools is a pair of free programs for putting VRChat outfits, Sims 4 clothes and clothes you make yourself into GTA 6 (GTA VI) on PC, in place of garments the game already has. JUNKYARD is the mod manager: it takes in an outfit, fit...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/junkyard-vicetools-vrchat-sims-4-and_1798142753_416543.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/junkyard-vicetools-vrchat-sims-4-and_1798142753_253121.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/junkyard-vicetools-vrchat-sims-4-and_1798142753_978160.webp"
+      ],
+      "notes": [
+        "JUNKYARD + ViceTools is a pair of free programs for putting VRChat outfits, Sims 4 clothes and clothes you make yourself into GTA 6 (GTA VI) on PC, in place of garments the game already has. JUNKYARD is the mod manager: it takes in an outfit, fits it to Lucia or Jason, puts each piece on a game garment and installs it. ViceTools is the workshop: it makes new clothes and changes existing ones in 3D, then sends them to JUNKYARD. Both run on Windows, Linux (also Steam Deck) and macOS. The project is experimental: start with one piece."
+      ],
+      "features": [
+        "Import a VRChat .unitypackage, .fbx, .glb, .vrm or .obj, a Sims 4 .package (one or a whole set), or the .zip it came in; choose the avatar version and colour.",
+        "\"Place all for me\" puts each piece into a fitting slot (top, trousers, shoes, hat and so on) and onto a game garment; you can also pick the garment yourself.",
+        "A 3D preview of Lucia or Jason with poses (arms, walking, leaning, sitting) and fitting controls: looser / tighter, size, position, shape sliders and \"Hide the skin under it\".",
+        "Wardrobe with the game's garments, the Characters tab with 1,448 of the game's people and 434 ready-made outfits for Lucia and Jason; your piece can be put on any of them.",
+        "Mods with options, colours, dyes and priorities, a Conflicts list, collections of whole looks and .v2gmod packs to share your work.",
+        "ViceTools: cut a top, open jacket, dress, trousers, leggings, skirt, swimsuit, briefs, crop top, socks or gloves to the body; shape it with pull, push, smooth and cut tools; 17 fabrics, painting and prints; optional Blender link; export to a mod pack, .glb or .obj.",
+        "ViceTools can also recolour, print on and reshape the game's own garments (keep such pieces for your own game: they hold Rockstar's model).",
+        "Optional SixNG support for real colours, prints, faces, skin and hair."
+      ],
+      "requirements": [
+        "GTA VI on PC with a launcher that loads mods (VIctory, larp, larp-more-better, darner or VODKA; on Linux through Wine or Proton, on a Mac through WinMac or CrossOver).",
+        "vicerpf for your system, about 7 GB free for the rebuilt game archive, and Kerosene 0.14.5 or newer as the in-game menu that puts the clothes on.",
+        "Optional: SixNG and Blender 3.6 or newer.",
+        "PC only: a standard PS5 or Xbox can't load this modded clothing. The Linux and Mac versions work, but haven't been tried with the real game yet."
+      ],
+      "installation": [
+        "Windows: unzip the whole folder and open JUNKYARD.exe (it isn't signed: \"More info\", then \"Run anyway\"). Linux: unpack the tar.xz and open JUNKYARD. Mac: move JUNKYARD and ViceTools to Applications and allow them as \"READ ME FIRST\" says.",
+        "Open Setup and go down the list: your GTA VI folder (only read, never changed), vicerpf, \"Read the game's names\", \"Get the mod loader\", optionally SixNG, and the launcher that runs your game.",
+        "Drop an outfit on the window, press \"Place all for me\", check it in the poses, then close the game and press \"Install in GTA VI\".",
+        "Start the game and wear the garment you replaced, or use Kerosene's menu.",
+        "Replace a garment of the same kind and size that few people in the city wear, and avoid hoodies, robes and other loose garments. Update JUNKYARD in its folder gets new versions by itself; your mods and settings stay."
+      ],
+      "credits": [
+        "JUNKYARD + ViceTools is a project by Yujisuru (GPL-3.0-or-later), based on Save Garage by NotHGM; it is a modified version, not the official one. The author also credits Sims4Tools (s4pi / s4pe) and the other people whose format research the programs build on."
+      ]
+    },
+    {
+      "id": "251304",
+      "url": "https://libertycity.net/files/gta-6/251304-unlock-doors-unlock-locked-doors-one-by.html",
+      "name": "Unlock Doors — Unlock Locked Doors One by One with the Game's Own Prompt [VISE]",
+      "description": "Download Unlock Doors — Unlock Locked Doors One by One with the Game's Own Prompt [VISE] for GTA 6. Unlock Doors is a script for GTA 6 (GTA VI) on PC that lets you open doors the game keeps locked. Walk up to a locked door and the game&#039;s own interaction prompt appears on it; press it, and that one door unlocks and swings open. It is a Luau scri...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unlock-doors-unlock-locked-doors-one-by_1798142707_309101.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unlock-doors-unlock-locked-doors-one-by_1798142707_408572.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unlock-doors-unlock-locked-doors-one-by_1798142707_379435.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unlock-doors-unlock-locked-doors-one-by_1798142707_597996.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unlock-doors-unlock-locked-doors-one-by_1798142707_506547.webp"
+      ],
+      "notes": [
+        "Unlock Doors is a script for GTA 6 (GTA VI) on PC that lets you open doors the game keeps locked. Walk up to a locked door and the game's own interaction prompt appears on it; press it, and that one door unlocks and swings open. It is a Luau script for VISE and is made for game version 1.0.2.1."
+      ],
+      "features": [
+        "Works door by door: only the door you are standing at is unlocked, never the whole map.",
+        "Uses the game's native prompt, placed on the handle side of the door based on the model's size.",
+        "During missions there are no prompts, and doors you unlocked are locked again; reloading the script also locks them again.",
+        "The mod clears the locked, barred, frozen and stuck flags on a layer meant for scripts and leaves the game's own layers alone, so a door can get its original state back.",
+        "Doors that are only part of a building's model (many house doors, shop fronts with a low-poly room behind the glass) get no prompt, because there is nothing to open.",
+        "F2 writes a report about nearby doors to vise.log, which helps the author look into a door that doesn't work.",
+        "On another game version the mod stops with a message instead of guessing."
+      ],
+      "controls": [
+        "Y (controller) or the prompt's key / E (keyboard): unlock the door you are at.",
+        "F2 : write a door report to vise.log (the game may stutter for a moment).",
+        "Keys, the distance and PAUSE_IN_MISSIONS can be changed at the top of unlock_doors.luau.",
+        "What to expect",
+        "The author scanned the built-up parts of the map in game version 1.0.2.1: of 2409 doors found, 528 were locked, about 365 of them the size of a normal door rather than a garage or gate. Many of them have nothing behind them, and the interiors that do exist are often plain or tied to missions and cutscenes, so don't expect a hidden city. For example, nearly all of the 36 locked doors at the tennis complex on Catalan Key have no interior. The mod opens the door; it can't add a room."
+      ],
+      "installation": [
+        "Install VISE 0.9.7 (the version the mod was made with), including its scripts/lib folder.",
+        "Copy scripts/unlock_doors.luau from the archive into the scripts folder next to your game runner.",
+        "Start the game. If it is already running, the script loads by itself.",
+        "To remove the mod, delete the file."
+      ],
+      "credits": [
+        "Unlock Doors is a project by JamesCicada (MIT license). The places used for the door scan came from \"GTA VI Landmarks Data\" by gtadb.org and contributors (CC BY 4.0)."
+      ]
+    },
+    {
+      "id": "251305",
+      "url": "https://libertycity.net/files/gta-6/251305-radio-importer-vi-radio-stations-from.html",
+      "name": "Radio Importer VI — Radio Stations from GTA III, Vice City, San Andreas, IV and V on the Radio Wheel [VISE]",
+      "description": "Download Radio Importer VI — Radio Stations from GTA III, Vice City, San Andreas, IV and V on the Radio Wheel [VISE] for GTA 6. Radio Importer VI is a Windows program that puts radio stations from the GTA games you own onto the radio wheel of GTA 6 (GTA VI). It contains no music: every station is read from the games installed on your own PC and added to your GTA VI port a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/radio-importer-vi-radio-stations-from_1798142719_660362.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/radio-importer-vi-radio-stations-from_1798142719_938966.webp"
+      ],
+      "notes": [
+        "Radio Importer VI is a Windows program that puts radio stations from the GTA games you own onto the radio wheel of GTA 6 (GTA VI). It contains no music: every station is read from the games installed on your own PC and added to your GTA VI port as a VISE plugin and script. It works with any Windows port of game build 1.0.2.1 that runs VISE."
+      ],
+      "features": [
+        "GTA III — 9 stations, GTA Vice City — 9, GTA San Andreas — 11 (station name on the wheel), each with the game's own logo (except K-JAH and Game Radio in GTA III).",
+        "GTA IV with its episodes — 22 stations, with song titles on the wheel (except talk stations).",
+        "GTA V — 17 stations with song titles, read with the free CodeWalker tool (only the Enhanced edition was tried; stations added later in GTA Online are not read yet).",
+        "Any folder of mp3, ogg, wav, flac or m4a files becomes its own station, with titles from the tags or file names (Artist — Title) and a picture from the folder.",
+        "Options for DJ talk and jingles and for adverts; the wheel shows which game a station is from, e.g. K-DST (GTA San Andreas).",
+        "Works next to Custom Radio and follows the game's radio and master volume; a separate volume for the imported stations is in radio-importer.ini.",
+        "Remove takes a station out again; after the last one the plugin and script are removed too.",
+        "Installation and use",
+        "Close GTA VI, extract the archive and run RadioImporter.exe .",
+        "If the top line is not your GTA VI port, press Change and pick its folder.",
+        "If it says VISE is missing, press Install VISE: the program downloads the newest version from VISE's own release page, checks it and runs VISE's installer. You can also install VISE yourself.",
+        "For GTA V, press Get CodeWalker and download its zip; the program finds it in Downloads, unpacks it and lists the stations (a .rar has to be unpacked by hand, then use \"I have it: folder\").",
+        "Tick stations and press Add, then start the game. The stations appear at the end of the radio wheel up to a minute after your save has loaded.",
+        "The program writes plugins\\RadioImporter.asi, scripts\\radio-importer.luau, a picture for each station and the radio-importer folder into your port's folder.",
+        "Good to know",
+        "Made for GTA VI build 1.0.2.1; on any other build the plugin does nothing.",
+        "The PC originals are meant: the Definitive Edition remasters can't be read.",
+        "About 150 MB per hour of radio, 100 stations at most.",
+        "The radio wheel shows about 30 stations properly; with more, it shows the 30 around the current one (wheel_max in radio-importer.ini changes that).",
+        "While an imported station plays, the game's own radio is silent everywhere, also in other cars, until you switch station or turn the radio off.",
+        "Played on VODKA and VODKA-RDNA; on LARP, Larp More Better and VIctory only the installing was tried. Log: radio-importer\\radio-importer.log."
+      ],
+      "credits": [
+        "Radio Importer VI is a project by SlopCityMods (WTFPL license). VISE is a separate program by letilav0."
+      ]
+    },
+    {
+      "id": "251297",
+      "url": "https://libertycity.net/files/gta-6/251297-hitman-contract-assassination-mod-for.html",
+      "name": "Hitman — Contract Assassination Mod for GTA 6",
+      "description": "Download Hitman — Contract Assassination Mod for GTA 6 for GTA 6. The Hitman mod lets you accept assassination contracts directly through the in-game smartphone. Simply open your phone and tap the Hits tile. Once a contract arrives, the client sends a message from an unknown sender. It includes the client&#039;s req...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hitman-kontrakty-na-ustranenie-celejj_1798140481_694073.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hitman-kontrakty-na-ustranenie-celejj_1798140481_345598.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hitman-kontrakty-na-ustranenie-celejj_1798140481_267243.webp"
+      ],
+      "notes": [
+        "The Hitman mod lets you accept assassination contracts directly through the in-game smartphone. Simply open your phone and tap the Hits tile. Once a contract arrives, the client sends a message from an unknown sender. It includes the client's request followed by a short written description of your target. A GPS route is then set to the general search area.",
+        "Unlike many similar mods, this one does not use a separate mission interface, overhead target diamonds or precise map markers. You must read the description, travel to the search area and find the target yourself. This approach makes each contract feel more like an investigation rather than a straightforward marked mission.",
+        "After successfully completing a hit, the payment is deposited into your bank account as an Unknown transaction. All contracts are kept in their own Messages conversation, containing only your Hitman-related jobs."
+      ],
+      "features": [
+        "Accept contracts through the Hits tile on your phone.",
+        "Receive client messages with contract details and written target descriptions.",
+        "Automatic GPS routing to the target's search area.",
+        "Find targets yourself without overhead markers or precise location indicators.",
+        "Receive payment directly into your bank account after completing a contract.",
+        "A dedicated Messages conversation for your contract history.",
+        "Configure the base payout, timeout, search radius, contract mix and other options through hitman.ini."
+      ],
+      "installation": [
+        "Copy hitman.asi and hitman.ini from the archive's plugins folder into your loader's plugins folder:",
+        "VODKA: vodka-win64/plugins.",
+        "LMB: bin/plugins.Copy HitmanKeroseneBridge.asi from the mods folder into the matching mods folder of your loader, next to Kerosene.",
+        "Optionally, edit hitman.ini to configure the mod. The base payout, timeout, search radius, contract mix, messages, GPS and payout features can be adjusted. All main options are enabled by default.",
+        "Launch the game, open your phone and tap Hits. Check Messages to receive your contract."
+      ]
+    },
+    {
+      "id": "251294",
+      "url": "https://libertycity.net/files/gta-6/251294-pandamart-v8-property-business.html",
+      "name": "PandaMart v8 — property, business, furniture, and vehicle phone mod",
+      "description": "Download PandaMart v8 — property, business, furniture, and vehicle phone mod for GTA 6. PandaMart runs in offline GTA VI story mode on Windows as a VISE plugin, adding purchasing, real estate, services, and businesses to the in-game phone. Version 8 hooks through VISE while carrying over your saves, settings, and prices. Key Feature...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_169044.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_776426.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_491088.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_898901.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_110211.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_687576.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_145073.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_206023.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_893757.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_379502.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_275331.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_18555.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_846554.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_75751.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_861437.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_869853.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_943068.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pandamart-v8-pokupka-nedvizhimosti_1798139892_466119.webp"
+      ],
+      "notes": [
+        "PandaMart runs in offline GTA VI story mode on Windows as a VISE plugin, adding purchasing, real estate, services, and businesses to the in-game phone. Version 8 hooks through VISE while carrying over your saves, settings, and prices.",
+        "Key Features:",
+        "Draw a custom home of up to five floors, preview it on a plot, and buy it via Services -> Design office (directions to the Vice Seven lobby; drawing is free).",
+        "Building plots: Watson Bay ($850,000, by road) and West Key ($1,700,000, by boat or helicopter), plus per-square-meter pricing across all floors and the garage ($2,500 by default) and add-ons for upper floors, Light marble, and furniture.",
+        "Private office (Services -> Private office) with personal assistant Mina Park: invite guests, host house parties, car shows, island receptions, or yacht parties, and unlock storefront discounts and a private car auction.",
+        "The Motor Gallery ($2,500,000 by default): three floors of turntables displaying cars from your garages via the lift at Sunrise Premium Autos (display only).",
+        "Two new homes: Starfish Island Mansion ($3,250,000 by default) and Lake Tallaloko Bungalow ($325,000 by default).",
+        "Car at my door: set a destination, pick it in Mina's office inside an owned home, and leave within three minutes.",
+        "Fixes in v8: a Jubilee delivered without its parts is repaired from its factory preset, and the Submersible shows as Unavailable without charging you.",
+        "Included in the ZIP: settings, 272 catalog photos, and matching source; all 662 Pandakea furniture photos (across 124 departments) are inside the plugin file.",
+        "Carried over from v5.1–v7: cruise ship beta with deck walking and lifts, Panda Key Private Island ($8,500,000 base plus separate upgrades and vault), businesses (including PandaMart at $500,000,000), pets, chauffeur/helicopter/medic/arms dealer services, Empire yards, Star Point House and Little Cuba Upstairs, and 13 language catalogs (some department names and descriptions remain in English)."
+      ],
+      "controls": [
+        "Open the phone, highlight PandaMart, and press A.",
+        "Hold Y (F on keyboard by default) at the Vice Seven lobby scale model to draw, or at the plot to build after two interrupted starts.",
+        "Press LB twice from Vehicles to open Services.",
+        "Hold Y to board a pickup, browse the Arms & Atelier truck at the driver's window, or deposit at the vault."
+      ],
+      "configuration": [
+        "Main options and prices are in plugins/pandamart.ini.",
+        "To use the previous cruise ship walking controls, add PHONEMOD_CRUISE_NATIVE_WALK=0 to plugins/phonemod.ini and restart the game."
+      ],
+      "requirements": [
+        "GTA VI, offline story mode, game build 1794606036.",
+        "Stock VODKA (on NVIDIA, stock VODKA checks its driver profile at startup and writes the shader heap setting if needed).",
+        "VISE 0.9.8 or newer (separate download, not part of the ZIP)."
+      ],
+      "installation": [
+        "Close the game and back up your saves.",
+        "Install VISE 0.9.8 or newer, start the game once, and confirm VISE runs.",
+        "When updating from v7 or older, back up mods/phonemod-saves and mods/pandamart.ini, then remove or disable older PandaMart files (phonemod*.dll or phonemod.asi) in mods folders and VODKA's Mods tab while leaving other mods alone.",
+        "Extract PandaMart-v8.zip and copy its plugins folder into the folder containing vise_core.dll (when updating, copy mods/pandamart.ini over plugins/pandamart.ini and mods/phonemod.ini into plugins; do not move mods/phonemod-saves).",
+        "Verify plugins/phonemod.asi, plugins/pandamart.ini, and plugins/catalog/ exist.",
+        "You do not need VODKA's Native mods switch or to enable PandaMart in the Mods tab.",
+        "Once v8 runs, mods/pandamart.ini and mods/catalog are no longer read and can be deleted.",
+        "Notes and Known Limitations:",
+        "Keep only one copy of PandaMart: running v7 beside v8 can hide map markers and interfere with the phone.",
+        "In a drawn home, the bed does not save the game yet, Pandakea furniture cannot be placed yet, loading can place you away from home, all floors share the same outline, there is a 24-lamp cap, and the lobby model may omit upper floors or some furniture.",
+        "If the game closes while your home loads, the next start builds it again; after two such starts in a row, hold Y at the plot.",
+        "If cars work but businesses stay unavailable (business: off in phonemod.log), restart with only PandaMart enabled and test the coffee shop.",
+        "If a startup warning names ViceHook, save phonemod.log, close the game, and disable the standalone copy named in the warning while keeping VISE's bridge."
+      ]
+    },
+    {
+      "id": "251299",
+      "url": "https://libertycity.net/files/gta-6/251299-field-kit-rpg-system-rpg-progression.html",
+      "name": "Field Kit RPG System — RPG Progression, Inventory and Upgrade System for GTA 6",
+      "description": "Download Field Kit RPG System — RPG Progression, Inventory and Upgrade System for GTA 6 for GTA 6. Field Kit RPG System is an extensive GTA VI modification that transforms the standard inventory and character development into a full RPG-style experience. It introduces a tactical equipment interface, a persistent backpack, character progression...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/field-kit-rpg-system-rolevaja-sistema-s_1798141326_7552.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/field-kit-rpg-system-rolevaja-sistema-s_1798141326_39112.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/field-kit-rpg-system-rolevaja-sistema-s_1798141326_419850.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/field-kit-rpg-system-rolevaja-sistema-s_1798141326_707803.webp"
+      ],
+      "notes": [
+        "Field Kit RPG System is an extensive GTA VI modification that transforms the standard inventory and character development into a full RPG-style experience. It introduces a tactical equipment interface, a persistent backpack, character progression, experience points, clothing and weapon upgrades, and additional abilities. Much of the progression is saved separately for Jason and Lucia.",
+        "Press B to open the inventory. It features equipment and weapon slots alongside a grid of owned items. You can manage clothing, select weapons, use supplies, store ammunition and retrieve your own dropped supplies. The interface includes equipment categories, filters, name search and favorites. It also provides a handoff to the game's standard weapon locker or vehicle trunk interface.",
+        "RPG and Character Progression:",
+        "Earn experience from confirmed kills, damage dealt to enemies and completed quests.",
+        "Character levels ranging from 1 to 1,000.",
+        "Earn 2 attribute points for each level gained.",
+        "Eight upgradeable attributes: Strength, Cardio, Focus, Vitality, Stamina, Marksmanship, Stealth and Driving.",
+        "Separate persistent levels, XP and attributes for Jason and Lucia.",
+        "XP progress bar and notifications for earned points and level-ups.In version 0.9.0, purchased attribute ranks affect gameplay values, including melee damage, maximum health and stamina, stamina depletion, shot spread, movement noise and vehicle torque.",
+        "Inventory and Equipment:",
+        "Tactical interface with dedicated weapon and equipment slots.",
+        "Manage clothing, footwear, headwear, gloves, armor and other wardrobe items.",
+        "Backpack containing food, water, first aid kits, bandages and other supplies.",
+        "Purchase items using in-game money.",
+        "Transfer ammunition between the game's native ammo pool and the backpack.",
+        "Drop supplies into persistent caches and retrieve them later.",
+        "View health, armor and available inventory items.",
+        "Upgrades and Abilities:",
+        "Three upgrade tiers for shoes, clothing, jackets and gloves.",
+        "Increased clothing damage resistance and unarmed melee damage.",
+        "Unlockable flight mode with camera-relative movement and hovering.",
+        "Weapon upgrades, including increased damage, explosive ammunition and additional rocket effects.",
+        "Special impact effects: storm lightning and incendiary fire.",
+        "Slow motion and invisibility.",
+        "FieldKit Lab phone app for managing upgrades.",
+        "Additional access to settings through the pause menu."
+      ],
+      "controls": [
+        "B — open or close the inventory.",
+        "Arrow keys — navigate through items and options.",
+        "Q / E — switch categories.",
+        "Enter — use an item or equip a weapon.",
+        "Delete — remove selected equipment or drop an item.",
+        "F8 — open FieldKit Lab if the phone app is unavailable.",
+        "F7 — activate flight mode when the required shoe upgrade is unlocked.",
+        "F9 / F10 — activate slow motion and invisibility after unlocking them.",
+        "F11 — emergency shutdown of combat effects.",
+        "Requirements and Compatibility: VISE with Luau support is required. Some features also use a separate ASI plugin and additional assets. The mod is intended for single-player gameplay. The inventory interface currently supports keyboard and mouse (KBM) only; controller support is still being worked on.",
+        "Important: This is an experimental modification. Some features depend on available game interfaces and verified native calls. The author recommends backing up game saves and warns about possible conflicts with other mods that modify the same gameplay properties. Avoid running multiple mods that control identical effects."
+      ]
+    },
+    {
+      "id": "251289",
+      "url": "https://libertycity.net/files/gta-6/251289-laryok-fm-radio-stations-from-pirated.html",
+      "name": "Laryok FM — Radio Stations from Pirated Vice City Releases (“Porochniy Gorod” / “Mentovskiy Bespredel”)",
+      "description": "Download Laryok FM — Radio Stations from Pirated Vice City Releases (“Porochniy Gorod” / “Mentovskiy Bespredel”) for GTA 6. Remember those pirated GTA Vice City CDs sold at computer kiosks back in the 2000s? Sometimes, instead of the usual rock music on V-Rock, you would hear Vitas performing “Bird of Happiness”, while another release might feature Metallica. Laryok F...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/larjok-fm-radio-iz-piratskikh-izdanijj_1798137561_30083.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/larjok-fm-radio-iz-piratskikh-izdanijj_1798137561_722415.webp"
+      ],
+      "notes": [
+        "Remember those pirated GTA Vice City CDs sold at computer kiosks back in the 2000s? Sometimes, instead of the usual rock music on V-Rock, you would hear Vitas performing “Bird of Happiness”, while another release might feature Metallica. Laryok FM brings back that unusual experience by collecting music from two well-known pirated editions of the game.",
+        "The mod includes 18 additional radio stations and 102 tracks. The content is divided into two separate discs, each with its own logos and station lineup. You can install either disc individually or both at the same time. The original GTA Vice City radio stations remain unchanged.",
+        "Disc 1 — “Porochniy Gorod”",
+        "9 radio stations.",
+        "67 tracks.",
+        "Disc 2 — “Mentovskiy Bespredel”",
+        "9 radio stations.",
+        "35 tracks.",
+        "The archive also includes fixes for the Custom Radio plugin from the fxceless/bbc-mods project. These improve the radio wheel and station controls: icon alignment has been corrected, and the selection highlight and scroll bar now match the selected station. Logo flickering during fast scrolling has also been fixed on compatible builds. Track switching with RT and LT works correctly, and song titles and artist names are displayed properly. The station order and selected station are preserved when changing vehicles or restarting the game.",
+        "The Source folder contains the source code for the fixes. The extended patch may be especially useful if your game has more than 30 stations, including the original ones. A separate fix_radio.py script is also included for one Custom Radio 0.2.6 build. It prevents a crash when starting a new game by switching icon loading to a fallback mode. Before applying the fix, the script verifies the DLL version using its checksum.",
+        "Important: Custom Radio from the fxceless/bbc-mods project must already be installed and enabled. The music installer does not modify custom_radio.dll, and no pre-patched DLL is included. The fixes must be installed separately by following Source/README-RU.txt."
+      ],
+      "installation": [
+        "Close the game and back up your custom-radios folder.",
+        "Extract each selected disc archive into a separate folder.",
+        "For Disc 1, run Install-Radio-PorochyiGorod.bat. For Disc 2, run Install-Radio-MentovskiyBespredel.bat.",
+        "If the installer finds multiple folders, select the one containing your game launcher, such as vodka.exe. Use the same folder when installing the second disc.",
+        "Launch the game, get into a vehicle and open the radio wheel. Stations with identical names can be distinguished by their logos and disc labels.",
+        "Uninstallation:",
+        "Close the game.",
+        "If you added your own songs to a disc folder, copy them somewhere else first.",
+        "Run Uninstall-Radio-PorochyiGorod.bat or Uninstall-Radio-MentovskiyBespredel.bat from the corresponding archive.",
+        "You can uninstall either disc while keeping the other one installed."
+      ]
+    },
+    {
+      "id": "251287",
+      "url": "https://libertycity.net/files/gta-6/251287-high-estate-buy-it-grow-it-sell-it-.html",
+      "name": "High Estate – Buy it. Grow it. Sell it.",
+      "description": "Download High Estate – Buy it. Grow it. Sell it. for GTA 6. High Estate is a GTA VI mod that lets you build a weed-growing and selling business in Leonida. Start by purchasing an industrial warehouse, prepare the space, grow your plants, harvest them, package the product and sell it to in-game dealers. Th...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_735832.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_394623.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_952055.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_60411.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_680472.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_789569.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_921137.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_902888.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_27065.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_908779.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_304788.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/high-estate-buy-it-grow-it-sell-it-high_1798136396_889481.webp"
+      ],
+      "notes": [
+        "High Estate is a GTA VI mod that lets you build a weed-growing and selling business in Leonida. Start by purchasing an industrial warehouse, prepare the space, grow your plants, harvest them, package the product and sell it to in-game dealers. The entire process revolves around managing your own small business as you play.",
+        "First, purchase the warehouse. A grow shop is located nearby, where you can buy pots, tables, a lamp and a fan. Carry your purchases by hand or load them into your vehicle's trunk before setting everything up inside the warehouse. Plants develop through five growth stages, allowing you to watch them grow. Once ready, harvest them and package the product at your work table before selling the bags to dealers."
+      ],
+      "features": [
+        "A dedicated phone app for managing your business, checking plant status, harvest timers, equipment, prices and selling destinations.",
+        "Grow up to 12 plants inside the warehouse.",
+        "A lamp and fan speed up plant growth: approximately 2 hours without equipment or 1 hour with both devices.",
+        "Each pot provides 2 to 4 harvests before it needs to be replaced.",
+        "If the police arrest you while you are carrying your boxes, you will lose them.",
+        "Warehouse and grow shop icons appear on the map.",
+        "Purchases and plant progress are saved in your game.",
+        "Support for 12 languages.",
+        "Getting Started: You need at least $63,200 in your BuckMe account to purchase the warehouse, two tables and one pot. At the very beginning of the story, the BuckMe balance limit is too low to afford the warehouse, so you will need to progress further before getting started."
+      ],
+      "installation": [
+        "Open GUIDE-INSTALLATION.html inside the archive and follow the full guide.",
+        "Install VISE.Install Phone Kit.",
+        "Run INSTALLER.bat.",
+        "Make a separate manual save before your first purchase.",
+        "To remove the mod, run RETIRER.bat.",
+        "Coming Soon: The author plans to introduce additional warehouses in future updates."
+      ]
+    },
+    {
       "id": "251285",
       "url": "https://libertycity.net/files/gta-6/251285-recast-play-gta-6-as-any-character.html",
       "name": "ReCast — Play GTA 6 as Any Character",
