@@ -1,6 +1,249 @@
 {
   "rows": [
     {
+      "id": "251318",
+      "url": "https://libertycity.net/files/gta-6/251318-mimis-emotes-160-emotes-and-dances-for.html",
+      "name": "Mimi’s Emotes — 160 Emotes and Dances for GTA 6",
+      "description": "Download Mimi’s Emotes — 160 Emotes and Dances for GTA 6 for GTA 6. Mimi’s Emotes expands character interaction with a collection of 160 emotes and dances, many accompanied by music. Animations are selected through the game&#039;s original weapon and item wheel, so no separate menu is required to access them. The mod ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mimis-emotes-160-jemocijj-i-tancev-dlja_1798145644_651172.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mimis-emotes-160-jemocijj-i-tancev-dlja_1798145644_134807.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mimis-emotes-160-jemocijj-i-tancev-dlja_1798145644_254682.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mimis-emotes-160-jemocijj-i-tancev-dlja_1798145644_740579.webp"
+      ],
+      "notes": [
+        "Mimi’s Emotes expands character interaction with a collection of 160 emotes and dances, many accompanied by music. Animations are selected through the game's original weapon and item wheel, so no separate menu is required to access them.",
+        "The mod also includes a settings section in the pause menu. You can adjust music volume and animation speed, choose whether your character can move while emoting, and enable or disable props used in certain animations."
+      ],
+      "features": [
+        "160 available emotes and dances with music.",
+        "Emote selection through the game's original weapon and item wheel.",
+        "Adjustable music volume from 0 to 100.",
+        "Dance and music playback speed from 50% to 150%.",
+        "Option to move while performing emotes.",
+        "Option to disable props used in certain animations.",
+        "Customizable emote stop key.",
+        "Option to replay the last used emote.",
+        "Keyboard and controller support."
+      ],
+      "configuration": [
+        "All options are available in the pause menu under Settings → Mimi’s Emotes. This is the last entry in the list.",
+        "Emote Volume — music volume from 0 to 100.",
+        "Emote Speed — dance and song playback speed from 50% to 150%.",
+        "Slide While Emoting — allows movement while dancing. When disabled, movement stops the current emote.",
+        "Show Props — enables or disables props used in certain animations.",
+        "Stop Emote Key — key used to stop the current emote. Z by default.",
+        "Controller Stop Button — controller button for stopping an emote. D-pad left by default.",
+        "Last Emote Key — replays the last emote. Unassigned by default.",
+        "Controller Last Emote Button — the same function for controllers. Unassigned by default."
+      ],
+      "controls": [
+        "Hold Tab to open the weapon and item wheel.",
+        "Press Q until you reach the EMOTES section.",
+        "Select an emote.",
+        "Press Z to stop the animation."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy mimis-emotes.asi into your mods folder. In VODKA, you can open this directory through Mods → Folders → Open folder.",
+        "Start the game. The mod is ready to use.",
+        "To uninstall, close the game and delete mimis-emotes.asi along with the mimis-emotes folder located next to it inside the mods directory.",
+        "Compatibility: The mod works with VISE and probably other menus, but no additional menu is required.",
+        "Credits: 39 emotes are taken from BadAssEmotes by MetrosexualFruitcake and team. The songs and dance movements belong to their respective owners."
+      ]
+    },
+    {
+      "id": "251316",
+      "url": "https://libertycity.net/files/gta-6/251316-car-transport-vehicle-transport-on.html",
+      "name": "Car Transport — Vehicle Transport on Flatbed Trucks for GTA 6",
+      "description": "Download Car Transport — Vehicle Transport on Flatbed Trucks for GTA 6 for GTA 6. Car Transport allows you to load regular vehicles onto the open flatbeds of trucks and trailers and transport them around the game world. Simply park your car behind a suitable truck, get out and press one key. The vehicle automatically aligns it...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-transport-perevozka-avtomobilejj-na_1798144946_553611.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-transport-perevozka-avtomobilejj-na_1798144946_107917.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-transport-perevozka-avtomobilejj-na_1798144946_821318.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-transport-perevozka-avtomobilejj-na_1798144946_581233.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-transport-perevozka-avtomobilejj-na_1798144946_735032.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/car-transport-perevozka-avtomobilejj-na_1798144946_435990.webp"
+      ],
+      "notes": [
+        "Car Transport allows you to load regular vehicles onto the open flatbeds of trucks and trailers and transport them around the game world. Simply park your car behind a suitable truck, get out and press one key. The vehicle automatically aligns itself, rises and lands on the flatbed. You can then get into the truck and drive away.",
+        "If the flatbed is already carrying cargo, you can clear it using a separate key. The mod automatically measures the dimensions of the open platform, so there is no need to configure its size manually. Closed boxes, dump beds and high-sided vehicles are not supported."
+      ],
+      "features": [
+        "Automatic vehicle loading and unloading with a single key.",
+        "One-key clearing of cargo and loose objects from the flatbed.",
+        "Automatic detection of open flatbed dimensions.",
+        "Support for trucks and trailers with open, flat beds.",
+        "Refuses to work with closed boxes, dump beds and high sides.",
+        "Small on-screen prompts that appear only when needed.",
+        "Customizable key bindings and vehicle loading height.",
+        "English and Portuguese languages, switchable through the menu.",
+        "Works with or without Kerosene.",
+        "Tested vehicles:",
+        "Mule (flatbed version).",
+        "Rubble (flatbed version).",
+        "Wastelander.",
+        "Other trucks and trailers with open flatbeds may also work. If a vehicle is not supported, the author asks you to report it in the comments."
+      ],
+      "controls": [
+        "0 — load a vehicle onto the flatbed or unload it.",
+        "8 — clear cargo and loose objects from the flatbed.",
+        "F4 — open the ViceHook menu, then navigate to Addons → Car Transport and enable the mod",
+        "Use the number keys above the letters, not the numeric keypad."
+      ],
+      "installation": [
+        "Install ViceHook version 0.27.0 or newer. Kerosene version 0.13.5 or newer is optional, but it provides access to the in-game menu.",
+        "Open the archive and copy CarTransport.asi into your mods folder, the one containing ViceHook.dll.",
+        "Launch the game and load your save.",
+        "Press F4, navigate to Addons → Car Transport and turn on Enabled.",
+        "To uninstall the mod, delete CarTransport.asi and CarTransport.ini.",
+        "How to use:",
+        "Find a truck or trailer with an open, flat bed.",
+        "If it is already carrying cargo, stand next to the truck and press 8 . Regular cargo and loose objects will be removed.",
+        "Park your car straight behind the truck, up to approximately 8 metres away, and get out.",
+        "Press 0 . The car will automatically rise and position itself on the flatbed. Wait for the car loaded message.",
+        "Get into the truck and drive away. The car is not tied down, so take corners gently.",
+        "To unload, stop and leave enough space behind the truck. Walk up to the transported car and press 0 again.",
+        "Important notes:",
+        "The mod is designed for offline single-player story mode only.",
+        "The transported car is not secured and may slide off during sharp manoeuvres.",
+        "Clearing the flatbed permanently removes regular cargo and loose objects. Vehicles and objects marked by the game as mission items are never deleted.",
+        "Unload the vehicle before saving your game."
+      ]
+    },
+    {
+      "id": "251325",
+      "url": "https://libertycity.net/files/gta-6/251325-skip-drive-skip-journey-for-rides-when.html",
+      "name": "Skip Drive — Skip Journey for Rides When Your Partner Is Driving [ViceHook]",
+      "description": "Download Skip Drive — Skip Journey for Rides When Your Partner Is Driving [ViceHook] for GTA 6. Skip Drive adds the Skip Journey button, the one the game shows in taxis and RydeMe, to rides where your partner, Jason or Lucia, is driving. It uses the same transition the game plays for those rides. The mod is a ViceHook plugin for the PC buil...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/skip-drive-skip-journey-for-rides-when_1798149633_406698.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/skip-drive-skip-journey-for-rides-when_1798149633_160040.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/skip-drive-skip-journey-for-rides-when_1798149633_961426.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/skip-drive-skip-journey-for-rides-when_1798149633_28031.webp"
+      ],
+      "notes": [
+        "Skip Drive adds the Skip Journey button, the one the game shows in taxis and RydeMe, to rides where your partner, Jason or Lucia, is driving. It uses the same transition the game plays for those rides. The mod is a ViceHook plugin for the PC build of GTA 6 (GTA VI), tested in Vodka on game build 1.0.2.1. It is a beta release."
+      ],
+      "features": [
+        "Skip Journey appears when your partner is driving, a waypoint is set more than 300 m away and you hold the focus button on your partner.",
+        "You arrive about 80 m before the end of the GPS route, and your partner drives the rest of the way.",
+        "The clock moves on by the game's own sum for rides: half an hour per mile, at least half an hour and at most twelve hours.",
+        "The HUD is hidden during the skip and comes back afterwards.",
+        "The button stays hidden with a wanted level, with no waypoint, when you drive yourself, in taxis and RydeMe, and on missions.",
+        "If the game does not start its transition, a plain fade is used instead."
+      ],
+      "controls": [
+        "Get in with your partner driving and set a waypoint more than 300 m away.",
+        "Hold the focus button (LT) on your partner until their name shows at the bottom right: Skip Journey appears.",
+        "Hold Y until it fills. A quick tap does nothing."
+      ],
+      "installation": [
+        "Install ViceHook 0.16 or newer (tested with 0.28.1). Skip this step if ViceHook.dll is already in your mods folder.",
+        "Find the mods folder: it is the folder with ViceHook.dll, usually beside vodka.exe for Vodka, beside larp.exe or in %LOCALAPPDATA%\\larp\\mods for LarpCity, and %LOCALAPPDATA%\\victory\\mods for VIctory and its forks.",
+        "Close the game and copy SkipDrive.asi into the mods folder, right beside ViceHook.dll and not in a folder of its own.",
+        "Start the game and load your save. ViceHook.log should contain the line \"skip-drive: 0.10.4 started\".",
+        "To update, replace SkipDrive.asi with the new one; to remove the mod, delete it.",
+        "Good to know",
+        "Beta: not tested on a mission with your partner driving. The button should stay hidden on missions, but make a save first.",
+        "Tested with a controller only, in Vodka on game build 1.0.2.1. Keyboard and mouse, other recomps, other game builds, side jobs and activities are not tested. In another game build the HUD stays on during the skip.",
+        "If the button does not show, check the skip-drive lines in ViceHook.log, that your partner is the one driving, the waypoint is over 300 m away, you have no wanted level and are not on a mission."
+      ],
+      "credits": [
+        "Skip Drive is a project by Eman , licensed under GPL-3.0-or-later. It uses the ViceHook SDK by 0x000NULL (MIT), notes by Oselot on the focus check and hold prompt (GPL-3.0), and VISE research on the transition and GPS route functions. The screenshots are the author's."
+      ]
+    },
+    {
+      "id": "251317",
+      "url": "https://libertycity.net/files/gta-6/251317-purchasable-and-wearable-gloves-mod.html",
+      "name": "Purchasable And Wearable Gloves Mod — Buyable and Wearable Gloves for GTA 6",
+      "description": "Download Purchasable And Wearable Gloves Mod — Buyable and Wearable Gloves for GTA 6 for GTA 6. Purchasable And Wearable Gloves Mod expands the wardrobe options in GTA VI by allowing you to purchase and wear gloves. Different glove tiers are available at different types of clothing stores. Purchased gloves can be saved to any outfit through...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/purchasable-and-wearable-gloves-mod_1798145463_672640.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/purchasable-and-wearable-gloves-mod_1798145463_996369.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/purchasable-and-wearable-gloves-mod_1798145463_258915.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/purchasable-and-wearable-gloves-mod_1798145463_141199.webp"
+      ],
+      "notes": [
+        "Purchasable And Wearable Gloves Mod expands the wardrobe options in GTA VI by allowing you to purchase and wear gloves. Different glove tiers are available at different types of clothing stores. Purchased gloves can be saved to any outfit through the wardrobe, allowing you to combine them with your preferred clothing sets.",
+        "The mod offers different numbers of glove options for each character:",
+        "Jason: 45 options.",
+        "Lucia: 34 options.",
+        "Some glove models are shared between both characters."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VISE version 0.9.10 or newer.",
+        "VODKA Runner — the environment used to develop the mod."
+      ],
+      "installation": [
+        "Back up your game saves before installing the mod.",
+        "Install or update VISE by following the instructions",
+        "Download PurchasableWearableGloves-v1.0.zipCopy the scripts folder from the archive into your game runner's directory. For VODKA, press Win + R , enter %LOCALAPPDATA%\\\\VODKA and press Enter. Confirm the folder merge if Windows asks.",
+        "Launch the game, load your story mode save and visit a clothing store.",
+        "Troubleshooting: Open vise.log, located in the folder alongside scripts, and search for purchasable_gloves: loaded. If this line appears, the mod has loaded successfully.",
+        "Uninstallation: Delete purchasable_gloves.luau from the scripts folder."
+      ]
+    },
+    {
+      "id": "251313",
+      "url": "https://libertycity.net/files/gta-6/251313-awakened-beta-sukuna-for-gta-6.html",
+      "name": "Awakened (Beta) — Sukuna for GTA 6",
+      "description": "Download Awakened (Beta) — Sukuna for GTA 6 for GTA 6. Awakened (Beta) lets Jason become the vessel of Sukuna from Jujutsu Kaisen . Once transformed, distinctive markings appear on his body, and regular weapons are replaced by devastating cursed techniques. The mod features several abilities, includi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_120112.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_351713.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_834578.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_921113.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_589813.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_663909.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_711106.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_140451.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_300214.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_815422.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_636876.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_57665.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/awakened-beta-sukuna-dlja-gta-6_1798143702_511521.webp"
+      ],
+      "notes": [
+        "Awakened (Beta) lets Jason become the vessel of Sukuna from Jujutsu Kaisen . Once transformed, distinctive markings appear on his body, and regular weapons are replaced by devastating cursed techniques. The mod features several abilities, including slashing attacks, a powerful fire projectile, a close-range finisher and the Malevolent Shrine domain. You can also search for Sukuna's fingers, each guarded at its own location.",
+        "Abilities:",
+        "Dismantle — tap for a single slash or hold for a flurry of attacks.",
+        "Cleave — slow down time, aim the cut and release the attack.",
+        "Furnace (Fire Arrow) — draw, charge and launch a fiery projectile.",
+        "Malevolent Shrine — unleash your domain, slashing everything caught inside.",
+        "Know Your Place — make nearby people kneel or strike them down.",
+        "Heart Rip — a close-range finishing move.",
+        "Powerful Punch — send people flying through objects.",
+        "Sukuna's Fingers — hunt down and collect special items guarded throughout the world."
+      ],
+      "controls": [
+        "Z — transform into Sukuna or return to normal.",
+        "Hold Z for 1 second while transformed — activate Malevolent Shrine.",
+        "Left Mouse Button — Dismantle.",
+        "Hold Alt — aim Cleave.",
+        "Hold T — charge Fire Arrow.",
+        "R — Heart Rip.",
+        "B — Know Your Place.",
+        "Q — powerful punch.",
+        "E — collect a finger.",
+        "Hold Tab — open the ability wheel.",
+        "Version 0.2 — December 23, 2026:",
+        "Malevolent Shrine now features a proper barrier. Flames rise around the player and close into a sealed shell. Inside, only black water and the Shrine remain — buildings and vehicles are removed. If the ability is activated inside a building, everyone inside is moved outside first. Some people run towards the barrier and attempt to escape. The barrier burns away when the domain ends. The closed barrier can be disabled through F3 > Shrine.",
+        "Sukuna's fingers are now collectible items. Store them on the ITEMS page of the weapon wheel and swallow one whenever you choose. Sukuna takes control for 15 seconds and attacks everyone nearby. The duration and activation options can be adjusted through the F3 menu. Additionally, 16 of the 20 finger shrines have been moved to better locations.",
+        "Other changes include a new Heart Rip hand pose, a camera close-up and updated blood effects, improved Furnace fire visuals, new barrier sound effects, smoother performance during Malevolent Shrine and fixes for several domain-related issues."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VODKA.",
+        "VISE."
+      ],
+      "installation": [
+        "Do not use the one-click installer. It does not install all required files and may cause the mod to malfunction. Download the ZIP archive, close the game, extract the files and run Install.cmd. To update an existing installation, repeat the same process over the previous version. According to the author, your settings and collected fingers will be preserved.",
+        "Warning: The mod is still under active development and may contain bugs. Do not attempt to trigger Sukuna while playing as Lucia, as this will most likely break the mod. If you encounter a bug, leave a comment describing what you were doing when it occurred."
+      ]
+    },
+    {
       "id": "251311",
       "url": "https://libertycity.net/files/gta-6/251311-pear-music-desktop-radio-phone.html",
       "name": "Pear Music – Desktop Radio & Phone",
