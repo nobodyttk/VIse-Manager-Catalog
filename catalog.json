@@ -1,6 +1,372 @@
 {
   "rows": [
     {
+      "id": "251247",
+      "url": "https://libertycity.net/files/gta-6/251247-mouse-wheel-switch-switch-weapons-and.html",
+      "name": "Mouse Wheel Switch — switch weapons and radio with the mouse wheel",
+      "description": "Download Mouse Wheel Switch — switch weapons and radio with the mouse wheel for GTA 6. Mouse Wheel Switch lets you scroll through weapons on foot and radio stations in vehicles using the mouse wheel in GTA VI. It works with VODKA and VISE, leaves VODKA&#039;s own settings untouched, and automatically ignores the wheel while holding Tab ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mouse-wheel-switch-smena-oruzhija-i_1798108672_259995.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mouse-wheel-switch-smena-oruzhija-i_1798108672_677284.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mouse-wheel-switch-smena-oruzhija-i_1798108672_601220.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mouse-wheel-switch-smena-oruzhija-i_1798108672_110139.webp"
+      ],
+      "notes": [
+        "Mouse Wheel Switch lets you scroll through weapons on foot and radio stations in vehicles using the mouse wheel in GTA VI. It works with VODKA and VISE, leaves VODKA's own settings untouched, and automatically ignores the wheel while holding Tab or using the phone.",
+        "Key Features:",
+        "On foot, scrolling down selects the next weapon and scrolling up selects the previous one.",
+        "In a vehicle with your gun hidden, the mouse wheel changes the radio station.",
+        "In a vehicle with your gun out, the wheel switches your one-handed guns; hiding the gun returns control to the radio.",
+        "When switching stations, the station's icon and name from the running game appear at the top of the screen for about 2 seconds.",
+        "Works whether VODKA's built-in «Scroll wheel switches weapons» option is on or off; one notch never switches twice, and VODKA's settings are not changed.",
+        "The wheel is ignored while you hold Tab (weapon wheel) or use the phone.",
+        "WheelSwitch.dll only counts wheel notches in the game window because VISE scripts cannot see the wheel; it sends no input, modifies no game code, writes no files, and makes no network connections, and the full source code is included."
+      ],
+      "controls": [
+        "Mouse wheel down / up — next / previous weapon or radio station.",
+        "F4 → Extensions → Mouse Wheel Switch — open the mod settings."
+      ],
+      "configuration": [
+        "Wheel switches weapons — enable weapon switching with the wheel (on by default).",
+        "Wheel changes radio in vehicles — enable radio switching in vehicles (on by default).",
+        "Include empty hands — include empty hands in the scroll list (off by default).",
+        "Reverse wheel direction — reverse wheel scrolling direction (off by default).",
+        "Show radio station — display the radio station name and icon (on by default).",
+        "Radio station size — station label size: Small, Medium, Large, or Very large.",
+        "Weapon sensitivity and Radio sensitivity — separate sensitivity settings for weapons and radio: every notch, or 2, 3, or 4 notches per step."
+      ],
+      "requirements": [
+        "VODKA with VISE (tested on VODKA 0.9.2 with VISE 0.9.9 and GTA VI build 1.0.2.1).",
+        "VODKA «Native mods» enabled (on by default).",
+        "Single player only."
+      ],
+      "installation": [
+        "Install VODKA with VISE (VISE is available on VODKA's Mods page).",
+        "Close the game.",
+        "Open your VODKA folder: press Win+R and type %LOCALAPPDATA%\\VODKA.",
+        "Copy the mods and scripts folders from the download into it so you end up with VODKA/mods/WheelSwitch.dll and VODKA/scripts/wheelswitch.luau.",
+        "Start the game.",
+        "Uninstallation:",
+        "Delete VODKA/mods/WheelSwitch.dll, VODKA/scripts/wheelswitch.luau, and scripts/.data/wheelswitch.json.",
+        "Notes and Troubleshooting:",
+        "Throwables and tools are not in the scroll list — use the weapon wheel for them.",
+        "If you use vise-mnk, turn its wheel option off, or one notch could trigger two actions at once.",
+        "If the wheel does nothing, check that both files are in place and that «Native mods» is enabled in VODKA, then restart the game.",
+        "If it still fails, post the lines starting with «wheelswitch:» from VODKA/vise.log in the comments."
+      ]
+    },
+    {
+      "id": "251246",
+      "url": "https://libertycity.net/files/gta-6/251246-chance-encounter-vagabond.html",
+      "name": "Chance Encounter: Vagabond",
+      "description": "Download Chance Encounter: Vagabond for GTA 6. Chance Encounter: Vagabond is a small story encounter for GTA VI, set in the Keys. An elderly beggar sits against the wall of the Key Lento Mini-Mart, with a paper cup beside him. When Jason approaches, the stranger gets up, walks over and reveal...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chance-encounter-vagabond-sluchajjnaja_1798108618_518789.webp"
+      ],
+      "notes": [
+        "Chance Encounter: Vagabond is a small story encounter for GTA VI, set in the Keys. An elderly beggar sits against the wall of the Key Lento Mini-Mart, with a paper cup beside him. When Jason approaches, the stranger gets up, walks over and reveals an unusual secret: he claims that he was created by an artificial intelligence. The player must then decide how to respond, but the vagabond does not take the answers particularly well."
+      ],
+      "features": [
+        "Fully voiced in Spanish with subtitles. His voice plays directly from his in-game position.",
+        "Two dialogue responses using the game's native greet and antagonize controls. Both lead to a knife fight. If you remain silent, the stranger says goodbye and leaves.",
+        "The encounter is guaranteed the first time you approach him. On subsequent visits, there is a 35% chance of meeting him. The event remains available until he dies.",
+        "The character uses hand gestures while talking and may surrender after taking enough damage.",
+        "A dedicated options page in the Kerosene menu lets you adjust encounter chance, distance, knife attack, voices, gestures and other settings.",
+        "Controls (after the dialogue ends):",
+        "Keyboard: Right Mouse Button + Space — ask him; Right Mouse Button + R — laugh at him.",
+        "Gamepad: LT + A — ask him; LT + X — laugh at him.",
+        "Hold the combination while facing him at close range, on foot and with no weapon in hand. You have approximately 12 seconds to act.",
+        "Additional Information:",
+        "Tested only on VODKA 0.9.0 while playing as Jason.",
+        "Encounter progress is stored separately from your savegames, so loading an older save will not bring the vagabond back. To replay the encounter, go to F4 → Addons → Mendigo IA → “Olvidar a Jason”."
+      ],
+      "installation": [
+        "Install ViceHook and Kerosene, then close the game.",
+        "Extract the archive and copy MendigoIA.asi and the MendigoIA folder into the mods folder containing ViceHook.dll. For VODKA, the usual path is %LOCALAPPDATA%\\VODKA\\mods.",
+        "Launch the game and visit the Key Lento Mini-Mart in the Keys. No additional activation is required.",
+        "Uninstallation: Delete MendigoIA.asi, the MendigoIA folder and Kerosene\\addons\\moddev.mendigo-ia from the mods folder."
+      ]
+    },
+    {
+      "id": "251252",
+      "url": "https://libertycity.net/files/gta-6/251252-taco-bell-replaces-four-taco-bomb.html",
+      "name": "Taco Bell — replaces four Taco Bomb restaurants",
+      "description": "Download Taco Bell — replaces four Taco Bomb restaurants for GTA 6. This mod turns four Taco Bomb restaurants in Grand Theft Auto VI into Taco Bell locations. The standalone installer runs offline, requires no mod loader, and applies new textures, 3D models, lighting, and staff uniforms together. Key Features: Re...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/taco-bell-zamena-chetyrekh-restoranov_1798110848_51568.webp"
+      ],
+      "notes": [
+        "This mod turns four Taco Bomb restaurants in Grand Theft Auto VI into Taco Bell locations. The standalone installer runs offline, requires no mod loader, and applies new textures, 3D models, lighting, and staff uniforms together.",
+        "Key Features:",
+        "Replaces four Taco Bomb locations with Taco Bell.",
+        "Includes 47 textures, custom 3D models, lighting, and staff uniforms.",
+        "Standalone installer runs offline and requires no mod loader.",
+        "Modifies game files directly after saving and verifying backups of the affected data in the TacoBell-Backups-v2 folder.",
+        "Check files option for a read-only scan.",
+        "Supports re-running Install full pack: if you already have the full pack, it creates or verifies the backup without rewriting files that already match.",
+        "Available as an EXE download or a ZIP archive containing the same installer and a plain-text guide, with SHA-256 checksums available for both files.",
+        "The installer is unsigned.",
+        "Keep the TacoBell-Backups-v2 folder in your game directory; these backups cover only the parts this mod changes.",
+        "If the installer reports a backup mismatch, keep the backup folder intact and open an issue with the exact error and game build, removing personal paths from screenshots.",
+        "The game reuses some assets, so the fountain can also appear at 24/7 stores and other characters can wear the updated caps.",
+        "Installation and restoration were tested offline on copies of the 19 affected texture files and 53 archive regions."
+      ],
+      "requirements": [
+        "Grand Theft Auto VI build 1.0.2.1.",
+        "64-bit Windows with .NET Framework 4.8 installed.",
+        "24 GiB of free space on the game drive for temporary files.",
+        "No mod loader required."
+      ],
+      "installation": [
+        "Close the game, VODKA or LARP, and any game file editors.",
+        "Download the EXE or extract the ZIP archive (only one download is needed).",
+        "Open the installer, confirm the game folder or choose Browse (select the folder containing levels.rpf, packs.rpf, data.rpf, and data/ttdb).",
+        "Choose Check files for a read-only scan; if it reports an unknown edit, resolve the conflict with the tool that made the edit before continuing.",
+        "Select Install full pack, let verification finish, and keep the installer open until it finishes writing.",
+        "Choose Check files again — a complete installation shows 47/47 textures and 53/53 archive regions updated.",
+        "Start the game as usual.",
+        "Uninstallation:",
+        "Close the game and editors.",
+        "Open the same installer, select the same game folder, and choose Uninstall.",
+        "Wait for verification, then choose Check files — you should see 47 original textures and 53 original archive regions.",
+        "Uninstallation restores the original Taco Bomb assets, including any recognized Taco Bell changes from earlier versions."
+      ]
+    },
+    {
+      "id": "251249",
+      "url": "https://libertycity.net/files/gta-6/251249-wardrobe-freedom-upper-and-lower.html",
+      "name": "Wardrobe Freedom — upper and lower clothing toggles in the wardrobe",
+      "description": "Download Wardrobe Freedom — upper and lower clothing toggles in the wardrobe for GTA 6. Wardrobe Freedom adds upper- and lower-clothing toggles to the original GTA VI Story Mode wardrobe. It also suppresses the automatic replacement of eligible pieces and preserves Lucia&#039;s stock body layers during supported accessory changes. Key Fe...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wardrobe-freedom-perekljuchateli_1798109294_923436.webp"
+      ],
+      "notes": [
+        "Wardrobe Freedom adds upper- and lower-clothing toggles to the original GTA VI Story Mode wardrobe. It also suppresses the automatic replacement of eligible pieces and preserves Lucia's stock body layers during supported accessory changes.",
+        "Key Features:",
+        "Adds upper- and lower-clothing toggles to the original Story Mode wardrobe.",
+        "Suppresses automatic replacement of eligible clothing pieces.",
+        "Preserves Lucia's stock body layers during supported accessory changes.",
+        "Automatically updates the original wardrobe footer hints as you switch between keyboard and controller.",
+        "Version 1.1.0 uses the gameplay code tested in Better Larp as RC6.",
+        "If you already use the integrated wardrobe features in Leonida Extras, use Leonida Extras by itself without this mod."
+      ],
+      "controls": [
+        "U — toggle upper clothing (keyboard).",
+        "O — toggle lower clothing (keyboard).",
+        "L3 — toggle upper clothing (controller, when the wardrobe shows the upper-clothing action).",
+        "R3 — toggle lower clothing (controller).",
+        "A — select or wear the highlighted item.",
+        "On pages that assign L3 to Rename, the original action takes priority."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 (wardrobe interfaces).",
+        "VISE version 0.9.8 or a compatible VISE host with ABI 1.10."
+      ],
+      "installation": [
+        "Extract WardrobeFreedom.asi from the distribution ZIP into your runner's VISE plugin folder (Better Larp uses %LOCALAPPDATA%\\larp-more-better\\bin\\plugins).",
+        "If updating, replace the existing WardrobeFreedom.asi.",
+        "Restart the runner and open a Safehouse wardrobe."
+      ]
+    },
+    {
+      "id": "251245",
+      "url": "https://libertycity.net/files/gta-6/251245-rykers-mod-sandbox-mode-with-physics.html",
+      "name": "Rykers Mod — sandbox mode with physics tools and maps from other games",
+      "description": "Download Rykers Mod — sandbox mode with physics tools and maps from other games for GTA 6. Rykers Mod adds a sandbox mode to GTA VI on PC, letting you spawn objects, build, cause destruction, and return to your story at any time. Your story saves stay safe because the game saves into a separate copy while in sandbox mode. Key Features:...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rykers-mod-rezhim-pesochnicy-s_1798108402_518974.webp"
+      ],
+      "notes": [
+        "Rykers Mod adds a sandbox mode to GTA VI on PC, letting you spawn objects, build, cause destruction, and return to your story at any time. Your story saves stay safe because the game saves into a separate copy while in sandbox mode.",
+        "Key Features:",
+        "Spawn menu on Q with props, vehicles, weapons, people, animals, and weather.",
+        "Physics Weapon: pick up almost anything, swing it around, and freeze it in the air.",
+        "Tool Weapon: weld, wheels, thrusters, balloons, ropes, lights, and more.",
+        "Gravity Weapon: grab objects and launch them.",
+        "Dupes: save what you built and place it down again later.",
+        "Creature Puppet: walk around as an animal.",
+        "Posing and Photo Mode.",
+        "No Spoilers is enabled from the start: people and things you have not met in your story yet stay hidden.",
+        "Safe story saves: in sandbox mode the game saves to a separate copy, never into your story.",
+        "Maps from Other Games:",
+        "The built-in map mounter finds games you already own and lists their maps in the Maps tab, including Workshop maps.",
+        "First-time preparation takes about 1 to 3 minutes for most maps (longer on slower PCs) and 0.2 to 1 GB of space.",
+        "Once ready, you load directly into the map without restarting the game and can walk, drive, and build in GTA's own sun and weather.",
+        "Supported games: Half-Life 2, Episode One and Two, Lost Coast, Garry's Mod, Black Mesa, and their Workshop maps.",
+        "Early, less tested support: Half-Life, Opposing Force, Blue Shift, and Sven Co-op.",
+        "Maps are read directly from your own games on your PC and are not included in the download, so you need to own the game.",
+        "Turn on DLSS, FSR, or XeSS in GTA's graphics settings to see the maps."
+      ],
+      "controls": [
+        "Q — spawn menu (hold it, or tap it to keep it open).",
+        "X — Physics Weapon (left mouse holds, right mouse freezes, scroll wheel moves things closer or further).",
+        "R — switch from the Tool Weapon back to the Physics Weapon.",
+        "Z — undo the last thing you made.",
+        "Press * twice (Shift + 8 or * on the numpad) — enter sandbox and go back to your story (sandbox also starts by itself a few seconds after your story loads).",
+        "All keys are listed in the menu under Options > Help.",
+        "Returning to Story and Normal Play:",
+        "To return to your story, press * twice, open the pause menu -> Load Game, load your newest save at the top of the list, and press * when prompted (nothing done in sandbox is in it).",
+        "To stay in your story just once, press * while sandbox counts down.",
+        "To keep sandbox from ever starting automatically, turn off Options > Start In Sandbox.",
+        "To play with no mods at all, switch off Native mods on the Mods page of Vodka's launcher and start the game."
+      ],
+      "requirements": [
+        "GTA VI on PC (build 1.0.2.1) with Vodka (tested with 0.8.1).",
+        "Kerosene 0.11.0 or newer, which includes ViceHook (available from inside Americas Launcher).",
+        "Windows 10 or 11 with a keyboard and mouse (a controller works for walking and driving, but cannot open the menu yet).",
+        "For maps: only the games the maps are from.",
+        "A graphics card that runs the game well (tested on NVIDIA)."
+      ],
+      "installation": [
+        "Close the game.",
+        "Download the ZIP and choose Extract All.",
+        "Double-click START HERE — Install Rykers Mod inside the new Rykers Mod folder and press Install (it copies your saves first and shows everything it does).",
+        "Press Play, load your story, and walk — sandbox starts automatically.",
+        "Hold Q for the spawn menu.",
+        "Notes and Troubleshooting:",
+        "If the app says Kerosene is missing even though you installed it (which can happen with a newer Americas Launcher), close the game, open the If the app does not work folder in the download, drag vodka.exe onto 1 INSTALL Rykers Mod (with a newer Americas Launcher, vodka.exe is in %LOCALAPPDATA%\\vodka), and press Play in your launcher; you can ignore any message saying ViceHook and Kerosene are missing.",
+        "The download contains only Rykers Mod — the game and Kerosene are not included.",
+        "AMD support in Vodka is still experimental and the mod has not been tested on AMD (the author asks users to report how it goes)."
+      ]
+    },
+    {
+      "id": "251244",
+      "url": "https://libertycity.net/files/gta-6/251244-leonida-speedometer-digital-km-h-hud.html",
+      "name": "Leonida Speedometer — Digital km-h HUD for Cars & Bikes",
+      "description": "Download Leonida Speedometer — Digital km-h HUD for Cars & Bikes for GTA 6. Leonida Speedometer is a compact speedometer HUD for GTA VI that displays your current vehicle speed in kilometers per hour. The indicator automatically appears in the lower-right corner of the screen when you enter a car or get on a motorcycle. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-speedometer-cifrovojj-spidometr_1798108353_145840.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-speedometer-cifrovojj-spidometr_1798108353_869462.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-speedometer-cifrovojj-spidometr_1798108353_65852.webp"
+      ],
+      "notes": [
+        "Leonida Speedometer is a compact speedometer HUD for GTA VI that displays your current vehicle speed in kilometers per hour. The indicator automatically appears in the lower-right corner of the screen when you enter a car or get on a motorcycle. Alongside the digital speed reading, a slim gauge gradually fills as you accelerate. The separate MAX indicator records your highest speed and keeps displaying it even after you stop. The recorded value resets when you leave the vehicle. The HUD requires no manual activation: it appears automatically when entering a vehicle and fades out when you open your phone or pause the game. Its appearance can be customized directly in the script, including its size, position, opacity and gauge range. This makes it possible to adjust the display to your preferred layout. The modification works independently of installed vehicles and motorcycles, so the vehicles shown in the screenshots are separate mods and are not required for the speedometer to function."
+      ],
+      "features": [
+        "Digital speed display in km/h.",
+        "Slim gauge that fills as you accelerate.",
+        "MAX indicator for recording the highest speed reached during a trip.",
+        "Automatic activation when entering a car or motorcycle.",
+        "HUD hides when opening the phone or pausing the game.",
+        "Adjustable size, position, opacity and gauge range.",
+        "No hotkeys required.",
+        "GTA VI Story Mode, build 1.0.2.1.",
+        "Windows x64.",
+        "VODKA 0.8.1.",
+        "VISE 0.6.2 with the Luau plugin installed and HUD Overlay enabled."
+      ],
+      "installation": [
+        "Close GTA VI and VODKA. Open the folder containing vodka.exe.",
+        "Make sure VISE is installed with the Luau plugin and HUD Overlay enabled. Keep the VISE helper file scripts/lib/vehicle_helpers.luau in place.",
+        "If you already have scripts/drive_speed_hud.luau or a scripts/compteur folder, back them up first.",
+        "Extract the archive and merge its scripts folder with the scripts folder next to vodka.exe. The drive_speed_hud.luau file and the compteur directory should be side by side inside scripts.",
+        "Launch the game in offline Story Mode and enter any vehicle. The speedometer will appear automatically.",
+        "Display Settings",
+        "For SDR displays, set hdr = false near the top of drive_speed_hud.luau. The included README contains information about the remaining settings and uninstall procedure.",
+        "Note: Workshop locations were adapted from the VISE catalogue by letilav0. The MIT license notice is included in the script."
+      ]
+    },
+    {
+      "id": "251242",
+      "url": "https://libertycity.net/files/gta-6/251242-fire-without-screen-shake-no-firing.html",
+      "name": "Fire without screen shake — No Firing Shake or Bullet Spread",
+      "description": "Download Fire without screen shake — No Firing Shake or Bullet Spread for GTA 6. Fire without screen shake is a standalone GTA VI mod that removes unwanted visual effects and improves shooting accuracy. It disables firing camera recoil, HUD reticle shake, reticle bloom and bullet spread. All functions are divided into three i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fire-without-screen-shake-udalenie_1798107846_935912.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fire-without-screen-shake-udalenie_1798107846_518095.webp"
+      ],
+      "notes": [
+        "Fire without screen shake is a standalone GTA VI mod that removes unwanted visual effects and improves shooting accuracy. It disables firing camera recoil, HUD reticle shake, reticle bloom and bullet spread. All functions are divided into three independent modules, each of which can be enabled or disabled separately. The first module, Super Accuracy, removes muzzle climb during sustained fire, keeps the reticle at its minimum size and prevents bullets from scattering randomly away from the aiming point. The second module, No Screen Shake, removes camera kick and sway caused by firing while keeping the field of view stable. The third module, No Reticle Shake, eliminates horizontal and vertical HUD reticle movement, preventing the crosshair from bouncing during sustained fire. All three modules are enabled by default. The mod works independently through the LMB launcher's built-in mods directory and does not require Menyoo or any additional files from other modifications. The in-game menu and startup notification automatically follow the Windows display language: Simplified and Traditional Chinese are supported, while English and all other system languages use the English interface.",
+        "The mod was built for GTA VI 1.0.2.1 with LMB 0.8.1. Game or launcher updates may change function addresses and break compatibility. Remove the mod before updating.",
+        "Works alongside vanilla Menyoo DX12 4.3.2. Menyoo uses F7, while this mod uses Space + T.",
+        "Menyoo's no_recoil_perfect_acc partially overlaps with the Super Accuracy module. If the combined effect feels unnatural, disable one of the features.",
+        "Intended for single-player and offline use only. Do not use in online or competitive environments.",
+        "Back up your saves and the mods directory before installation.",
+        "If the menu does not open, make sure the game window is in the foreground and hold Space + T together for approximately 0.2 seconds. Check FireWithoutScreenShake.log for hook failures.",
+        "Uninstallation: Close the game and delete the following files from the mods directory:",
+        "FireWithoutScreenShake.dll",
+        "FireWithoutScreenShake.ini",
+        "FireWithoutScreenShake.log"
+      ],
+      "features": [
+        "Removes muzzle climb during sustained fire.",
+        "Prevents reticle bloom while shooting.",
+        "Eliminates bullet spread and random deviation from the aiming point.",
+        "Removes firing camera kick, sway and shake.",
+        "Keeps the field of view (FOV) stable while firing.",
+        "Eliminates horizontal and vertical HUD reticle movement.",
+        "Three independent modules with individual toggles.",
+        "All modules enabled by default.",
+        "Saves settings to an INI configuration file.",
+        "Automatically loads saved settings on the next launch.",
+        "Compatible with vanilla Menyoo DX12 4.3.2."
+      ],
+      "controls": [
+        "Space + T — open or close the mod menu.",
+        "Up / Down — select a module.",
+        "Left / Right or Enter — toggle the selected module.",
+        "1 / 2 / 3 — quickly toggle the corresponding module.",
+        "Esc — close the menu."
+      ],
+      "configuration": [
+        "Settings are stored in mods\\\\FireWithoutScreenShake.ini:",
+        "recoil_spread=true — Super Accuracy: removes muzzle climb, reticle bloom and bullet spread.",
+        "screen_shake=true — No Screen Shake: removes camera shake and stabilizes FOV.",
+        "reticle_shake=true — No Reticle Shake: removes HUD reticle sway.",
+        "Set a value to true to enable the feature or false to disable it. If the INI file is missing, the mod automatically generates a default configuration with all three modules enabled. Changes are saved immediately."
+      ],
+      "installation": [
+        "Requirements: GTA VI version 1.0.2.1 and LMB 0.8.1.",
+        "Completely close the game, launcher and larp.exe process.",
+        "Extract the archive.",
+        "Copy both files into your launcher's mods directory:",
+        "FireWithoutScreenShake.dll",
+        "FireWithoutScreenShake.ini",
+        "Launch the game and enter the game world.",
+        "On the first run, a startup notification will appear at the top of the screen for approximately 8 seconds, displaying the author information and menu shortcut.",
+        "Hold Space + T to open the mod menu.",
+        "On the first launch, FireWithoutScreenShake.log will also be created in the mods directory."
+      ]
+    },
+    {
+      "id": "251243",
+      "url": "https://libertycity.net/files/gta-6/251243-impulse-vi-xbox-impulse-triggers-from.html",
+      "name": "Impulse VI — Xbox Impulse Triggers from DualSense effects",
+      "description": "Download Impulse VI — Xbox Impulse Triggers from DualSense effects for GTA 6. Impulse VI is a Rust mod that converts the game&#039;s original DualSense adaptive trigger effects (L2 and R2) into independent Xbox trigger vibration (LT and RT Impulse Triggers) via Windows.Gaming.Input. Standard controller body rumble is fully pres...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/impulse-vi-impulsnaja-vibracija-kurkov_1798107857_431340.webp"
+      ],
+      "notes": [
+        "Impulse VI is a Rust mod that converts the game's original DualSense adaptive trigger effects (L2 and R2) into independent Xbox trigger vibration (LT and RT Impulse Triggers) via Windows.Gaming.Input. Standard controller body rumble is fully preserved by hooking XInputSetState and SDL_RumbleGamepad calls.",
+        "Key Features:",
+        "Converts in-game L2 (target = 2) and R2 (target = 3) effects — Off, Feedback, Weapon, Vibration, MultiFeedback, and SlopeFeedback — into independent LeftTrigger and RightTrigger motor vibration.",
+        "Hooks the effect-application pointer slot [game_base + 0x065F1CF0] on top of the vodka.exe chain (original RVA 0x00C16250) without faking vibration from trigger pulls or engine RPM (when an in-game effect is off, the triggers stay silent at 0.0).",
+        "Translates effect intensity, break points (Weapon), zone transitions, and rhythm onto the trigger rumble motors.",
+        "Preserves standard controller body rumble by hooking both SDL3.dll!SDL_RumbleGamepad (respecting the duration_ms timer) and the xinput1_4.dll!XInputSetState IAT entry, passing current LeftMotor and RightMotor values into every WGI Gamepad::SetVibration call.",
+        "Uses a standard DllMain with no dependency on the vise_plugin_init ABI version, allowing the same impulse_vi.asi binary to work in both VODKA/mods (built-in vodka.exe loader) and VODKA/plugins (VISE plain ASI).",
+        "Includes the standalone impulse-vi-trigger-test.exe utility (covered by unit tests) to test gamepad triggers before playing."
+      ],
+      "requirements": [
+        "OS: Windows 10 or Windows 11 (x64).",
+        "Game and environment: VODKA (0.9.1), build 1.0.2.1 (game_scarlett_master.exe, COFF timestamp 0x6AF783D4, image size 0x0B06C200).",
+        "Gamepad: Xbox One, Xbox Series X|S, or a compatible GIP controller with Impulse Triggers.",
+        "For third-party 1000 Hz controllers (such as GameSir G7 Pro): switch the polling rate to 250 Hz or 500 Hz in GameSir Nexus («Xbox One Game Controller» / GIP mode).",
+        "For building from source: Rust (x86_64-pc-windows-msvc) and Visual Studio 2022 Build Tools (MSVC linker and Windows 10/11 SDK)."
+      ],
+      "installation": [
+        "Extract the release archive.",
+        "Optionally test your gamepad triggers first using tools/impulse-vi-trigger-test.exe while keeping focus on the test window.",
+        "Copy mods/impulse_vi.asi and mods/impulse_vi.ini into VODKA/mods/ (recommended) or VODKA/plugins/.",
+        "Start the game and check impulse_vi.log next to impulse_vi.asi if needed.",
+        "Notes and Known Limitations:",
+        "Xbox triggers use vibration motors (ERM) rather than motorized resistance stops like the DualSense, so there is no physical resistance — effects are conveyed through intensity, zone steps, shot break, and vibration rhythm.",
+        "Windows.Gaming.Input disables vibration when the game window loses focus (triggers safely go silent on Alt-Tab).",
+        "Controllers recognized in Xbox 360 (XInput) mode do not support Impulse Triggers channels in Windows (for example, GameSir G7 Pro at 1000 Hz, VID=3537, PID=100A).",
+        "The effect slot offset (0x065F1CF0) is tied to game_scarlett_master.exe build 1.0.2.1 (COFF timestamp 0x6AF783D4, image size 0x0B06C200).",
+        "Verified on GameSir G7 Pro (VID=3537, PID=1004, 250 Hz GIP mode): confirmed working in both impulse-vi-trigger-test.exe and in-game in GTA VI / VODKA 0.9.1 (MultiFeedback effects for L2/R2 and Weapon for R2, independent LT/RT feedback during shooting and aiming)."
+      ]
+    },
+    {
       "id": "251241",
       "url": "https://libertycity.net/files/gta-6/251241-camera-offset.html",
       "name": "Camera Offset",
