@@ -1,6 +1,65 @@
 {
   "rows": [
     {
+      "id": "251071",
+      "url": "https://libertycity.net/files/gta-6/251071-aviary-mod-manager.html",
+      "name": "aVIary - Mod Manager",
+      "description": "Download aVIary - Mod Manager for GTA 6. aVIary is a free, open-source mod manager for GTA 6 on PC. You pick a mod from a reviewed list and install it with one click. You can turn it on and off and remove it again without leaving files behind. It works with the PC builds LarpCity, VODKA...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviary-mod-manager_1798007984_115967.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviary-mod-manager_1798007984_978829.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviary-mod-manager_1798007984_227558.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aviary-mod-manager_1798007984_370113.webp"
+      ],
+      "notes": [
+        "aVIary is a free, open-source mod manager for GTA 6 on PC. You pick a mod from a reviewed list and install it with one click. You can turn it on and off and remove it again without leaving files behind. It works with the PC builds LarpCity, VODKA, Darner, VIctory and Clancy."
+      ],
+      "features": [
+        "One-click install from a list of more than 300 mods, with screenshots, a search, categories and sorting.",
+        "Helpers are handled for you: when a mod needs VISE, ViceHook or another mod, aVIary installs it too, in a version that is new enough.",
+        "Conflicts are caught before anything changes: when two mods use the same files or the same spot in the game, aVIary asks which one you want instead of overwriting one with the other.",
+        "Turn mods on and off without uninstalling them, or start the game without mods.",
+        "Mod lists: save sets of mods, switch between them and share a list as text.",
+        "Updates: see which mods have a new version, update them with one click, or go back to the previous version. Your edited settings files are kept.",
+        "Mods from a GitHub link: paste the link of a release and aVIary picks the right file.",
+        "Safe downloads: every file is checked against the list, installers and game files are never run or replaced, and archives are checked before they are unpacked.",
+        "Mods that need a phone app (through phone-kit) get the app's files too.",
+        "English and Dutch, light and dark theme.",
+        "What is new in 0.1.11:",
+        "Mods without a working screenshot get a proper cover instead of a big letter.",
+        "Phone apps of mods such as Real Garages VI and Leonida Registry now get all their files.",
+        "Mods from a GitHub link try the release's next file when the first one can't be used.",
+        "No second copy of a helper you already added yourself."
+      ],
+      "installation": [
+        "Unpack the archive and run aVIary_0.1.11_x64-setup.exe . It installs for your Windows account only.",
+        "Choose the folder of your game build, or let aVIary search for it.",
+        "Open Discover , pick a mod and press Install .",
+        "Windows may say \"Windows protected your PC\" because the installer has no paid certificate: click \"More info\" and \"Run anyway\". aVIary updates itself afterwards.aVIary contains no game files and does not download the game. Use your own copy.",
+        "Source code: github.com/CrumbleCode/aVIary",
+        "Thanks to the authors of every mod in the list, and to the makers of VISE and ViceHook, which most mods build on."
+      ]
+    },
+    {
+      "id": "251187",
+      "url": "https://libertycity.net/files/gta-6/251187-ferrari-sf90-spider-replaces-itali-rsx.html",
+      "name": "Ferrari SF90 Spider [Replaces Itali RSX]",
+      "description": "Download Ferrari SF90 Spider [Replaces Itali RSX] for GTA 6. Ferrari SF90 Spider is a GTA VI vehicle replacement that swaps the standard Grotti Itali RSX (spawn name: italirsx) for the Italian hybrid supercar in its open-top Spider configuration. The model recreates the distinctive SF90 Spider design, feat...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ferrari-sf90-spider-replaces-itali-rsx_1798069981_147516.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ferrari-sf90-spider-replaces-itali-rsx_1798069981_139237.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ferrari-sf90-spider-replaces-itali-rsx_1798069981_655129.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ferrari-sf90-spider-replaces-itali-rsx_1798069981_545276.webp"
+      ],
+      "notes": [
+        "Ferrari SF90 Spider is a GTA VI vehicle replacement that swaps the standard Grotti Itali RSX (spawn name: italirsx) for the Italian hybrid supercar in its open-top Spider configuration. The model recreates the distinctive SF90 Spider design, featuring a redesigned body, detailed interior and engine bay, along with LED headlights and taillights styled after the real vehicle. The car is repaintable, and its close-up model uses fewer polygons than the game's original vehicle.",
+        "The modification comes with an installer, uninstaller, and installation status checker. The original vehicle files are backed up before installation. Please note the current limitations: the SF90 Spider is a convertible, but its roof cannot be closed. Itali RSX-exclusive customization parts are not displayed on the replacement model, the rear spoiler does not move, and exhaust backfire flames are not visible at the exhaust tips. The vehicle also retains the game's original wheels. The replacement affects every Grotti Itali RSX in the city, not just the vehicle driven by the player.",
+        "Mod author: Ksgasaki",
+        "Base 3D model: “2021 Ferrari SF90 Spider” by Ddiaz Design (CC BY 4.0), converted and optimized for the game.",
+        "Loader: VODKA-CarPacks by weedude12 (GPL-3.0)."
+      ]
+    },
+    {
       "id": "251135",
       "url": "https://libertycity.net/files/gta-6/251135-mph-speedometer-for-vicehook.html",
       "name": "MPH Speedometer for ViceHook",
