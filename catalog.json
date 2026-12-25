@@ -1,6 +1,134 @@
 {
   "rows": [
     {
+      "id": "251192",
+      "url": "https://libertycity.net/files/gta-6/251192-fire-rate-fix-0-1-5.html",
+      "name": "Fire Rate Fix 0.1.5",
+      "description": "Download Fire Rate Fix 0.1.5 for GTA 6. Fire Rate Fix 0.1.5 for GTA 6 Fixes automatic weapon fire rates at any frame rate. In the original game, the timer between shots is checked only once per frame. If a weapon is not ready to fire on the next frame, the game resets the timer, causin...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fire-rate-fix_1798143916_474326.webp"
+      ],
+      "notes": [
+        "Fire Rate Fix 0.1.5 for GTA 6",
+        "Fixes automatic weapon fire rates at any frame rate. In the original game, the timer between shots is checked only once per frame. If a weapon is not ready to fire on the next frame, the game resets the timer, causing delays to accumulate and reducing the actual fire rate. This mod carries the overshoot time forward to the next shot, preserving the correct average rate of fire."
+      ],
+      "features": [
+        "Weapon fire rates match their intended values regardless of FPS;",
+        "The mod never increases a weapon's fire rate beyond the game's intended value;",
+        "Only the player's weapon is affected — other characters' weapons remain unchanged;",
+        "The BZI Vatra, with its intended rate of 15.8 rounds per second, reaches approximately 15.8 rounds per second at 20, 30 and 60 FPS;",
+        "In-game notification when a new version is available: the mod only checks GitHub and does not download anything; this check can be disabled with Updates = 0;",
+        "The mod can be disabled in FireRateFix.ini."
+      ],
+      "installation": [
+        "Close the game;",
+        "Copy FireRateFix.asi from the archive into only one of these folders:;",
+        "ViceHook — the mods folder;",
+        "VISE — the plugins folder.",
+        "The mod is enabled by default. Tested with VISE. Compatibility with ViceHook without VISE has not yet been tested.",
+        "Author — lagman (kGierek).",
+        "Source code (GPL-3.0): https://github.com/kGierek/fire-rate-fix",
+        "Kerosene, VISE, VIper and ViceHook.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251345",
+      "url": "https://libertycity.net/files/gta-6/251345-gaugeworks.html",
+      "name": "Gaugeworks",
+      "description": "Download Gaugeworks for GTA 6. Limitless speedometers in one mod. Gaugeworks gives you a workshop instead of a list of speedometers to choose from. Build something clean and factory-like, loud and neon, or something nobody has ever seen on a dashboard, and watch it change live...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gaugeworks_1798170010_102256.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gaugeworks_1798170010_224614.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gaugeworks_1798170010_951525.webp"
+      ],
+      "notes": [
+        "Limitless speedometers in one mod.",
+        "Gaugeworks gives you a workshop instead of a list of speedometers to choose from. Build something clean and factory-like, loud and neon, or something nobody has ever seen on a dashboard, and watch it change live while you play.",
+        "10 fonts. 12 RPM bars. 4 indicators. 142 settings.",
+        "Mix the fonts, bars, color themes and fuel gauges and you already have 2,880,000 different looks , before you touch a single slider or pick a color of your own.",
+        "The bars are math, not pictures",
+        "You can recolor a picture or stretch it, and that's where it ends. No RPM bar in Gaugeworks is a picture. Every one is a living curve, calculated while you drive from your settings and your car's speed and revs. So you don't just pick a bar, you reshape it:",
+        "Make a pattern longer, taller, sharper or lopsided",
+        "Blend a second wave into it",
+        "Stretch the bar, thicken it, or bend its end toward the sky",
+        "Run streaks of light through it, driven by speed, revs or how hard you accelerate",
+        "Have it slam down on every gear change and climb back",
+        "Add shake, glow and sparks near the redline",
+        "The 12 styles aren't the choices. They're the starting points.",
+        "It reacts to your car",
+        "Engine off: two dashes, an empty bar and no RPM",
+        "Engine starts: the speed and the bar sweep up and settle, like a real dashboard",
+        "On the move: the bar follows your revs, and a shift arrow tells you when to change up",
+        "Electric cars: the fuel gauge becomes a battery gauge",
+        "What you can customize",
+        "10 fonts , mixed freely between the speed, MPH / KM/H, RPM number and road or car name: 10,000 font combinations, each text with its own color and size",
+        "12 RPM bars: Soft bend, Swoosh, Wave, Hills, Engine wave, Engine rumble, Ripple, Zigzag, Pulses, Heartbeat, Bursts and Rough road, with 37 settings for shape, pattern, movement and color",
+        "Fuel or battery gauge as an icon, bar, triangle or dial, with its own place, size, colors and low-fuel warning",
+        "Engine damage and handbrake icons , each placed where you want it",
+        "Shift arrow with its own shift point, color, size and pulse",
+        "6 color themes , or your own 3-color gradient",
+        "Street, county or car name under the bar",
+        "Size, position and opacity of the whole speedometer",
+        "Speed in MPH or KM/H, matched to real cars, to the game's own top speeds, or raw",
+        "It can also move aside or hide when the phone or on-screen messages would overlap it."
+      ],
+      "requirements": [
+        "VISE . Made and tested with VISE 0.9.8 and game version 1.0.2.1. On other game versions, some parts may not work, such as street names."
+      ],
+      "installation": [
+        "Close the game.",
+        "Open the folder that contains vise_core.dll.",
+        "Copy the plugins and scripts folders from the archive into it.",
+        "Start the game and get in a car.",
+        "Press F6 in the game to open the settings, or click both sticks on a controller. Both can be changed in the menu. Your settings are saved and kept when you update.",
+        "To remove the mod, delete plugins/Gaugeworks.asi, plugins/Gaugeworks.ini and scripts/Gaugeworks.luau.",
+        "Project page: Gaugeworks on GitHub",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251347",
+      "url": "https://libertycity.net/files/gta-6/251347-dliedke-trainer-gta6master-fork-noclip.html",
+      "name": "dliedke Trainer (gta6master Fork) — Noclip, Snow, 329 Vehicles, Body Shape and Lua Scripts [VODKA, larp, VIctory]",
+      "description": "Download dliedke Trainer (gta6master Fork) — Noclip, Snow, 329 Vehicles, Body Shape and Lua Scripts [VODKA, larp, VIctory] for GTA 6. GTA VI Trainer by dliedke is a single-player story mode trainer for GTA 6 (GTA VI) on Windows x64. It is a fork of the gta6master trainer by oakboat with many additions: a small loader (gta6trainer.exe) injects gta6trainer.dll into the running ga...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dliedke-trainer-gta6master-fork-noclip_1798171205_773962.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dliedke-trainer-gta6master-fork-noclip_1798171205_59952.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dliedke-trainer-gta6master-fork-noclip_1798171205_401479.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dliedke-trainer-gta6master-fork-noclip_1798171205_543828.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dliedke-trainer-gta6master-fork-noclip_1798171205_971700.webp"
+      ],
+      "notes": [
+        "GTA VI Trainer by dliedke is a single-player story mode trainer for GTA 6 (GTA VI) on Windows x64. It is a fork of the gta6master trainer by oakboat with many additions: a small loader (gta6trainer.exe) injects gta6trainer.dll into the running game, and an in-game menu with tabs opens on Insert or Home. It works with the PC build started through VODKA, larp, VIctory or Tequila; the runner itself is not included. The interface is available in English, Simplified Chinese, German, French, Spanish, Italian, Brazilian Portuguese, Dutch, Japanese and Arabic and follows the Windows display language by default."
+      ],
+      "features": [
+        "Player : god mode, health and armour, unlimited stamina, wanted level and never wanted, fast run, invisibility, no ragdoll, one-shot kill, teleport gun, super jump, noclip, BuckMe bank deposits.",
+        "Attributes : character ranks, experimental body shape (separate fat and muscle sliders for Lucia and Jason, nothing is written to the save), criminal profile and score, relationship (both can be locked) and cash.",
+        "Vehicle : spawn from 329 models by category with favorites and recent, primary and secondary paint, repair, automatic repair and cleaning, boost, nitro, bulletproof tyres, infinite fuel, doors, lights, extras, speedometer overlay.",
+        "Weapons : get and equip weapons, weapon collections, ammo refill, infinite ammo for all weapons and explosive ammo.",
+        "Map : waypoint teleport and auto-teleport, saved locations, coordinates, undo teleport, teleports to the contacts Yasmani, Tyrone, Randy and Moses.",
+        "World : time and weather, game speed from 0.1x to 2x, traffic and pedestrian density, blackout, and experimental snow: flakes fall, streets, roofs, cars and plants turn white, people leave footprints and vehicles leave tyre tracks. Snow is only a visual effect, roads do not get slippery and it costs some performance.",
+        "Menu : search across all tabs (Ctrl+F), favorites with optional auto-start, a hotkey for any option, optional game pause while the menu is open.",
+        "Scripts : your own Lua tabs and automations that can switch trainer options, call game natives and read memory; examples are included."
+      ],
+      "controls": [
+        "Insert or Home opens the menu, Esc or X closes it; End teleports to the waypoint. Keys can be changed in Settings.",
+        "Controller: hold RT (R2) and press D-pad Left; the D-pad and sticks navigate, A selects, B goes back, LB / RB switch tabs, Y adds to favorites.",
+        "Noclip: WASD moves where the camera looks, Space / Ctrl up and down, Shift fast, Alt slow."
+      ],
+      "installation": [
+        "Extract the archive into a new folder and keep gta6trainer.exe, gta6trainer.dll and gta6trainer-cli.exe together.",
+        "Start the game and load Story Mode.",
+        "Run gta6trainer.exe: it finds the game and injects automatically after about 15 seconds. To do it by hand, turn off auto-inject in Options, select the game's row (not the launcher) and click Inject DLL.",
+        "Press Insert or Home in the game. To remove the trainer, click Unload DLL or close gta6trainer.exe.",
+        "The loader checks the author's releases for updates at startup and asks before installing; this can be turned off in Options. Version 2026-12-24.2 renamed the programs, so older gta6master-vodka builds cannot update themselves to it: install this one by hand into a new folder, your settings, favorites and scripts are kept. The author warns that many features have not been fully tested in the game. Lua scripts go to %LOCALAPPDATA%\\gta6master\\scripts, logs are in %LOCALAPPDATA%\\gta6master\\logs."
+      ],
+      "credits": [
+        "GTA VI Trainer is a project by dliedke (MIT license), based on gta6master by oakboat and contributors. Noclip, body shape, super jump and explosive ammo are ported from Kerosene (ACDevkit, MIT), which builds on the Modmee Character Editor and research by KLVS and Z-ROX. Dear ImGui, MinHook and Lua are used under their own licenses."
+      ]
+    },
+    {
       "id": "251334",
       "url": "https://libertycity.net/files/gta-6/251334-luz-mod-manager-luzmenu-trainer-with-a.html",
       "name": "Luz — Mod Manager, LuzMenu Trainer with a Driving HUD and the LuzHook Plugin Hook",
