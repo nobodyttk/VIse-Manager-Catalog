@@ -1,6 +1,96 @@
 {
   "rows": [
     {
+      "id": "251384",
+      "url": "https://libertycity.net/files/gta-6/251384-gta6-director-in-game-film-editor.html",
+      "name": "GTA6 Director — In-Game Film Editor: Timeline Camera Paths, Actors, Vehicles and Video Export [PC, VODKA]",
+      "description": "Download GTA6 Director — In-Game Film Editor: Timeline Camera Paths, Actors, Vehicles and Video Export [PC, VODKA] for GTA 6. GTA6 Director is a filmmaking editor drawn inside the running game for GTA 6 (GTA VI): fly a free camera, key camera paths on a timeline, stage actors and vehicles, record live takes and export stills or video. It works on the PC (Xbox Series bui...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6-director-in-game-film-editor_1798207405_292411.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6-director-in-game-film-editor_1798207405_933187.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6-director-in-game-film-editor_1798207405_855462.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6-director-in-game-film-editor_1798207405_914642.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6-director-in-game-film-editor_1798207405_993630.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6-director-in-game-film-editor_1798207405_493329.webp"
+      ],
+      "notes": [
+        "GTA6 Director is a filmmaking editor drawn inside the running game for GTA 6 (GTA VI): fly a free camera, key camera paths on a timeline, stage actors and vehicles, record live takes and export stills or video. It works on the PC (Xbox Series build 1.0.2.1) and has only been tested by the author under VODKA. Story mode only, with no online features. It is a work in progress: it already makes finished shots, but expect bugs and changes."
+      ],
+      "features": [
+        "Free camera and camera paths keyed on a timeline, with curves you can bend; speed ramps.",
+        "Cameras that follow somebody, keep them in frame or ride on a car; handheld camera shake and vertical 9:16 phone cameras with a live recording timer and zoom.",
+        "Actors with their own clothes, faces, poses, props, walks and animations, including custom \"C Actors\" dressed piece by piece.",
+        "Cars, boats, planes and helicopters that follow a path you draw; recorded drift playback with tire smoke.",
+        "Record yourself playing and use it as a take.",
+        "Lights, weather, time of day, colour and depth of field (bokeh).",
+        "Stills, MP4 video with game sound and a render queue; films, stills and videos are saved to Documents\\GTA6 Director.",
+        "Ctrl+K searches every action of the editor, F1 lists the keys, most keys can be changed in Settings > Keys."
+      ],
+      "controls": [
+        "F2: open and close the editor and the free camera (or end a recording).",
+        "Hold the right mouse button and fly with W A S D, E or Space up, Q or Ctrl down; the mouse looks, the wheel zooms; Shift and Alt fly faster and slower; Z / C roll, R levels the camera.",
+        "K (or middle click while flying) adds or updates a camera key at the playhead, Delete removes it.",
+        "F3 plays the shot, F4 stops; N or Space plays and pauses the timeline; V looks through the active camera.",
+        "Ctrl+S saves the film; File > Export video makes an MP4.",
+        "F5 to F10 are left alone. The camera is keyboard and mouse only."
+      ],
+      "installation": [
+        "You need 64-bit Windows 10 or 11, 16 GB of memory and the game build 1.0.2.1 running under VODKA.",
+        "Unpack the whole archive into a folder with a short path, for example C:\\GTA6-Director. It does not run from inside the zip.",
+        "Start the game and wait until you can move.",
+        "Double-click GTA6 Director.cmd and press Enter (or S and Enter to pick a saved scene), then go back to the game window.",
+        "For a first shot: press K, click further along the timeline ruler, fly elsewhere, press K again and press F3.",
+        "To remove it, close the game (or run GTA6 Director.cmd eject) and delete the folder, plus %LOCALAPPDATA%\\GTA6 Director if it exists. Nothing goes to the registry.",
+        "Good to know",
+        "Director loads its own DLL into the running game and hooks functions in memory; game files are not changed. The files are unsigned, so Windows SmartScreen or an antivirus may warn about gta6d.exe.",
+        "While the editor is open it can hide your character, move them across the map and keep the wanted level at zero; the game may autosave meanwhile, so use a spare save.",
+        "Known problems: exports are slow (30 seconds at 60 fps take about 8 to 10 minutes at 720p), aircraft can't take off or land, helicopters fly into poles and wires, hugs, handshakes and animals as actors don't work yet, film lights cast no shadows, and another mod that hooks the game's script function can't run at the same time."
+      ],
+      "credits": [
+        "GTA6 Director is a project by Marayco (MIT license). It started from the author's BF6 Director, builds its hooks with KinHook, and takes much of its game interface and lists from Kerosene and ViceHook ; the named places come from GTA VI Landmarks Data. Dear ImGui and other third-party parts keep their own licenses (folder licences)."
+      ]
+    },
+    {
+      "id": "251383",
+      "url": "https://libertycity.net/files/gta-6/251383-policeecologyoptimize-peo-police-react.html",
+      "name": "PoliceEcologyOptimize (PEO) — Police React to NPC Crimes: Witnesses, Wanted NPCs, Pursuits, Arrests and a VCPD Phone App [VODKA, VISE]",
+      "description": "Download PoliceEcologyOptimize (PEO) — Police React to NPC Crimes: Witnesses, Wanted NPCs, Pursuits, Arrests and a VCPD Phone App [VODKA, VISE] for GTA 6. PoliceEcologyOptimize (PEO) is a set of five ASI modules for GTA 6 (GTA VI) that makes the police react to crimes committed by NPCs, not only by the player: passers-by report shootings and fights, wanted NPCs get their own search circle and stars...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policeecologyoptimize-peo-police-react_1798207359_584585.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policeecologyoptimize-peo-police-react_1798207359_808751.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policeecologyoptimize-peo-police-react_1798207359_938794.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policeecologyoptimize-peo-police-react_1798207359_404815.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policeecologyoptimize-peo-police-react_1798207359_879422.webp"
+      ],
+      "notes": [
+        "PoliceEcologyOptimize (PEO) is a set of five ASI modules for GTA 6 (GTA VI) that makes the police react to crimes committed by NPCs, not only by the player: passers-by report shootings and fights, wanted NPCs get their own search circle and stars on the map, cops chase, taser and cuff them and take them away in a cruiser, and you can call the VCPD yourself from an app on the phone. It is made for the PC build 1.0.2.1 running under VODKA with VISE and ViceHook. Story mode only; every module pauses during missions and cutscenes and resumes on its own."
+      ],
+      "features": [
+        "NpcCrimeReport : civilians who see an NPC shooting or fighting report it to the police through the game's own witness system. Witnesses need a line of sight, so there are no reports through walls or across floors, and stealth kills no longer cause a report. The criminal NPC gets a wanted level (3 stars for shooting, 1 for a fight by default) and a description of looks and clothes for the arriving cops.",
+        "A custom map circle for the wanted NPC: blue while no cop sees him, flashing red and blue and following him once police spot him, and frozen at the last seen position when they lose him. Since 1.53 the circle looks close to the native one and shows the NPC's stars in real time.",
+        "PursuitDispatch : NPC chases use the native star-based dispatch, so the police call air support and set up roadblocks just as they do for the player; free-roam cops nearby join the pursuit.",
+        "ArrestNPC : non-lethal force for unarmed suspects, a taser and wake-up step, the native paired arrest animation and an escort to a four-door cruiser; if there is no cruiser nearby, a backup car is called to the scene. Since 1.53 a 2-star suspect who refuses to comply may also be shot.",
+        "PoliceAiFix : cops inside a blue search circle now respond to NPCs who open fire, and cops who see an NPC attack someone directly (line of sight plus a 150° view cone) report it at once.",
+        "callVCPD : a VCPD app on the in-game 3D phone. Pick an incident level from 1 to 5 (for example Armed Fight, Lv.2), press Report Now or withdraw the report, and switch the dispatch radio between Auto, On and Off. Alternative modes are a VCPD 911 contact in the phone book or a 2D overlay menu.",
+        "Dispatch radio with three modes: Auto (native radio), On (all radio chatter, including ambient) and Off.",
+        "Interface in English and Chinese, picked automatically from the game language.",
+        "Every module has its own ini file with commented settings: radii, timers, star levels, which crimes are reported, notifications and debug logs."
+      ],
+      "controls": [
+        "callVCPD: open the VCPD app on the phone; in the app the arrows select, Enter confirms and Backspace exits. In the 2D menu mode the menu opens with Page Up on the keyboard (open_key in callVCPD.ini) or LT + D-pad left on a gamepad."
+      ],
+      "installation": [
+        "Install VODKA for the game version 1.0.2.1.",
+        "Unpack the archive and copy everything from the folder whose name means \"put into the VODKA root folder\" into the VODKA root folder. It already contains VISE 0.9.5 (xinput1_4.dll, vise_core.dll, vise.ini, profiles) with its ViceHook compatibility library, and the five modules with their ini files in plugins.",
+        "If you already use a newer VISE, keep your files and copy only the plugins folder.",
+        "Start the game and play in free roam: the modules switch themselves off for missions and come back afterwards.",
+        "Settings are in plugins\\*.ini (UTF-8). Debug logs, if you turn them on, go to %TEMP%."
+      ],
+      "credits": [
+        "PoliceEcologyOptimize is a project by Frost-Flash (MIT license). VISE and ViceHook are included under their own licenses (folder licenses)."
+      ]
+    },
+    {
       "id": "251373",
       "url": "https://libertycity.net/files/gta-6/251373-healthy-cigarettes-restore-health.html",
       "name": "Healthy Cigarettes — Restore Health, Stamina and Focus in GTA 6",
