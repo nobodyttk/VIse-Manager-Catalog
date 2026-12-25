@@ -1,6 +1,52 @@
 {
   "rows": [
     {
+      "id": "251357",
+      "url": "https://libertycity.net/files/gta-6/251357-parking-garage-buy-the-auto-parts.html",
+      "name": "Parking Garage — Buy the Auto Parts Parking Lot in Vice City and Keep 10 Cars There [ViceHook]",
+      "description": "Download Parking Garage — Buy the Auto Parts Parking Lot in Vice City and Keep 10 Cars There [ViceHook] for GTA 6. Parking Garage lets you buy the Auto Parts Parking Lot in Vice City and keep 10 cars there. Every car you store stands in its own spot, and you can get in and drive it away. It is a ViceHook plugin for the story mode of the PC build of GTA 6 (GTA...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/parking-garage-buy-the-auto-parts_1798185517_893009.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/parking-garage-buy-the-auto-parts_1798185517_823215.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/parking-garage-buy-the-auto-parts_1798185517_523990.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/parking-garage-buy-the-auto-parts_1798185517_687886.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/parking-garage-buy-the-auto-parts_1798185517_392796.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/parking-garage-buy-the-auto-parts_1798185517_834398.webp"
+      ],
+      "notes": [
+        "Parking Garage lets you buy the Auto Parts Parking Lot in Vice City and keep 10 cars there. Every car you store stands in its own spot, and you can get in and drive it away. It is a ViceHook plugin for the story mode of the PC build of GTA 6 (GTA VI), made for game version 1.0.2.1: on a version it doesn't know, the mod says so and stays off."
+      ],
+      "features": [
+        "Buying: the gate is locked until the lot is yours. Stand in front of the PAY HERE machine outside the gate and hold Y ( F on the keyboard, as Vodka sets it up). It costs $100,000 from your BuckMe account; cash on hand doesn't count. The price can be changed with price = 100000 in parking-garage.ini.",
+        "The gate opens by itself when you walk or drive up and closes behind you. It waits while a person or a car is in the way.",
+        "Parking: stop in a marked spot and get out. There are 7 painted spots and 3 with the mod's own white lines.",
+        "Driving out: get in and go. It becomes your active car again, and the active car you had takes the spot it left, as in the game's own garages.",
+        "On the map the lot has the game's garage icon: grey until it is yours, then cyan. Point at it to see the price or the cars in it.",
+        "Street cars can be kept too, without registering them. They count in Pay 'n' Spray's limit, and you can sell them there.",
+        "Scooter Bros can deliver a registered car from the lot (street cars aren't listed). The lot's 10 spots are added to Pay 'n' Spray's limit.",
+        "A registered car the game leaves in no garage gets a free spot after a few seconds, in the lot or in another garage you own.",
+        "You can drive a stored car away during a mission; a car you park then is stored when the mission is over. If a mission starts while you are at the lot, the gate opens and spots 5 and 6 are cleared."
+      ],
+      "installation": [
+        "Close the game and back up your saves (Vodka's launcher shows the folder under Settings > Launcher > Folders).",
+        "Open your mods folder: beside vodka.exe (or Mods > Folders > Open folder in Vodka's launcher); for Vodka in the Two Strikes app it is %LOCALAPPDATA%\\VIctoryHub\\runtimes\\vodka\\app\\mods.",
+        "If there is no ViceHook.dll in it, install ViceHook . Some mods, such as Kerosene , come with it.",
+        "Copy parking-garage.asi and parking-garage.ini from the mods folder of the archive into your mods folder.",
+        "Start the game. The lot is at Daniel's Auto Parts on NW 9th Avenue, and its icon is on the map. If it doesn't work, look for parking-garage lines in ViceHook.log.",
+        "To remove it, first move the cars you need out of the lot (without the mod you can't see or get them), then delete parking-garage.asi, parking-garage.ini and the other files in mods whose names start with parking-garage-. The $100,000 doesn't come back.",
+        "Good to know",
+        "Version 0.2.1 was tested only on Vodka 0.9.2 with ViceHook 0.29.2 and 0.32.0. Version 0.2.0 was tried briefly on Larp More Better 0.8.1 and Coroq (on Coroq the first visit to the lot after a start ran very slowly).",
+        "Don't use it together with ViceGarage for now: both mods change the same parts of the game, and if something goes wrong, cars in ViceGarage's lots can be lost at the next save.",
+        "An 11th car is refused, and so are vehicles the game's garages refuse, such as an ambulance. Some rare cars aren't known to the mod.",
+        "Early in the story you may not be able to buy it yet: in a save at 20% of the story the BuckMe account stayed at $15,000.",
+        "The mod's messages are in English. BuckMe calls the purchase \"Unknown\". On foot you can climb the low wall beside the lot.",
+        "The mod changes your save (takes the money and adds a garage the game has but doesn't use); no game file is changed."
+      ],
+      "credits": [
+        "Parking Garage is a project by Eman (GPL-3.0-or-later; the source is in the source folder of the archive). How cars are kept and moved comes from worldsmith by worldsmithh (GPL-3.0-or-later, read in WorkshopVI Trainer by wqwda44). The mod runs on ViceHook by 0x000NULL (MIT); paying from BuckMe follows Kerosene by ACDevkit (MIT) as found in Vice Living by pictoe; work by viper-community, Side Mission Markers by Peron4TheWin, VISE by letilav0 and ViceGarage also helped. The screenshots are the author's."
+      ]
+    },
+    {
       "id": "251351",
       "url": "https://libertycity.net/files/gta-6/251351-running-on-fumes-refueling-boats.html",
       "name": "Running on Fumes — Refueling Boats, Aircraft and Helicopters in GTA 6",
