@@ -1,6 +1,178 @@
 {
   "rows": [
     {
+      "id": "251365",
+      "url": "https://libertycity.net/files/gta-6/251365-rock-hard-guitar-and-bass-rhythm-game.html",
+      "name": "Rock Hard — Guitar and Bass Rhythm Game on the Phone and the In-Game Console [VODKA, larp]",
+      "description": "Download Rock Hard — Guitar and Bass Rhythm Game on the Phone and the In-Game Console [VODKA, larp] for GTA 6. Rock Hard is a guitar and bass rhythm game for GTA 6 (GTA VI) that you play right on your character&#039;s phone and on the games console by the TV at home. It runs on the PC ports of game version 1.0.2.1 with native mods enabled: the author has playe...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rock-hard-guitar-and-bass-rhythm-game_1798192911_594683.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rock-hard-guitar-and-bass-rhythm-game_1798192911_465945.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rock-hard-guitar-and-bass-rhythm-game_1798192911_922089.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rock-hard-guitar-and-bass-rhythm-game_1798192911_660890.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rock-hard-guitar-and-bass-rhythm-game_1798192911_677280.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rock-hard-guitar-and-bass-rhythm-game_1798192911_595899.webp"
+      ],
+      "notes": [
+        "Rock Hard is a guitar and bass rhythm game for GTA 6 (GTA VI) that you play right on your character's phone and on the games console by the TV at home. It runs on the PC ports of game version 1.0.2.1 with native mods enabled: the author has played it on VODKA 0.9.2 and larp-more-better. Single player only.",
+        "Take out your phone, open Rock Hard and play along while someone else drives. It is a real app on the phone's home screen, and the picture follows the phone as it sways, on foot or in a car. At home, sit down on the couch and turn on the console: Rock Hard is one of its games, in the place of Tenebrae Lux, and you play on the big TV."
+      ],
+      "features": [
+        "The same game on your phone anywhere and on the console at home, with the same songs and scores.",
+        "Plays Clone Hero and YARG songs, guitar and bass, with star power, hammer-ons, taps and practice mode.",
+        "Finds and downloads songs from inside the game: a main setlist, a Festival tab and Chorus search. Or add your own folder.",
+        "Runs at your monitor's speed, not GTA's.",
+        "Controller, keyboard and mouse: input goes to Rock Hard while it is open and back to GTA when you close it.",
+        "Xbox guitars and guitars with a modkit are plug and play; PlayStation guitars are untested.",
+        "Four looks: Classic, Sunset, Neon Night and Beach Day.",
+        "No account and no server of its own: it only contacts the Chorus services (api.enchor.us, files.enchor.us) and raw.githubusercontent.com, and only for songs."
+      ],
+      "controls": [
+        "Open and close: Page Up; on the phone it is the last app, Rock Hard, and on the console the third game in the menu.",
+        "Frets: A, B, Y, X, LB on a controller, or A, S, D, F, G on the keyboard.",
+        "Strum: D-pad up or down, or Up, Down or Enter.",
+        "Star power: View (Back) or Space. Pause: Menu (Start) or Esc. Close from a controller: hold View + Menu.",
+        "Change the buttons under Settings, Controls, where the whammy bar and tilt are too. The mouse works in all menus."
+      ],
+      "installation": [
+        "Close GTA and extract the archive.",
+        "In the port's launcher, open Mods, then its folder.",
+        "Copy both rock-hard.dll and the whole rock-hard folder into it.",
+        "Native mods must be on; in larp-more-better, turn off \"Clean Session (No Mods)\".",
+        "Set GTA to borderless or windowed, not exclusive fullscreen.",
+        "Start GTA and wait about a minute after loading in.",
+        "Back up your saves before the first run. It needs about 350 MB of space. VISE isn't needed: if it is installed, it adds the phone icon. Songs, scores and settings are kept in %LOCALAPPDATA%\\Rock Hard and rock-hard.ini. The files aren't signed, so your antivirus may complain. This is the first Windows version: HDR, display scaling and a PlayStation controller haven't been tried yet. If the picture trails the phone or GTA slows down, adjust \"Over GTA: tracking\" and \"Over GTA: frame rate\" or turn off \"show over GTA\"; if notes and music don't match, run Settings, Calibration once. New players and keyboard players can pick the All taps modifier, so no strumming is needed."
+      ],
+      "credits": [
+        "Rock Hard is a project by JickDohnson (GPL-3.0-or-later). Note and fret models, textures and sound effects come from YARG (LGPL-3.0), 3D rendering is three.js and hooking is MinHook."
+      ]
+    },
+    {
+      "id": "251366",
+      "url": "https://libertycity.net/files/gta-6/251366-npc-insults-to-compliments-pedestrians.html",
+      "name": "NPC Insults to Compliments — Pedestrians and Drivers Praise and Thank You Instead of Cursing [VODKA, VISE]",
+      "description": "Download NPC Insults to Compliments — Pedestrians and Drivers Praise and Thank You Instead of Cursing [VODKA, VISE] for GTA 6. NPC Insults to Compliments is a story-mode mod for GTA 6 (GTA VI) on the VODKA PC port with VISE: pedestrians and drivers who would normally curse you out compliment you, thank you or tell you they love you instead. They keep their original voice...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/npc-insults-to-compliments-pedestrians_1798192918_875676.webp"
+      ],
+      "notes": [
+        "NPC Insults to Compliments is a story-mode mod for GTA 6 (GTA VI) on the VODKA PC port with VISE: pedestrians and drivers who would normally curse you out compliment you, thank you or tell you they love you instead. They keep their original voices, and they can still chase you down and kick your ass. Pulled someone out of their car? You may well hear \"Nice car. You've got great taste.\"",
+        "What changes",
+        "677 reaction categories across 402 civilian voices are covered: road rage, insults, refusals, threats, panic, pain and pleas for mercy. Entire categories change, including milder variations.",
+        "Replies follow the original reaction: road rage gets car compliments, praise and thanks; insults get affection, praise and thanks; fear and pain get thanks, reassurance and encouragement.",
+        "Replies follow the character you control: \"mami\" only when playing a woman, \"papi\" only when playing a man, and \"sweetie\" works for both. Character switches update automatically.",
+        "Version 0.2.4 adds 314 neutral recordings, for a total of 2,735 across 402 voices. A voice skips its last three replies, and a driver never gets two car compliments in a row.",
+        "Replacement pauses during missions and cutscenes. Everyday greetings and conversations generally stay intact; AI behavior, animations and facial expressions stay the same.",
+        "No recorded speech, subtitle dictionaries or game archives are included: the mod only picks other lines that the same voice already has in the game."
+      ],
+      "controls": [
+        "Ctrl + F7: switch between friendly and original speech (friendly by default).",
+        "Ctrl + F8: log speech selections in vise.log (off by default)."
+      ],
+      "installation": [
+        "You need Windows x64, GTA VI 1.0.2.1 story mode, VODKA outside the game folder and a matching VISE Windows runner bundle 0.9.5 or later.",
+        "Extract the full archive into its own folder, outside both the game and runner folders.",
+        "With the game running, open \"Install NPC Insults to Compliments.cmd\", enter the folder containing vodka.exe and confirm the backup if prompted. It checks the plugin's checksum and places NPCInsultsToCompliments.asi in the plugins folder.",
+        "When other mods are idle, use F4 → Extensions & Custom Menus → Reload Eligible Plugins.",
+        "Check vise.log for \"NPC Insults to Compliments 0.2.4 ready\" and scope=free-roam.",
+        "Keep only one active ASI of the mod: updates keep the current plugin filename, including LoveNPC.asi from older versions. To roll back, rename the current file with a .bak suffix, restore the previous backup under the original filename and reload plugins. Shared voices can lead to mistakes, and unclassified lines may still play unchanged."
+      ],
+      "credits": [
+        "NPC Insults to Compliments is a project by GrandBirdWatch (GPL-3.0). It uses the public VISE SDK header by letilav0 (MIT)."
+      ]
+    },
+    {
+      "id": "251368",
+      "url": "https://libertycity.net/files/gta-6/251368-police-bright-area-lights-additional.html",
+      "name": "Police Bright Area Lights — Additional Lighting Around Police Sirens in GTA 6",
+      "description": "Download Police Bright Area Lights — Additional Lighting Around Police Sirens in GTA 6 for GTA 6. Police Bright Area Lights enhances the visual effects of police vehicle sirens. Four alternating red and blue beams of light appear around police light bars, illuminating the surrounding area and making nighttime police scenes more atmospheric. F...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/police-bright-area-lights-dopolnitelnoe_1798193494_56749.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/police-bright-area-lights-dopolnitelnoe_1798193494_587750.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/police-bright-area-lights-dopolnitelnoe_1798193494_598602.webp"
+      ],
+      "notes": [
+        "Police Bright Area Lights enhances the visual effects of police vehicle sirens. Four alternating red and blue beams of light appear around police light bars, illuminating the surrounding area and making nighttime police scenes more atmospheric."
+      ],
+      "features": [
+        "Four additional light beams around police vehicle sirens.",
+        "Alternating red and blue lighting.",
+        "Extra illumination for nearby areas at night.",
+        "Settings available through the in-game VISE menu."
+      ],
+      "installation": [
+        "Install VISE.",
+        "Copy the Scripts and Plugins folders from the archive into your game directory.",
+        "Launch GTA VI.",
+        "Open the VISE mod menu using F7 or F10 to adjust the settings."
+      ]
+    },
+    {
+      "id": "251367",
+      "url": "https://libertycity.net/files/gta-6/251367-trevor-philips-play-as-trevor-in-gta-6.html",
+      "name": "Trevor Philips — Play as Trevor in GTA 6",
+      "description": "Download Trevor Philips — Play as Trevor in GTA 6 for GTA 6. Trevor returns to Vice City! This mod allows you to replace Jason&#039;s appearance with Trevor Philips from GTA V using the VicePeds character replacement framework. The complete Trevor character model has been brought into GTA VI, including his orig...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trevor-philips-igrajjte-za-trevora-v_1798193013_957705.webp"
+      ],
+      "notes": [
+        "Trevor returns to Vice City! This mod allows you to replace Jason's appearance with Trevor Philips from GTA V using the VicePeds character replacement framework. The complete Trevor character model has been brought into GTA VI, including his original clothing and textures. The model has been adapted to GTA VI's character skeleton and uses existing in-game animations. No Phone Kit is required."
+      ],
+      "features": [
+        "Full Trevor Philips character model.",
+        "Original clothing and textures.",
+        "Adapted to GTA VI's character skeleton.",
+        "Uses existing in-game animations.",
+        "No Phone Kit required.",
+        "InstallationClose GTA VI and your game launcher.",
+        "Back up your existing mods folder.",
+        "Download and extract the entire ZIP archive.",
+        "Run START.cmd.",
+        "Confirm your VODKA and game directories.",
+        "Follow the installer's instructions.",
+        "Launch GTA VI.",
+        "Press F3 and navigate to: Jason and Lucia → Jason → Trevor Philips .",
+        "If the installer detects conflicting files, do not overwrite them without checking compatibility first.",
+        "Uninstallation",
+        "Close the game and navigate to your VODKA mods folder. Remove the following files and folders if they were installed specifically for this mod:",
+        "Custom Characters folder.",
+        "VicePeds folder.",
+        "CustomCharacters.dll.",
+        "VicePeds.asi.",
+        "VicePeds.ini.",
+        "Also remove any RPF overrides installed specifically by this mod."
+      ]
+    },
+    {
+      "id": "251364",
+      "url": "https://libertycity.net/files/gta-6/251364-vicetime-real-time-clock-synchronization.html",
+      "name": "ViceTime — Real-Time Clock Synchronization",
+      "description": "Download ViceTime — Real-Time Clock Synchronization for GTA 6. ViceTime synchronizes the in-game clock in GTA VI with real-world time. You can choose between three time sources: your Windows system clock, German local time or Miami time. The day-night cycle automatically follows the selected time source. If ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicetime-sinkhronizacija-igrovogo_1798192699_449309.webp"
+      ],
+      "notes": [
+        "ViceTime synchronizes the in-game clock in GTA VI with real-world time. You can choose between three time sources: your Windows system clock, German local time or Miami time. The day-night cycle automatically follows the selected time source. If you prefer to control the length of the in-game day yourself, the mod also offers an adjustable time-speed setting."
+      ],
+      "features": [
+        "Real-time synchronization using three different time sources.",
+        "Choose between Windows time, German local time and Miami time.",
+        "Alternatively, freely adjust the speed of in-game time.",
+        "Automatic pause during missions and cutscenes.",
+        "Dedicated settings page in the VISE Menu (in German).",
+        "For offline Story Mode only."
+      ],
+      "installation": [
+        "Install VISE version 0.6.0 or newer.",
+        "Extract the ZIP archive.",
+        "Copy ViceTime.asi and ViceTime.ini into the plugins folder next to your runner.",
+        "Launch the game.",
+        "Open the VISE Menu using Insert or F4 and select ViceTime to change the settings. You can also edit the ViceTime.ini file directly. Changes made to the INI file take effect after restarting the game.",
+        "Uninstallation",
+        "Close the game and delete ViceTime.asi and ViceTime.ini from the plugins folder."
+      ]
+    },
+    {
       "id": "251357",
       "url": "https://libertycity.net/files/gta-6/251357-parking-garage-buy-the-auto-parts.html",
       "name": "Parking Garage — Buy the Auto Parts Parking Lot in Vice City and Keep 10 Cars There [ViceHook]",
