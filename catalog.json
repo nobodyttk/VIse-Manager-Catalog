@@ -1,6 +1,755 @@
 {
   "rows": [
     {
+      "id": "251334",
+      "url": "https://libertycity.net/files/gta-6/251334-luz-mod-manager-luzmenu-trainer-with-a.html",
+      "name": "Luz — Mod Manager, LuzMenu Trainer with a Driving HUD and the LuzHook Plugin Hook",
+      "description": "Download Luz — Mod Manager, LuzMenu Trainer with a Driving HUD and the LuzHook Plugin Hook for GTA 6. Luz is a three-part kit for the PC build of GTA 6 (GTA VI) 1.0.2.1 in one archive: the Luz mod manager (F3), the LuzMenu trainer with a driving HUD (F2), and LuzHook, the hook that runs them and loads plugins. LuzHook started as a fork of ViceHoo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/luz-mod-manager-luzmenu-trainer-with-a_1798157176_707697.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/luz-mod-manager-luzmenu-trainer-with-a_1798157176_315851.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/luz-mod-manager-luzmenu-trainer-with-a_1798157176_871856.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/luz-mod-manager-luzmenu-trainer-with-a_1798157176_673813.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/luz-mod-manager-luzmenu-trainer-with-a_1798157176_839439.webp"
+      ],
+      "notes": [
+        "Luz is a three-part kit for the PC build of GTA 6 (GTA VI) 1.0.2.1 in one archive: the Luz mod manager (F3), the LuzMenu trainer with a driving HUD (F2), and LuzHook, the hook that runs them and loads plugins. LuzHook started as a fork of ViceHook and replaces it; the two can't run together. Story mode only, and version 1.0.0-rc.3 is still in testing, so back up your saves."
+      ],
+      "features": [
+        "Luz (F3) : switch every LuzHook plugin and layer mod on and off one by one, favourites on top, profiles (F7 switches to the next one), key conflicts marked, and each mod's settings read from its *.luz.json manifest.",
+        "Safe start : if the game crashed, Luz opens by itself on the next start, lists the changes made just before and undoes them with one key.",
+        "Crash reports in mods\\Luz\\crash (where it crashed, which plugin ran, the last natives called, a minidump) and save backups in mods\\Luz\\saves at every start and before story jumps, with the last 20 kept.",
+        "LuzMenu (F2) : health and its maximum (50 to 500%), healing by itself (x0 to x20), stamina and its drain, clean-up of blood, dirt and wetness, invincibility, no falling over, running speed x0.5 to x5, jump height x1 to x10, gliding when falling, swimming speed, wanted level and its cap, who ignores you, cash and +$250,000.",
+        "HUD : speedometer (dial or digits, km/h or mph, trip), health and stamina, coordinates and heading, frame rate with history, chase timer and pinned values; all six start off, and position and size are yours.",
+        "LuzHook : binds 6,829 named natives, loads and hot-reloads plugins (Insert) and offers a Script Hook V-style C++ SDK for your own .asi files; the SDK headers and import library are included.",
+        "Five skies in the menu look that follow the game clock, and Xbox and PlayStation pads (through SDL on VODKA and larp)."
+      ],
+      "controls": [
+        "F3: Luz, F2: LuzMenu, F7: next profile, Insert: reload every plugin.",
+        "In a menu: 7 / 9 tabs, 8 / 2 up and down, 4 / 6 change the value (hold for faster), 5 switch or pin a value, Del back to the game's value."
+      ],
+      "installation": [
+        "Extract the archive into its own folder.",
+        "For VODKA, copy the contents of the mods folder (LuzHook.dll and the Luz folder) into the mods folder next to vodka.exe. For other layers run powershell -ExecutionPolicy Bypass -File install.ps1 -Mods \"\\mods\" : the script copies the files and moves conflicting ViceHook and ViceMenu files into a _before-luzhook- folder without deleting anything.",
+        "Start story mode and press F3 or F2.",
+        "To remove it, delete mods\\LuzHook.dll and the mods\\Luz folder; the game itself is never changed. On start Luz reads a version list from the author's site once (read-only, no account, no telemetry) to tell you about updates; turn it off in Luz → Settings → Updates. The LuzLink co-op is distributed separately by the author and is not part of this archive."
+      ],
+      "credits": [
+        "Luz, LuzMenu and LuzHook are a project by acuteflower (MIT License). LuzHook started as a fork of ViceHook by Ethan Aldrich (MIT). Native names and types come from the ScriptHook VI / modpapi NativeDB (CC BY 4.0); MinHook is by Tsuda Kageyu (BSD 2-Clause)."
+      ]
+    },
+    {
+      "id": "251332",
+      "url": "https://libertycity.net/files/gta-6/251332-no-star-glare-removes-the-star-shaped.html",
+      "name": "No Star Glare — Removes the Star-Shaped Glare Around Lights [VISE]",
+      "description": "Download No Star Glare — Removes the Star-Shaped Glare Around Lights [VISE] for GTA 6. No Star Glare is a small script for GTA 6 (GTA VI) that removes the star-shaped rays and glare around bright lights: street lamps, headlights and other lamps. At night the game&#039;s postfx_lens_flares lens effect draws a big rayed &quot;star&quot; around ever...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-star-glare-removes-the-star-shaped_1798157138_835888.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-star-glare-removes-the-star-shaped_1798157138_31383.webp"
+      ],
+      "notes": [
+        "No Star Glare is a small script for GTA 6 (GTA VI) that removes the star-shaped rays and glare around bright lights: street lamps, headlights and other lamps. At night the game's postfx_lens_flares lens effect draws a big rayed \"star\" around every lamp; this mod turns it off and leaves the rest of the picture alone. It runs as a Luau script for VISE (version 0.9 or newer) and targets the PC build of the game, 1.0.2.1."
+      ],
+      "features": [
+        "Turns off the stars and glare around bright lamps and street lights (the postfx_lens_flares_intensity value).",
+        "Four modes you switch in game with Ctrl + L : stars and glare off (default), glare and lamp coronas off (also coronas_intensity_scale), glare, coronas and overall bloom off, and the game's own look.",
+        "The chosen mode is remembered for the next start, and a subtitle names the mode when you switch.",
+        "The changes are applied on top of the game's timecycle values and released when the script unloads; no game files are changed.",
+        "You can tune the strength by hand: at the top of the script 0 means fully off and 1 means normal strength, and values in between such as 0.3 work too."
+      ],
+      "controls": [
+        "Ctrl + L : next mode (the key can be changed in the KEY line at the top of the script)."
+      ],
+      "installation": [
+        "Install VISE 0.9 or newer.",
+        "Extract the archive and put no_star_glare.luau into your launcher's scripts folder (where VISE loads Luau scripts from).",
+        "Start the game: the VISE log shows a line saying no_star_glare has loaded.",
+        "To go back to the original look, delete the script file. If a value isn't available in your game or VISE version, the script retries a few times and notes it in the log.",
+        "The screenshots show a night scene before the mod (with rays around the street lamp) and after it."
+      ],
+      "credits": [
+        "No Star Glare is a mod by FeelFried ."
+      ]
+    },
+    {
+      "id": "251333",
+      "url": "https://libertycity.net/files/gta-6/251333-diamond-casino-phone-casino-app-with.html",
+      "name": "Diamond Casino — Phone Casino App with Blackjack, Slots, Crash and Mines [VISE]",
+      "description": "Download Diamond Casino — Phone Casino App with Blackjack, Slots, Crash and Mines [VISE] for GTA 6. Diamond Casino is a casino app for the in-game phone in GTA 6 (GTA VI): a new icon appears on the home screen, the app is drawn right on the phone in your character&#039;s hand, looks like the game&#039;s own apps and plays with the money in your story mod...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/diamond-casino-phone-casino-app-with_1798157156_218586.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/diamond-casino-phone-casino-app-with_1798157156_951110.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/diamond-casino-phone-casino-app-with_1798157156_333829.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/diamond-casino-phone-casino-app-with_1798157156_111550.webp"
+      ],
+      "notes": [
+        "Diamond Casino is a casino app for the in-game phone in GTA 6 (GTA VI): a new icon appears on the home screen, the app is drawn right on the phone in your character's hand, looks like the game's own apps and plays with the money in your story mode BuckMe account. A plugin for VISE 0.9.10, PC build 1.0.2.1, offline story mode only."
+      ],
+      "features": [
+        "Blackjack : six decks shuffled before every hand, hit, stand, double and split (once), blackjack pays 3 to 2, the dealer stands on all 17s, no insurance.",
+        "Slots : three reels, payouts up to 100x your bet and a jackpot fed by 1% of every bet; three diamonds pay the whole jackpot.",
+        "Crash : the multiplier climbs from 1.00x until the line crashes, so cash out in time; at 1,000x it cashes out by itself.",
+        "Mines : a field of 25 tiles with 1, 3, 5 or 10 mines, and every diamond you find raises the multiplier.",
+        "Bets from $100 to $100,000, and every game remembers your last bet.",
+        "Stats (net result, total bet, biggest win, best Crash cash out) are kept in your save.",
+        "Fair odds: results come from Windows' secure random numbers, and the house still wins over time (about 0.6% in Blackjack, 3% in Crash and Mines).",
+        "Rounds finish by themselves when you put the phone away.",
+        "Keyboard and controllers, including DualSense over USB or Bluetooth."
+      ],
+      "controls": [
+        "Arrow keys / D-pad: move and change the bet.",
+        "Enter / Cross, A: select.",
+        "Backspace / Circle, B: back (from a game to the lobby, from the lobby to the phone)."
+      ],
+      "installation": [
+        "You need VISE 0.9.10 (tested on VODKA).",
+        "Close the game, extract the archive and copy DiamondCasino.asi into the plugins folder VISE loads plugins from.",
+        "Make a separate save: bets come out of your story money and the result goes into your next save.",
+        "Load story mode, open the phone and choose Diamond Casino (the icon may be on the second page).",
+        "On any other game build the plugin doesn't load. The app has an update check: once per session it asks the mod's site whether a newer version is out (only the mod number and version are sent), and installs it only after you press Update now. To keep the app offline entirely, set updates=0 in plugins/DiamondCasino.ini. The mod never touches real money and has no online play."
+      ],
+      "credits": [
+        "Diamond Casino is a project by itzdaimy (MIT License). The author thanks letilav0 for VISE and the authors of vise-trailer, Palmshift, phone-kit, PumpDump and gta6-lastfm."
+      ]
+    },
+    {
+      "id": "251300",
+      "url": "https://libertycity.net/files/gta-6/251300-leonida-films-adult-star-career-18.html",
+      "name": "Leonida Films: Adult Star Career (18+)",
+      "description": "Download Leonida Films: Adult Star Career (18+) for GTA 6. Leonida Films: Adult Star Career for GTA 6 (18+) A Story Mode modification for GTA 6 that lets you build a career in Leonida&#039;s adult film industry. Start with small job offers and work your way up to becoming the region&#039;s biggest star. The mod fe...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/a8ff18ab90d7837ab441004f4bc14711.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ca71a748022d155475065ccdd3d80b46.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/80e6bfc7df756c8105f00ca25537cccf.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fc9720ea00576b4ee01ae4e6250b29da.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ba886aa89d2ac4b0e8eb790f8e91f8c8.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/d0146d73cccc7ac93acd3ee9f0312ea3.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1312b916d952e9f6adb13bb2eb54aaf6.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/72b765c969141e8ff26bc561777729b1.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2d685ac496efe383c57a9e0fc944b5e3.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/0c79b55dc5eb7c589238c5adab705ed8.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/94242d87b4dbd4d61a6a49cc86bdc064.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/7c61e883ecc4519dd093cf70b265f831.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/0a9837b945a769784c02eed799f3c7f1.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fb03226b5131a4458c9318bc02a0f551.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1227cc3a668326849aacf860781f0f88.webp"
+      ],
+      "notes": [
+        "Leonida Films: Adult Star Career for GTA 6 (18+)",
+        "A Story Mode modification for GTA 6 that lets you build a career in Leonida's adult film industry. Start with small job offers and work your way up to becoming the region's biggest star. The mod features two new phone apps, five studios with unique interiors, twenty co-stars and a full awards ceremony. All characters are adults.",
+        "WARNING: This mod is intended for adults only (18+)."
+      ],
+      "features": [
+        "Leonida Films app:",
+        "Job offers from five studios, each with its own interior;",
+        "Twenty co-stars: ten women and ten men, each with a unique appearance;",
+        "Play as Jason or Lucia;",
+        "An on-set timer shows how much longer the director needs;",
+        "Fame, payments, goals and studio contracts;",
+        "Co-stars wait at the studio, doors remain open and the police do not interfere.",
+        "Afterdark app:",
+        "Completed films are automatically published;",
+        "Views, subscribers, rankings and earnings;",
+        "Only film cover images are displayed, not video footage.",
+        "The Neon Palm Awards:",
+        "A full evening at the opera house, featuring a red carpet, photographers and a large screen;",
+        "Six award categories with the same voting rules for everyone;",
+        "Other stars can win awards as well;",
+        "Choose who accompanies you to the ceremony;",
+        "Formal outfits, speeches, music and an after-party;",
+        "Other stars have rivalries and conflicts with each other, not just with the player;",
+        "Earned trophies are displayed in your home;",
+        "Customize how often the ceremony takes place and how many guests attend."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1;",
+        "VISE version 0.9.1 or newer;",
+        "VISF — the VISE-compatible version by Frou Dump.",
+        "Required components:",
+        "VISF — VISE-compatible version ;",
+        "VISE .",
+        "Important: VISF handles scene playback and is distributed separately. Without it, the apps and awards ceremony will still open, but filming will not be available. Make sure to use the VISE-compatible VISF version by Frou Dump. The original VISF by fxceless does not work with VISE.",
+        "Original VISF by fxceless: https://github.com/fxceless/VISF"
+      ],
+      "installation": [
+        "Install VISE, followed by the VISE-compatible version of VISF. Follow the instructions on their respective pages;",
+        "Launch the game, open the pause menu → VISF Settings and enable VISF. Check that a scene plays correctly;",
+        "Close the game;",
+        "Extract the archive and copy the scripts and plugins folders into your game directory where VISE is installed. Allow the folders to merge;",
+        "Launch the game and look for the Leonida Films and Afterdark apps on your phone.",
+        "How to play:",
+        "Accept a job in the Leonida Films app;",
+        "Drive to the studio or skip the journey;",
+        "Find your co-star inside the studio. Their location is marked by a pink ring on the map;",
+        "Start a VISF scene with your co-star. The timer starts automatically;",
+        "Finish when the director has enough footage. You receive payment, and the film appears in Afterdark;",
+        "After awards season ends, open Career → Neon Palm Awards → Go to the show.",
+        "Updating:",
+        "Copy the new files over the old ones. Your career progress will be preserved.",
+        "Uninstallation:",
+        "Delete the following files and folders:",
+        "scripts\\leonida_films.luau;",
+        "scripts\\leonida_films;",
+        "scripts\\leonida_awards;",
+        "plugins\\kz-visf-bridge.asi.",
+        "Files with the kz_ prefix in scripts\\lib can also be removed, but only if you are not using other KZIOX mods.",
+        "Additional information:",
+        "On slower PCs, set Guests to Fewer in the awards settings;",
+        "The message \"This shoot needs the VISF mod\" means VISF is missing, disabled or not running;",
+        "The kz-visf-bridge.asi plugin only reads the VISF log and informs the app when a scene starts or stops. It does not modify VISF itself;",
+        "The bridge plugin's source code is included in the bridge_source folder.",
+        "Created by kziox.",
+        "Version — 1.3.3."
+      ],
+      "credits": [
+        "fxceless — VISF;",
+        "Frou Dump — VISE-compatible VISF version;",
+        "letilav0 — VISE;",
+        "A Nobody, bagelshootingvertigo, Piixell and dazacode — phone screen implementation method (Storm Chaser, vise-trailer, Palmshift and phone-kit);",
+        "The Anton Project Authors — Anton font (SIL Open Font License).",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251323",
+      "url": "https://libertycity.net/files/gta-6/251323-kziox-tuned-exhaust.html",
+      "name": "KZIOX Tuned Exhaust",
+      "description": "Download KZIOX Tuned Exhaust for GTA 6. This mod adds realistic tuned exhaust sounds to cars and motorcycles in GTA 6 Story Mode. Pops, crackles, turbo sounds, gear-change bangs and coloured flames depend on the parts actually installed on the vehicle. Stock vehicles retain their origi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-tuned-exhaust_1798147609_114783.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-tuned-exhaust_1798147609_317669.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-tuned-exhaust_1798147609_504767.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-tuned-exhaust_1798147609_622167.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-tuned-exhaust_1798147609_175904.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-tuned-exhaust_1798147609_836218.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-tuned-exhaust_1798147609_555517.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-tuned-exhaust_1798147609_914984.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-tuned-exhaust_1798147609_798731.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-tuned-exhaust_1798147609_524966.webp"
+      ],
+      "notes": [
+        "This mod adds realistic tuned exhaust sounds to cars and motorcycles in GTA 6 Story Mode. Pops, crackles, turbo sounds, gear-change bangs and coloured flames depend on the parts actually installed on the vehicle. Stock vehicles retain their original game audio. Boats, jet skis, aircraft, bicycles and electric vehicles are not affected."
+      ],
+      "features": [
+        "Pops and crackles when lifting off after acceleration, plus bangs on fast gear changes;",
+        "Six engine voices: big V8, small four-cylinder, supercar, rotary, diesel and motorcycle. Each car is automatically assigned a suitable sound, which can also be changed in the app;",
+        "Flames appear at the actual exhaust tips. Their colour matches the installed flame part or can be selected manually;",
+        "Turbo hiss and flutter;",
+        "Anti-lag for turbocharged cars in Race and Show modes;",
+        "Launch bangs when holding the handbrake and throttle while stationary;",
+        "Glowing exhaust tips and smoke after hard driving;",
+        "Echo effects in tunnels and garages, quieter audio from inside the vehicle and a distinctive start-up bark;",
+        "Pedestrian reactions: some people film the car, cheer or jump;",
+        "Police reactions in Show mode: an initial warning followed by a one-star wanted level if you keep making noise;",
+        "Rev battles: stop beside another tuned car, rev the engine and release the throttle. Three rounds determine the winner based on volume;",
+        "Tuned traffic vehicles also produce pops, and particularly loud bangs can trigger car alarms.",
+        "Phone App:",
+        "Displays your current vehicle, installed parts and live engine RPM;",
+        "Choose one of four modes for each vehicle: Quiet, Street, Race or Show;",
+        "Change the engine voice and flame colour;",
+        "Toggle each additional effect independently;",
+        "Adjust the volume;",
+        "The app can also be opened while inside a vehicle."
+      ],
+      "controls": [
+        "Phone app: D-pad to navigate and change values, L1 / R1 to switch pages, Cross / A to confirm, Circle / B to close;",
+        "Keyboard in the phone app: arrow keys, Page Up / Page Down and the phone's own Select key;",
+        "Launch bangs and rev battles: hold the handbrake and throttle while stationary. Keyboard — Space + W; PlayStation — R1 + R2; Xbox — RB + RT;",
+        "F2 menu: press F2 on the keyboard; on a controller, double-tap R3 or hold L3 + R3."
+      ],
+      "requirements": [
+        "PC only;",
+        "GTA 6 version 1.0.2.1;",
+        "VISE 0.9.x with Luau script support."
+      ],
+      "installation": [
+        "Close the game;",
+        "Copy the scripts folder from the archive into the directory containing VISE's own scripts folder;",
+        "Confirm the folder merge;",
+        "Launch the game and load Story Mode;",
+        "Install exhaust parts at a mod shop, get into the vehicle, open Tuned Exhaust on your phone and press «Hear it».",
+        "No Sound?",
+        "Stock vehicles do not receive additional effects. Check the installed parts on the app's Parts page;",
+        "Make sure the current map is not set to Quiet and that Style is not set to Off.",
+        "Good to Know:",
+        "The mod adds pops, bangs and turbo sounds on top of the original engine audio. It does not replace it;",
+        "If the app icon is missing, check the next phone page or use the F2 menu. VISE supports only a limited number of additional phone apps shared by all installed mods;",
+        "Tested on one PC: RTX 4060 Ti, Ryzen 7 5800X, 32 GB RAM.",
+        "Uninstallation:",
+        "Follow the file list in README.txt.",
+        "Author — Kziox."
+      ],
+      "credits": [
+        "ACDevkit — Kerosene (MIT): vehicle and part names, tuning slots and exhaust flame effects;",
+        "A Nobody — Storm Chaser (MIT): phone screen implementation method;",
+        "vise-trailer (bagelshootingvertigo), Palmshift (Piixell) and phone-kit (dazacode) — initial development of the method;",
+        "VISE — VI Script Extender.",
+        "A fan-made mod for offline Story Mode. Not affiliated with Rockstar Games or Take-Two.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251328",
+      "url": "https://libertycity.net/files/gta-6/251328-canvasapi.html",
+      "name": "CanvasAPI",
+      "description": "Download CanvasAPI for GTA 6. CanvasAPI for GTA 6 CanvasAPI is a library that manages screen space between HUD mods, preventing interface elements from overlapping each other or interfering with the game&#039;s native UI. Mods do not need built-in CanvasAPI support to benefit from...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/canvasapi_1798151333_240852.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/canvasapi_1798151333_482306.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/canvasapi_1798151333_336742.webp"
+      ],
+      "notes": [
+        "CanvasAPI for GTA 6",
+        "CanvasAPI is a library that manages screen space between HUD mods, preventing interface elements from overlapping each other or interfering with the game's native UI. Mods do not need built-in CanvasAPI support to benefit from it: many existing HUD mods can be automatically detected and managed without any changes to their code. Developers can also integrate the library directly for more precise control over positioning, spacing, visibility and layout behavior."
+      ],
+      "features": [
+        "Performance-focused, data-driven smart scanning;",
+        "Automatic detection and organization of overlapping HUD elements;",
+        "Repositioning of HUD elements around native game notifications and prompts;",
+        "Moving other HUD elements aside when mod settings menus are open;",
+        "Automatic organization of pop-up notifications;",
+        "Smooth animations when layouts change;",
+        "Saving layout preferences between sessions;",
+        "No permanent HUD elements of its own.",
+        "Customization:",
+        "Press F11 to open the layout manager;",
+        "Reorder HUD elements, change their screen position and adjust spacing;",
+        "Hide elements or exclude them from automatic management."
+      ],
+      "compatibility": [
+        "Native CanvasAPI integration is recommended but not required;",
+        "Existing mods can benefit from automatic layout management without developer involvement;",
+        "Compatibility may vary depending on how individual mods render their HUD."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1;",
+        "VISE 0.9.8.",
+        "For mod creators:",
+        "Adding just two lines of code allows your HUD to work with other CanvasAPI-compatible mods and avoid covering native game notifications. Players without CanvasAPI will see your mod working exactly as before.",
+        "More information for developers and AI agents: https://github.com/nfmous/CanvasAPI"
+      ]
+    },
+    {
+      "id": "251320",
+      "url": "https://libertycity.net/files/gta-6/251320-viinversepower-2-3-0.html",
+      "name": "VIInversePower 2.3.0",
+      "description": "Download VIInversePower 2.3.0 for GTA 6. VIInversePower 2.3.0 for GTA 6 VIInversePower is a drifting mod that adds dynamic inverse-power-style torque compensation, progressive grip modulation and spinout stability. Powered by VI Script Extender (VISE), it includes an in-game tuning menu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viinversepower-dynamic-drift-torque_1798146525_128860.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viinversepower-2-3-0_1798155143_787501.webp"
+      ],
+      "notes": [
+        "VIInversePower 2.3.0 for GTA 6",
+        "VIInversePower is a drifting mod that adds dynamic inverse-power-style torque compensation, progressive grip modulation and spinout stability. Powered by VI Script Extender (VISE), it includes an in-game tuning menu with multiple driving profiles, per-vehicle settings and live adjustments."
+      ],
+      "features": [
+        "Dynamic Drift Torque Compensation: smoothly boosts wheel torque based on slip angle, throttle and speed. High-speed negative feedback helps maintain long, controlled drifts;",
+        "Progressive Drift Grip & Assists:;",
+        "Angle-based tyre friction softening, with stock grip restored when driving straight;",
+        "Additional torque surge when initiating a drift with the handbrake or clutch kick;",
+        "Counter-steer stability bonus;",
+        "Yaw-rate damping to reduce spinouts;",
+        "Automatic top-speed scaling calibrated for GTA 6;",
+        "Six built-in drift profiles:;",
+        "Balanced — smooth all-round handling;",
+        "Street / Classic — original InversePower-style feel with stock grip;",
+        "Drift / Deep Angle — looser rear grip and deeper drift angles;",
+        "Heavy Sedan / Intruder — tuned for heavier four-door vehicles and muscle cars;",
+        "Tight / Lot / Gymkhana — low-speed manoeuvring, tight corners and figure-eights;",
+        "Custom — full control over tuning sliders;",
+        "Per-vehicle settings: save custom profiles directly to VIInversePower.ini using each vehicle's model hash ([vehicle:0xMODELHASH]). Settings are automatically restored when entering a saved vehicle, with a notification popup;",
+        "Carbon Black interface with a compact 460-pixel smoked-glass menu;",
+        "Eight live-switchable accent colours;",
+        "Optional Mini Drift HUD displayed while sliding;",
+        "Live telemetry bars;",
+        "Camera-safe interface controls that keep mouse and right-stick camera movement available;",
+        "Live press-any-key hotkey rebinding in the SETTINGS tab, including Ctrl, Shift and Alt combinations;",
+        "Frame-generation compatibility: no DX12 Present Hooks, leaving AMD FSR-FG, NVIDIA DLSS-G, Intel XeSS-FG and HDR untouched;",
+        "No external dependencies. All dependencies are statically linked, so no VC++ Redistributable is required."
+      ],
+      "controls": [
+        "All hotkeys can be reassigned in the SETTINGS tab;",
+        "Ctrl + ] or RB / R1 + D-Pad Down — open or close the menu;",
+        "Ctrl + Shift + ] — quickly toggle the mod on or off;",
+        "Ctrl + Alt + ] — hot-reload VIInversePower.ini;",
+        "Q / E or LB / RB — switch tabs;",
+        "Arrow Keys or D-Pad — navigate and adjust sliders;",
+        "Shift / LT — fine adjustment;",
+        "Ctrl / RT — fast adjustment;",
+        "R or X / Square — reset the selected parameter."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1;",
+        "VI Script Extender (VISE) 0.9.8 or newer;",
+        "VODKA or any other VISE-compatible runner."
+      ],
+      "installation": [
+        "Option 1. Automatic installer (recommended for VODKA):",
+        "Extract VIInversePower-v2.3.0-windows-x64.zip to any folder;",
+        "Run Install-VIInversePower.cmd;",
+        "The installer automatically detects your VODKA / VISE folder and installs VIInversePower.asi. When upgrading, it preserves your existing VIInversePower.ini settings file.",
+        "Option 2. Manual installation:",
+        "Copy plugins\\VIInversePower.asi and plugins\\VIInversePower.ini into your VODKA / VISE plugins\\ folder. The usual location is %LOCALAPPDATA%\\VODKA\\plugins\\;",
+        "Launch GTA 6 with VISE enabled;",
+        "Press Ctrl + ] or RB / R1 + D-Pad Down in-game to open the mod menu.",
+        "Source code and downloads: https://github.com/Bepsiii/VIInversePower",
+        "Created by Bepsi.",
+        "An independent clean-room GTA 6 plugin inspired by InversePower. Not affiliated with, sponsored by or endorsed by ikt, the original InversePower team or Rockstar Games.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251324",
+      "url": "https://libertycity.net/files/gta-6/251324-vice-wars-gang-wars-for-territories-russian-translation.html",
+      "name": "Vice Wars — Gang Wars for Territories (Russian Translation)",
+      "description": "Download Vice Wars — Gang Wars for Territories (Russian Translation) for GTA 6. Vice Wars — gang wars for territories in GTA 6 A story mode modification for GTA 6 focused on the fight for control of urban territories. Start with two inexperienced gang members and a small amount of money, gradually build your influence, expan...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/perevod-moda-vice-wars-na-russkijj_1798149304_907833.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/perevod-moda-vice-wars-na-russkijj_1798149304_869584.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/perevod-moda-vice-wars-na-russkijj_1798149304_290857.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/perevod-moda-vice-wars-na-russkijj_1798149304_118589.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/perevod-moda-vice-wars-na-russkijj_1798149304_264318.webp"
+      ],
+      "notes": [
+        "Vice Wars — gang wars for territories in GTA 6",
+        "A story mode modification for GTA 6 focused on the fight for control of urban territories. Start with two inexperienced gang members and a small amount of money, gradually build your influence, expand your gang, and take over the city block by block. The mod is made in C++ for the PC version of the game and runs via ViceHook and VISE. Balance is still in development and may change in future updates."
+      ],
+      "features": [
+        "Capture urban districts and fight for territory;",
+        "Create your own gang and gradually expand it;",
+        "Start with two rookies and a small amount of starting capital;",
+        "Build influence and take over new blocks;",
+        "Open the in-game menu using the DELETE hotkey;",
+        "Configure the menu hotkey."
+      ],
+      "requirements": [
+        "GTA 6 for PC, version 1.0.2.1;",
+        "ViceHook ;",
+        "VISE ."
+      ],
+      "installation": [
+        "Close the game and back up your story save before installing and testing the mod;",
+        "Extract the archive;",
+        "Copy all contents of the Mods folder into the mods folder of the launcher you use;",
+        "Make sure there is only one copy of the mod files in the folder;",
+        "Launch the game."
+      ],
+      "controls": [
+        "DELETE — open the mod menu. You can change the key to any key you prefer.",
+        "Vice Wars — войны банд за районы для GTA 6",
+        "Модификация для сюжетного режима GTA 6, посвящённая борьбе за контроль над городскими территориями. Начните с двумя неопытными участниками банды и небольшим количеством денег, постепенно набирайте влияние, расширяйте свою группировку и захватывайте город квартал за кварталом. Мод создан на C++ для ПК-версии игры и работает через ViceHook и VISE. Баланс находится в разработке и может меняться в последующих обновлениях.",
+        "Особенности:",
+        "Захват городских районов и борьба за территории;",
+        "Создание собственной банды и постепенное расширение группировки;",
+        "Начало игры с двумя новичками и небольшим стартовым капиталом;",
+        "Развитие влияния и захват новых кварталов;",
+        "Возможность вызова игрового меню горячей клавишей DELETE;",
+        "Настройка горячей клавиши меню.",
+        "Требования:",
+        "GTA 6 для ПК, версия 1.0.2.1;",
+        "ViceHook ;",
+        "VISE .",
+        "Установка:",
+        "Закройте игру и создайте резервную копию сюжетного сохранения перед установкой и проверкой мода;",
+        "Распакуйте архив;",
+        "Скопируйте всё содержимое папки Mods в папку mods используемого лаунчера;",
+        "Убедитесь, что в папке находится только одна копия файлов мода;",
+        "Запустите игру.",
+        "Управление:",
+        "DELETE — открыть меню мода. Клавишу можно изменить на любую удобную.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed without additional conditions. Is it allowed to edit or update the file and upload its updated versions separately? Allowed without additional conditions. Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed without additional conditions. Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "251250",
+      "url": "https://libertycity.net/files/gta-6/251250-patchbay.html",
+      "name": "Patchbay",
+      "description": "Download Patchbay for GTA 6. Update 0.69.1: New The app has a live radar. It shows the cars and people around you, police and guards in red. Pick a hack, set how far it reaches, send it out and watch it spread through the street PS5 and PS4 controllers: DualSense, DualSense ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/patchbay_1798109516_758710.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/patchbay_1798109516_85443.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/patchbay_1798109516_908947.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/patchbay_1798109516_61878.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/patchbay_1798109516_788221.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/patchbay_1798109516_978083.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/patchbay_1798109516_972894.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/patchbay_1798109516_133542.webp"
+      ],
+      "notes": [
+        "Update 0.69.1:",
+        "New",
+        "The app has a live radar. It shows the cars and people around you, police and guards in red. Pick a hack, set how far it reaches, send it out and watch it spread through the street",
+        "PS5 and PS4 controllers: DualSense, DualSense Edge and DualShock 4, by cable or Bluetooth, sticks and triggers included. The screen shows their own signs and names",
+        "Change any key or button right in the pause menu: pick Patchbay there. The same page is in the app under SETTINGS, Controls. LB + d-pad left (L1 on PlayStation) always opens the scanner, so you cannot lock yourself out",
+        "More than a hundred new first and last names, most of them common in Florida, and many new jobs and habits",
+        "Patchbay SETUP.cmd installs, updates and uninstalls the mod with a double click. By hand works as before",
+        "Fixed",
+        "Controllers that did nothing in Patchbay although the game followed them. If yours still does not work, look for the lines with controller: in vise.log and open an issue with them",
+        "Changed",
+        "In the app the d-pad no longer changes the page. LB / RB do, or O / P on the keyboard. Up and down set how far a hack reaches",
+        "This mod lets you hack various objects around the city using the protagonist's phone. Disable vehicles, make them accelerate and swerve, trigger alarms or take remote control. You can also access pedestrians' bank accounts, distract them, frame them for arrest or order a hit. Other targets include security cameras, shops and ATMs. The mod also includes The Kite, a personal drone that can hack from the air and jam nearby phones. Its dedicated in-game phone app lets you hack surrounding objects, evade the police and black out the city skyline."
+      ],
+      "features": [
+        "Cars: stall engines, force vehicles to accelerate and swerve, trigger alarms and control them remotely;",
+        "People: siphon money from bank accounts, distract pedestrians, frame them for arrest or order a hit;",
+        "Cameras: view security camera feeds and switch between cameras;",
+        "Shops: disable alarms from outside and crack safes;",
+        "ATMs: force them to dispense cash, then collect it before passers-by do;",
+        "The Kite: fly the drone, hack from the air and jam nearby phones;",
+        "Phone app: hack nearby objects, evade the police and black out the city skyline;",
+        "Major hacks feature five minigames. Beat the required score before the timer expires to perform the hack for free;",
+        "Hacking leaves a trace. Once the trace meter fills up, the police can locate the player;",
+        "Supports keyboard controls and Xbox and PlayStation controllers."
+      ],
+      "requirements": [
+        "GTA 6 Story Mode;",
+        "Game version 1.0.2.1;",
+        "VISE 0.9.8 or newer;",
+        "Single-player only."
+      ],
+      "installation": [
+        "Close the game;",
+        "Extract the mod archive into the folder where VISE is installed. No VISE files are replaced.",
+        "Optional Add-on: Patchbay-Kite-model",
+        "A more detailed model for The Kite drone. Refer to the add-on's README for installation instructions.",
+        "Download Patchbay-0.65.3.zip from the latest release;",
+        "Close the game;",
+        "Open your VISE folder. It contains vise.log, vise.ini, vise_core.dll, and the plugins and scripts folders;",
+        "Open the archive and drag its plugins and scripts folders into the VISE folder, merging them with the existing folders;",
+        "Existing files are preserved, and no VISE files are replaced.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251193",
+      "url": "https://libertycity.net/files/gta-6/251193-mc-cocaine-lockup.html",
+      "name": "MC Cocaine Lockup",
+      "description": "Download MC Cocaine Lockup for GTA 6. This mod lets you run your own cocaine lockup in GTA 6 Story Mode. Use the Vice City Businesses app on your phone to purchase one of four locations — Watson Bay, Balsero, Salton or Crosstown — then manage your operation through The Open Road lapt...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mc-cocaine-lockup_1798129880_32993.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mc-cocaine-lockup_1798129880_493658.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mc-cocaine-lockup_1798129880_352354.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tidewater-supply-mc-cocaine-lockup_1798077585_278929.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tidewater-supply-mc-cocaine-lockup_1798077585_775449.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tidewater-supply-mc-cocaine-lockup_1798077585_10411.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tidewater-supply-mc-cocaine-lockup_1798077585_726068.webp"
+      ],
+      "notes": [
+        "This mod lets you run your own cocaine lockup in GTA 6 Story Mode. Use the Vice City Businesses app on your phone to purchase one of four locations — Watson Bay, Balsero, Salton or Crosstown — then manage your operation through The Open Road laptop inside the property. Steal or purchase supplies, have your crew turn them into product, and sell locally or deliver farther away for a higher payout. Equipment, staff and security upgrades improve production and reduce the risk of raids. If the police or a rival crew attacks your lockup, you have 20 minutes to respond."
+      ],
+      "features": [
+        "Prices, earnings and production times are based on GTA Online;",
+        "Phone app and laptop interface designed to match the game's original look;",
+        "The map marks your owned lockup in purple and available properties in light grey;",
+        "Progress is saved with your Story Mode save."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "VODKA;",
+        "VISE 0.9.1 or newer;",
+        "Story Mode only.",
+        "Optional Add-on: BuckMe Limit (Recommended)",
+        "Raises the BuckMe account limit to 50,000,000 at any point in the story. The limit can be adjusted in a settings file. Before removing the mod, reduce your BuckMe balance to 15,000 or less; otherwise, the game will cut off the excess amount.",
+        "GTA 6 version 1.0.2.1;",
+        "VISE 0.9.1 or newer.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251253",
+      "url": "https://libertycity.net/files/gta-6/251253-total-pain-r61-beta.html",
+      "name": "Total Pain R61 (Beta)",
+      "description": "Download Total Pain R61 (Beta) for GTA 6. Dive into slow motion, turn in midair, and keep firing after landing. Total Pain adds new combat mechanics to GTA 6 single-player, including 360-degree ground aiming, combat rolls, and dual pistols. R61 Beta — expect some instability and unfinish...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-r61-beta-vise-focus-update_1798111011_900855.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-r61-beta-vise-focus-update_1798111011_713092.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-r61-beta-vise-focus-update_1798111011_20965.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-r61-beta-vise-focus-update_1798111011_389786.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-r61-beta-vise-focus-update_1798111011_218728.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-r61-beta-vise-focus-update_1798111011_886805.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-pain-r61-beta-vise-focus-update_1798111011_32515.webp"
+      ],
+      "notes": [
+        "Dive into slow motion, turn in midair, and keep firing after landing. Total Pain adds new combat mechanics to GTA 6 single-player, including 360-degree ground aiming, combat rolls, and dual pistols.",
+        "R61 Beta — expect some instability and unfinished features. Playing as Jason is recommended for now."
+      ],
+      "features": [
+        "360-degree aiming while on the ground;",
+        "Slow-motion dives with midair turning;",
+        "Ability to keep firing after landing;",
+        "Combat rolls;",
+        "Dual-wielded pistols;",
+        "Fixes startup error -301 on Vodka with VISE;",
+        "Restores the game's Focus mode;",
+        "Opens the mod menu with F3;",
+        "Leaves F4 available for VISE."
+      ],
+      "requirements": [
+        "GTA 6, Windows x64;",
+        "Compatible runner: Vodka, LMB, or LarpCity;",
+        "On Vodka 0.9.2, Native Mods and Total Pain must be enabled in the active profile;",
+        "ModMee 0.42.3 or newer if using ModMee."
+      ],
+      "installation": [
+        "Close the game and extract the ZIP archive. You can compare its SHA-256 hash with the R61 Beta release on GitHub;",
+        "Select the active Vodka, LMB, or LarpCity folder. Americas Launcher users can select their runner in Setup;",
+        "Click Install, or choose Update in the same folder to preserve your settings;",
+        "Launch the game normally and wait for TOTAL PAIN · READY. The first launch after a Vodka update may take longer while shaders are built."
+      ],
+      "controls": [
+        "Dive while moving — double-tap Space or Cross/A;",
+        "Stay down and aim — release the movement button;",
+        "Stand up — start moving again;",
+        "Roll while moving — double-tap Q or R1/RB;",
+        "Open the menu — press F3 or hold L1/LB and click both sticks;",
+        "Draw dual pistols — draw one pistol, highlight the second on the weapon wheel, then press Up Arrow or D-pad Up.",
+        "Compatibility and testing:",
+        "Tested on Vodka 0.9.2 with VISE 0.9.8, Kerosene, and ModMee 0.42.3;",
+        "Earlier R61 builds ran on LMB 0.8.1 and LarpCity 1.3.1;",
+        "Kerosene also uses F3 for Clean Recording.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251264",
+      "url": "https://libertycity.net/files/gta-6/251264-vice-city-save-vault-cloud-save-sync.html",
+      "name": "Vice City Save Vault - Cloud Save Sync & Local Stats 0.8.6",
+      "description": "Download Vice City Save Vault - Cloud Save Sync & Local Stats 0.8.6 for GTA 6. Vice City Save Vault for GTA 6 A free Windows utility for cloud synchronization of compatible GTA 6 Story Mode saves. The application does not modify the game or include any game files. It supports Google Drive, Yandex Disk and local storage, wit...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-save-vault-oblachnye_1798124923_980005.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-save-vault-oblachnye_1798124923_985386.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-save-vault-oblachnye_1798124923_8400.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-save-vault-oblachnye_1798124923_799032.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-save-vault-oblachnye_1798124923_42351.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-save-vault-oblachnye_1798124923_294284.webp"
+      ],
+      "notes": [
+        "Vice City Save Vault for GTA 6",
+        "A free Windows utility for cloud synchronization of compatible GTA 6 Story Mode saves. The application does not modify the game or include any game files. It supports Google Drive, Yandex Disk and local storage, with browser-based authentication. Features include save synchronization, conflict detection, restoration on another PC and optional backups. The utility can also automatically locate the save profile and synchronize saves after exiting the game, provided the application remains open."
+      ],
+      "features": [
+        "Support for Google Drive, Yandex Disk and local storage;",
+        "Browser-based authentication;",
+        "Save synchronization and conflict detection;",
+        "Restore saves on another PC;",
+        "Optional backup copies;",
+        "Automatic profile detection;",
+        "Automatic synchronization after exiting the game while the application remains open;",
+        "On-demand access to 333 local statistics, including progress, Jason and Lucia profiles, finances, relationships, character progression and activities."
+      ],
+      "installation": [
+        "Extract the archive and run the single EXE file (9.99 MiB);",
+        "Make sure Windows x64 and WebView2 are available;",
+        "Confirm the compatible save folder and select a storage provider;",
+        "Close the game before synchronizing or restoring saves;",
+        "Test the utility with a copy of your save first.",
+        "Important Notes:",
+        "This is a preview release;",
+        "Detailed statistics are available only for the specifically supported GTA 6 build 1.0.2.1 and ASAV v2;",
+        "Google brand verification is not yet complete, so new-user sign-in is not guaranteed;",
+        "Yandex Disk and local storage are available as alternatives;",
+        "The direct upload limit for compressed archives is 5 MiB;",
+        "Screenshots contain demonstration data.",
+        "Source code, original release and feedback:",
+        "https://github.com/FreemoV/gta-vi-save-vault"
+      ],
+      "credits": [
+        "OpenRage;",
+        "Twiggy4K;",
+        "NotHGM — for research and licensed data acknowledged in the repository.",
+        "An independent fan-made project."
+      ]
+    },
+    {
+      "id": "251303",
+      "url": "https://libertycity.net/files/gta-6/251303-tee-time-jason-vs-lucia-golf.html",
+      "name": "Tee Time — Jason vs. Lucia Golf",
+      "description": "Download Tee Time — Jason vs. Lucia Golf for GTA 6. This mod adds a head-to-head golf mode between Jason and Lucia in GTA 6 Story Mode. Each character plays their own ball, while the opponent automatically chooses a club, checks for water hazards, and takes shots using the game&#039;s golf animations. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tee-time-jason-vs-lucia-golf_1798142553_132441.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tee-time-jason-vs-lucia-golf_1798142553_422554.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tee-time-jason-vs-lucia-golf_1798142553_194677.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tee-time-jason-vs-lucia-golf_1798142553_131824.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tee-time-jason-vs-lucia-golf_1798142553_759607.webp"
+      ],
+      "notes": [
+        "This mod adds a head-to-head golf mode between Jason and Lucia in GTA 6 Story Mode. Each character plays their own ball, while the opponent automatically chooses a club, checks for water hazards, and takes shots using the game's golf animations. Power and accuracy vary from hole to hole. Solo play is still available.",
+        "Version 0.12.1 is the complete head-to-head edition. It replaces the earlier 0.7.5 booking and cart release;",
+        "This is an experimental Reworld release. The fast-drive camera adjustment was tested in simulation;",
+        "Gameplay screenshots are from the Mount Hailes test on version 0.12.0.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ],
+      "features": [
+        "Play as Jason or Lucia and invite the other protagonist through Meet Up;",
+        "Wait for the invited character to reach you on foot;",
+        "Book Leaf Links or Mount Hailes through the lime flag app on your phone and pay the green fee;",
+        "Press Y, Triangle, or F to board the golf cart;",
+        "Your partner drives the cart;",
+        "Hold the same button to skip the ride for free when prompted;",
+        "A short press cancels the booking;",
+        "The camera follows your ball through its bounce and roll;",
+        "A cyan map marker indicates your partner's ball;",
+        "Both scores include penalty strokes;",
+        "The lead is calculated using holes completed by both players;",
+        "Wait until both players have finished before moving on to the next hole;",
+        "Switch between Jason and Lucia between holes to swap roles without losing the scores."
+      ],
+      "requirements": [
+        "GTA 6, build 1.0.2.1 (offline);",
+        "VISE 0.9.0;",
+        "Luau, GameUI, and phone support."
+      ],
+      "installation": [
+        "Close the game and back up your profile. Using a separate save slot is recommended;",
+        "Extract the archive and merge its scripts folder into the runner's scripts folder, replacing older Tee Time files;",
+        "Keep both PNG files in scripts/lib;",
+        "Launch the game, enter free roam, book a round, pick up a club, and walk to the first tee;",
+        "To uninstall, close the game and remove only the scripts and images listed in mods.json."
+      ]
+    },
+    {
+      "id": "251298",
+      "url": "https://libertycity.net/files/gta-6/251298-shift-pops-flames.html",
+      "name": "Shift Pops & Flames",
+      "description": "Download Shift Pops & Flames for GTA 6. A native plugin for Larp More Better (LMB) / VISE (ViceHook.dll) that adds exhaust pops and flames when shifting gears. It triggers the game&#039;s native event 0xD09AE492 and preserves all original game sounds. Effects occur on upshifts and downshift...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shift-pops-flames-shift-pops-larp_1798140614_955616.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shift-pops-flames-shift-pops-larp_1798140614_798579.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shift-pops-flames-shift-pops-larp_1798140614_672354.webp"
+      ],
+      "notes": [
+        "A native plugin for Larp More Better (LMB) / VISE (ViceHook.dll) that adds exhaust pops and flames when shifting gears. It triggers the game's native event 0xD09AE492 and preserves all original game sounds. Effects occur on upshifts and downshifts, but only on cars and motorcycles equipped with a compatible exhaust modification."
+      ],
+      "features": [
+        "Uses the game's native event to trigger exhaust pops and flames;",
+        "Effects activate on upshifts and downshifts;",
+        "Works only on cars and motorcycles with a compatible exhaust modification;",
+        "Preserves all original game sounds;",
+        "Bypasses the game's internal randomization checks, allowing the INI settings to control the effects;",
+        "Built-in presets with hot switching through the Mode parameter:;",
+        "realistic — subtle effects during calm driving and slow movement, stronger pops under hard acceleration and sporty downshifting;",
+        "subtle — restrained OEM+ style, higher activation thresholds, ignores shifts from second to first gear;",
+        "aggressive — arcade mode with pops and flames at any RPM;",
+        "custom — full control over RPM and throttle thresholds, probabilities, minimum downshift gear, delays, and cooldowns;",
+        "Anti-spam protection for downshifts: DownshiftDelayMs=150, MultiShiftDelayMs=180, DownshiftCooldownMs=700;",
+        "Lightweight two-hook architecture with no duplicate audio playback."
+      ],
+      "requirements": [
+        "GTA 6, Xbox Series build 1.0.2.1 (COFF 0x6AF783D4);",
+        "Larp More Better (LMB) or VISE with ViceHook.dll."
+      ],
+      "installation": [
+        "Open ShiftPopBang-v1.1.0.zip;",
+        "Copy ShiftPopBang.asi and ShiftPopBang.ini into the bin/plugins/ folder;",
+        "Launch the game through LMB.",
+        "Uninstallation:",
+        "Delete ShiftPopBang.asi and ShiftPopBang.ini from bin/plugins/.",
+        "Source code and releases: GitHub — charliik/shift-pops-larp . MIT License.",
+        "Author — charliik. The reverse engineering, C++ code, build scripts, and documentation were created entirely with AI (Antigravity, Google DeepMind) under the author's direction. The author contributed the concept and in-game testing.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251318",
       "url": "https://libertycity.net/files/gta-6/251318-mimis-emotes-160-emotes-and-dances-for.html",
       "name": "Mimi’s Emotes — 160 Emotes and Dances for GTA 6",
