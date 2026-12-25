@@ -1,6 +1,411 @@
 {
   "rows": [
     {
+      "id": "251412",
+      "url": "https://libertycity.net/files/gta-6/251412-minimal-outfits-nude-mod-persistent.html",
+      "name": "Minimal Outfits (Nude Mod) — Persistent Clothing Remover for Jason, Lucia and Nearby NPCs [VISE Luau]",
+      "description": "Download Minimal Outfits (Nude Mod) — Persistent Clothing Remover for Jason, Lucia and Nearby NPCs [VISE Luau] for GTA 6. Minimal Outfits (Nude Mod) is a Luau script for GTA 6 (GTA VI) running on the VISE loader (vise-luau.asi). At the press of a key it strips worn clothing and props from the player, the partner (Jason and Lucia) and nearby people down to the base b...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/29021727cadd1a35605ac7d9258d990e.webp"
+      ],
+      "notes": [
+        "Minimal Outfits (Nude Mod) is a Luau script for GTA 6 (GTA VI) running on the VISE loader (vise-luau.asi). At the press of a key it strips worn clothing and props from the player, the partner (Jason and Lucia) and nearby people down to the base body, and one more key brings all outfits back. It works on the PC build of the game, version 1.0.2.1 (VODKA and other builds with VISE support). Save data is never changed permanently."
+      ],
+      "features": [
+        "Player, partner and nearby NPCs : the script finds people around you, removes clothing layers through the game's own outfit functions and then loads the resulting outfit asynchronously.",
+        "Persistent mode : while the mode is on, the script keeps watching the characters and stops the game from putting the protagonists' clothes back on.",
+        "Body and face are safe : the base body and body shape, head, hair, skin, eyes, brows, tattoos and makeup are protected and never removed.",
+        "One-key full restore : outfits and props are restored in parallel for the player, the partner and living nearby NPCs; Jason's and Lucia's wardrobe is also kept in VISE storage, so the restore works even after the script is reloaded."
+      ],
+      "controls": [
+        "F12 : turn on persistent strip mode for the player, the partner and nearby NPCs.",
+        "Shift + F12 : turn on strip mode for the player and the partner only.",
+        "Ctrl + F12 : turn strip mode off and restore all outfits and props.",
+        "What's new in 2.3",
+        "Fixed the Ctrl+F12 restore for the player, the partner and NPCs: when the normal outfit copy fails, the script takes the character's appearance and adds the saved clothing items or the full outfit snapshot.",
+        "Jason's and Lucia's wardrobe is recovered automatically from the character data and stored in VISE storage.",
+        "NPCs that have despawned or died are filtered out, the player and the partner always go first in the queue, and up to four restores run at the same time."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1 on a PC build with VISE support (for example, VODKA).",
+        "VISE 0.9.8 or newer with vise-luau.asi enabled."
+      ],
+      "installation": [
+        "Copy scripts/minimal_outfits.luau from the archive into your build's scripts folder (for example, %LOCALAPPDATA%\\vodka\\scripts\\minimal_outfits.luau).",
+        "If F12 is your ReShade screenshot key, rebind it in ReShade.",
+        "Start the game and press F12 ."
+      ],
+      "credits": [
+        "Minimal Outfits is a project by ProBaishok (MIT license)."
+      ]
+    },
+    {
+      "id": "251411",
+      "url": "https://libertycity.net/files/gta-6/251411-bikestash-stash-bags-on-motorbikes.html",
+      "name": "BikeStash — Stash Bags on Motorbikes",
+      "description": "Download BikeStash — Stash Bags on Motorbikes for GTA 6. BikeStash allows you to carry and store stash bags on motorbikes in GTA 6. In the vanilla game, this feature is limited to vehicles with a trunk or cargo bed. This mod extends the storage system to motorcycles, using the game&#039;s original STORAGE m...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bikestash-sumki-dlja-khranenija-na_1798221561_759661.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bikestash-sumki-dlja-khranenija-na_1798221561_663333.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bikestash-sumki-dlja-khranenija-na_1798221561_169227.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bikestash-sumki-dlja-khranenija-na_1798221561_268997.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bikestash-sumki-dlja-khranenija-na_1798221561_578410.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bikestash-sumki-dlja-khranenija-na_1798221561_942004.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bikestash-sumki-dlja-khranenija-na_1798221561_916366.webp"
+      ],
+      "notes": [
+        "BikeStash allows you to carry and store stash bags on motorbikes in GTA 6. In the vanilla game, this feature is limited to vehicles with a trunk or cargo bed. This mod extends the storage system to motorcycles, using the game's original STORAGE menu, STASH BAG panel, buttons, bag list, values, and animations. As a result, the feature feels like a natural part of the game."
+      ],
+      "features": [
+        "Store and retrieve stash bags by standing behind a motorbike, just like with a car.",
+        "Uses the original STORAGE menu and STASH BAG panel instead of a custom interface.",
+        "Bags remain on the bike while riding.",
+        "Ride to a fence and sell your stash directly from the motorcycle.",
+        "The bike's map icon displays the game's original bag badge.",
+        "Your own registered bikes retain their bags after loading a save and when delivered by Scooter Bro.",
+        "Supports all 19 motorbikes in the game, from the small Aphid to the large Sovereign.",
+        "No additional menus or new keys to learn.",
+        "Available Versions",
+        "Both versions are included in the download. Install only one:",
+        "2 bags — closer to the vanilla game's balance.",
+        "10 bags — designed for larger jobs."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1.",
+        "Offline Story Mode only.",
+        "ViceHook 0.27.0 or newer . Tested with ViceHook 0.31.0 and VIctory Suspect 2.1.0."
+      ],
+      "installation": [
+        "Back up your game saves.",
+        "Install ViceHook if you haven't already.",
+        "Close the game and extract the archive.",
+        "Open either the 2 bags or 10 bags folder and copy BikeStash.asi into your mods folder, the one containing ViceHook.dll.",
+        "Launch the game.",
+        "To switch versions later, replace the installed BikeStash.asi with the file from the other folder.",
+        "Uninstallation: Remove all bags from your own bikes first, close the game, and delete BikeStash.asi and BikeStash-bags.txt.",
+        "How to Use",
+        "Stand directly behind a motorbike.",
+        "Press Y on your controller to open or close storage.",
+        "Press X to stow a bag or open the bag list. As with cars, an empty bike only displays the list button once it contains a bag.",
+        "To sell your stash, ride to a fence, get off the bike, and sell as usual.",
+        "Important Notes and Limitations",
+        "Bikes you don't own are not saved. After loading a save, the bike disappears along with its bags. Move or sell your stash before leaving the game.",
+        "If you register a bike that already contains bags, get off and get back on once afterwards. Until then, the fence and map may not recognize the bags.",
+        "The map bag badge appears after riding the bike. If you've been away for a long time or Scooter Bro delivers the bike to you, ride it once to make the badge appear again.",
+        "Your own registered bikes retain their bags. Their contents are remembered in BikeStash-bags.txt, a small file next to the mod. Your save files are never modified. If you delete this file or remove the mod, only the bags stored in your own bikes will be lost.",
+        "Pedal bikes, the electric stand-up scooter, and the mobility scooter are not supported.",
+        "On the Enduro and Sanchez, you may need to take one step back after stowing a bag to make the interaction buttons appear again.",
+        "Testing was performed in English only. The button labels use the game's own text and should therefore follow your selected game language.",
+        "Before updating the mod, remove all bags from your own bikes. Bags left inside may be lost.",
+        "When switching from the 10-bag version to the 2-bag version, remove bags 3–10 from your own bikes first, or they will be lost.",
+        "Not yet tested: garages, playing as Jason, keyboard controls, dying, getting arrested, being thrown off a bike while carrying bags, and compatibility with mods that change trunk sizes.",
+        "Does It Modify Game Files?",
+        "No. The mod only changes values in memory while the game is running and restores the changes it makes to your bikes. No game files or save files are edited.",
+        "Development and Credits",
+        "The author created this mod with substantial help from AI (Claude), including assistance with the code. The ideas and playtesting are the author's own."
+      ],
+      "credits": [
+        "korpsicle — Real Garages VI (MIT): trunk menu display logic and storage sizes.",
+        "Maxello1 — kerosene-stash-bag (MIT): adding items and restoring remembered bags.",
+        "NaveeleaL — VItamins / Merge Da Bags (MIT): bag record structure and bag movement mechanics.",
+        "0x000NULL (Ethan Aldrich) — ViceHook (MIT): the plugin loader and SDK used to build this mod.",
+        "DurtyFree — gta-vi-data-dumps: motorbike list.",
+        "DarthPotato — gta6-mod-research: research into how the game identifies owned vehicles, making it possible to sell stash directly from your own bike.",
+        "letilav0 — VISE: guidance in finding the game function responsible for button text."
+      ]
+    },
+    {
+      "id": "251414",
+      "url": "https://libertycity.net/files/gta-6/251414-police-bike-harley-davidson-flhtp.html",
+      "name": "Police bike Harley-Davidson FLHTP Electra Glide",
+      "description": "Download Police bike Harley-Davidson FLHTP Electra Glide for GTA 6. A high-quality police Harley-Davidson FLHTP Electra Glide Police motorcycle for GTA VI. Its main highlight is the redesigned police lighting system: the emergency lights do more than simply flash — they actually illuminate the surrounding area, c...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policejjskijj-harley-davidson-electra_1798222376_508020.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policejjskijj-harley-davidson-electra_1798222376_363530.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policejjskijj-harley-davidson-electra_1798222376_8188.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policejjskijj-harley-davidson-electra_1798222376_957381.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policejjskijj-harley-davidson-electra_1798222376_189945.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policejjskijj-harley-davidson-electra_1798222376_913916.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policejjskijj-harley-davidson-electra_1798222376_742270.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policejjskijj-harley-davidson-electra_1798222376_7167.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/policejjskijj-harley-davidson-electra_1798222376_906998.webp"
+      ],
+      "notes": [
+        "A high-quality police Harley-Davidson FLHTP Electra Glide Police motorcycle for GTA VI. Its main highlight is the redesigned police lighting system: the emergency lights do more than simply flash — they actually illuminate the surrounding area, creating a more realistic lighting effect.",
+        "This is a true add-on vehicle with its own spawn name, so it does not replace any standard vehicle in the game. The model was converted by the author using custom software from their own Assetto Corsa mod."
+      ],
+      "features": [
+        "Realistic police lighting that illuminates the surrounding area.",
+        "Functional paint.",
+        "Working tire swaps.",
+        "Adjustable window tint.",
+        "Functional lights and police emergency lighting.",
+        "Exhaust effects.",
+        "Proper hand placement while riding.",
+        "Dedicated spawn name: VCPDBIKE.",
+        "Does not replace any standard GTA VI vehicle."
+      ],
+      "requirements": [
+        "GTA VI for PC, version 1.0.2.1 .",
+        "larp-more-better or Vodka . Tested with larp-more-better; Vodka compatibility is untested.",
+        "Vicerpf",
+        "carloader.dll 0.3.0 , included with Czft",
+        "A mod menu that supports spawning vehicles by name, such as VISE."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract VCPD Cruiser v1.0.zip into a regular folder, such as one on your desktop.",
+        "Copy vicerpf.exe and carloader.dll into the same folder.",
+        "Run Bike Installer.exe.",
+        "Select your GTA VI game folder — the one containing data.rpf.",
+        "Select your mods folder: either the Vodka mods folder or your larp-more-better folder.",
+        "Click Install and wait for the message VCPDBIKE is installed.",
+        "How to Spawn",
+        "Open your mod menu, select the option to spawn a vehicle by name, and enter: VCPDBIKE"
+      ]
+    },
+    {
+      "id": "251413",
+      "url": "https://libertycity.net/files/gta-6/251413-better-exhaust-flames-real-exhaust.html",
+      "name": "Better Exhaust Flames — Real Exhaust Flames Timed to Every Backfire Pop [VISE]",
+      "description": "Download Better Exhaust Flames — Real Exhaust Flames Timed to Every Backfire Pop [VISE] for GTA 6. Better Exhaust Flames is a VISE plugin for GTA 6 (GTA VI) that replaces the weak vanilla backfire puffs with long flames shooting out of the exhaust pipes. Flames only come with an actual loud backfire you can hear, while calm driving stays clean...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-exhaust-flames-real-exhaust_1798221784_86685.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-exhaust-flames-real-exhaust_1798221784_629657.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-exhaust-flames-real-exhaust_1798221784_660206.webp"
+      ],
+      "notes": [
+        "Better Exhaust Flames is a VISE plugin for GTA 6 (GTA VI) that replaces the weak vanilla backfire puffs with long flames shooting out of the exhaust pipes. Flames only come with an actual loud backfire you can hear, while calm driving stays clean. The mod works in story mode of game version 1.0.2.1 on Windows PC builds, and no game files are changed."
+      ],
+      "features": [
+        "Real flames : long tongues of fire come out of the pipes instead of the tiny vanilla puff.",
+        "Timed to the pops : fire only comes with an audible backfire: hard shifts at high revs, lifting off from high revs, the rev limiter and hard downshifts with a hot engine.",
+        "Every burst is different : sometimes one short pop, sometimes a long crackle; going back on the gas stops it.",
+        "All flame colours : the exhaust flame colour picked in the mod shop is used.",
+        "Only on cars that fit : sports, super, muscle and classic sports cars, coupes and bikes, plus any car with a flame kit from the shop. Ordinary cars stay clean by default.",
+        "Night ready : flames and glow are toned down at night, and no light leaks inside the car in first person.",
+        "Shift + K turns the whole mod on or off at any time while playing."
+      ],
+      "configuration": [
+        "In plugins\\BetterExhaustFlames.ini you can change the pop volume (pop_volume), how often it pops (pop_rate, 0.5 to 2.0), how long the flames burn (pop_length), flame size and glow at night (night_size, night_glow), the light on the road (glow_brightness) and the size of coloured and orange flames, let every car backfire (every_car = 1) or turn off the Shift + K key (toggle_key = 0). Restart the game after editing."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1, story mode, Windows.",
+        "VISE 0.7.1 or newer.",
+        "A PC build with VISE support: tested in game on VODKA and Larp More Better; according to the author it should also work on LarpCity, CNF-Larp, Clancy, VIctory, ReVIctory, Vesper and LARPSLOP. Native Linux builds are not supported."
+      ],
+      "installation": [
+        "Start the game once without any mods, then close it.",
+        "Install VISE, start the game in story mode and check that vise.log has appeared.",
+        "Extract the archive and run Install.cmd : pick your build from the list or choose its folder. When updating, your settings are kept and older versions of the mod are turned off.",
+        "By hand: copy the plugins folder from the archive into your build's folder, so both mod files sit in plugins right next to vise_core.dll.",
+        "Get in a sports car, rev it high and let off the gas. Shift + K shows \"Better Exhaust Flames: OFF\" at the top of the screen.",
+        "Removal: close the game and delete BetterExhaustFlames.asi and BetterExhaustFlames.ini from the plugins folder.",
+        "Known issues",
+        "There may be a tiny hitch of about 0.1 s the first time you get into a car.",
+        "If something breaks after a VISE update, vise.log says why (the \"NOT RUNNING\" line)."
+      ],
+      "credits": [
+        "Better Exhaust Flames is a project by dtrack2 , built on VISE by letilav0 (MIT license)."
+      ]
+    },
+    {
+      "id": "251404",
+      "url": "https://libertycity.net/files/gta-6/251404-cover-up.html",
+      "name": "Cover Up",
+      "description": "Download Cover Up for GTA 6. The Cover Up mod offers a more modest atmosphere by replacing revealing outfits worn by nearby pedestrians with more conservative clothing. The script scans people in the surrounding area and automatically changes their outfits. The replacement c...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cover-up_1798219328_261764.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cover-up_1798219328_339432.webp"
+      ],
+      "notes": [
+        "The Cover Up mod offers a more modest atmosphere by replacing revealing outfits worn by nearby pedestrians with more conservative clothing. The script scans people in the surrounding area and automatically changes their outfits. The replacement clothing is selected to look natural and suit the region, helping pedestrians blend in with the rest of the game world.",
+        "Some clothing options may have minor visual bugs, but overall, the mod provides a more modest appearance for pedestrians while keeping their outfits consistent with the surrounding environment."
+      ],
+      "requirements": [
+        "ViceHook 0.29.2 or newer — required for pedWornKeys, pedWornEquip, pedWornRemove, and pedsDressed.",
+        "Kerosene 0.13.5 or newer — tested with version 0.15.0-alpha.",
+        "Kerosene Addons must be enabled.",
+        "Installation and Activation",
+        "Place CoverUp.asi in your game's mods folder, alongside Kerosene.asi.",
+        "Make sure Kerosene Addons are enabled. You can check this under Settings → Advanced → Addon Settings , or set addons_enabled=1 in modsKerosenesettings.ini.",
+        "Launch the game. If the plugins are already loaded, press Insert to reload them.",
+        "Open the Kerosene menu by pressing F4, then enable Addons → Cover Up ."
+      ]
+    },
+    {
+      "id": "251400",
+      "url": "https://libertycity.net/files/gta-6/251400-honda-crf450r-green-26-2026.html",
+      "name": "Honda CRF450R Green #26 (2026)",
+      "description": "Download Honda CRF450R Green #26 (2026) for GTA 6. The Honda CRF450R is a powerful motocross bike designed for dirt tracks and off-road riding. This 2026 version features a distinctive racing setup with green plastics, black number plates and a white number 26. A small DEADSH marking is also feat...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/honda-crf450r-green-26-2026_1798217263_632410.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/honda-crf450r-green-26-2026_1798217263_916108.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/honda-crf450r-green-26-2026_1798217263_892264.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/honda-crf450r-green-26-2026_1798217263_413159.webp"
+      ],
+      "notes": [
+        "The Honda CRF450R is a powerful motocross bike designed for dirt tracks and off-road riding. This 2026 version features a distinctive racing setup with green plastics, black number plates and a white number 26. A small DEADSH marking is also featured on the swingarm.",
+        "The bike has been set up with an emphasis on corner exits and wheelies under acceleration. The author suggests trying to lift the front wheel when exiting a corner, then bringing it back down just before the next braking point. This is a beta release, and feedback about the bike's handling and any potential issues is welcome."
+      ],
+      "features": [
+        "2026 Honda CRF450R.",
+        "Green plastics and black number plates.",
+        "White racing number 26.",
+        "DEADSH marking on the swingarm.",
+        "Setup focused on dirt tracks, corner exits and wheelies.",
+        "Motocross version without a headlight, so there is no illumination for night riding.",
+        "Beta version."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "Windows, offline Story Mode.",
+        "VODKA 0.9.1.",
+        "VISE 0.6.2 with VFS and Luau.",
+        "ViceHook 0.15.0.",
+        "Python 3.11 or newer.",
+        "An add-on-compatible vehicle menu."
+      ],
+      "installation": [
+        "Close the game and VODKA. Back up your mods and scripts folders. Starting with a clean profile is recommended. Choose only one vehicle archive, as the catalogs do not stack.",
+        "Extract the ZIP archive outside your game directory.",
+        "Obtain the original, decompressed and unmodified lights_and_vehicleinfo.zmt and vehiclehandling.zmt files from GTA VI version 1.0.2.1 and place them in the Originaux folder. These files are not included in the download.",
+        "Open a terminal in the folder containing Preparer.py and run:",
+        "python -I Preparer.py",
+        "Copy the mods and scripts folders from the VODKA folder created by the preparation process into your own VODKA directory. If a file conflict appears, stop copying and check your profile. The Pack folder alone is incomplete.",
+        "Enable Native Mods and Luau. In plugins/vise-vfs.ini, make sure enabled and enable_stream_overrides are set to true, and stream_dir is set to mods/stream.",
+        "How to Spawn the Bike",
+        "In your add-on-compatible vehicle menu, enter the following model name:",
+        "crf26g",
+        "The external vehicle menu must be installed separately. Whether the bike appears in traffic depends on the area and traffic settings.",
+        "Additional Information",
+        "This is a motocross version intended for GTA VI Story Mode. Like a track bike, it does not have a headlight to illuminate the track at night.",
+        "The cover and profile images are studio renders featuring display tires. The close-up images show the fork and swingarm of the supplied model. The in-game screenshots were taken before the DEADSH logo was added.",
+        "Beta Testing: The author would be interested to know which track you ride the number 26 on. If you encounter any issues, please include the model name, your game and VODKA versions, and what you were doing when the problem occurred.",
+        "For removal and updates, follow the instructions in the LISEZ-MOI.txt file included in the ZIP archive."
+      ]
+    },
+    {
+      "id": "251405",
+      "url": "https://libertycity.net/files/gta-6/251405-lucias-nylon-mod.html",
+      "name": "Lucia’s Nylon Mod",
+      "description": "Download Lucia’s Nylon Mod for GTA 6. Lucia’s Nylon Mod is a GTA 6 modification that lets you customize the appearance of Lucia’s nylon stockings and tights. It replaces the fishnet texture with sheer nylon and also supports lace-top thigh-highs. An in-game menu provides presets and ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nejjlonovye-chulki-dlja-ljusii-lucias_1798219390_361439.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nejjlonovye-chulki-dlja-ljusii-lucias_1798219390_850745.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nejjlonovye-chulki-dlja-ljusii-lucias_1798219390_352441.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nejjlonovye-chulki-dlja-ljusii-lucias_1798219390_740912.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nejjlonovye-chulki-dlja-ljusii-lucias_1798219390_478674.webp"
+      ],
+      "notes": [
+        "Lucia’s Nylon Mod is a GTA 6 modification that lets you customize the appearance of Lucia’s nylon stockings and tights. It replaces the fishnet texture with sheer nylon and also supports lace-top thigh-highs. An in-game menu provides presets and options for adjusting colours, shine, glitter, and lace patterns."
+      ],
+      "features": [
+        "Sheer nylon instead of fishnet on tights.",
+        "Nylon texture for lace-top thigh-highs.",
+        "In-game customization menu.",
+        "Presets and options to save your own variations.",
+        "Adjustable colours, shine, glitter, and lace patterns.",
+        "Switch to the next preset without opening the menu using F11.",
+        "Settings saved in an INI file.",
+        "VODKA Runner — tested only with version 0.8.1 and GTA 6 build 1.0.2.1.",
+        "Windows 10 or Windows 11.",
+        "Story Mode only.",
+        "One of the following garments:",
+        "Fishnet Tights (Black) — the game's own fishnet tights.",
+        "Lace-top Thigh-highs — a garment worn by NPCs. To equip it on Lucia, you need the separate Leonida Outfitters mod (formerly Wardrobe Studio)",
+        "In Wardrobe Studio, find the garments under Bottoms → Base Layers :",
+        "Stay-ups — No. 97.",
+        "Tights — No. 110."
+      ],
+      "controls": [
+        "F1 — open or close the menu.",
+        "Esc — close the menu.",
+        "Mouse or Tab, arrow keys, and Enter — navigate the menu.",
+        "F11 — switch to the next preset without opening the menu.",
+        "Changes are applied immediately but are lost when the game ends unless saved using Save changes or Save as new preset . All settings are also available in modsLuciaNylonLuciaNylon.ini, with an explanation for each option."
+      ],
+      "installation": [
+        "Extract the entire ZIP archive to any folder using Extract All .",
+        "Close the game.",
+        "Double-click Install.bat and follow the instructions. The installer shows where the files will be placed and asks for confirmation before copying them.",
+        "Launch the game, equip one of the supported garments, and press F1.",
+        "Windows may display a SmartScreen warning about an unknown publisher because the files are unsigned. Install.bat only launches filesetup.ps1. Both are plain-text files and can be inspected in Notepad before running them.",
+        "Manual installation:",
+        "Close the game.",
+        "Open the files folder inside the archive.",
+        "Copy filesLuciaNylon.dll into the mods folder next to vodka.exe, renaming it to LuciaNylon.dll.",
+        "Copy the fileslace folder to the same location, renaming it to LuciaNylonlace.",
+        "If harisnya.dll is already in the mods folder, remove it. Only one of these two mods can work at a time.",
+        "Known Limitations",
+        "DLSS or DLAA is recommended because the fine fabric pattern needs temporal smoothing.",
+        "The menu is unavailable with XeSS frame generation enabled, but the nylon effect and INI settings still work.",
+        "A controller continues to control the game while the menu is open.The ankle skin fix has no effect with the Original preset unless the lace has its own colour.",
+        "Other mods that replace the same textures may conflict.",
+        "The mod sets LARP_GPU_DETILE=0 for the running game. This makes VODKA unpack textures on the CPU instead of the GPU, allowing the mod to modify them. This change is not saved, so everything returns to normal when the mod is not running.",
+        "Updating and Uninstalling",
+        "Updating: run Install.bat from the new version. Your settings, presets, and custom lace patterns will be preserved.",
+        "Uninstalling: close the game and double-click Uninstall.bat. You will be asked whether to keep your settings and presets. To remove the mod manually, delete modsLuciaNylon.dll and the modsLuciaNylon folder.",
+        "Troubleshooting",
+        "modsLuciaNylonLuciaNylon.log contains information about the latest run, while LuciaNylon.old.log contains the previous run's log.",
+        "When reporting a problem, include:",
+        "LuciaNylon.log and LuciaNylon.ini;",
+        "Your VODKA version;",
+        "Your graphics card model;",
+        "Which garment you were wearing and what you observed in the game.",
+        "If the installer failed, also include Install.log, located beside Install.bat. Check the logs before sharing them, as they may contain folder names or other personal information."
+      ]
+    },
+    {
+      "id": "251410",
+      "url": "https://libertycity.net/files/gta-6/251410-barber-unlocked-every-hairstyle-and.html",
+      "name": "Barber Unlocked — Every Hairstyle and Style Available at Every Barber",
+      "description": "Download Barber Unlocked — Every Hairstyle and Style Available at Every Barber for GTA 6. A small plugin for GTA VI Story Mode that removes restrictions on appearance options at barbershops and nail salons. Every barber now offers the complete set of styles for the corresponding character: Jason can choose any of his available hairsty...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/barber-unlocked-vse-prichjoski-i-stili_1798220959_402743.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/barber-unlocked-vse-prichjoski-i-stili_1798220959_23568.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/barber-unlocked-vse-prichjoski-i-stili_1798220959_48430.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/barber-unlocked-vse-prichjoski-i-stili_1798220959_271187.webp"
+      ],
+      "notes": [
+        "A small plugin for GTA VI Story Mode that removes restrictions on appearance options at barbershops and nail salons. Every barber now offers the complete set of styles for the corresponding character: Jason can choose any of his available hairstyles and beard styles, while Lucia has access to all her hairstyles and makeup options regardless of which salon she visits. Nail salons also offer every nail style available in the game.",
+        "The plugin also allows Jason to become completely clean-shaven. In the barber's beard menu, under the Standard tab, the Smart Stubble tile is replaced with Shaves . Selecting it removes Jason's facial hair, leaving his skin bare."
+      ],
+      "features": [
+        "All of Jason's hairstyles and styles are available at every barbershop he visits.",
+        "All of Lucia's hairstyles and makeup options are available at every salon.",
+        "Every available nail style can be selected at nail salons.",
+        "Jason can be completely clean-shaven.",
+        "No menus, settings, or additional controls required — everything works automatically."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 (Xbox Series build) .",
+        "VISE .",
+        "Tested with VISE 0.9.8 on Bogdy. Other launchers have not been tested."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy barber_unlocked.asi into the VISE launcher's plugins folder.",
+        "Start the game and visit a barber.",
+        "To uninstall the plugin, simply delete barber_unlocked.asi from the plugins folder.",
+        "Good to Know",
+        "The Shaves tile keeps its original picture, which still shows Jason with stubble.",
+        "A faint shadow may remain on Jason's face because it is part of his skin texture.",
+        "The original Smart Stubble option is unavailable while the plugin is installed.",
+        "If you load a save without the plugin, a previously saved clean-shaven appearance will show as Smart Stubble again.",
+        "The author has not yet checked whether the shave looks correct immediately after loading a save.",
+        "Do not use this plugin together with ExtendedShops .",
+        "Story Mode only. Back up your saves before installing"
+      ],
+      "credits": [
+        "babayaga (berkeflz-real) — plugin development.",
+        "iMex6K — ExtendedShops 1.1.2 (GPL-3.0): game addresses, item lists, and helper code. This is not an official ExtendedShops project.",
+        "letilav0 — VISE (MIT).",
+        "Tsuda Kageyu — MinHook (BSD-2-Clause).",
+        "Created with assistance from Claude."
+      ]
+    },
+    {
       "id": "251388",
       "url": "https://libertycity.net/files/gta-6/251388-engine-and-drivetrain-swaps.html",
       "name": "Engine and Drivetrain Swaps",
