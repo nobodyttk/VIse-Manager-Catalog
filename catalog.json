@@ -1,6 +1,597 @@
 {
   "rows": [
     {
+      "id": "251442",
+      "url": "https://libertycity.net/files/gta-6/251442-vi-snow-snow-in-leonida-on-f11-using.html",
+      "name": "VI-Snow — Snow in Leonida on F11, Using the Game's Own Hidden Snow System",
+      "description": "Download VI-Snow — Snow in Leonida on F11, Using the Game's Own Hidden Snow System for GTA 6. VI-Snow is a mod for the PC build of GTA 6 (GTA VI) that turns on snow. The engine still has a full snow system, but no weather in the game ever switches it on. The mod flips those switches, and with F11 Leonida turns white, Vice City included. I...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-snow-snow-in-leonida-on-f11-using_1798236204_340169.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-snow-snow-in-leonida-on-f11-using_1798236204_871303.webp"
+      ],
+      "notes": [
+        "VI-Snow is a mod for the PC build of GTA 6 (GTA VI) that turns on snow. The engine still has a full snow system, but no weather in the game ever switches it on. The mod flips those switches, and with F11 Leonida turns white, Vice City included. It is a single DLL with nothing else to install. It works only with the Xbox Series build of the game, version 1.0.2.1, in any runner that runs this build and can load a DLL into the game, such as VODKA."
+      ],
+      "features": [
+        "Snow on the ground : roads, grass, roofs, trees and parked cars turn white, Vice City included.",
+        "Falling snow : rain and other weather fall as snow.",
+        "One key : F11 turns it on and off at any time.",
+        "Nothing kept : turn it off and the game's own values come back. Nothing goes into your save or the game files.",
+        "The mod checks the game build and stays off on anything other than 1.0.2.1.",
+        "Works alongside the author's other mods: VI Trainer, VI-Presence, VI-CopBlips and VI-SeaLevel.",
+        "How it works",
+        "The engine still has a renderer that lays snow over everything drawn and a weather setting that turns rain into snow. The mod switches them on, points the ground snow at the game's plain white texture (the game ships no snow texture of its own) and puts every value back when you turn it off."
+      ],
+      "controls": [
+        "F11 turns the snow on or off."
+      ],
+      "installation": [
+        "Close the game.",
+        "Put VI-Snow.dll from the archive into your runner's mods folder, for example VODKA\\mods\\VI-Snow.dll.",
+        "Start the game, load into the world and press F11.",
+        "What the mod did is written to VI-Snow.log next to the DLL. If something looks wrong, the author needs that log.",
+        "Known issues",
+        "Falling flakes can look dark in shade and at night, because the game lights them only by the sun.",
+        "Fields far away can stay green until you come closer.",
+        "Snow only settles on surfaces that are close to flat."
+      ],
+      "credits": [
+        "VI-Snow is a project by IkBrian (MIT License)."
+      ]
+    },
+    {
+      "id": "251438",
+      "url": "https://libertycity.net/files/gta-6/251438-hotshot-trucking-simulator.html",
+      "name": "Hotshot Trucking Simulator",
+      "description": "Download Hotshot Trucking Simulator for GTA 6. Hotshot Trucking Simulator is a GTA 6 mod that turns your character&#039;s phone into a trucking and delivery job app. Choose from a variety of delivery contracts, transport cargo and earn money. Jobs range from small assignments to larger deliveries....",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hotshot-trucking-simulator_1798232102_246039.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hotshot-trucking-simulator_1798232102_375980.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hotshot-trucking-simulator_1798232102_300431.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hotshot-trucking-simulator_1798232102_828271.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hotshot-trucking-simulator_1798232102_712893.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hotshot-trucking-simulator_1798232102_612534.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hotshot-trucking-simulator_1798232102_596118.webp"
+      ],
+      "notes": [
+        "Hotshot Trucking Simulator is a GTA 6 mod that turns your character's phone into a trucking and delivery job app. Choose from a variety of delivery contracts, transport cargo and earn money. Jobs range from small assignments to larger deliveries. You decide which contracts to take and how much work you want to handle."
+      ],
+      "features": [
+        "Hotshot app accessible through your in-game phone.",
+        "Various cargo transportation and delivery jobs.",
+        "Contracts ranging from small assignments to larger jobs.",
+        "Earn money by completing deliveries."
+      ],
+      "requirements": [
+        "GTA 6, Xbox Series game build 1.0.2.1.",
+        "VISE version 0.9.0 or newer.",
+        "Back up your save files before installation."
+      ],
+      "installation": [
+        "Close the game.",
+        "If you don't have VISE installed, download version 0.9.0",
+        "Download VISE-Runner-Bundle-0.9.0-windows-x64.zip and extract all its contents.",
+        "Run Install-VISE.cmd and select the folder containing vodka.exe or larp.exe.",
+        "Download the Hotshot archive for your launcher — VODKA or LMB — and extract it.",
+        "Open the Copy these folder and copy everything inside it:",
+        "VODKA: into the folder containing vodka.exe.",
+        "LMB: into the main LMB folder, the one containing the bin directory.",
+        "If Windows asks to merge folders, confirm.",
+        "Launch the game, load your save, open your phone and tap Hotshot.",
+        "App not showing up? You probably copied the Copy these folder itself instead of its contents. Copy all files and folders inside it into the appropriate launcher directory."
+      ]
+    },
+    {
+      "id": "251443",
+      "url": "https://libertycity.net/files/gta-6/251443-modmee-director-in-game-movie-editor.html",
+      "name": "Modmee Director — In-Game Movie Editor: Record a Scene, Free Cameras, Cuts and MP4 Export with Sound [VISE] (Beta)",
+      "description": "Download Modmee Director — In-Game Movie Editor: Record a Scene, Free Cameras, Cuts and MP4 Export with Sound [VISE] (Beta) for GTA 6. Modmee Director is a movie editor for GTA 6 (GTA VI) story mode on PC: record what happens in the game, or keep the last seconds after it happened, then go back into the scene, look at it from any side, cut it, give it another time of day and sav...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/modmee-director-in-game-movie-editor_1798236218_468277.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/modmee-director-in-game-movie-editor_1798236218_435028.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/modmee-director-in-game-movie-editor_1798236218_617360.webp"
+      ],
+      "notes": [
+        "Modmee Director is a movie editor for GTA 6 (GTA VI) story mode on PC: record what happens in the game, or keep the last seconds after it happened, then go back into the scene, look at it from any side, cut it, give it another time of day and save it as a film with sound. It is an ASI plugin for VISE 0.9.5 or newer, on the Xbox Series build 1.0.2.1 of the game (on any other version the editor stays shut and says so). This is the experimental first version, 0.1.0: expect bugs, the author's last fixes have not been tried in the game yet, so make a save of your own before you install it."
+      ],
+      "features": [
+        "Record : F11 starts and stops recording, a red light shows that it runs. F12 keeps the last 30 seconds, even when nothing was recording.",
+        "Look from any side : the same people and cars stand where they stood and move as they moved. Set a camera, go on in time, set the next one, and the camera flies from one to the other. It can also follow somebody.",
+        "Cut : put several clips into one film; every part can have its own speed, fades, time of day and weather.",
+        "Save the film : MP4 with sound, at the game's resolution or up to 4K.",
+        "With Modmee Character Editor 0.43.0 or newer, people keep the faces and bodies you gave them, names show up, and you can give a part to somebody else. Without it the Director still works, but people keep only their clothes."
+      ],
+      "controls": [
+        "F11 starts and stops recording.",
+        "F12 keeps the last 30 seconds.",
+        "F1 opens and closes the editor.",
+        "In the editor: the mouse and W A S D move the camera, K sets a camera key, Space plays, C cuts the film in two. Keys and controller buttons can be changed on the Settings page."
+      ],
+      "installation": [
+        "Close the game.",
+        "Find the game folder that holds vise_core.dll; the plugins folder is there too.",
+        "Unpack the archive into that folder: modmee_director.asi ends up in plugins (next to modmee.asi if you have Modmee).",
+        "Start the game, load your story and press F1.",
+        "Your first film: press F11, play for ten seconds, press F11 again, then F1, click your clip and choose Make a film of it. The finished video goes to plugins\\modmee_director\\films. Keep the game in front while the film is being made: ten seconds of film took the author a little over a minute.",
+        "To remove it, close the game and delete plugins\\modmee_director.asi and the plugins\\modmee_director folder (your clips and films are in it, so move what you want to keep first).",
+        "Limitations",
+        "Story mode only. Remove the mod before you go online.",
+        "The editor stays shut while the game loads, in cutscenes, in missions and while the police are after you.",
+        "The game keeps autosaving while the editor is open; whether the film's time of day ends up in such a save has not been checked yet.",
+        "Lamps light people and walls but have no beam and cast no shadow.",
+        "When the game has no room for more, far-away people and cars stay out; the editor says how many.",
+        "Tried in the game: recording on foot, keeping the last seconds, cameras, cuts, fades, time of day, weather and films in 1080p and 4K with sound. Not tried yet: driving, shooting, lamps, speed changes, your own music, motion blur and a controller."
+      ],
+      "credits": [
+        "Modmee Director is a project by Modmee (GPL-3.0-or-later). The author thanks Vice Editor by ttolerantss, which first showed that the game can play a recorded scene again, and VISE by letilav0, on which the mod runs."
+      ]
+    },
+    {
+      "id": "251444",
+      "url": "https://libertycity.net/files/gta-6/251444-vice-harbor-butcher-a-dexter-inspired.html",
+      "name": "Vice Harbor Butcher — A Dexter-Inspired Mod: M99, Dismembering, Bags, Evidence and Disposal at Sea [VISE] (Pre-Alpha)",
+      "description": "Download Vice Harbor Butcher — A Dexter-Inspired Mod: M99, Dismembering, Bags, Evidence and Disposal at Sea [VISE] (Pre-Alpha) for GTA 6. Vice Harbor Butcher is a fan-made story mod for the PC build of GTA 6 (GTA VI) inspired by the TV series Dexter: you play as Jason, stalk a victim, put them to sleep with M99, dismember the body, pack the remains into bags, clean up the evidence ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ee38227a15835ed2237e75a6856bb98f.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/48c74dca7df6c5a65a7b4554656318e6.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/6eef9f3bc54325d0952aaea9b37eed49.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/a8f08fb9156987fba3b1580041898bb6.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/5e23bc18c4a95f6c56dd7d2b018b74c3.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/40eb23dba8e134355e6e7a86a15a11c9.webp"
+      ],
+      "notes": [
+        "Vice Harbor Butcher is a fan-made story mod for the PC build of GTA 6 (GTA VI) inspired by the TV series Dexter: you play as Jason, stalk a victim, put them to sleep with M99, dismember the body, pack the remains into bags, clean up the evidence and sink the bags at sea. Witnesses, the police and medics react to all of it. The mod runs on VISE 0.9.10 with its bundled plugins and game version 1.0.2.1, single-player only. This is pre-alpha 1.0.0: the core mechanics work, while the story, the targets and the Code come later, and bugs are possible. The mod contains graphic violence and is for adults only."
+      ],
+      "features": [
+        "Grab and M99 : sneak up from behind, grab and inject. The syringe is in the weapon wheel, $200 a dose, carry up to three. Most regular gun stores sell M99, but not every clerk does.",
+        "Sample and finish : take a drop of blood as a keepsake while the victim sleeps, then finish the job with a knife.",
+        "Dismember and pack : four knife actions; whatever is left goes into two bags.",
+        "Bags : carry a bag or throw it; a car or an explosion tears it open and leaves blood. Load the bags into a trunk; a small car won't fit them.",
+        "Disposal : sink the bags at sea, far from the shore; rivers and shallow water won't do.",
+        "Gloves go on right from the weapon wheel, so you leave no DNA. Bleach washes the blood off the scene: a $10 bottle lasts five uses.",
+        "Trophy case : every slide has a name, an age and a date, 30 slides to a box. The wheel shows what became of the bags: whole, sunk or destroyed.",
+        "Custom 3D models (the M99 syringe, body parts for four builds and five skin tones) and custom animations (the injection, finishing with a knife, loading a bag into a trunk).",
+        "Keyboard and gamepad, with prompts when you need them. Settings for difficulty, prompts and the wanted level for each act, plus unlimited supplies. 9 languages: English, Russian, Ukrainian, German, French, Spanish, Portuguese, Polish and Turkish.",
+        "Witnesses and evidence",
+        "Whoever saw you do it calls the police; whoever just finds the body calls the medics, and that does not lead back to you.",
+        "1 star: someone saw blood on you; 2: someone saw the grab or the injection, or blood together with a bag; 3: someone saw a kill, the packing or a torn bag, or you left blood; 4: someone saw the dismembering, or you left DNA or your knife.",
+        "Wash yourself off in the rain, the sea or a shower. Medics spend three minutes with the body and take it away.",
+        "If you die or get arrested, the bags are gone, including the ones in the trunk."
+      ],
+      "installation": [
+        "Install VISE 0.9.10 (exactly this version) and start the game once to make sure it runs.",
+        "Unpack the whole archive into any folder, then close the game and its launcher.",
+        "Run Backup-Saves.cmd : it finds your saves by itself and puts a copy into Documents, in the VHB-saves-backup folder.",
+        "Run Install.cmd , type the number of your build from the list and press Enter (if it is not listed, type 0 and pick the folder with vise_core.dll). Wait for the green \"Done\".",
+        "Start the game, load a save and play as Jason. If there is a VHB section in the pause menu, the mod works. Its \"Language and help\" tab tells you where to buy M99 and bleach and what to do with the bags.",
+        "The mod installs its own build of vise_core.dll and keeps yours. Do not update VISE on its own, as the update replaces the mod's file. Uninstall.cmd removes the mod and puts your previous vise_core.dll back; Restore-Saves.cmd restores your saves. Debug mode is on by default in this version and can be switched off in the settings."
+      ],
+      "credits": [
+        "Vice Harbor Butcher is a project by SumoNoir (Sumo1433), under the author's free licence: you may share it complete and unchanged with the author's name. The mod runs on VISE by letilav0 (MIT; a modified vise_core.dll build is included); the author also thanks ViceHook by Ethan Aldrich and everyone who tests the mod."
+      ]
+    },
+    {
+      "id": "251386",
+      "url": "https://libertycity.net/files/gta-6/251386-gps-tools.html",
+      "name": "GPS Tools",
+      "description": "Download GPS Tools for GTA 6. GPS Tools gives GTA VI a better GPS. Plan a trip with several stops, find a shop on the way, follow the line on the road, or sit back and let the car drive. Highlights Many stops, one trip: the stock game gives you one waypoint. Here you click up...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798236068_260753.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798207632_909730.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798207632_844616.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798230498_342847.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798207632_946555.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798236068_16892.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798236068_34644.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798207632_668887.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798207632_441461.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798236068_680897.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798208808_40500.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798207632_236870.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798207632_16168.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798207632_494770.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798207632_401962.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-tools_1798207632_320848.webp"
+      ],
+      "notes": [
+        "GPS Tools gives GTA VI a better GPS. Plan a trip with several stops, find a shop on the way, follow the line on the road, or sit back and let the car drive.",
+        "Highlights",
+        "Many stops, one trip: the stock game gives you one waypoint. Here you click up to 8 stops and a destination.",
+        "Shortest route: one click puts your stops in the order with the least driving.",
+        "Auto drive: close the map and enjoy the view, without the cinematic camera.",
+        "Line on the road: arrows, dashes or a glowing line, in the colour of your next stop.",
+        "Stop along the way: see which shops and gas stations lie along your route, and add one with a click.",
+        "Hold to add a stop: hold any place on the map, with mouse or controller. It slots in where it costs the least extra driving.",
+        "And more: smoother routes with fewer corners, routes that avoid red wanted areas, find the nearest shop, drag to reorder, saved routes, undo, and settings right on the map."
+      ],
+      "installation": [
+        "You need game build 1.0.2.1 and the VISE mod loader (tested with 0.9.8), with its script plugin vise-luau and the scripts/lib folder that come with it.",
+        "Close the game.",
+        "Copy the plugins and scripts folders from the archive into the launcher's version folder, the one that already has both.",
+        "Start the game, get in a vehicle, open the map and click.",
+        "Updating? Keep your own GpsTools.ini to keep your settings.",
+        "Good to know",
+        "Never touches your game files or savegame. Missions keep the game's own route.",
+        "F11 switches between GPS Tools and the game's own route.",
+        "Auto drive does not work in every vehicle. A message tells you when it can't start.",
+        "To remove it, delete GpsTools.asi, GpsTools.ini and GpsTools-routes.txt from plugins, and gps_tools_ui.luau from scripts.",
+        "Full guide and source code on GitHub , under the MIT licence. Thanks to the makers of VISE, which this mod runs on. Unofficial fan-made mod.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251437",
+      "url": "https://libertycity.net/files/gta-6/251437-vice-advanced-game-boy-advance-emulator.html",
+      "name": "Vice Advanced – Game Boy Advance Emulator for TV and Mobile",
+      "description": "Download Vice Advanced – Game Boy Advance Emulator for TV and Mobile for GTA 6. Vice Advanced – Game Boy Advance Emulator for TV and Mobile. This mod turns your in-game home console into a retro video game store inspired by the 1980s. Choose a console from the display case, insert a cartridge and play directly on your TV. If...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-advanced-jemuljator-game-boy_1798231920_233855.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-advanced-jemuljator-game-boy_1798231920_725467.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-advanced-jemuljator-game-boy_1798231920_757524.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-advanced-jemuljator-game-boy_1798231920_550908.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-advanced-jemuljator-game-boy_1798231920_396015.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-advanced-jemuljator-game-boy_1798231920_522549.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-advanced-jemuljator-game-boy_1798231920_421252.webp"
+      ],
+      "notes": [
+        "Vice Advanced – Game Boy Advance Emulator for TV and Mobile. This mod turns your in-game home console into a retro video game store inspired by the 1980s. Choose a console from the display case, insert a cartridge and play directly on your TV. If you need to leave, open the dedicated app on your phone and continue playing from the same point."
+      ],
+      "features": [
+        "Game Boy Advance emulator on both TV and phone, sharing the same save data.",
+        "Retro game store featuring neon lighting, sound effects and its own music.",
+        "Automatic saving every 30 seconds, allowing you to resume where you left off.",
+        "Adjustable TV zoom and fullscreen mode.",
+        "Game cover displayed on the cartridge label.",
+        "Menus available in Portuguese.",
+        "Important: Games are not included. You must provide your own .gba game files.",
+        "Requirements: VISE."
+      ],
+      "installation": [
+        "Close GTA 6.",
+        "Copy the scripts and plugins folders from the archive into your VISE directory.",
+        "Place your .gba game files in plugins/ViceAdvanced/jogos.",
+        "Launch the game."
+      ],
+      "controls": [
+        "On TV: sit at the console, turn it on and press LB + RB or F11.",
+        "On phone: open the Vice Advanced app.",
+        "Y: open the menu while playing.",
+        "Beta version: Tested on VISE 0.9.8. Only Game Boy Advance is currently supported. The other consoles in the display case are still marked as \"Coming soon.\" If you encounter a problem, please describe in the comments what you were doing when it occurred."
+      ]
+    },
+    {
+      "id": "251436",
+      "url": "https://libertycity.net/files/gta-6/251436-92-game-completion-save-with-185000.html",
+      "name": "92% Game Completion Save with $185,000 (Xbox, VODKA, LARP)",
+      "description": "Download 92% Game Completion Save with $185,000 (Xbox, VODKA, LARP) for GTA 6. A GTA 6 save file with 92% overall game progress. The player is at the end of Chapter 4, just before the final mission. Jason and Lucia have maximum relationship levels, most side activities have been completed, and nearly all optional robberies ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igra-projjdena-na-92-185-000-xbox-vodka_1798231382_538260.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igra-projjdena-na-92-185-000-xbox-vodka_1798231382_782754.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igra-projjdena-na-92-185-000-xbox-vodka_1798231382_862992.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igra-projjdena-na-92-185-000-xbox-vodka_1798231382_66226.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igra-projjdena-na-92-185-000-xbox-vodka_1798231382_258365.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igra-projjdena-na-92-185-000-xbox-vodka_1798231382_452494.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igra-projjdena-na-92-185-000-xbox-vodka_1798231382_475431.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igra-projjdena-na-92-185-000-xbox-vodka_1798231382_571629.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igra-projjdena-na-92-185-000-xbox-vodka_1798231382_59235.webp"
+      ],
+      "notes": [
+        "A GTA 6 save file with 92% overall game progress. The player is at the end of Chapter 4, just before the final mission. Jason and Lucia have maximum relationship levels, most side activities have been completed, and nearly all optional robberies are finished. All garages have been purchased, along with a large collection of unique weapons and a varied selection of vehicles.",
+        "Save Features:",
+        "Story progress at 92%. Only the final mission of Chapter 4 remains.",
+        "Jason and Lucia have maximum relationship levels.",
+        "Both characters have the following stats:",
+        "Strength — 4/4.",
+        "Stamina — 4/4.",
+        "Focus — 3/4.",
+        "Bank account balance — $185,015.",
+        "Savings account balance — $2,000,000.",
+        "Most side missions completed, including activities involving Bigfoot, the alien, Dodo, Billy, Moses, Randy, Tyrone, Yago and Andy.",
+        "Nearly all optional robberies completed.",
+        "All garages purchased.",
+        "A large collection of unique weapons, with almost the entire selection from the gun store purchased.",
+        "A pipe grenade launcher and a six-shot grenade launcher are stored in the trunk.",
+        "Vehicles Included in the Save:",
+        "Armored Zorusso.",
+        "Fully tuned Furia.",
+        "1988 Comet.",
+        "Fully tuned Itali RSX.",
+        "Armored 1968 Stallion.",
+        "Fully tuned SFB 1000 motorcycle.",
+        "Fully tuned Tempesta.",
+        "1990 Elegy with racing modifications.",
+        "Fully tuned Emerus.",
+        "Dominator Buggy.",
+        "Caracara 4x4 with full tuning and a winch.",
+        "Jugular with racing modifications.",
+        "Schafter S.",
+        "Sultan.",
+        "Installation for LARP:",
+        "Download the save archive.",
+        "Move the 0009000000000001 folder to:",
+        "Larp\\\\data\\\\7952987A\\\\saves",
+        "Installation for VODKA:",
+        "Download the save archive.",
+        "Move the 0009000000000001 folder to:",
+        "C:\\\\Users\\\\UserName\\\\AppData\\\\Roaming\\\\app.skuza.vodka\\\\data\\\\7952987A\\\\saves",
+        "It is recommended to back up your existing save before installing."
+      ]
+    },
+    {
+      "id": "251354",
+      "url": "https://libertycity.net/files/gta-6/251354-viceunleashed-the-ultimate-driving.html",
+      "name": "ViceUnleashed – The Ultimate Driving Overhaul",
+      "description": "Download ViceUnleashed – The Ultimate Driving Overhaul for GTA 6. A driving mod for GTA VI that combines the features of Vice Shift and Vice Wheelie, plus rally stages and adjustable aircraft cameras. I put a lot of work into this one, and for me it’s the best way to play GTA VI right now. Give it a try and tel...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceunleashed-manual-gears-wheelies_1798183580_558431.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceunleashed-manual-gears-wheelies_1798183580_310750.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceunleashed-manual-gears-wheelies_1798183580_678934.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceunleashed-manual-gears-wheelies_1798183580_633596.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceunleashed-manual-gears-wheelies_1798183580_606763.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceunleashed-manual-gears-wheelies_1798183580_50417.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceunleashed-manual-gears-wheelies_1798183580_777000.webp"
+      ],
+      "notes": [
+        "A driving mod for GTA VI that combines the features of Vice Shift and Vice Wheelie, plus rally stages and adjustable aircraft cameras.",
+        "I put a lot of work into this one, and for me it’s the best way to play GTA VI right now. Give it a try and tell me what you think.",
+        "Remove Vice Shift and Vice Wheelie before installing. ViceUnleashed will not run while either mod is installed.",
+        "Rally",
+        "This is where everything else in the mod comes together. You wait for the lights, floor it when they go green, and then you’re shifting your own gears down a dirt road while your co-driver calls the corners you can’t see yet. Pick a different camera before you start, and the same stage feels like a different drive.",
+        "Wheelies",
+        "Normally a wheelie in GTA is over in a second and you don’t think about it. Here it’s more like a mini game. You keep a needle on a green spot with the throttle, the brake and the stick, and it gets harder the longer you hold it. When you come down you see how far you got, and then you want to beat it.",
+        "Planes and helicopters",
+        "I didn’t really like the game’s own camera for these, and I wanted to be able to adjust it. So I made one you can set up the way you like. If you prefer the game’s camera, turn off “Air camera” on the Aircraft page of the menu."
+      ],
+      "features": [
+        "Rally:",
+        "Eight stages based on the Animal Crackers off-road tracks, each driven in both directions",
+        "Record your own stages by driving any road",
+        "Championship with four rallies, adjustable rival difficulty, and time attack",
+        "Recorded co-driver voice and on-screen pace notes",
+        "Choose the weather, car, or bike",
+        "Vehicles:",
+        "Cars: manual gears, optional clutch, launch control, rev-matched downshifts, drift and race modes, drift scoring, adjustable cameras and saved spawn points",
+        "Bikes and quads: manual gears, wheelies, stoppies, kickstarts and bunny hops",
+        "Aircraft: adjustable cameras with separate plane and helicopter settings, plus four presets",
+        "Controls and settings",
+        "Open the menu by holding R1 + D-pad Up for half a second, or press F12. Change controls, cameras, gear settings, speed units and more. Settings are saved.",
+        "Quick start:",
+        "Start a car: turn the left stick in a half-circle",
+        "Shift up/down: Circle / Square",
+        "Start a bike: hold the throttle, push the left stick up, then flick it down",
+        "Wheelie: throttle + left stick back",
+        "Stoppie: brake + left stick forward",
+        "Next camera: hold R1 and click R3",
+        "Reverse: stop in first gear and hold the brake",
+        "Return to the road during a rally: hold R1 + L3 for half a second; adds 10 seconds",
+        "On Xbox controllers, Circle = B, Square = X, R1 = RB, L1 = LB, L3 = LS and R3 = RS. Change controls under Options > Buttons."
+      ],
+      "requirements": [
+        "GTA VI for PC, build 1.0.2.1, story mode",
+        "A runner that ViceHook supports: VODKA, larp, VIctory or darner",
+        "ViceHook 0.24.0 or newer, with ViceLua: ViceHook on GitHub",
+        "A controller or a keyboard",
+        "PlayStation controller on VODKA: SDL3 is required. In VODKA’s launcher, install SDL3 under System > Runtimes, set Controls > Controller > PlayStation controller input to SDL, then restart the game"
+      ],
+      "installation": [
+        "Install ViceHook, then close the game.",
+        "Remove Vice Shift and Vice Wheelie, if installed: Delete ViceShift.asi and scripts/vice-shift, Delete ViceWheelie.asi and scripts/vice-wheelie",
+        "Copy asi/ViceUnleashed.asi into the folder containing ViceHook.dll.",
+        "Copy scripts/viceunleashed into mods/scripts.",
+        "Start the game and get in a vehicle.",
+        "You can also install through ViceHook’s installer:",
+        "install.bat -Mod path/to/ViceUnleashed-1.1.0.zip",
+        "Old settings and wheelie records do not carry over.",
+        "I need testers",
+        "I built and tested this on one PC, so your setup will tell me things mine can’t. These help the most:",
+        "Different cars, bikes and quads: does the mod recognise each one correctly?",
+        "Runners other than VODKA, and Xbox controllers or keyboards",
+        "Rally stages driven to the finish, and a full championship",
+        "Loops, landings and any helicopter",
+        "Your FPS with the mod on and off",
+        "Tell me what feels great, what feels wrong and what you’d add, in a comment here or on GitHub.",
+        "Known limitations:",
+        "Story mode only; cameras require game build 1.0.2.1.",
+        "Engine sounds and the game’s own gear changes still run underneath the mod.",
+        "Drift and in-car cameras work only in cars. The drift camera does not avoid walls.",
+        "Bikes require a kickstart each time unless disabled in the menu.",
+        "The aircraft camera has had limited testing.",
+        "Requires ViceHook; it does not run on VISE alone.",
+        "Troubleshooting:",
+        "ENGINE OFF: start the car by turning the left stick in a half-circle.",
+        "KICK: kickstart the bike.",
+        "Shifting triggers lights or doors: configure SDL3 as described above.",
+        "“ViceUnleashed.asi missing”: place the file beside ViceHook.dll, then restart the game.",
+        "Some antivirus software may flag the .asi file. It modifies the running game to provide gears and cameras, contains no network code, and has open-source code available for inspection.",
+        "Source, updates and bug reports: ViceUnleashed on GitHub . For bug reports, include your vehicle, runner, controller and the ViceUnleashed entries from mods/ViceHook.log.",
+        "Made by Claus. Built on ViceHook by Ethan Aldrich. The game’s cameras were found with the help of FirstPersonRealism by watafoki and fp-drivecam by reqlay. The in-car view is inspired by NeckFX for Assetto Corsa, with its own code. Fan-made; not affiliated with Rockstar Games or Take-Two Interactive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251401",
+      "url": "https://libertycity.net/files/gta-6/251401-vx-physics-based-bloodworks-mod.html",
+      "name": "VX - Physics Based BloodWorks Mod",
+      "description": "Download VX - Physics Based BloodWorks Mod for GTA 6. This mod will give you dynamic blood pooling that are physics based. Pools will react to slopes, collide with obstacles. Bullet wounds will bleed and drip down. Installation and usage: Requires Vice to be installed. (found under mods section in A...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vx-physics-based-bloodworks-mod_1798218331_334000.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vx-physics-based-bloodworks-mod_1798218331_697324.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vx-physics-based-bloodworks-mod_1798218331_819181.webp"
+      ],
+      "notes": [
+        "This mod will give you dynamic blood pooling that are physics based. Pools will react to slopes, collide with obstacles. Bullet wounds will bleed and drip down.",
+        "Installation and usage:",
+        "Requires Vice to be installed. (found under mods section in Americas launcher)",
+        "Place in the plugins folder of the launcher that you use for the game.",
+        "Press F2 in-game to adjust all settings related to blood.",
+        "watch showcase video here------https://youtu.be/ZxRrasCtjTw",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251407",
+      "url": "https://libertycity.net/files/gta-6/251407-classic-arsenal-better-scooter-bros-vise.html",
+      "name": "Classic Arsenal + Better Scooter Bros (VISE)",
+      "description": "Download Classic Arsenal + Better Scooter Bros (VISE) for GTA 6. I had gotten halfway through Chapter 3 before realizing I had never used a primary weapon in GTA6 with how the stow and longarm system works. While I can see the realism Rockstar was going for, I wanted to take a step towards the previous GTAs we...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/classic-arsenal-better-scooter-bros_1798220136_365450.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/classic-arsenal-better-scooter-bros_1798220136_918664.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/classic-arsenal-better-scooter-bros_1798220136_828859.webp"
+      ],
+      "notes": [
+        "I had gotten halfway through Chapter 3 before realizing I had never used a primary weapon in GTA6 with how the stow and longarm system works. While I can see the realism Rockstar was going for, I wanted to take a step towards the previous GTAs weapon wheels, so that the best and easiest option isn't always your pistol.",
+        "Classic Arsenal brings back the convenience of the classic GTA weapon wheel while preserving GTA VI's existing weapon customization, unique variants, inventory system, and vehicle delivery mechanics.",
+        "Rather than being limited to the weapons you're physically carrying, you can access your stored arsenal directly through the native loadout menu. The mod also integrates Scooter Bros vehicle delivery into the weapon wheel, eliminating the need to navigate through your phone.",
+        "Features: Expanded Weapon Wheel",
+        "Access stored weapons directly through the LB loadout menu.",
+        "Browse weapons by category, including sidearms, assault rifles, SMGs, shotguns, sniper rifles and melee weapons.",
+        "Select unique weapon variants without cluttering the weapon list.",
+        "Preserve custom weapon configurations and attachments.",
+        "Respect Jason and Lucia's separate weapon inventories.",
+        "Stow weapons and retrieve them without visiting a vehicle or weapon locker.",
+        "View your currently stowed weapons at a glance.",
+        "Holster weapons when equipping them into empty loadout slots.",
+        "Integrated Vehicle Delivery:",
+        "Browse your registered vehicles directly from the loadout menu.",
+        "Request delivery without opening your phone.",
+        "Prioritize available daily Scooter Bros delivery credits.",
+        "Support distance-based delivery fees, repairs and impound recovery.",
+        "Automatically detect newly registered vehicles.",
+        "Additional Features:",
+        "Controller-friendly navigation.",
+        "Translucent interface designed to complement the existing game HUD.",
+        "Configurable weapon and vehicle features.",
+        "Support for standalone ViceHook and VISE."
+      ],
+      "requirements": [
+        "GTA VI — Xbox game build 1.0.2.1",
+        "Support for standalone ViceHook (22.0+) or VISE with its bundled ViceHook compatibility layer",
+        "Scooter Bros unlocked in story mode to use vehicle delivery",
+        "Controller recommended, however keyboard controls are implemented.",
+        "No VODKA hooks are used in the mod. Any runner including darner should be able to use this mod.",
+        "Classic Arsenal is designed for offline story mode.",
+        "Installation: Standalone ViceHook",
+        "Install ViceHook according to its installation instructions.",
+        "Extract the Classic Arsenal archive.",
+        "Copy ClassicArsenal.asi and ClassicArsenal.ini from the included mods folder into your local runners plugin folder (VODKA, LARP, VISE), or User\\AppData\\Local\\darner\\mods if using standalone Vicehook + Darner",
+        "Do not install a separate copy of ViceHook alongside VISE's bundled compatibility layer.",
+        "Updating: Close Darner and replace the existing ASI files with the updated versions. You may retain your existing configuration file to preserve your preferences.",
+        "Usage: Hold LB to open the native loadout menu. Navigate through the expanded weapon categories using the displayed controls, or press L3 while the wheel is open to access vehicle delivery.",
+        "Individual features can be enabled or disabled in ClassicArsenal.ini.",
+        "Compatibility: Classic Arsenal is under active development. Compatibility with other mods that alter weapon inventories, loadout controls or vehicle delivery cannot be guaranteed.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Only after receiving the author's permission Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251391",
+      "url": "https://libertycity.net/files/gta-6/251391-kziox-os-new-phone.html",
+      "name": "KZIOX OS -  New Phone",
+      "description": "Download KZIOX OS -  New Phone for GTA 6. A new home screen for the in-game phone in GTA VI’s story mode. All game-related and mod-added apps are gathered in one place, featuring convenient sorting and customization options. Features: Automatically integrates apps from other mods. Messag...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-os-a-new-phone-for-gta-vi_1798211195_640652.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-os-a-new-phone-for-gta-vi_1798211195_30299.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-os-a-new-phone-for-gta-vi_1798211195_989781.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-os-a-new-phone-for-gta-vi_1798211195_770934.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-os-a-new-phone-for-gta-vi_1798211195_427356.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-os-a-new-phone-for-gta-vi_1798211195_378761.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-os-a-new-phone-for-gta-vi_1798211195_362277.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-os-a-new-phone-for-gta-vi_1798211195_774669.webp"
+      ],
+      "notes": [
+        "A new home screen for the in-game phone in GTA VI’s story mode. All game-related and mod-added apps are gathered in one place, featuring convenient sorting and customization options."
+      ],
+      "features": [
+        "Automatically integrates apps from other mods.",
+        "Messages and missions from characters: vehicle assistance, clearing your wanted level, weather forecasts, and more.",
+        "YouTube, custom desktop-style wallpapers, and a configurable lock screen.",
+        "KZIOX Buds: music playback, text-to-speech for messages, and noise cancellation.",
+        "Themes, widgets, quick settings for weather and time, plus games like Snake and 2048.",
+        "Support for PlayStation and Xbox controllers.",
+        "Installation: Copy the `scripts` and `plugins` folders from the archive into your `VISE` directory, merging the files. Launch the game and select the palm icon on the phone.",
+        "Requirements: PC, GTA VI version 1.0.2.1, and VISE 0.9.x. YouTube and the voice features for KZIOX Buds require Microsoft Edge WebView2.",
+        "A fan-made mod for story mode. Not affiliated with Rockstar Games, Take-Two, YouTube, or Google.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251408",
+      "url": "https://libertycity.net/files/gta-6/251408-head-lock-on-aim-assist.html",
+      "name": "Head Lock-On Aim Assist",
+      "description": "Download Head Lock-On Aim Assist for GTA 6. Makes the game&#039;s built-in Aim Assist lock onto enemies&#039; heads instead of their chest/body.It uses the game&#039;s own Aim Assist system, so there is no separate aimbot, no mouse or camera conflicts, and no FPS loss. Moving targets are tracked smoothly...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/native-head-lock-on-aim-assist_1798220495_165076.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/native-head-lock-on-aim-assist_1798220495_724844.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/native-head-lock-on-aim-assist_1798220495_848098.webp"
+      ],
+      "notes": [
+        "Makes the game's built-in Aim Assist lock onto enemies' heads instead of their chest/body.It uses the game's own Aim Assist system, so there is no separate aimbot, no mouse or camera conflicts, and no FPS loss. Moving targets are tracked smoothly just like the normal lock-on — only aimed straight at the head."
+      ],
+      "features": [
+        "Built-in Aim Assist locks directly onto the head instead of the body",
+        "Smooth tracking on moving targets with no FPS drop",
+        "Only works for the player (enemies won't lock onto your head)",
+        "Press End in-game anytime to turn it ON or OFF (OFF restores normal body lock-on)",
+        "Optional aim height tweak via HeadLockAssist.ini (HeadOffsetZ) — changes apply live without restarting the game"
+      ],
+      "requirements": [
+        "Game build 1.0.2.1",
+        "VODKA",
+        "ViceHook",
+        "In-game Aim Assist turned ON"
+      ],
+      "installation": [
+        "Close the game if it is running.",
+        "Copy HeadLockAssist.asi and HeadLockAssist.ini into your mods folder (next to ViceHook.dll).",
+        "Launch the game with Aim Assist turned ON.",
+        "Credits: Thanks to the ViceHook and VODKA teams.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251370",
+      "url": "https://libertycity.net/files/gta-6/251370-faster-startup.html",
+      "name": "Faster Startup",
+      "description": "Download Faster Startup for GTA 6. GTA VI on VODKA starts three times as fast: from &quot;Play&quot; to playing in about 13 seconds instead of 40. A small mod that cuts out everything between you and the game that nobody needs. No game file is changed. What it does: Passes the account scree...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faster-startup_1798194572_685918.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faster-startup_1798194572_46409.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faster-startup_1798194572_32836.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faster-startup_1798194572_77584.webp"
+      ],
+      "notes": [
+        "GTA VI on VODKA starts three times as fast: from \"Play\" to playing in about 13 seconds instead of 40. A small mod that cuts out everything between you and the game that nobody needs. No game file is changed.",
+        "What it does:",
+        "Passes the account screen by itself, and the idle wait before it",
+        "Skips the camera flight before you may move, so the loading picture fades straight to your character",
+        "Skips two pauses of two seconds behind the loading picture",
+        "Reads things once instead of over and over: the game's shader file (105,000 tiny reads), NVIDIA's profile database (21 times), VODKA's shader files (twice)",
+        "Prevents \"Failed to load\" after a long wait on the account screen, and a rare crash a few seconds after \"Play\"",
+        "Missions, cutscenes, the story, your saves and respawning are not touched.",
+        "Measured:",
+        "Same PC (Ryzen 9 9950X3D, RTX 5090), same save, same mods. The clock starts with \"Play\" and stops when you can move.",
+        "5120x1440 with about 20 mods: 42.0 seconds without, 13.5 seconds with Faster Startup",
+        "1920x1080 window (the video): 38.3 seconds without, 12.5 seconds with Faster Startup",
+        "Your numbers depend on your processor, your disk and your other mods. The video runs at 2x speed, its timers count real seconds.",
+        "You need:",
+        "GTA VI 1.0.2.1 (on any other version its main part switches itself off)",
+        "VODKA, tested with 0.9.1",
+        "VISE 0.9.0"
+      ],
+      "installation": [
+        "Close the game.",
+        "Unpack the download.",
+        "Open your VODKA folder: press Win+R, type %LOCALAPPDATA%\\VODKA and press Enter. It is the folder with vodka.exe in it.",
+        "Copy the two folders \"plugins\" and \"mods\" from the download into it.",
+        "Start the game as always. There is nothing to set up.",
+        "To remove it, delete plugins\\faster-startup.asi, plugins\\faster-startup.ini and mods\\faster-startup-early.dll.",
+        "Good to know:",
+        "\"Failed to load\" at the first start after a driver or VODKA update also happens without this mod: VODKA then prepares its shaders anew, and the game does not wait that long. Your save is fine, choose \"Load Game\".",
+        "Every part has its own switch in plugins\\faster-startup.ini, for example if you like the camera flight.",
+        "Built with the SDK of VISE, thanks to letilav0. Source code and help: github.com/Zlizz3R/faster-startup",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251428",
       "url": "https://libertycity.net/files/gta-6/251428-rtz-quickcmd-slash-command-console-for.html",
       "name": "RTZ QuickCMD — Slash-Command Console for the VISE Trainer: Type Commands on the T Key [VISE]",
