@@ -1,6 +1,142 @@
 {
   "rows": [
     {
+      "id": "251549",
+      "url": "https://libertycity.net/files/gta-6/251549-the-y-hotel-chapter-4-safehouse.html",
+      "name": "The Y Hotel - Chapter 4 Safehouse",
+      "description": "Download The Y Hotel - Chapter 4 Safehouse for GTA 6. This mod restores the Y Hotel suite as a safehouse after Chapter 4 ends, so you can keep using it. What this mod does Makes the suite yours again. Jason and Lucia both own it, and the door is unlocked. Opens the 7th floor in the lift, so you can ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_146999.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_969656.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_148440.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_406104.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_955336.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_696636.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_120628.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_948791.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_254989.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_440741.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_554621.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-y-hotel-chapter-4-safehouse_1798300416_847192.webp"
+      ],
+      "notes": [
+        "This mod restores the Y Hotel suite as a safehouse after Chapter 4 ends, so you can keep using it.",
+        "What this mod does",
+        "Makes the suite yours again. Jason and Lucia both own it, and the door is unlocked.",
+        "Opens the 7th floor in the lift, so you can get up there.",
+        "Opens the balcony. You can walk out through the sliding doors.",
+        "Lets you pick how it looks. Lived in by Jason and Lucia, or a plain hotel room.",
+        "How to use it",
+        "Go home. Take the lift in the hotel lobby to the 7th floor.",
+        "Change the look. Press Ctrl+Shift+F8 near the suite, then step outside for a moment. Each press picks the next look, and the mod remembers it.",
+        "Turn it off for a while. Press Ctrl+Shift+F12 . Press it again to bring the suite back. Loading a save also brings it back.",
+        "Known issues",
+        "Your partner doesn't do much in the suite. They don't drink, sit around, or do the other things they did there in Chapter 4.",
+        "If something is wrong",
+        "The lift doesn't go to the 7th floor. Check that you're past Chapter 4.",
+        "Nothing happens at all. Look for YHotelSafehouse.log in your mods folder. No log means the launcher didn't load the mod, so check that Native mods is on.",
+        "What you need",
+        "GTA VI Xbox 1.0.2.1 (build 1794606036) on Windows, and a launcher that loads native .dll mods. You need to be past Chapter 4.",
+        "You don't need ViceHook or VISE.",
+        "INSTALL",
+        "Open your mods folder: Vodka: turn on Native mods , then click Open folder next to Mods folder . larp-more-better and LarpCity: open the mods folder next to the bin folder.",
+        "Vodka: turn on Native mods , then click Open folder next to Mods folder .",
+        "larp-more-better and LarpCity: open the mods folder next to the bin folder.",
+        "Close the game if it's running.",
+        "Unzip the download and copy YHotelSafehouse.dll into that folder.",
+        "Start the game and load your save.",
+        "Remove it",
+        "Leave the place, close the game, and delete YHotelSafehouse.dll, YHotelSafehouse.txt, and YHotelSafehouse.log from your mods folder."
+      ],
+      "credits": [
+        "Includes adapted ViceHook code by Ethan Aldrich, MinHook by Tsuda Kageyu, and native declarations based on the GTA VI NativeDB. Their licenses are in the licenses folder. This is an independent mod with no affiliation with the makers of GTA VI.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251547",
+      "url": "https://libertycity.net/files/gta-6/251547-bayside-safehouse-chapter-3.html",
+      "name": "Bayside Safehouse (Chapter 3)",
+      "description": "Download Bayside Safehouse (Chapter 3) for GTA 6. You lose the flat in Bayside when Chapter 3 ends. This mod gives it back, so you can keep using it as a safehouse in later chapters. What this mod does Makes the flat yours again. Jason and Lucia both own it, and the doors are unlocked. Puts it b...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bayside-safehouse-chapter-3_1798299067_819754.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bayside-safehouse-chapter-3_1798299067_551641.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bayside-safehouse-chapter-3_1798299067_689301.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bayside-safehouse-chapter-3_1798299067_238605.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bayside-safehouse-chapter-3_1798299067_390317.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bayside-safehouse-chapter-3_1798299067_563438.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bayside-safehouse-chapter-3_1798299067_657090.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bayside-safehouse-chapter-3_1798299067_435683.webp"
+      ],
+      "notes": [
+        "You lose the flat in Bayside when Chapter 3 ends. This mod gives it back, so you can keep using it as a safehouse in later chapters.",
+        "What this mod does",
+        "Makes the flat yours again. Jason and Lucia both own it, and the doors are unlocked.",
+        "Puts it back to how they lived in it. It's tidied up, with their things around.",
+        "Lets you pick how it looks. Lived in by Jason and Lucia, as you first found it, or after Boobie gets it back.",
+        "Brings your partner to life there. They do the things they'd do at a safehouse, instead of just standing around.",
+        "How to use it",
+        "Go home. The flat is where it was in Chapter 3. The doors are open.",
+        "Change the look. Press Ctrl+Shift+F8 near the flat, then step outside for a moment. Each press picks the next look, and the mod remembers it.",
+        "Turn it off for a while. Press Ctrl+Shift+F12 . Press it again to bring the flat back. Loading a save also brings it back.",
+        "Known issues",
+        "The sliding door to the balcony doesn't open.",
+        "Jason and Lucia may say lines that belong to a later safehouse.",
+        "Head Out isn't offered here. It can crash the game when a safehouse is used after its chapter.",
+        "If something is wrong",
+        "The flat is still locked. Check that you're past Chapter 3.",
+        "Nothing happens at all. Look for BaysideSafehouse.log in your mods folder. No log means the launcher didn't load the mod, so check that Native mods is on.",
+        "What you need",
+        "GTA VI Xbox 1.0.2.1 (build 1794606036) on Windows, and a launcher that loads native .dll mods. You need to be past Chapter 3.",
+        "You don't need ViceHook or VISE.",
+        "1. Open your mods folder:",
+        "• Vodka: turn on Native mods, then click Open folder next to Mods folder.",
+        "• larp-more-better and LarpCity: open the mods folder next to the bin folder.",
+        "2. Close the game if it's running.",
+        "3. Unzip the download and copy BaysideSafehouse.dll into that folder.",
+        "4. Start the game and load your save.",
+        "Remove it",
+        "Leave the place, close the game, and delete BaysideSafehouse.dll, BaysideSafehouse.txt, and BaysideSafehouse.log from your mods folder."
+      ],
+      "credits": [
+        "Includes adapted ViceHook code by Ethan Aldrich, MinHook by Tsuda Kageyu, and native declarations based on the GTA VI NativeDB. Their licenses are in the licenses folder. This is an independent mod with no affiliation with the makers of GTA VI.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251546",
+      "url": "https://libertycity.net/files/gta-6/251546-bmw-m5-e39-replaces-all-karin-feroci-98.html",
+      "name": "BMW M5 E39 (Replaces ALL Karin Feroci ’98)",
+      "description": "Download BMW M5 E39 (Replaces ALL Karin Feroci ’98) for GTA 6. BMW M5 E39 for GTA VI brings the classic BMW performance sedan into the game, combining the practicality of a four-door car with the character of an M model. The mod completely replaces the Karin Feroci (spawn name: feroci) throughout the game wo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-m5-e39-replaces-all-karin-feroci-98_1798297942_690080.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-m5-e39-replaces-all-karin-feroci-98_1798297942_245467.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-m5-e39-replaces-all-karin-feroci-98_1798297942_198580.webp"
+      ],
+      "notes": [
+        "BMW M5 E39 for GTA VI brings the classic BMW performance sedan into the game, combining the practicality of a four-door car with the character of an M model. The mod completely replaces the Karin Feroci (spawn name: feroci) throughout the game world.",
+        "The car features the distinctive M5 appearance, including M bumpers, signature grille, round ring headlights, quad exhausts and BMW and M5 badges. The interior, rear license plate position and body lines are also recreated. The headlight rings glow white, the rear lights feature red light bars, and the third brake light works. Body paint and wheels can be changed in-game."
+      ],
+      "features": [
+        "Detailed E39 M5 exterior and interior.",
+        "Working lights, including headlight rings and third brake light.",
+        "BMW and M5 badges.",
+        "Correct rear license plate placement.",
+        "Changeable body color and wheels.",
+        "Replaces every Karin Feroci in the city.",
+        "Important:",
+        "Made exclusively for GTA VI version 1.0.2.1.",
+        "Wheels and engine sound are taken from the base game.",
+        "Feroci body tuning parts are hidden because they do not fit the new model.",
+        "Incompatible with the Mercedes-AMG C43 mod (Schafter S).",
+        "Built and tested on LARP. VODKA compatibility has not been tested.",
+        "Separate files for mod loaders using a cars folder are included but have not yet been tested in-game."
+      ],
+      "installation": [
+        "The archive includes an automatic installer with backup, uninstall and check options. Full instructions are provided in the README."
+      ]
+    },
+    {
       "id": "251533",
       "url": "https://libertycity.net/files/gta-6/251533-vicebox-play-pc-games-like-gta-vice.html",
       "name": "ViceBox — Play PC Games Like GTA: Vice City on Jason's In-Game TV [VISE]",
