@@ -1,6 +1,632 @@
 {
   "rows": [
     {
+      "id": "251587",
+      "url": "https://libertycity.net/files/gta-6/251587-bike-outfit-trunk-change-clothes-at.html",
+      "name": "Bike Outfit Trunk — Change Clothes at Motorcycle Trunks for GTA 6",
+      "description": "Download Bike Outfit Trunk — Change Clothes at Motorcycle Trunks for GTA 6 for GTA 6. This mod lets you change outfits at your motorcycle&#039;s trunk, just as you can with a car. In the base game, opening the loadout wheel at a motorcycle trunk only provides access to weapons. The Items page, which contains your stored outfits, is loc...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bike-outfit-trunk-smena-odezhdy-v_1798316043_892962.webp"
+      ],
+      "notes": [
+        "This mod lets you change outfits at your motorcycle's trunk, just as you can with a car. In the base game, opening the loadout wheel at a motorcycle trunk only provides access to weapons. The Items page, which contains your stored outfits, is locked. This mod unlocks it."
+      ],
+      "features": [
+        "Opens the Items page of the loadout wheel at motorcycle trunks.",
+        "Always active — no hotkey, menu, or configuration required.",
+        "Works in memory only; no game files are modified.",
+        "Compatibility and limitations:",
+        "Supports game build 1.0.2.1 only. It does nothing on other builds.",
+        "If another mod changes the game's loadout scripts, the Items page may only appear the second time you open the wheel.",
+        "Other runners have not been tested."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy BikeOutfitTrunk.asi into your VISE plugins folder. For LMB, use LarpMoreBetter\\bin\\plugins.",
+        "Start the game.",
+        "Uninstallation:",
+        "Delete BikeOutfitTrunk.asi from the plugins folder."
+      ]
+    },
+    {
+      "id": "251534",
+      "url": "https://libertycity.net/files/gta-6/251534-yutv-watch-youtube-twitch-movies-on-tv.html",
+      "name": "YuTV — Watch YouTube, Twitch & Movies on TV",
+      "description": "Download YuTV — Watch YouTube, Twitch & Movies on TV for GTA 6. YuTV lets you watch YouTube, Twitch, Kick, Netflix, movies and local video files, or stream any open Windows window directly onto in-game televisions in GTA 6. Video is rendered straight onto the 3D TV screen at 1920x1080, with real spatial 3D au...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yutv-watch-youtube-twitch-movies-on-tv_1798286968_459214.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yutv-watch-youtube-twitch-movies-on-tv_1798286968_534032.webp"
+      ],
+      "notes": [
+        "YuTV lets you watch YouTube, Twitch, Kick, Netflix, movies and local video files, or stream any open Windows window directly onto in-game televisions in GTA 6. Video is rendered straight onto the 3D TV screen at 1920x1080, with real spatial 3D audio coming from the TV speakers."
+      ],
+      "features": [
+        "Realistic 3D in-game TV rendering with the game's lighting, reflections and perspective intact;",
+        "Spatial 3D TV audio: sound gets quieter as you walk away and changes direction as you turn the camera;",
+        "Adjustable volume from 0 to 400% directly in the YuTV window;",
+        "Built-in WebView2 browser with a clean, dark toolbar;",
+        "Customizable YuTV home page with Google and YouTube search, automatically fetched website favicons, and options to add or remove your own sites;",
+        "Local cookies and login sessions are saved;",
+        "Seamless background mode: press F11, minimize or close YuTV, or switch back to GTA 6. YuTV hides behind the game while video and audio keep playing;",
+        "While YuTV is focused, keyboard input and mouse clicks will not control GTA 6;",
+        "Play local video files in .mp4, .mkv, .webm and .mov formats;",
+        "Stream any open window or an entire monitor onto the in-game TV;",
+        "Built-in AdBlock;",
+        "Support for unpacked Chrome and Edge extensions in %LOCALAPPDATA%\\YuTV\\Extensions\\;",
+        "Native GTA 6 TV prompts in the bottom-right corner: [Tab] −5s, [Q] +5s, [F] Play/Pause;",
+        "English and Russian interface with automatic language detection and live switching in the menu."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1;",
+        "VODKA or VISE."
+      ],
+      "installation": [
+        "Copy yutv.asi and yutv.toml into the mods folder used by VODKA or VISE. The usual path is %LOCALAPPDATA%\\VODKA\\mods\\;",
+        "Launch GTA 6, turn on any in-game TV and press F11 to open the YuTV window."
+      ],
+      "controls": [
+        "F11: Open or hide the YuTV window;",
+        "F9: Toggle TV streaming on or off;",
+        "Tab / Q near the TV or , / .: Seek −5 / +5 seconds;",
+        "F near the TV or P: Play / Pause.",
+        "Source code: GitHub .",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251498",
+      "url": "https://libertycity.net/files/gta-6/251498-diaz-menu-v0-1-0.html",
+      "name": "Diaz Menu (v0.1.0)",
+      "description": "Download Diaz Menu (v0.1.0) for GTA 6. Diaz Menu (v0.1.0) for GTA 6 Diaz Menu is a lightweight, straightforward and practical mod menu currently in development for GTA 6 Story Mode / Offline Mode. It brings together essential controls for the player, vehicles, weapons, teleportation a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/diaz-menu_1798274679_659683.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/diaz-menu_1798274679_509689.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/diaz-menu_1798274679_206240.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/diaz-menu_1798274679_499870.webp"
+      ],
+      "notes": [
+        "Diaz Menu (v0.1.0) for GTA 6",
+        "Diaz Menu is a lightweight, straightforward and practical mod menu currently in development for GTA 6 Story Mode / Offline Mode. It brings together essential controls for the player, vehicles, weapons, teleportation and aim assistance, with native support for keyboard, DualShock and DualSense controllers.",
+        "Important: The mod is still in development, and some features are currently being tested.",
+        "Sections and Main Features:",
+        "Player:",
+        "God Mode (invincibility);",
+        "Health and armour adjustments;",
+        "Never Wanted;",
+        "Infinite stamina;",
+        "Invisibility;",
+        "NoClip and Freecam;",
+        "Outfit changes;",
+        "Money adjustment;",
+        "Character switching.",
+        "Vehicles:",
+        "Spawn vehicles;",
+        "Repair vehicles;",
+        "Autopilot;",
+        "Remove tracker;",
+        "Full Upgrade;",
+        "Refuel and infinite fuel;",
+        "Turbo;",
+        "Bulletproof tires;",
+        "Flip vehicles back onto their wheels.",
+        "Weapons:",
+        "Spawn weapons by category;",
+        "Infinite ammo;",
+        "No reload;",
+        "Refill ammunition;",
+        "One Shot Kill;",
+        "Remove weapons;",
+        "Different firing modes;",
+        "No recoil.",
+        "Other Features:",
+        "Teleport to marked points or saved locations;",
+        "Aimbot (aim assistance)."
+      ],
+      "controls": [
+        "F1 (keyboard) or R1 + LEFT (controller): Open the menu;",
+        "↑ / ↓ (keyboard or controller D-pad): Navigate through options;",
+        "Enter or A / Cross: Select or confirm;",
+        "Backspace or B / Circle: Return to the previous menu;",
+        "Backspace: Close the menu."
+      ],
+      "requirements": [
+        "GTA 6 Story Mode (single-player / offline);",
+        "Vice Hook installed. Using the latest available version is recommended."
+      ],
+      "installation": [
+        "Close the game and visit the Releases tab to download the latest version;",
+        "Extract the downloaded files;",
+        "Copy the contents of the mods folder from the downloaded archive into your Project Launcher's mods folder;",
+        "Make sure Vice Hook is installed and up to date;",
+        "Launch the game through the Launcher and press F1 or R1 + LEFT to open the menu.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251463",
+      "url": "https://libertycity.net/files/gta-6/251463-berserk-a-family-friendly-adjustable.html",
+      "name": "Berserk: A Family Friendly + Adjustable Fire Rate",
+      "description": "Download Berserk: A Family Friendly + Adjustable Fire Rate for GTA 6. Every kill makes your guns fire faster, up to twice their normal speed. Keep killing to maintain the bonus. Stop, and the effect gradually wears off. Two Modes: The modes are mutually exclusive: activating one disables the other. Both key binding...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/berserk-a-family-friendly-mod_1798250129_551270.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/berserk-a-family-friendly-mod_1798250129_974975.webp"
+      ],
+      "notes": [
+        "Every kill makes your guns fire faster, up to twice their normal speed. Keep killing to maintain the bonus. Stop, and the effect gradually wears off.",
+        "Two Modes:",
+        "The modes are mutually exclusive: activating one disables the other. Both key bindings can be changed in Berserk.ini;",
+        "Berserk (B): Your kills gradually increase your weapon fire rate;",
+        "Fire Rate (N): Set a constant fire rate: Slow (x0.75), Normal (x1), Fast (x1.5), Chaos (x3) or Custom. You can also configure each weapon individually.",
+        "How Berserk Works:",
+        "Each kill grants +10% fire rate, with an additional +5% for a headshot;",
+        "A nutshot grants +5%, even if the target survives;",
+        "Rapid consecutive kills build a chain, with each successive kill granting a larger bonus;",
+        "5 seconds after your last kill, the boost starts to decay. The higher the boost, the faster it falls;",
+        "Enemies who are down but still alive grant no bonus, but briefly pause the decay;",
+        "At maximum boost, the effect is held for a while, and your hits cause more dismemberment. Dismemberment must be enabled in the game's settings;",
+        "An optional berserk meter replaces the compass while Berserk is active;",
+        "Hard Mode makes the boost harder to build and quicker to lose, but kill chains grant larger bonuses."
+      ],
+      "configuration": [
+        "Every option is explained in Berserk.ini;",
+        "Almost everything can be changed or disabled, even while playing;",
+        "With Enhanced Triggers version 0.3.0 or newer, you can change settings through its menu and adjust the fire rate by swiping on the DualSense touchpad.",
+        "Good to Know:",
+        "Fire Rate Fix is already built in. If you use the standalone version of that mod, remove it or set Enabled = 0 in FireRateFix.ini;",
+        "A weapon can fire at most once per frame, so at low FPS a fast weapon may not reach its full fire rate;",
+        "ViceHook without VISE has not been tested yet. The author welcomes feedback."
+      ],
+      "requirements": [
+        "VISE 0.9.9 or newer (recommended), or ViceHook."
+      ],
+      "installation": [
+        "Close the game and unpack the ZIP archive;",
+        "For VISE, copy Berserk.asi into the plugins folder;",
+        "For ViceHook, copy Berserk.asi into the mods folder, next to ViceHook.dll;",
+        "Install the file in only one of these locations;",
+        "Start the game. Berserk is enabled by default. Press B to toggle it or N to change the fire rate.",
+        "Uninstallation:",
+        "Delete Berserk.asi, Berserk.ini and the Berserk log files."
+      ],
+      "credits": [
+        "lagman (kGierek): idea, testing and development;",
+        "BotzillaX (Better Gore), Kerosene, nModMenu, q8j-dev, rage.tools, VISE, VIper and ViceHook.",
+        "Source code: GitHub .",
+        "License: GPL-3.0.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251586",
+      "url": "https://libertycity.net/files/gta-6/251586-rtz-polyzones-in-game-interaction-zone.html",
+      "name": "RTZ PolyZones — In-Game Interaction Zone Editor with Lua Coordinate Export [VISE]",
+      "description": "Download RTZ PolyZones — In-Game Interaction Zone Editor with Lua Coordinate Export [VISE] for GTA 6. RTZ PolyZones is an interaction zone editor for GTA 6 (GTA VI) story mode on PC: right in the game you fit a box around an object or draw an area corner by corner, save it, then interact with it through RTZ Target and get its coordinates in a Lua...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-polyzones-in-game-interaction-zone_1798315307_187096.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-polyzones-in-game-interaction-zone_1798315307_388208.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-polyzones-in-game-interaction-zone_1798315307_944519.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-polyzones-in-game-interaction-zone_1798315307_967435.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-polyzones-in-game-interaction-zone_1798315307_933006.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-polyzones-in-game-interaction-zone_1798315307_568703.webp"
+      ],
+      "notes": [
+        "RTZ PolyZones is an interaction zone editor for GTA 6 (GTA VI) story mode on PC: right in the game you fit a box around an object or draw an area corner by corner, save it, then interact with it through RTZ Target and get its coordinates in a Lua file. It is meant for people building their own scripts with shops, garages or doors: by default a zone only emits an event, and a separate script supplies the actual behaviour. Runs on VISE 1.0.1 with Luau."
+      ],
+      "features": [
+        "Zone around a prop : aim at an object such as a shipping container and Shift + left-click it. The editor reads the model dimensions and rotation and previews a four-corner box from its base to its top. You can try another object before saving (new in 0.1.3).",
+        "Custom shape : left-click a visible surface within 75 m to place corners around the perimeter, 3 to 12 of them. A yellow line previews the next edge, cyan lines mark the placed ones.",
+        "Adjustable height: Page Up / Page Down move the top by 0.25 m, with Shift the bottom.",
+        "While the editor is open, normal movement, combat and vehicle controls are blocked and camera look stays available. Your VISE noclip setting stays unchanged.",
+        "Interaction : hold Left Alt near a saved zone and select Interact in RTZ Target with Enter or a click. By default the ray has to reach the zone within 4.5 m of the player with no nearer obstruction.",
+        "Outlines can be hidden while interactions stay active. Zones are stored in release\\scripts\\.data\\rtz_polyzones_runtime.json and survive a game restart.",
+        "Lua export : Start-Desktop-Export.cmd keeps a Created PolyZones.lua file on your Desktop with the points, height limits, dimensions and centre of every zone.",
+        "With QuickCMD you get the /pzcreate [name], /pzdelete [name], /pzshow, /pzhide, /pzedit , /pzlist and /pzexport commands."
+      ],
+      "controls": [
+        "Ctrl + Shift + F6 — start a new zone draft (or /pzcreate in QuickCMD).",
+        "Shift + left-click — box fitted to a prop; left-click — add a corner.",
+        "F7 — restore the previous draft or undo a corner; F8 — validate and save; F9 — discard the draft.",
+        "Ctrl + Shift + F7 — show or hide saved boundaries."
+      ],
+      "installation": [
+        "You need VISE 1.0.1 with Luau and RTZ Target v0.1.5 installed (for Target v0.1.6 the author recommends his mod manager). QuickCMD 0.5.0 is optional.",
+        "Close the game and the launcher and extract the whole archive into its own folder.",
+        "Run Install-PolyZones.cmd , check the active VISE release folder it found and type YES. The installer recognises the 0.1.0 to 0.1.2 editors, backs up the files it replaces and stops if it finds unrecognised edits. For a custom game location pass -Root \"D:\\path\\to\\release\".",
+        "For export, run Start-Desktop-Export.cmd and leave its window open.",
+        "vise.log should show \"RTZ PZ Cursor 0.1.1 loaded\" and \"RTZ PZ Creator 0.1.3 loaded\".",
+        "If the HUD says \"Waiting for rtz-pz-cursor.asi\", make sure the plugin is in the active release\\plugins folder and restart the game. If the cursor disappears, focus the game and close the VISE menu or the QuickCMD console. Automatic boxes only work on individual props with readable model dimensions: draw roads, building surfaces, people and vehicles by hand. A zone stays at its saved coordinates even if the object is moved later. The author notes that version 0.1.3 still needs an in-game check; the automated tests pass."
+      ],
+      "credits": [
+        "RTZ PolyZones is a project by RTZ (apotyonpython) under the MIT licence. VISE SDK header by letilav0 (MIT)."
+      ]
+    },
+    {
+      "id": "251581",
+      "url": "https://libertycity.net/files/gta-6/251581-mtvi-steering-wheel-and-manual-gearbox.html",
+      "name": "MTVI — Steering Wheel and Manual Gearbox for GTA 6",
+      "description": "Download MTVI — Steering Wheel and Manual Gearbox for GTA 6 for GTA 6. MTVI lets you play GTA VI on PC using a racing wheel, pedals and a real manual gearbox. The mod provides force feedback, configurable transmission modes, additional dashboard instruments and several in-car camera views. Features: Force Feedback: ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mtvi-rul-i-mekhanicheskaja-korobka_1798313980_799246.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mtvi-rul-i-mekhanicheskaja-korobka_1798313980_368074.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mtvi-rul-i-mekhanicheskaja-korobka_1798313980_632065.webp"
+      ],
+      "notes": [
+        "MTVI lets you play GTA VI on PC using a racing wheel, pedals and a real manual gearbox. The mod provides force feedback, configurable transmission modes, additional dashboard instruments and several in-car camera views."
+      ],
+      "features": [
+        "Force Feedback: road surface feedback, tyre slip, gear shifts, ABS and steering resistance while stationary.",
+        "Transmission: automatic, semi-automatic and manual modes with a clutch. D, R, N and P can be assigned to buttons on the steering wheel.",
+        "Rev lights: support for shift indicator LEDs on MOZA and Logitech wheels.",
+        "Dashboard: movable and resizable gauges, including neon-style instruments in five shapes and seven colours.",
+        "Camera: driver view and additional in-car filming angles.",
+        "Settings panel: available in English and Vietnamese.",
+        "Supported offline ports: VODKA, Larp More Better, LarpSandwich, LarpCity and Tequila (Xbox build 1.0.2.1). The mod has been tested with a MOZA R3. Other MOZA bases, as well as Logitech and Thrustmaster devices, are supported but have not yet been tested. The author welcomes feedback and reports on GitHub.",
+        "The project builds on the work of ikt (Manual Transmission) and maruyamajin (Wheel Bridge). It is free and open source under the GPL-3.0 license."
+      ],
+      "requirements": [
+        "GTA VI for PC with one of the supported offline ports.",
+        "Kerosene version 0.10.0 or newerViceHook installed in the game's mods folder.",
+        "A steering wheel and pedals, with a manual gearbox if required.",
+        "Disable Wheel Bridge if you are using it."
+      ],
+      "installation": [
+        "Close the game and its launcher.",
+        "Extract the entire ZIP archiveRun INSTALL_MTVI.bat.",
+        "The installer will automatically search for the game.",
+        "If the game is not detected, drag the game's mods folder onto INSTALL_MTVI.bat.",
+        "Launch the game, get into a car and press End (Page Down on VODKA). MTVI will guide you through the wheel setup.",
+        "Important: Close MOZA Pit House before setting up the MOZA rev lights.",
+        "Uninstallation and Rollback",
+        "To remove MTVI or restore the previous version, run UNINSTALL_MTVI.bat."
+      ]
+    },
+    {
+      "id": "251585",
+      "url": "https://libertycity.net/files/gta-6/251585-rtz-target-third-eye-vehicle.html",
+      "name": "RTZ Target — Third-Eye Vehicle Interactions: Doors, Hood, Trunk, Seats, Window Break and Key Clone [VISE]",
+      "description": "Download RTZ Target — Third-Eye Vehicle Interactions: Doors, Hood, Trunk, Seats, Window Break and Key Clone [VISE] for GTA 6. RTZ Target brings context-sensitive &quot;third-eye&quot; vehicle interactions to GTA 6 (GTA VI) on PC: hold Left Alt, aim at a door, the hood or the trunk, and a small black-and-cyan menu appears with only the actions that fit that part of the car. The mo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-target-third-eye-vehicle_1798315258_378654.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-target-third-eye-vehicle_1798315258_560588.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-target-third-eye-vehicle_1798315258_205461.webp"
+      ],
+      "notes": [
+        "RTZ Target brings context-sensitive \"third-eye\" vehicle interactions to GTA 6 (GTA VI) on PC: hold Left Alt, aim at a door, the hood or the trunk, and a small black-and-cyan menu appears with only the actions that fit that part of the car. The mod is written in Luau for VISE and runs in offline story mode on the PC build (Americas / VODKA, game version 1.0.2.1)."
+      ],
+      "features": [
+        "Aim-based targeting : the vehicle and its part are picked by a ray along your view, and you only see the actions for the targeted door, hood or trunk.",
+        "Open and close doors, the hood and the trunk, enter any free seat, lock and unlock, start and stop the engine.",
+        "Other people's cars : unregistered vehicles show only Break window (where available) and Clone key by default, for faster vehicle thefts. A cloned key is simulated access inside the mod, not a real key in the game inventory.",
+        "Your own car : aim at it with Alt held and press F7 to add it to the mod's ownership registry. Model and plate are saved when available, otherwise access lasts for the session. Your game save is not modified.",
+        "Scroll through actions with the mouse wheel via the bundled rtz-wheel.asi companion; Page Up / Page Down work as a fallback.",
+        "Clean action-only HUD, normal camera controls and a bottom-aligned action notification.",
+        "Everything is configurable: ownership gating, seats, doors, engine, locks, repair, key cloning, window breaking, range and keys. Repair and experimental pedestrian actions are off by default.",
+        "New in 0.1.6 : a performance update with ray-first targeting. Automatic nearby vehicle and pedestrian scans are off by default (a slower fallback can be enabled, and Alt+Home switches on nearest mode), there are fewer empty raycasts, player checks are cached and the HUD only updates on changes."
+      ],
+      "controls": [
+        "Left Alt (hold) — start targeting.",
+        "Mouse wheel or Page Up / Page Down — pick an action.",
+        "Enter or left mouse button — run it.",
+        "Release Alt or right mouse button — exit.",
+        "Alt + F7 — register or unregister the targeted vehicle."
+      ],
+      "installation": [
+        "You need a PC build with VISE (Luau runtime). QuickCMD and other RTZ mods are not required.",
+        "Close the game and the launcher and extract the archive.",
+        "Open %LOCALAPPDATA%\\AmericasLauncher\\sources\\vodka\\target\\release (or your other active VISE folder with vise.ini and vise.log).",
+        "Back up previous RTZ Target files outside those folders, then drag the scripts and plugins folders from the archive in and merge them. Do not delete or replace VISE or QuickCMD files.",
+        "Start the game and hold Left Alt near a vehicle. vise.log should show \"RTZ Target: v0.1.6 loaded\" and \"RTZ Wheel: loaded\".",
+        "Settings are in scripts\\lib\\rtz_target_config.luau (do not put it in the root of scripts). The author notes that the performance gains are so far measured only in tests and mouse wheel support still needs confirmation in the live game: if scrolling does not work, use Page Up / Page Down. If no options appear, stand closer; on builds that need the old nearby detection, set fallback = true."
+      ],
+      "credits": [
+        "RTZ Target is a project by RTZ (apotyonpython) under the MIT licence. VISE SDK header by letilav0 (MIT)."
+      ]
+    },
+    {
+      "id": "251582",
+      "url": "https://libertycity.net/files/gta-6/251582-seat-leon-1m-tdi.html",
+      "name": "SEAT Leon 1M TDI",
+      "description": "Download SEAT Leon 1M TDI for GTA 6. The first-generation SEAT Leon (1M) is a compact Spanish car that was available with TDI diesel engines. This mod brings it to GTA VI as a standalone add-on vehicle without replacing any of the game&#039;s original cars. The model features a detailed ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seat-leon-1m-tdi_1798314529_747469.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seat-leon-1m-tdi_1798314529_157495.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seat-leon-1m-tdi_1798314529_699343.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seat-leon-1m-tdi_1798314529_239393.webp"
+      ],
+      "notes": [
+        "The first-generation SEAT Leon (1M) is a compact Spanish car that was available with TDI diesel engines. This mod brings it to GTA VI as a standalone add-on vehicle without replacing any of the game's original cars. The model features a detailed 3D TDI engine, custom handling and characteristic black exhaust smoke under acceleration."
+      ],
+      "features": [
+        "Detailed 3D model of the SEAT Leon 1M.",
+        "Modeled TDI engine.",
+        "Black smoke during acceleration.",
+        "Custom-tuned handling."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VODKA.",
+        "Approximately 6 GB of free disk space.",
+        "Additional Information",
+        "The car is installed as an Add-On and does not replace existing vehicles.",
+        "The ZIP archive contains no game files. The installer builds the vehicle using files from your own game installation.",
+        "vicerpf and vicerpf-modloader are downloaded by the installer if they are missing.",
+        "A vehicle spawner is required. If you do not have one, the installer offers a link to Menyoo on GitHub.",
+        "Compatibility with s21 CarLoader has not been tested; conflicts are possible.",
+        "This is an unofficial mod. Windows Defender may display a warning when running the installer."
+      ],
+      "installation": [
+        "Extract the entire ZIP archive.",
+        "Close the game and VODKA.",
+        "Run INSTALLER.bat and follow the installer's instructions.",
+        "In the game, open your vehicle spawner and look for SEAT Leon .",
+        "If you have just installed Menyoo, run INSTALLER.bat again to add the car to its vehicle list.",
+        "Uninstallation",
+        "To remove the mod, run DESINSTALLER.bat."
+      ]
+    },
+    {
+      "id": "251579",
+      "url": "https://libertycity.net/files/gta-6/251579-bluetooth-play-your-phones-music.html",
+      "name": "Bluetooth++ — Play Your Phone's Music Through Your Car in GTA 6",
+      "description": "Download Bluetooth++ — Play Your Phone's Music Through Your Car in GTA 6 for GTA 6. This mod lets you play music from your smartphone through your car&#039;s speakers in GTA VI using a Bluetooth connection to your PC. A new BLUETOOTH++ option appears in the radio menu under ON DEMAND . When enabled, the car radio turns off and your p...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluetooth-muzyka-s-telefona-cherez_1798313672_440304.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluetooth-muzyka-s-telefona-cherez_1798313672_826269.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluetooth-muzyka-s-telefona-cherez_1798313672_410113.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluetooth-muzyka-s-telefona-cherez_1798313672_548620.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluetooth-muzyka-s-telefona-cherez_1798313672_43551.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluetooth-muzyka-s-telefona-cherez_1798313672_484523.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluetooth-muzyka-s-telefona-cherez_1798313672_98568.webp"
+      ],
+      "notes": [
+        "This mod lets you play music from your smartphone through your car's speakers in GTA VI using a Bluetooth connection to your PC. A new BLUETOOTH++ option appears in the radio menu under ON DEMAND . When enabled, the car radio turns off and your phone's music takes over. When disabled, the previous radio station returns if it was playing before."
+      ],
+      "features": [
+        "Dedicated BLUETOOTH++ toggle in the in-game radio menu.",
+        "A pairing guide page with live progress indicators for each connection step.",
+        "Music can be heard outside the car: it gets quieter as you move away and clearer when a door is opened.",
+        "Pause, track selection and volume are controlled directly from your phone.",
+        "English and French interface.",
+        "No phone app installation required.",
+        "Subwoofer++ compatibility: fully compatible with Jeffaz's Subwoofer++ from version 1.6.1. The subwoofer plays the bass from your phone's music without any additional setup. Subwoofer++ is optional, as Bluetooth++ also works on its own."
+      ],
+      "requirements": [
+        "Windows 11 with Bluetooth enabled on your PC. Windows 10 has not been tested.",
+        "GTA VI for PC, version 1.0.2.1, single-player mode.",
+        "VODKA with VISE (tested with VISE 0.9.10). Other launchers have not been tested.",
+        "A controller.",
+        "A Bluetooth-enabled phone. Tested with an iPhone; Android has not been tested."
+      ],
+      "installation": [
+        "Close the game and extract the entire ZIP archive.",
+        "Open the bin folder. It contains the mods, plugins and scripts folders.",
+        "Copy all three folders into your launcher directory. For VODKA, open the AppData\\Local\\VODKA folder in your Windows user profile.",
+        "If Windows asks to merge folders or replace files, confirm.",
+        "Launch the game.",
+        "Pairing Your Phone",
+        "This only needs to be done once:",
+        "On your phone, open Settings → Bluetooth and leave the page open.",
+        "On your PC, go to Settings → Bluetooth & devices → Add a device → Bluetooth .",
+        "Select your phone and confirm the pairing code on both devices.",
+        "How to Use",
+        "Get into a car, open the radio menu and scroll down to BLUETOOTH++ using the right stick.",
+        "Press right to turn it ON .",
+        "Wait until Connected to game is checked, then play a song on your phone and set its volume to maximum.",
+        "To return to the regular radio, press left ( OFF ) or select another station.",
+        "Additional Information",
+        "The mod does not record your music or send anything to the Internet. Bluetooth is a trademark of Bluetooth SIG, Inc. This is an unofficial fan mod and is not affiliated with Bluetooth SIG, Rockstar Games or Apple."
+      ]
+    },
+    {
+      "id": "251571",
+      "url": "https://libertycity.net/files/gta-6/251571-gtamoza-vi-moza-wheel-support-with.html",
+      "name": "GTAMOZA-VI — MOZA Wheel Support with Force Feedback, Manual Gearbox and Clutch [ViceHook]",
+      "description": "Download GTAMOZA-VI — MOZA Wheel Support with Force Feedback, Manual Gearbox and Clutch [ViceHook] for GTA 6. GTAMOZA-VI adds MOZA wheel support to GTA 6 (GTA VI) on PC: force feedback on the wheel base, manual and automatic gearboxes, a clutch, an H-shifter, a handbrake and first-person driving. It is a port of the GTA 5 mod GTA Moza Drive. It comes in ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gtamoza-vi-moza-wheel-support-with_1798310378_115702.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gtamoza-vi-moza-wheel-support-with_1798310378_472808.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gtamoza-vi-moza-wheel-support-with_1798310378_374271.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gtamoza-vi-moza-wheel-support-with_1798310378_154065.webp"
+      ],
+      "notes": [
+        "GTAMOZA-VI adds MOZA wheel support to GTA 6 (GTA VI) on PC: force feedback on the wheel base, manual and automatic gearboxes, a clutch, an H-shifter, a handbrake and first-person driving. It is a port of the GTA 5 mod GTA Moza Drive. It comes in two parts that work together: the MozaVI.asi plugin, which runs inside the game through ViceHook , and a Windows app that runs beside the game."
+      ],
+      "features": [
+        "MozaVI feeds your wheel, pedals and shifter to the car, runs the gearbox, clutch, stalling, engine braking and the TCS, ABS and ESC assists, handles the camera and sends the car's state out to the app for force feedback.",
+        "The gearbox, clutch, stalling, engine braking, driving assists and much of the force feedback model are ported from ikt's Manual Transmission mod for GTA 5.",
+        "The app reads the MOZA base and pedals, plays force feedback on the base, detects your hardware, keeps profiles and runs the setup wizard. Its interface is in English and Russian.",
+        "New installs start on the Outback profile and ikt's force feedback model, with the strengths it was tuned with on a MOZA R5; \"Restore factory backup\" brings that profile back.",
+        "F11 opens the MozaVI menu in game with every setting, saved to MozaVI.ini as you change it. The wheel's Camera button cycles the first-person camera modes.",
+        "The game and the app talk only over UDP on 127.0.0.1: telemetry and force feedback come out of the game, the wheel, pedals and buttons go into it."
+      ],
+      "requirements": [
+        "Windows 10 or 11 x64 and game build 1.0.2.1: MozaVI reads the game's memory at addresses for this build; on other builds it turns those parts off and logs it.",
+        "A larp-based loader (larp, VODKA and others) with a mods folder (%LOCALAPPDATA%\\larp\\mods, or LARP_MODS_DIR).",
+        "ViceHook : ViceHook.dll in the mods folder.",
+        "A MOZA wheel base on USB: R3, R5, R9, R12, R16 and others. Pedals, clutch, H-shifter and handbrake are optional."
+      ],
+      "installation": [
+        "Install ViceHook: copy ViceHook.dll into the mods folder.",
+        "Run GTAMOZA-VI-Setup-3.0.4.exe from the archive.",
+        "The setup wizard opens on first start. It checks the mods folder, ViceHook, the wheel base and the force feedback helper, installs MozaVI.asi into the mods folder (an older MozaVI and stray .asi copies move to mods-backup) with a starting MozaVI.ini, finds your clutch, H-shifter and handbrake, and writes a starting gearbox and camera setup. Run it again any time from Settings, Setup.",
+        "Start the game through your loader and get into a car. The Dashboard shows MozaVI live once the game and the app are talking.",
+        "The separate MozaVI.asi in the archive is the same plugin the wizard installs. Keep only one MozaVI in the mods folder: ViceHook loads every .asi there, backups included. Keep your loader's own first-person option off, since MozaVI switches first person itself. Updating from an earlier version keeps your force feedback model; for the full Outback feel, set it to \"ikt (Manual Transmission)\"."
+      ],
+      "credits": [
+        "GTAMOZA-VI is a project by Relys (MIT licence), built on GTA Moza Drive by Goblin_Thug (MIT). The gearbox, clutch and force feedback model are ported from ikt's Manual Transmission. It also uses ViceHook (0x000NULL) and MinHook (TsudaKageyu)."
+      ]
+    },
+    {
+      "id": "251574",
+      "url": "https://libertycity.net/files/gta-6/251574-real-web-browser-real-internet-browser.html",
+      "name": "Real Web Browser — Real Internet Browser for GTA 6",
+      "description": "Download Real Web Browser — Real Internet Browser for GTA 6 for GTA 6. This mod adds a fully functional browser app to the in-game phone, allowing you to visit real websites. You can search the web, read pages, watch videos and type using your keyboard while walking or driving. Features: Tabs, bookmarks, browsing hi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-web-browser-nastojashhijj-internet_1798311879_318889.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-web-browser-nastojashhijj-internet_1798311879_417983.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-web-browser-nastojashhijj-internet_1798311879_284201.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-web-browser-nastojashhijj-internet_1798311879_672263.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-web-browser-nastojashhijj-internet_1798311879_757117.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-web-browser-nastojashhijj-internet_1798311879_388702.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-web-browser-nastojashhijj-internet_1798311879_751744.webp"
+      ],
+      "notes": [
+        "This mod adds a fully functional browser app to the in-game phone, allowing you to visit real websites. You can search the web, read pages, watch videos and type using your keyboard while walking or driving."
+      ],
+      "features": [
+        "Tabs, bookmarks, browsing history and page zoom.",
+        "Keyboard and controller support.",
+        "Copying, pasting and text selection.",
+        "Ability to sign in to websites such as Instagram.",
+        "Experimental support for using the in-game phone's Camera app as a webcam on websites. The browser asks for permission first, but this feature is not fully reliable.",
+        "Limitations: Google account sign-in does not work because Google blocks embedded browsers. The mod is for single-player only. This is an unofficial fan project and is not affiliated with Rockstar, Google or Microsoft."
+      ],
+      "requirements": [
+        "GTA VI, game build 1.0.2.1.",
+        "VISE (tested with version 0.9.9).",
+        "Microsoft Edge WebView2 Runtime (already included with Windows 11)."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the scripts and plugins folders from the archive into your runner folder.",
+        "Launch the game, open your phone and select Browser ."
+      ]
+    },
+    {
+      "id": "251570",
+      "url": "https://libertycity.net/files/gta-6/251570-cops-control-overhaul-cco-police.html",
+      "name": "Cops Control Overhaul (CCO) — Police Traffic and Search Overhaul for GTA 6",
+      "description": "Download Cops Control Overhaul (CCO) — Police Traffic and Search Overhaul for GTA 6 for GTA 6. Cops Control Overhaul (CCO) is a comprehensive overhaul of police traffic stops, random routine checks and contraband searches in GTA VI. Built on the patrol and traffic system from Sorry Officer! , it introduces unpredictable routine stops, phys...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cops-control-overhaul-cco_1798309921_495654.webp"
+      ],
+      "notes": [
+        "Cops Control Overhaul (CCO) is a comprehensive overhaul of police traffic stops, random routine checks and contraband searches in GTA VI. Built on the patrol and traffic system from Sorry Officer! , it introduces unpredictable routine stops, physical trunk and inventory searches, police voice lines, multilingual subtitles, arrests for unpaid fines, and dynamic encounters involving NPC traffic stops, pursuits and shootouts.",
+        "Main Features",
+        "Realistic Traffic Rules and Speed Enforcement",
+        "Officers can observe violations within 60 metres when a patrol car has the player in its field of view. These include speeding, running red lights, driving the wrong way, driving at night without headlights, car accidents and collisions with pedestrians.",
+        "A compact speed limit sign and digital speedometer appear beside the minimap. Both km/h and mph are supported.",
+        "Speed indicators use three colours: white for safe speed, orange for the tolerance zone and red for speeding.",
+        "The built-in Smart Speed Limiter is controlled with Ctrl + Mouse Wheel. It automatically detects each vehicle's actual top speed and allows the limit to be adjusted in 10 km/h or mph increments. It uses the lightweight cco-wheel.asi plugin, with its source code included.",
+        "Alternative limiter controls: Numpad — / +, Ctrl + Mouse4 / Mouse5, or Ctrl + Arrow Keys.",
+        "The speed enforcement system uses three tolerance tiers:",
+        "Up to +13 km/h (+8 mph): 0% chance of being pulled over.",
+        "From +13 to +23 km/h: 30% chance of being pulled over, rolled once per patrol car.",
+        "Above +23 km/h: 100% chance of being pulled over if the violation is observed for 2 seconds.",
+        "Minor offences have a 25% chance of resulting in a verbal warning instead of a fine",
+        "Truly Random Routine Stops",
+        "Each unique patrol car you encounter rolls an 8% chance of initiating a routine stop, once per vehicle.",
+        "There are no fixed timers, making these stops unpredictable without becoming repetitive.",
+        "Physical Trunk and Inventory Searches",
+        "Routine stops always include a search. Regular traffic stops have a 30% chance of triggering one.",
+        "The officer physically walks behind your vehicle, opens the trunk, checks both your personal inventory and the trunk for all 15 GTA VI drug and stash items, then closes it.",
+        "If contraband is found, you can choose how to respond:",
+        "Surrender unarmed: receive a $1,500 fine, raise your hands and undergo the game's native arrest sequence.",
+        "Draw a weapon, aim, shoot or flee: an immediate shootout begins and you receive 3 wanted stars.",
+        "If you cannot afford the fine using your cash and bank balance, the officer arrests you.",
+        "Stolen Vehicle High-Risk Stops",
+        "There is a 50% chance that an officer will identify a stolen vehicle's registration during a stop.",
+        "The officer approaches with a weapon drawn from approximately 7 metres away and orders you to exit the vehicle.",
+        "You have 30 seconds to comply.",
+        "The fine is $1,000 and the vehicle is confiscated.",
+        "Fleeing or getting back into the vehicle results in 3 wanted stars.",
+        "3D Police Voices and Automatic Subtitles",
+        "Includes 56 police voice lines: 28 male and 28 female, automatically matched to the officer's gender.",
+        "Patrol officers use a PA megaphone with radio distortion and audio processing. Officers on foot use natural street voices.",
+        "Subtitles automatically follow your GTA VI language: English, French, Spanish, German, Italian and Portuguese.",
+        "Dynamic NPC Traffic Stops",
+        "Police patrols can pull over speeding NPC drivers in front of the player.",
+        "In 20% of cases, the NPC attempts to flee, triggering a high-speed police chase.",
+        "In 12% of cases, the NPC exits the vehicle armed, resulting in a street shootout.",
+        "In-Game Settings Menu",
+        "Open with Ctrl + F2 or press LB + RB + Down on a controller.",
+        "Available settings include:",
+        "Switch between km/h and mph, instantly updating the speed limit sign, speedometer, limiter and fines.",
+        "Enable or disable the speed limiter and choose its adjustment step: 5, 10, 15 or 20.",
+        "Toggle the digital speedometer and speed limit sign.",
+        "Enable or disable random stops, 3D voices and subtitles.",
+        "Adjust the number of additional patrols from 0 to 4.",
+        "Configure the stolen vehicle plate detection chance.",
+        "Select the language.",
+        "All settings are automatically saved after restarting the game. The menu shortcut can be customized through the menu_key and menu_ctrl settings.",
+        "Compatibility and Game Balance",
+        "Bonus patrols only spawn in vehicles and are limited to two local jurisdiction patrols.",
+        "When you leave your vehicle, additional patrol spawning stops. Existing bonus patrols discreetly withdraw after 15 seconds, preserving vanilla police behaviour on foot.",
+        "The mod automatically pauses and cleans up during story missions, cutscenes, screen fades and character changes. A 20-second recovery delay is applied afterwards.",
+        "Compatible with viDuty, which automatically pauses CCO while you are on duty.",
+        "Requirements: GTA VI version 1.0.2.1 and VISE."
+      ]
+    },
+    {
+      "id": "251567",
+      "url": "https://libertycity.net/files/gta-6/251567-iron-man-and-his-abilities-for-gta-6.html",
+      "name": "Iron Man and His Abilities for GTA 6",
+      "description": "Download Iron Man and His Abilities for GTA 6 for GTA 6. This mod lets you wear Iron Man&#039;s armor and use its main abilities. Fly through the air, activate turbo mode, descend or land, fire repulsor shots and a chest laser, launch missiles, and grab and throw opponents. You can put on or remove the armo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/zheleznyjj-chelovek-i-ego-sposobnosti_1798309119_220296.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/zheleznyjj-chelovek-i-ego-sposobnosti_1798309119_546829.webp"
+      ],
+      "notes": [
+        "This mod lets you wear Iron Man's armor and use its main abilities. Fly through the air, activate turbo mode, descend or land, fire repulsor shots and a chest laser, launch missiles, and grab and throw opponents. You can put on or remove the armor at any time during gameplay."
+      ],
+      "controls": [
+        "Home or L3 + R3 — put on or take off the armor.",
+        "Hold Space — take off.",
+        "Shift — turbo.",
+        "Ctrl — descend or land.",
+        "Right mouse button — aim.",
+        "Left mouse button — shoot.",
+        "Left mouse button without aiming — punch (Circle on controller).",
+        "E — grab (R2 on controller).",
+        "Left mouse button while holding an opponent — throw (Circle on controller).",
+        "G — chest laser (Triangle on controller).",
+        "B — switch weapon.",
+        "R / J — missiles / Jericho."
+      ],
+      "installation": [
+        "Install VODKA with VISE, launch the game once, then close it.",
+        "Open the 1 – A copier dans VODKA folder.",
+        "Copy the mods and scripts folders into your VODKA directory. If Windows asks to merge folders or replace files, confirm.",
+        "Launch the game.",
+        "Uninstallation: Delete ironman.luau and ironman_armure.luau from VODKA\\scripts.",
+        "Note: This is a prototype. A more polished V2 version is planned for a future release."
+      ]
+    },
+    {
+      "id": "251568",
+      "url": "https://libertycity.net/files/gta-6/251568-vi-freerun-mirrors-edge-x-gta-6.html",
+      "name": "VI Freerun — Mirror's Edge x GTA 6 Crossover Mod",
+      "description": "Download VI Freerun — Mirror's Edge x GTA 6 Crossover Mod for GTA 6. VI Freerun is a parkour and free-running mod that brings Mirror&#039;s Edge animations and mechanics into GTA VI. It lets you jump, wall-run, vault over obstacles, springboard off surfaces and slide. The mod also includes an early combat system with m...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-freerun-mirrors-edge-x-gta-6_1798309480_911866.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-freerun-mirrors-edge-x-gta-6_1798309480_583490.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-freerun-mirrors-edge-x-gta-6_1798309480_952502.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-freerun-mirrors-edge-x-gta-6_1798309480_970884.webp"
+      ],
+      "notes": [
+        "VI Freerun is a parkour and free-running mod that brings Mirror's Edge animations and mechanics into GTA VI. It lets you jump, wall-run, vault over obstacles, springboard off surfaces and slide. The mod also includes an early combat system with melee attacks and the ability to disarm enemies.",
+        "Current Features:",
+        "Parkour mechanics: jumping, wall running, vaulting, springboarding and sliding.",
+        "Early melee combat testing.",
+        "Free running regenerates health and focus.",
+        "Disarm enemies and take their weapons.",
+        "Shooting and reloading are functional, but their animations have not been implemented yet."
+      ],
+      "requirements": [
+        "GTA VI with VISE.",
+        "A legal copy of Mirror's Edge from GOG.",
+        "The author has only tested the GOG version of Mirror's Edge and has not confirmed compatibility with other releases. Testing was also performed on a build of VODKA, which has since been discontinued. The mod may still work with other forks, but compatibility is not guaranteed."
+      ],
+      "installation": [
+        "Make sure Mirror's Edge is installed and closed.",
+        "Run the mod installer.",
+        "Wait for the installation to finish. It takes approximately 9–10 minutes.",
+        "Launch GTA VI.",
+        "Activation: Press F12. The full control list is included in the Read-Me file.",
+        "Note: This is a very early testing build. Combat and some other features are still unfinished, so expect rough edges and possible issues."
+      ]
+    },
+    {
       "id": "251557",
       "url": "https://libertycity.net/files/gta-6/251557-wheel-bridge-racing-wheels-force.html",
       "name": "Wheel Bridge — Racing Wheels, Force Feedback and Manual Transmission",
