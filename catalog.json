@@ -1,6 +1,489 @@
 {
   "rows": [
     {
+      "id": "251483",
+      "url": "https://libertycity.net/files/gta-6/251483-ppccssxx6-play-playstation-2-games-on.html",
+      "name": "PPCCSSXX6 — Play PlayStation 2 Games on In-Game TVs via PCSX2 [VISE]",
+      "description": "Download PPCCSSXX6 — Play PlayStation 2 Games on In-Game TVs via PCSX2 [VISE] for GTA 6. PPCCSSXX6 is a mod for the PC version of GTA 6 (GTA VI) that turns in-game televisions into a PlayStation 2 screen: walk up to a TV that is on, press L3, and your PS2 games run on its screen through the PCSX2 emulator, with their sound coming fro...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ppccssxx6-play-playstation-2-games-on_1798264963_14369.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ppccssxx6-play-playstation-2-games-on_1798264963_568075.webp"
+      ],
+      "notes": [
+        "PPCCSSXX6 is a mod for the PC version of GTA 6 (GTA VI) that turns in-game televisions into a PlayStation 2 screen: walk up to a TV that is on, press L3, and your PS2 games run on its screen through the PCSX2 emulator, with their sound coming from the TV itself. The mod is loaded by a runner from the bin\\mods folder, and the hint next to the TV menu is drawn with VISE.",
+        "The console is not a TV channel: nothing is added to the channel list, and when you switch it off the TV carries on with the programme where it stopped."
+      ],
+      "features": [
+        "PCSX2's picture is shown on the TV in the flat, and the emulator's sound plays from the TV, affected by the game's volume and your distance to the screen.",
+        "Switch on with L3 in the TV menu or near a TV that is on (within 2 metres by default).",
+        "Switch off with L3 + R3 held for a second. PCSX2 is paused rather than closed, so the next start is instant; it closes when you leave the flat or the game.",
+        "While the console is on, the gamepad belongs to PCSX2 and your character does not react to it.",
+        "A \"PLAYSTATION 2\" hint in the style of the TV menu plus status messages (starting, PCSX2 not found, cannot be shown).",
+        "The mod finds PCSX2 among programs you have started before or uses the path from the settings; you can set a game that starts at once, otherwise PCSX2's Big Picture menu opens.",
+        "PCSX2 is turned down in the Windows mixer while you play and gets its volume back afterwards."
+      ],
+      "configuration": [
+        "The file bin\\mods\\PPCCSSXX6\\settings.txt appears after the first start of the game; changes take effect as soon as you save it (paths are read when PCSX2 starts): volume — loudness in percent up to 1000, sound_reserve_ms — sound kept in reserve (raise it if the sound crackles), distance_cm — how close to the TV L3 works, pcsx2 — path to pcsx2-qt.exe, game — path to a game that starts at once. If something does not work, check log.txt in the same folder."
+      ],
+      "requirements": [
+        "PC version 1.0.2.1 of the game — the mod does nothing in any other version.",
+        "A runner that loads libraries from bin\\mods (tested by the author with Anachronic 1.0.1-rc.1).",
+        "VISE (tested with 0.9.10) — only for the hint; the console works without it.",
+        "Windows 10 version 2004 or later.",
+        "PCSX2 2.x that is set up and already starts your games. No BIOS and no games are included."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the mods and scripts folders from the archive into the game's bin folder.",
+        "Start PCSX2 by hand once so the mod can find it, or write its path into settings.txt.",
+        "In PCSX2, turn off pausing when the window loses focus: the game's window stays in front while you play.",
+        "Save inside your PS2 game before switching the console off. Do not use the mod together with Raw-MP4 up to version 13, which contains the same console; PPCCSSXX6 stays off if it finds Raw-MP4. To remove it, delete mods\\PPCCSSXX6.dll, the mods\\PPCCSSXX6 folder and scripts\\ppccssxx6.luau."
+      ],
+      "credits": [
+        "PPCCSSXX6 is a project by Feel_Fried (GPL-3.0-or-later). The idea comes from PS6SX2, a mod for the PS5 version (Swordpdf); it uses the MinHook library (Tsuda Kageyu, BSD-2-Clause)."
+      ]
+    },
+    {
+      "id": "251445",
+      "url": "https://libertycity.net/files/gta-6/251445-rip-advisor-the-connected-social.html",
+      "name": "RIP Advisor – The Connected Social Network in Your Phone",
+      "description": "Download RIP Advisor – The Connected Social Network in Your Phone for GTA 6. RIP Advisor – The Connected Social Network in Your Phone for GTA 6 The first connected social network for single-player mode. You still play alone, but you&#039;re no longer the only one discovering places. Find a weird spot, take a photo, leave a rev...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_390535.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_635672.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_401195.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_145582.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_90748.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_454037.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_921050.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_983613.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_83815.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_553287.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_642913.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rip-advisor-the-connected-social_1798236997_928244.webp"
+      ],
+      "notes": [
+        "RIP Advisor – The Connected Social Network in Your Phone for GTA 6",
+        "The first connected social network for single-player mode. You still play alone, but you're no longer the only one discovering places. Find a weird spot, take a photo, leave a review, and it goes live immediately. Other players can open it on their own phones, set their GPS, visit the location, and rate it in skulls. No multiplayer, no lobbies, and nobody blowing up your car. Only discoveries are shared.",
+        "New in version 0.9.7:",
+        "An in-game phone map showing every shared location, with zoom, category filters, and GPS;",
+        "An activity feed showing who found or rated your places and what's happening elsewhere;",
+        "Profile pictures: take a selfie using one of 6 poses or photograph anything else;",
+        "Photos are now 4 times more detailed and can be opened full size."
+      ],
+      "features": [
+        "Share locations with a photo, title, review, and a choice of 10 categories;",
+        "Use ready-made messages if you run out of ideas;",
+        "Set your GPS to any shared location, visit it, and rate it from 0 to 5 skulls;",
+        "Earn XP and climb the global leaderboard;",
+        "Get discreet notifications when approaching a shared location. Adjust them or turn them off completely;",
+        "Avoid spoilers by hiding your own discoveries or masking every location you haven't found yet;",
+        "English, French, Spanish, and Italian language support;",
+        "A Translate button for reviews;",
+        "Keyboard support and compatibility with Xbox, PS4, and PS5 controllers;",
+        "The app opens directly on the in-game phone screen through its own icon."
+      ],
+      "compatibility": [
+        "Tested in-game with VISE 0.9.0;",
+        "Versions 0.9.1, 0.9.5, and 0.9.7 pass automated tests;",
+        "In-game feedback is welcome.",
+        "Good to know:",
+        "Your nickname, profile picture, reviews, their locations, and your photos are public. Other players can also see which places you discover and how you rate them. Do not use your real name;",
+        "No email address or password is required. Photos only show the game world;",
+        "Your IP address is used only in scrambled form to limit the number of accounts created per day;",
+        "Reviews are written by players and published without prior moderation. Use the Report button if something is inappropriate;",
+        "You can delete your account and everything you've posted from the settings."
+      ],
+      "requirements": [
+        "VISE 0.9.0 or newer;",
+        "An Internet connection."
+      ],
+      "installation": [
+        "Close the game;",
+        "Open RIP-Advisor-0.9.7.zip;",
+        "Copy the plugins and scripts folders into the VISE installation directory, next to your runner's .exe. Accept the folder merge prompt;",
+        "Start the game, load your save, take out your phone, and open RIP Advisor;",
+        "If the app icon is missing, take out your phone and press F8;",
+        "Choose a nickname.",
+        "Updating:",
+        "Follow the same steps and replace the existing files. Your account will be preserved.",
+        "Uninstallation:",
+        "Close the game;",
+        "Delete plugins/rip-advisor.asi, plugins/rip-advisor.ini, and scripts/rip_advisor.luau;",
+        "Delete the scripts/rip_advisor folder;",
+        "Delete the scripts/lib/rip_advisor_*.luau files.",
+        "More information, videos, help, and older versions: GitHub .",
+        "If something goes wrong, provide your VISE version, graphics card model, and controller, along with your vise.log file. First make sure it does not reveal your Windows username.",
+        "Unofficial fan-made parody. Fonts: DM Sans and Barlow Condensed (OFL license). The mod is completely free.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251481",
+      "url": "https://libertycity.net/files/gta-6/251481-realistic-traffic-pedestrian-density.html",
+      "name": "Realistic Traffic & Pedestrian Density for GTA 6",
+      "description": "Download Realistic Traffic & Pedestrian Density for GTA 6 for GTA 6. Realistic Traffic &amp; Pedestrian Density makes the world of Leonida feel more alive and dynamic. The number of cars, pedestrians, and boats around you changes depending on the time of day, day of the week, weather, and location. Rush hours bring bu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-traffic-pedestrian-density_1798262521_45486.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-traffic-pedestrian-density_1798262521_263369.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-traffic-pedestrian-density_1798262521_751739.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-traffic-pedestrian-density_1798262521_661093.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-traffic-pedestrian-density_1798262521_716206.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-traffic-pedestrian-density_1798262521_215839.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-traffic-pedestrian-density_1798262521_176550.webp"
+      ],
+      "notes": [
+        "Realistic Traffic & Pedestrian Density makes the world of Leonida feel more alive and dynamic. The number of cars, pedestrians, and boats around you changes depending on the time of day, day of the week, weather, and location. Rush hours bring busier streets, traffic and crowds become quieter late at night, and beach areas can get busier on weekends. The mod only ever reduces the game's default population and traffic density; it never increases it beyond the normal game settings. Even late at night, the world never becomes completely empty.",
+        "Features and settings:",
+        "All options are available in the pause menu: Pause Menu > VISE Plugins > Realistic Traffic & Ped Density.",
+        "Mod Enabled — turns the entire mod on or off. Disabling it restores the normal game density.",
+        "Use Real World Data — uses traffic and pedestrian statistics from Miami, Florida, and the United States instead of the standard schedule.",
+        "Show Debug — displays an information panel showing the current time, weather, area, and density.",
+        "Schedule Strength — controls how strongly the time of day and day of the week reduce density. At 0%, both factors are ignored.",
+        "Weather Strength — controls how strongly rain, storms, and fog reduce the number of people around. At 0%, weather has no effect.",
+        "Change Duration — sets how gradually density changes, in seconds. Vehicles already on the roads still need time to clear.",
+        "Crowd Noise Fade — controls how much crowd noise is reduced when fewer people are around. At 0%, the sound remains unchanged.",
+        "Most Traffic / Pedestrians / Boats — sets the maximum density for traffic, pedestrians, and boats. 100% represents the game's normal density.",
+        "Least Traffic / Pedestrians / Boats / Parked Cars — sets the minimum density for traffic, pedestrians, boats, and parked cars. Increase these values if nights feel too empty.",
+        "Pause in Story Missions — restores normal game density during main story missions. Side activities and missions are excluded.",
+        "Reload Settings File — reloads the .ini file after you edit it manually.",
+        "Reset to Defaults — restores every setting to its default value."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 (Story Mode).",
+        "VISE version 0.9.10."
+      ],
+      "installation": [
+        "Place RealisticTrafficPedDensity.asi in the plugins folder inside your VISE directory."
+      ],
+      "compatibility": [
+        "Do not use this mod alongside other mods that change traffic or pedestrian density while the game is running, as one mod will override the settings of the other. Mods that modify the game's population files should work alongside it: the percentages will then apply to the density defined by those files."
+      ],
+      "credits": [
+        "Map data: Open GTA 6 Map (fbritoferreira), licensed under CC BY 4.0, adapted.",
+        "Weather names: Kerosene (ACDevkit).",
+        "Built using the VISE SDK (letilav0).",
+        "Full credits are included in the README file."
+      ]
+    },
+    {
+      "id": "251480",
+      "url": "https://libertycity.net/files/gta-6/251480-realistic-rain-on-glass-for-gta-6.html",
+      "name": "Realistic Rain on Glass for GTA 6",
+      "description": "Download Realistic Rain on Glass for GTA 6 for GTA 6. Realistic Rain on Glass changes how raindrops behave on glass surfaces in GTA VI, making their movement look more natural and realistic. In the original game, raindrops appear on the glass, remain stuck in place, and suddenly disappear. This mod ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-rain-on-glass-realistichnye_1798262105_860913.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-rain-on-glass-realistichnye_1798262105_419836.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-rain-on-glass-realistichnye_1798262105_553677.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-rain-on-glass-realistichnye_1798262105_576874.webp"
+      ],
+      "notes": [
+        "Realistic Rain on Glass changes how raindrops behave on glass surfaces in GTA VI, making their movement look more natural and realistic. In the original game, raindrops appear on the glass, remain stuck in place, and suddenly disappear. This mod improves the effect: drops now slide down the glass, gradually move and shrink until they disappear completely. Their movement also reacts to vehicle speed and driver actions."
+      ],
+      "features": [
+        "Works on house windows and vehicle glass.",
+        "On the windscreen, drops stop falling at approximately 30 km/h (19 mph). At higher speeds, they move upwards and fan out.",
+        "On side windows, drops are pushed towards the rear of the vehicle.",
+        "When you brake, the drops start falling again.",
+        "Does not change the weather or how often it rains.",
+        "Original game files remain untouched.",
+        "Includes an installer and uninstaller with English and Spanish interfaces."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VODKA version 0.9.2 exactly. The installer checks your version and makes no changes if it detects a different one.",
+        "No other mods required."
+      ],
+      "installation": [
+        "Close the game and extract the entire ZIP archive.",
+        "Run Instalar-Install.bat. The installer automatically detects VODKA. If it cannot find it, you will be asked to select the folder manually.",
+        "Wait until the installer displays DONE, launch the game as usual, and wait for rain.",
+        "Uninstallation:",
+        "Close the game.",
+        "Run Quitar-Uninstall.bat from the same folder.",
+        "The original rain behaviour will be restored.",
+        "Important when updating VODKA:",
+        "Uninstall this mod before updating VODKA. Then wait for a compatible version of Realistic Rain on Glass. Using a different VODKA version may cause glass surfaces to become opaque."
+      ]
+    },
+    {
+      "id": "251447",
+      "url": "https://libertycity.net/files/gta-6/251447-keep-hat-glasses.html",
+      "name": "Keep Hat & Glasses",
+      "description": "Download Keep Hat & Glasses for GTA 6. Keep Hat &amp; Glasses for GTA 6 A simple mod that prevents your character&#039;s hats, caps, and glasses from flying off when you get hit, fall, or get into a fight. The protection only applies to the player. NPCs can still lose their hats as usual. Cuts...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/keep-hat-glasses_1798239997_927483.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/keep-hat-glasses_1798239997_177563.webp"
+      ],
+      "notes": [
+        "Keep Hat & Glasses for GTA 6",
+        "A simple mod that prevents your character's hats, caps, and glasses from flying off when you get hit, fall, or get into a fight. The protection only applies to the player. NPCs can still lose their hats as usual. Cutscenes are unaffected, so everything works normally during story scenes."
+      ],
+      "features": [
+        "Hats, caps, and glasses stay on the player when getting hit, falling, or fighting;",
+        "NPCs can still lose their hats as usual;",
+        "Protection is disabled during cutscenes;",
+        "Hat and glasses protection can be toggled separately in keep_hat_glasses.toml."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "VODKA, VISE, and ViceHook.",
+        "Installation: place keep_hat_glasses.asi and keep_hat_glasses.toml in your VODKA or larp mods folder. The usual path is %LOCALAPPDATA%\\VODKA\\mods\\.",
+        "Source code: GitHub .",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251451",
+      "url": "https://libertycity.net/files/gta-6/251451-yacht-life-a-floating-home-for-jason.html",
+      "name": "Yacht Life — A Floating Home for Jason and Lucia",
+      "description": "Download Yacht Life — A Floating Home for Jason and Lucia for GTA 6. Turn your favorite bay off the coast of Vice City into your home. Open the Yacht Life app on your phone and purchase one of two yachts: the Dibnah for $425,000 or the CB69 for $285,000. Head to Catalan Bay, board the yacht from the stern, and tak...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yacht-life-a-floating-home-for-jason_1798242368_250189.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yacht-life-a-floating-home-for-jason_1798242368_486158.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yacht-life-a-floating-home-for-jason_1798242368_645188.webp"
+      ],
+      "notes": [
+        "Turn your favorite bay off the coast of Vice City into your home. Open the Yacht Life app on your phone and purchase one of two yachts: the Dibnah for $425,000 or the CB69 for $285,000. Head to Catalan Bay, board the yacht from the stern, and take the helm. Once you stop, the yacht will stay in place and remember its last safe parking spot.",
+        "Invite Jason or Lucia through Meet Up and spend time together: go scuba diving, visit your favorite fishing spot, or launch the SeaShark jet ski. Inside the cabin, you can change clothes, grab a beer, and watch TV. Spend the night aboard to make the yacht a home for both protagonists. In the morning, brew some coffee and enjoy it on deck."
+      ],
+      "features": [
+        "Two yachts available for purchase: Dibnah for $425,000 and CB69 for $285,000;",
+        "Control the yacht and save its last safe parking spot;",
+        "Spend time with Jason or Lucia through Meet Up;",
+        "Go scuba diving, fishing, or ride the SeaShark jet ski;",
+        "Change clothes, grab a beer, and watch TV inside the cabin;",
+        "Spend the night aboard to make the yacht a home for both protagonists;",
+        "The yacht remains yours after spending a night at your regular home;",
+        "Only one yacht can be owned at a time;",
+        "Selling your yacht returns 50% of its purchase price;",
+        "Recovering a lost yacht costs 10% of its original purchase price."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1, Story Mode;",
+        "VODKA;",
+        "VISE Luau."
+      ],
+      "installation": [
+        "Close the game and back up your save file;",
+        "Extract the archive;",
+        "Merge the archive's scripts folder with the existing VISE scripts folder;",
+        "Place plugins/yacht-wardrobe.asi next to vise-luau.asi;",
+        "Make sure there is enough free space for the Yacht Life app on your phone.",
+        "Important:",
+        "The yacht is shared across all saves under the same VISE profile.",
+        "Author: Vadim Pavlyukevich (Reworld).",
+        "The wardrobe is based on Kerosene by Solilord. Source code and licenses are included in the archive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251479",
+      "url": "https://libertycity.net/files/gta-6/251479-trophycase-achievement-tracker-for-gta.html",
+      "name": "Trophycase: Achievement Tracker for GTA VI (VODKA)",
+      "description": "Download Trophycase: Achievement Tracker for GTA VI (VODKA) for GTA 6. Trophycase is a mod for GTA VI Story Mode that adds an in-game achievement tracker and pop-up notifications whenever you unlock a new achievement. You can keep track of completed achievements, see what is still left to do, and check which ones ar...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trophycase-achievement-tracker-treker_1798261861_263365.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trophycase-achievement-tracker-treker_1798261861_397624.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trophycase-achievement-tracker-treker_1798261861_179396.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trophycase-achievement-tracker-treker_1798261861_485172.webp"
+      ],
+      "notes": [
+        "Trophycase is a mod for GTA VI Story Mode that adds an in-game achievement tracker and pop-up notifications whenever you unlock a new achievement. You can keep track of completed achievements, see what is still left to do, and check which ones are closest to completion. The list automatically sorts achievements by progress, helping you decide what to work towards next."
+      ],
+      "features": [
+        "A pop-up notification appears whenever you unlock an achievement.",
+        "Press F3 to open the achievement list on the right side of the screen without pausing the game.",
+        "Controller controls: hold View and press Y . On PlayStation, use the touchpad and Triangle .",
+        "Previously unlocked achievements are detected automatically during the first few minutes after starting the game.",
+        "Three available themes:",
+        "Trophycase — black and white design;",
+        "PlayStation — bronze, silver, gold, and platinum trophy styling;",
+        "Xbox — Gamerscore-based design.",
+        "Pop-up notifications also change according to the selected theme.",
+        "Secret achievements remain hidden until unlocked.",
+        "You can change the menu key and theme in the list's settings."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1. The mod remains disabled on other game versions.",
+        "VODKA.",
+        "Good to know:",
+        "This mod tracks achievements locally on your PC only. It cannot unlock achievements on Xbox or PlayStation, does not send anything to Xbox Live, and never modifies your save files.",
+        "The names of four achievements (IDs 32, 38, 40, and 48) are educated guesses and have not yet been confirmed. If an achievement description does not match what you did in the game, please report it to the author.",
+        "The Platinum and Mythic achievements have not yet been observed in the running game, as they require all 54 achievements to be unlocked.",
+        "The mod does not include achievement images because they belong to Rockstar Games. The images shown in the screenshots were added manually. Without them, the list displays a plain trophy icon. The README file explains how to add your own images.",
+        "Note: This mod is intended for single-player use. It is an unofficial modification and is not made or endorsed by Rockstar Games, Microsoft, Sony, or the VODKA team."
+      ]
+    },
+    {
+      "id": "251472",
+      "url": "https://libertycity.net/files/gta-6/251472-save-game-pack-12-57-story.html",
+      "name": "Save Game Pack: 12-57% Story",
+      "description": "Download Save Game Pack: 12-57% Story for GTA 6. Save Game Pack: 12-57% Story for GTA 6 A collection of save files for GTA 6, created and tested on PC compatibility runners (VODKA, LARP, and VIctory) as well as Xbox. Whether you lost your progress, want to replay specific story chapters, or ski...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_537945.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_662487.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_360083.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_854127.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_908226.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_124047.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_294429.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_325957.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_764450.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_21884.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_785821.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_608591.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_742408.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-save-files-1257-story_1798254446_650811.webp"
+      ],
+      "notes": [
+        "Save Game Pack: 12-57% Story for GTA 6",
+        "A collection of save files for GTA 6, created and tested on PC compatibility runners (VODKA, LARP, and VIctory) as well as Xbox. Whether you lost your progress, want to replay specific story chapters, or skip ahead to key missions, these saves let you jump right back into Leonida.",
+        "What's Included:",
+        "Multiple manual save slots (SARC0001 – SARC000x) covering different story progression checkpoints;",
+        "Clean, unmodded save files ready to load;",
+        "Compatibility with VODKA, CNF-Larp, VIctory, and Xbox builds.",
+        "Installation (PC, VODKA / LARP / VIctory):",
+        "Back up your existing saves. Press Win + R, type %localappdata%, and hit Enter. Find your runner folder (vodka, Larp, CNF-Larp, or victory) and make a backup copy of your saves folder;",
+        "Extract the downloaded .zip or .rar archive to a temporary folder;",
+        "Open the extracted folder and locate the SARC000x save slot folders or the 0009000000000001 directory;",
+        "Copy the SARC000x folders into your active user ID folder at %localappdata%\\ \\data\\ \\saves\\0009000000000001\\ \\;",
+        "Launch GTA 6, open the Pause Menu, select Game → Load Game, and choose the save slot you want.",
+        "Always back up your original SARC folders before overwriting anything;",
+        "If your User GUID folder differs from the one in the archive, copy only the individual SARC000x folders into your existing GUID folder.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251471",
+      "url": "https://libertycity.net/files/gta-6/251471-eatme-food-delivery-app-and-a-real.html",
+      "name": "EatMe — Food Delivery App and a Real Fridge",
+      "description": "Download EatMe — Food Delivery App and a Real Fridge for GTA 6. EatMe — Food Delivery App and a Real Fridge for GTA 6 EatMe adds a food delivery app to the in-game phone and turns the refrigerators in safehouses into personal food storage. Each fridge displays purchased items and their quantities. Orders are ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/eatme-food-delivery-app-and-a-real_1798254175_216666.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/eatme-food-delivery-app-and-a-real_1798254175_753706.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/eatme-food-delivery-app-and-a-real_1798254175_411769.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/eatme-food-delivery-app-and-a-real_1798254175_473294.webp"
+      ],
+      "notes": [
+        "EatMe — Food Delivery App and a Real Fridge for GTA 6",
+        "EatMe adds a food delivery app to the in-game phone and turns the refrigerators in safehouses into personal food storage. Each fridge displays purchased items and their quantities. Orders are delivered by couriers on scooters or in cars, while groceries can also be brought home from stores. Both Jason and Lucia share the same fridge, and its contents are saved between game sessions."
+      ],
+      "features": [
+        "24 in-game restaurants and 176 dishes and drinks, including pizza, burgers, tacos, seafood, sweets, cocktails and groceries;",
+        "Separate charges for food, delivery, service and additional fees;",
+        "Couriers deliver orders on scooters or in cars, find the player and hand over the bag;",
+        "Ability to track couriers on the map;",
+        "Delivery bags are physical game objects that can be carried, dropped on the ground or stored in a vehicle's trunk;",
+        "Ability to eat the contents of a bag by pressing F6, using the game's own animations;",
+        "Groceries are delivered in boxes for storage in the fridge;",
+        "Ability to shop independently and collect grocery bags at store checkouts;",
+        "Safehouse fridges display their contents and the quantity of each item;",
+        "Ability to stock the fridge with delivered or personally purchased groceries using the Put Away Groceries action;",
+        "Shelf quantities decrease when items are consumed and increase when they are put back;",
+        "Shared fridge for Jason and Lucia, with contents preserved after restarting the game;",
+        "Occasional deals, order history with reordering and a subscription that removes exactly one of the fees;",
+        "App settings include instant delivery, standard or free prices, deals, fridge management and independent shopping;",
+        "All changes happen in memory while the game is running, without modifying game files;",
+        "The archive contains no game files, code or game assets;",
+        "Supports LMB and VODKA with both keyboard and controller.",
+        "Important:",
+        "Requires GTA 6 version 1.0.2.1 on PC;",
+        "Requires a runner that supports VISE;",
+        "Requires the complete VISE package: ViceHook.dll, the Luau runtime (plugins/vise-luau.asi) and scripts/lib;",
+        "Tested with VISE 0.9.8 and LMB 0.8.1;",
+        "Single-player only;",
+        "Orders are unavailable during missions, chases and fights;",
+        "The app is available in English only;",
+        "Couriers do not use elevators and wait downstairs;",
+        "The character's sleeve may briefly look incorrect when placing an item into a shopping bag."
+      ],
+      "installation": [
+        "Close the game and extract the archive;",
+        "Double-click Install.cmd. The installer detects LMB and VODKA installations, checks which ones have VISE and lets you choose where to install;",
+        "Alternatively, manually copy the \"plugins\" and \"scripts\" folders into your VISE directory: the bin folder for LMB or the folder containing vodka.exe for VODKA;",
+        "Start the game, take out your phone and open the EatMe app.",
+        "Source code: GitHub . Reuploading the mod or reusing its parts without permission is prohibited. Videos are welcome.",
+        "Not affiliated with Rockstar Games or Take-Two Interactive.",
+        "Fill Jason and Lucia's fridge and order your favourite food straight through EatMe!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251448",
+      "url": "https://libertycity.net/files/gta-6/251448-wear-hat-mask-and-glasses-together.html",
+      "name": "Wear Hat, Mask and Glasses Together",
+      "description": "Download Wear Hat, Mask and Glasses Together for GTA 6. Wear Hat, Mask and Glasses Together for GTA 6 Hat Mask Combo lets you wear a hat, balaclava, mask or bandana, glasses and headphones at the same time. The mod prevents the game from automatically removing other accessories when equipping a new it...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wear-hat-mask-glasses-together_1798240208_229328.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wear-hat-mask-glasses-together_1798240208_895433.webp"
+      ],
+      "notes": [
+        "Wear Hat, Mask and Glasses Together for GTA 6",
+        "Hat Mask Combo lets you wear a hat, balaclava, mask or bandana, glasses and headphones at the same time. The mod prevents the game from automatically removing other accessories when equipping a new item. All accessories can be equipped normally through the Items Wheel or Wardrobe. Replacing one hat with another or one mask with another still works as usual, while regular clothing and hairstyles remain unaffected."
+      ],
+      "features": [
+        "Wear a hat together with a mask, balaclava or bandana;",
+        "Combine glasses and a mask;",
+        "Wear a hat and glasses at the same time;",
+        "Use headphones alongside other accessories;",
+        "Keep other accessories equipped when putting on a new item;",
+        "Replacing a hat or mask with another item from the same category works normally;",
+        "Regular clothing and hairstyles remain unaffected;",
+        "Individually enable or disable accessory combinations through hat_mask_combo.toml.",
+        "Important:",
+        "Requires GTA 6 version 1.0.2.1;",
+        "Requires VODKA, VISE and ViceHook.",
+        "Installation: copy hat_mask_combo.asi and hat_mask_combo.toml into the VODKA loader's mods folder. The default location is usually %LOCALAPPDATA%\\VODKA\\mods\\.",
+        "Source code: GitHub .",
+        "Combine masks, glasses and hats without the limitations of GTA 6's standard accessory system!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251473",
+      "url": "https://libertycity.net/files/gta-6/251473-finders-keepers.html",
+      "name": "Finders Keepers",
+      "description": "Download Finders Keepers for GTA 6. Finders Keepers lets you keep found hats and glasses on saved outfits and synchronizes them between Jason and Lucia. In the vanilla game, an outfit saved with a found hat may load with a different hat from your wardrobe, especially after switchin...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/finders-keepers_1798257920_986273.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/finders-keepers_1798257920_878417.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/finders-keepers_1798257920_922072.webp"
+      ],
+      "notes": [
+        "Finders Keepers lets you keep found hats and glasses on saved outfits and synchronizes them between Jason and Lucia. In the vanilla game, an outfit saved with a found hat may load with a different hat from your wardrobe, especially after switching characters. This mod fixes that issue and adds a separate collection for found accessories, which can be managed through the VISE menu.",
+        "---"
+      ],
+      "features": [
+        "Found hats and glasses stay with the outfits they were saved with;",
+        "When you take off or put on a hat or glasses, your partner does the same;",
+        "Every found hat and pair of glasses you wear is automatically added to a separate collection;",
+        "The collection holds up to 500 hats and 500 pairs of glasses;",
+        "Browse your collection and equip any accessory through the VISE menu;",
+        "All other features work automatically;",
+        "The collection does not increase the capacity of the wardrobe's built-in Found lists; it is stored separately.",
+        "---",
+        "Important:",
+        "Requires GTA 6 version 1.0.2.1;",
+        "Requires VISE version 0.8 or newer with its Luau plugin (tested on version 0.9.10).",
+        "---"
+      ],
+      "installation": [
+        "Close the game and back up your save.",
+        "Copy the \"plugins\" and \"scripts\" folders from the archive into your VISE folder.",
+        "Start the game and stand still in each outfit for a few seconds so the mod can learn its hat and glasses.",
+        "---",
+        "Uninstallation:",
+        "Delete plugins\\finders_keepers.asi and scripts\\finders_keepers.luau.",
+        "Keep Jason and Lucia's favourite found accessories saved with every outfit!",
+        "---",
+        "Important Notes:",
+        "To browse your collection, open the VISE menu with F4 and go to Extensions & Custom Menus > Finders Keepers.",
+        "If your hat gets knocked off, your partner may take theirs off too. To disable synchronization, set SYNC_PARTNER = false near the top of finders_keepers.luau.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251476",
       "url": "https://libertycity.net/files/gta-6/251476-propeller-hat-a-beanie-with-a-free.html",
       "name": "Propeller Hat — a Beanie with a Free-Spinning Propeller for Jason and Lucia [VISE]",
