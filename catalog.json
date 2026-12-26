@@ -1,6 +1,281 @@
 {
   "rows": [
     {
+      "id": "251490",
+      "url": "https://libertycity.net/files/gta-6/251490-vicewide-ultrawide-support-fov-sliders.html",
+      "name": "ViceWide — Ultrawide Support, FOV Sliders and Vehicle Camera Height in an F12 Menu [LMB]",
+      "description": "Download ViceWide — Ultrawide Support, FOV Sliders and Vehicle Camera Height in an F12 Menu [LMB] for GTA 6. ViceWide is an ultrawide and camera mod for the GTA 6 (GTA VI) PC build running on the Larp MB (LMB) runner. It fits the resolution and aspect ratio to 21:9 and 32:9 monitors, and its in-game D3D12 menu (F12 key) gives you sliders for field of vi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-ultrawide-support-fov-sliders_1798272074_567907.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-ultrawide-support-fov-sliders_1798272074_802543.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-ultrawide-support-fov-sliders_1798272074_874753.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-ultrawide-support-fov-sliders_1798272074_699157.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-ultrawide-support-fov-sliders_1798272074_160286.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-ultrawide-support-fov-sliders_1798272074_814105.webp"
+      ],
+      "notes": [
+        "ViceWide is an ultrawide and camera mod for the GTA 6 (GTA VI) PC build running on the Larp MB (LMB) runner. It fits the resolution and aspect ratio to 21:9 and 32:9 monitors, and its in-game D3D12 menu (F12 key) gives you sliders for field of view, vehicle camera height and HUD scale. The mod finds the right spots in game memory by byte signatures and does not change any game files. It installs as a single dxgi.dll file."
+      ],
+      "features": [
+        "Automatic ultrawide resolution and aspect ratio ( auto_res = true ) or a custom resolution via res_x / res_y .",
+        "Loading screens are shown in full (fit mode) with clean side bars on non-16:9 displays.",
+        "A Vice City-style menu (F12 by default, the hotkey can be rebound in game) with FOV, CAMERA and HUD sections.",
+        "Live sliders that apply instantly: third-person, first-person, vehicle and cutscene FOV, vehicle camera height, and Safe Zone Min X/Y.",
+        "Smooth FOV and camera height transitions when getting in and out of vehicles.",
+        "The gameplay camera freezes while the menu is open, and the keyboard stays active.",
+        "HUD scale hud_scale (restart required) and per-axis safe zones so you can center the HUD on 21:9 / 32:9 screens.",
+        "A launch toast in the top-left corner with live monitor resolution detection and a subtle neon edge glow.",
+        "SDR/HDR format and buffer count are read directly from the swapchain.",
+        "An upscaler disable option disable_upscaling : off, game or full."
+      ],
+      "installation": [
+        "Back up the original Larp MB\\bin\\dxgi.dll .",
+        "Put dxgi.dll from the archive into Larp MB\\bin\\ , replacing the file.",
+        "Launch the game: vicewide.ini and vicewide.log are created on first start.",
+        "Press F12 to open the menu.",
+        "Experimental VODKA support",
+        "Keep Ultrawide on in VODKA and leave fov_scale empty in ultrawide\\uw-options.ini , so VODKA handles resolution and HUD.",
+        "Put dxgi.dll into the main VODKA folder (next to vodka.exe) and launch the game once to generate the ViceWide config.",
+        "In vicewide.ini , set auto_res = false and fill in at least one FOV or height value (for example thirdperson_fov_scale = 1.05).",
+        "With VODKA you get the F12 menu, all live FOV sliders and vehicle camera height. The HUD Scale and Safe Zone sliders are LMB-only; in VODKA, set hud_scale in its own uw-options.ini.",
+        "Known issues",
+        "With hud_scale below 0.9 on 32:9 displays, pause-menu map icons can look large relative to the map frame. Workaround: use hud_scale = 0.9 or 1.0.",
+        "The screenshots show the F12 menu, a comparison of two third-person and vehicle FOV settings, and a raised vehicle camera on a 32:9 monitor."
+      ],
+      "credits": [
+        "ViceWide is a project by HukeGIT (Huke), MIT license. Partly based on the VI-Ultrawide mod by PicaroDL."
+      ]
+    },
+    {
+      "id": "251361",
+      "url": "https://libertycity.net/files/gta-6/251361-hustlecity-a-drug-empire-beta.html",
+      "name": "HustleCity: A Drug Empire (Beta)",
+      "description": "Download HustleCity: A Drug Empire (Beta) for GTA 6. HustleCity turns Vice City into a place where you can build your own drug empire from nothing. Start with a phone and a few grams, then work your way up to running the entire city. Single-player only. Features: Sell to customers who text you, eit...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hustlecity-a-drug-empire-mod-beta_1798223779_226732.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hustlecity-a-drug-empire-mod-beta_1798223779_63581.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hustlecity-a-drug-empire-mod-beta_1798223779_428551.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hustlecity-a-drug-empire-mod-beta_1798190532_258799.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hustlecity-a-drug-empire-mod-beta_1798190532_376748.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hustlecity-a-drug-empire-mod-beta_1798190532_136043.webp"
+      ],
+      "notes": [
+        "HustleCity turns Vice City into a place where you can build your own drug empire from nothing. Start with a phone and a few grams, then work your way up to running the entire city. Single-player only."
+      ],
+      "features": [
+        "Sell to customers who text you, either on foot or from your car;",
+        "Assign crews to corners, hire runners and a manager, and let them work while you take care of other business;",
+        "Buy trap houses, cook and grow product, and launder dirty money through your own businesses;",
+        "Take over blocks from rival gangs. Survivors remember you, get promoted and come back;",
+        "Climb the gang hierarchy from soldier to boss. Every man you interrogate points you to the next one;",
+        "Turn a rival into an ally and make him work for you.",
+        "The Police:",
+        "Heat, open cases, bail and a lawyer;",
+        "Police checkpoints where you can talk, refuse, bribe or run;",
+        "Raids on your trap houses. You may receive a tip up to a day in advance before trucks full of officers arrive. Sneak your stash out or fight for it."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1 with VODKA;",
+        "VISE 0.9.8 or newer;",
+        "Uninstall VICEHUSTLING first. The two mods cannot run together."
+      ],
+      "installation": [
+        "Close the game and extract the entire download;",
+        "Double-click Install.bat. If it cannot find VODKA, drag the folder containing vodka.exe onto the installer;",
+        "Start the game, load your save and open the TRAP app on your phone. Make sure Num Lock is enabled.",
+        "Uninstallation:",
+        "Run Uninstall.bat to remove the mod and restore the files that were there before installation;",
+        "Your progress is preserved when updating the mod.",
+        "Good to Know:",
+        "This is a beta, so back up your save before installing;",
+        "The mod was made and tested with a mouse and keyboard, including the numpad;",
+        "Police raids are a brand-new feature and may still behave unpredictably;",
+        "See KEYS.txt for the complete key list;",
+        "Use Report a bug.bat to prepare a detailed bug report."
+      ],
+      "credits": [
+        "VICEHUSTLING by sylvester, licensed under CC BY-NC 4.0;",
+        "Perpetuity by wShimp, licensed under MIT;",
+        "See CREDITS.txt for the full list.",
+        "HustleCity is a modified version of VICEHUSTLING and is distributed under the same license. It is free and must never be sold.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251487",
+      "url": "https://libertycity.net/files/gta-6/251487-leonida-tcg-trading-cards-with-real.html",
+      "name": "Leonida TCG – Trading Cards with Real Players",
+      "description": "Download Leonida TCG – Trading Cards with Real Players for GTA 6. Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card collecting into a full trading card game. Buy booster packs at pawn shops, open them, complete your collections, sell cards through an app on your in-game phone, and trad...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_938101.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_839837.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_280450.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_939206.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_332210.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_45577.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_200488.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_455112.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_409425.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_772712.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_356589.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_153451.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_706718.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tcg-trading-cards-with-real_1798269454_805834.webp"
+      ],
+      "notes": [
+        "Tired of hunting collectible cards all over Leonida? LEONIDA TCG turns card collecting into a full trading card game. Buy booster packs at pawn shops, open them, complete your collections, sell cards through an app on your in-game phone, and trade with real players without leaving single-player mode.",
+        "Version 1.0: the collection begins",
+        "Buy booster packs from clerks at any pawn shop for $20;",
+        "Open packs with their own animation and music, revealing all 5 cards one by one;",
+        "Collect cards and complete your binder set by set;",
+        "Every card you obtain is also added to your safehouse collection;",
+        "Rare Legendary cards can appear if you're lucky.",
+        "Version 1.1: the collection grows",
+        "6 original editions: Urban Legends, A Better Paradise, Consume!, Leonida Unfiltered, Midnight Motors, and B&W Wasted;",
+        "66 new cards, bringing the total to 556 cards across 25 sets.",
+        "Version 1.2: cards become a business",
+        "WhatNut, a card trading app on your in-game phone;",
+        "Daily price changes, market news, buyers' offers, and live auctions;",
+        "Sale proceeds are transferred to your BuckMe account;",
+        "Pawn shops now sell up to 5 booster packs per in-game day.",
+        "Version 1.3: trading with real players in single-player mode",
+        "WhatNut Online: sell cards to other players and buy the ones you're missing. In-game money only;",
+        "Custom profile with your own name and a choice of 20 avatars;",
+        "Weekly and all-time top seller rankings;",
+        "PS4 and PS5 controllers are now directly supported in WhatNut, pack opening, and the binder."
+      ],
+      "features": [
+        "This download includes the full mod with all the features listed above;",
+        "Online trading is optional. Everything else works without it;",
+        "Fair-play limits: up to 10 sales and 10 purchases per day, one Legendary card listed for sale per day, and a maximum price for each card;",
+        "English, French, Spanish, and Italian language support;",
+        "Keyboard and controller support.",
+        "Good to know:",
+        "Save your game after collecting money or taking a card back;",
+        "The server stores your chosen name, avatar, sales, and a scrambled connection fingerprint, but never your actual IP address;",
+        "You can delete your account from the app."
+      ],
+      "requirements": [
+        "VISE 0.6.0 or newer;",
+        "VISE 0.9.0 or newer is recommended."
+      ],
+      "installation": [
+        "Close the game;",
+        "Extract the archive into your VISE folder, the one containing the plugins and scripts directories, and merge the folders;",
+        "Start the game. The first launch takes a little longer while the images are unpacked;",
+        "After a few minutes, a notification will tell you that booster packs are now available at pawn shops.",
+        "Updating:",
+        "Follow the same steps and replace the existing files when prompted. Your cards and booster packs will be preserved.",
+        "Uninstallation:",
+        "Close the game;",
+        "Delete plugins/tcg-cards.asi, plugins/tcg-market.asi, and plugins/tcg-market.ini;",
+        "Delete the scripts/tcg*.luau and scripts/lib/tcg_*.luau files;",
+        "Delete the scripts/tcg and scripts/tcg_market folders.",
+        "Trailer, controls, drop rates, and help: GitHub .",
+        "If something goes wrong, provide your VISE version and controller model, along with your vise.log file. First make sure it does not reveal your Windows username."
+      ],
+      "credits": [
+        "Thanks to letilav0 for VISE;",
+        "The 480 base cards use the game's original card artwork, which belongs to its respective owners;",
+        "The Legendary cards and 6 original editions were created specifically for this mod;",
+        "Fonts: DM Sans and Barlow Condensed (OFL license).",
+        "Unofficial fan-made mod. Completely free.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "251484",
+      "url": "https://libertycity.net/files/gta-6/251484-soul-swapper.html",
+      "name": "Soul Swapper",
+      "description": "Download Soul Swapper for GTA 6. Soul Swapper lets you give Lucia the head, face, body and skin of other women in the game. Hair, makeup and clothing are still handled through the game&#039;s own salons and shops. The mod expands the game&#039;s customization options rather than replacing...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/607830a6f6bdb86dd605cc4fd876ac14.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1803d253ad45332bb2022924c9c958cd.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/a9909ab59c68615e5af491972fcbd9f8.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/acf7c64956e2ae4c6e287c3883a7fb32.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/428214944f3c748c2fd36be73cea8665.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ac52576481543e3f61e2e708a7664c25.webp"
+      ],
+      "notes": [
+        "Soul Swapper lets you give Lucia the head, face, body and skin of other women in the game. Hair, makeup and clothing are still handled through the game's own salons and shops. The mod expands the game's customization options rather than replacing them."
+      ],
+      "features": [
+        "Comes with 21 women. Save more appearances by standing near them and pressing F3, or search for any woman in the game by name;",
+        "Choose which features to transfer: head and body, proportions, freckles and moles, tan and flush. You can combine one woman's head with another woman's body proportions;",
+        "Adjust body proportions, bounce and skin details, including tone, tan lines, freckles, marks, cellulite, stretch marks and veins;",
+        "Choose any eye colour;",
+        "Save complete character appearances under custom names and load them again;",
+        "Undo changes or use \"Back to normal Lucia\" to restore Lucia's original appearance;",
+        "Lucia keeps her own tattoos. Other women's tattoos, clothing and jewellery are never transferred;",
+        "Compatible with LarpMoreBetter.",
+        "The menu also includes a nude view for adjusting body sliders. It is disabled by default."
+      ],
+      "requirements": [
+        "Vodka 0.9.0 or newer;",
+        "VISE 0.9.7 or newer;",
+        "Exactly game build 1.0.2.1. The mod automatically stays disabled on any other build.",
+        "Important:",
+        "The mod is still experimental;",
+        "Cannot be used together with Modmee Character Editor."
+      ],
+      "installation": [
+        "Close the game;",
+        "Copy soulswapper.asi and the soulswapper folder into Vodka's plugins folder;",
+        "Make sure Vodka's performance overlay does not use F5 or F3;",
+        "Start the game and press F5 to open the mod menu.",
+        "Updating:",
+        "Replace only soulswapper.asi and the soulswapper\\default_people folder;",
+        "The rest of the soulswapper folder contains all your saved data.",
+        "Uninstallation:",
+        "Delete soulswapper.asi."
+      ],
+      "credits": [
+        "Based on Modmee Character Editor 0.41.1 (GPL-3.0);",
+        "Research, layouts and item tables by KLVS and Z-ROX;",
+        "albert79711: LarpMoreBetter support;",
+        "letilav0: VISE SDK headers and wardrobe catalogue;",
+        "ACDevkit: Kerosene wardrobe catalogue.",
+        "License: GPL-3.0-or-later.",
+        "Source code: GitHub ."
+      ]
+    },
+    {
+      "id": "251486",
+      "url": "https://libertycity.net/files/gta-6/251486-no-mans-sea-no-map-limit.html",
+      "name": "No Man's Sea — No Map Limit",
+      "description": "Download No Man's Sea — No Map Limit for GTA 6. No Man&#039;s Sea removes the map limit in single player. Sail, fly, drive or swim as far out to sea as you want: you won&#039;t die and your vehicle won&#039;t break for leaving the map. Features: - Removes the 60-second countdown that kills you outside the ma...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-mans-sea-no-map-limit_1798266450_781676.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-mans-sea-no-map-limit_1798266450_968491.webp"
+      ],
+      "notes": [
+        "No Man's Sea removes the map limit in single player. Sail, fly, drive or swim as far out to sea as you want: you won't die and your vehicle won't break for leaving the map."
+      ],
+      "features": [
+        "- Removes the 60-second countdown that kills you outside the map.",
+        "- Stops your vehicle from losing health for going too far.",
+        "- Always on: no menu, keys or settings.",
+        "- Doesn't change the game's files.",
+        "Good to know:",
+        "- Crashes, bullets and falls still hurt.",
+        "- There's only sea outside the map, no new land.",
+        "- Missions that fail when you go too far still fail.",
+        "- Not for online play."
+      ],
+      "requirements": [
+        "- ViceHook 0.31.0 or newer, or VISE. You only need one."
+      ],
+      "installation": [
+        "1. Close the game.",
+        "2. Open the zip and go into the \"asi\" folder.",
+        "3. Copy NoMansSea.asi into \"mods\" (ViceHook, next to ViceHook.dll) or \"plugins\" (VISE, next to the program you start the game with).",
+        "4. Start the game.",
+        "To remove it, delete NoMansSea.asi and NoMansSea.log.",
+        "Source code (MIT): https://github.com/Victorcin/NoMansSea",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251483",
       "url": "https://libertycity.net/files/gta-6/251483-ppccssxx6-play-playstation-2-games-on.html",
       "name": "PPCCSSXX6 — Play PlayStation 2 Games on In-Game TVs via PCSX2 [VISE]",
