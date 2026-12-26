@@ -1,6 +1,1201 @@
 {
   "rows": [
     {
+      "id": "250770",
+      "url": "https://libertycity.net/files/gta-6/250770-damage-received-modifier-difficulty-mod.html",
+      "name": "Damage Received Modifier (Difficulty Mod)",
+      "description": "Download Damage Received Modifier (Difficulty Mod) for GTA 6. A ViceHook plugin for the PC version of GTA VI. It increases the damage taken, making the game more challenging. Each hit deals additional damage, calculated as a specified percentage of the standard damage: 0% — standard damage; 100% — damage is...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/damage-received-modifier-difficulty-mod_1797963759_415458.webp"
+      ],
+      "notes": [
+        "A ViceHook plugin for the PC version of GTA VI. It increases the damage taken, making the game more challenging.",
+        "Each hit deals additional damage, calculated as a specified percentage of the standard damage:",
+        "0% — standard damage;",
+        "100% — damage is doubled;",
+        "200% — damage is tripled.",
+        "The modifier does not account for certain health changes, such as those occurring during specific story sequences or while under the influence of drugs. Unexpected effects may occur.",
+        "Requirements: ViceHook version 0.28.1 or newer: https://github.com/0x000NULL/vicehook/",
+        "Installation: Copy `DamageReceivedModifier.asi` and `DamageReceivedModifier.ini` into the `mods` folder located next to `ViceHook.dll`. Ensure both files are taken from the same archive.",
+        "To uninstall the mod, simply delete both files."
+      ],
+      "configuration": [
+        "Edit the `DamageReceivedModifier.ini` file:",
+        "`GunshotPercent=200` — damage from gunfire.",
+        "`MeleePercent=50` — damage from melee attacks, melee weapons, and animals.",
+        "`VehiclePercent=100` — damage from vehicle collisions.",
+        "`ExplosionPercent=100` — damage from explosions.",
+        "`FirePercent=50` — damage from fire.",
+        "`FallPercent=100` — damage from falls.",
+        "`ArmorPercent=200` — damage to armor.",
+        "`Enabled=1` — enable the mod; `0` — disable.",
+        "`ModDamageLethal=1` — additional damage can be lethal; `0` — prevents health from dropping below 1 HP.",
+        "`ToggleKey=33` — key to enable/disable the mod (Page Up). • ModDamageLethalKey=34 — toggle lethal damage (Page Down).",
+        "Log=0 — log every hit and death.",
+        "LogSources=0 — log the source signals for damage.",
+        "If the mod causes issues during a mission, press Page Down to disable the additional lethal damage. If that does not help, press Page Up to disable the mod entirely.",
+        "To report a bug, set Log=1 and LogSources=1, reproduce the issue, and submit the ViceHook.log file. It can be found next to ViceHook.dll.",
+        "License: MIT. This mod was created using the ViceHook SDK (MIT) and ScriptHook VI NativeDB (CC BY 4.0). See LICENSE and NOTICE.md for details.",
+        "Not affiliated with Rockstar Games or Take-Two.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251517",
+      "url": "https://libertycity.net/files/gta-6/251517-valoria-gta-vi-real-vehicles-pack.html",
+      "name": "Valoria GTA VI Real Vehicles Pack — rebuilt real-world vehicle pack",
+      "description": "Download Valoria GTA VI Real Vehicles Pack — rebuilt real-world vehicle pack for GTA 6. Valoria Real Vehicles is a community continuation of the original GTA VI Real Vehicles Pack created by Politohh. Version 2.0.0 marks a completely new beginning: instead of the previous 157-vehicle collection, each vehicle is now individually rebu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-gta-vi-real-vehicles-pack-pak_1798279429_230100.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-gta-vi-real-vehicles-pack-pak_1798279429_804067.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-gta-vi-real-vehicles-pack-pak_1798279429_617349.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-gta-vi-real-vehicles-pack-pak_1798279429_445603.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-gta-vi-real-vehicles-pack-pak_1798279429_967917.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-gta-vi-real-vehicles-pack-pak_1798279429_137483.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-gta-vi-real-vehicles-pack-pak_1798279429_654962.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-gta-vi-real-vehicles-pack-pak_1798279429_965553.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-gta-vi-real-vehicles-pack-pak_1798279429_13349.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-gta-vi-real-vehicles-pack-pak_1798279429_605309.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-gta-vi-real-vehicles-pack-pak_1798279429_953036.webp"
+      ],
+      "notes": [
+        "Valoria Real Vehicles is a community continuation of the original GTA VI Real Vehicles Pack created by Politohh. Version 2.0.0 marks a completely new beginning: instead of the previous 157-vehicle collection, each vehicle is now individually rebuilt using GTA VI’s native vehicle systems, with a focus on quality, functionality, and better integration.",
+        "Key Features:",
+        "Each vehicle is individually rebuilt using GTA VI’s native vehicle systems.",
+        "Focused on quality, functionality, and better in-game integration.",
+        "Dedicated Windows installer.",
+        "Pack activation and deactivation tools.",
+        "Uninstallation and backup restoration tools.",
+        "Ongoing compatibility improvements."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1 with an unmodified levels.rpf.",
+        "LARP More Better, VODKA, or SHADDER."
+      ],
+      "installation": [
+        "Download zip.",
+        "Extract the entire ZIP outside your game folder.",
+        "Close the game and your launcher.",
+        "Run install.bat (the Valoria Discord invitation will also open in your browser; joining is optional).",
+        "Select your launcher or type F to manually select its folder.",
+        "Type Y to confirm (if your game is not detected, select the folder containing levels.rpf).",
+        "Launch the game and spawn your desired vehicle."
+      ]
+    },
+    {
+      "id": "251516",
+      "url": "https://libertycity.net/files/gta-6/251516-valoria-christmas-valoria-weather.html",
+      "name": "Valoria Christmas (Valoria Weather) — native snow mod",
+      "description": "Download Valoria Christmas (Valoria Weather) — native snow mod for GTA 6. Valoria Christmas transforms Vice City into a winter landscape with different snow levels, ranging from light powder to an intense blizzard. You can customize the weather in real time with the built-in Valoria Weather menu without needing Menyoo ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_542717.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_220065.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_755799.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_124498.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_955886.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_347438.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_76319.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_651649.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_349213.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_935872.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_633136.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-christmas-valoria-weather-mod_1798279108_814033.webp"
+      ],
+      "notes": [
+        "Valoria Christmas transforms Vice City into a winter landscape with different snow levels, ranging from light powder to an intense blizzard. You can customize the weather in real time with the built-in Valoria Weather menu without needing Menyoo or ReShade.",
+        "Key Features:",
+        "Four customizable weather modes: disable snow, light powder, Christmas snow, and intense blizzard.",
+        "Built-in weather menu accessible with the F12 key.",
+        "Real-time weather modification.",
+        "Native operation in ASI format.",
+        "No need for Menyoo or ReShade.",
+        "Open source project under the GPL license."
+      ],
+      "controls": [
+        "F12 — open the Valoria Weather menu.",
+        "0 — disable snow.",
+        "1 — light powder.",
+        "2 — Christmas snow (default).",
+        "3 — intense blizzard."
+      ],
+      "requirements": [
+        "GTA VI (version 1.0.2.1).",
+        "VODKA Launcher.",
+        "ViceHook 0.14.2.",
+        "Windows 64-bit."
+      ],
+      "installation": [
+        "Download and extract the ZIP archive.",
+        "Install ViceHook if you have not already.",
+        "Open the mods folder of your VODKA launcher.",
+        "Drag the ValoriaNoelNatif.asi file into this folder, next to ViceHook.dll.",
+        "In the VODKA settings, disable Dynamic Weather Fix (you can leave Rain Fix enabled).",
+        "Launch GTA VI in story mode and wait about 30 seconds for the snow to load.",
+        "Notes and Known Limitations:",
+        "Beta version 0.4 is currently in development, and some visual issues such as vegetation flickering may occur.",
+        "Disable other weather mods to avoid conflicts."
+      ]
+    },
+    {
+      "id": "251518",
+      "url": "https://libertycity.net/files/gta-6/251518-forceinput-v2-force-controller-or.html",
+      "name": "ForceInput V2 — force controller or keyboard and mouse input",
+      "description": "Download ForceInput V2 — force controller or keyboard and mouse input for GTA 6. A small plugin for GTA VI on PC for any launcher with the VISE mod loader (VODKA, Vodka Continued, LarpMoreBetter, and others). It cuts the device you are not using so the game stops jumping between controller and keyboard/mouse, eliminating stra...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/forceinput-v2-prinuditelnoe-razdelenie_1798280072_398035.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/forceinput-v2-prinuditelnoe-razdelenie_1798280072_777021.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/forceinput-v2-prinuditelnoe-razdelenie_1798280072_137832.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/forceinput-v2-prinuditelnoe-razdelenie_1798280072_204212.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/forceinput-v2-prinuditelnoe-razdelenie_1798280072_193419.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/forceinput-v2-prinuditelnoe-razdelenie_1798280072_762552.webp"
+      ],
+      "notes": [
+        "A small plugin for GTA VI on PC for any launcher with the VISE mod loader (VODKA, Vodka Continued, LarpMoreBetter, and others). It cuts the device you are not using so the game stops jumping between controller and keyboard/mouse, eliminating stray cursors popping up in the middle of the screen and prompts changing if the desk moves.",
+        "Modes:",
+        "Automatic — the game follows the last device you touched, as without the mod.",
+        "Controller only — the keyboard and the mouse do nothing in the game.",
+        "Keyboard and mouse only — the controller stays connected, but does nothing in the game.",
+        "Key Features:",
+        "Works on its own without editing any file of the game, the launcher, or another mod.",
+        "Unplug, plug back in, and keep playing: the controller is found again and the mode is kept with nothing to restart.",
+        "Detect the controller again if it stopped answering.",
+        "If the controller is unplugged, choose to wait for it or allow the keyboard in the meantime.",
+        "Dead zones for each stick with live position display against drift.",
+        "Supports PlayStation and Xbox controllers, as well as those the launcher reads through SDL.",
+        "20 languages following the language of Windows, or selectable in Options > Language.",
+        "Presets:",
+        "Presets > Save current settings creates a preset with a custom name (on a controller: up and down change the letter, right adds one, left removes one).",
+        "Open a preset to load, replace, rename, copy, export, or delete it.",
+        "Export to the Desktop writes a .forceinput file.",
+        "Copy as text puts it on the clipboard, ready to paste in a chat.",
+        "Import takes the copied text or any .forceinput file in Downloads or on the Desktop.",
+        "Presets are stored in Documents\\ForceInput\\Presets and shared by all your launchers.",
+        "They store the mode, dead zones, unplugged controller behavior, and cursor, F-key, mouse, and notification options (the menu key, language, and menu size stay yours).",
+        "How It Works:",
+        "ForceInput hooks the Windows input functions inside the game's process only and answers \"nothing happened\" for the device that is switched off.",
+        "Keyboard and mouse: raw input, key state, window messages, cursor position.",
+        "PlayStation: HID reports put at rest but still alive (battery, motion), with the Bluetooth checksum redone.",
+        "Xbox: XInput in System32, behind any mod loader's own copy.",
+        "Others: SDL3.",
+        "A key held while switching gets released once so nothing stays stuck."
+      ],
+      "controls": [
+        "F3 (keyboard) / DualSense mute button or hold L3 + R3 (any controller) — open the menu.",
+        "F3 again / same controller button — next mode.",
+        "Arrows / D-pad or left stick — move and change.",
+        "Enter / Esc or A / Cross / B / Circle — select / back.",
+        "While the menu is open, nothing you press reaches the game."
+      ],
+      "requirements": [
+        "Windows 10 or 11, 64-bit.",
+        "A launcher with the VISE mod loader (LarpMoreBetter installs it from its Mods tab > Install VISE).",
+        "VODKA and Vodka Continued also work without VISE.",
+        "Installation (manual):",
+        "Extract the zip into the launcher's folder containing vise_core.dll (for LarpMoreBetter, that is bin).",
+        "The file must end up in plugins\\ForceInput.asi.",
+        "With VODKA or Vodka Continued without VISE, put ForceInput.asi in the mods folder instead.",
+        "LarpMoreBetter can also install it automatically: drop ForceInput.asi onto its Mods tab."
+      ]
+    },
+    {
+      "id": "251515",
+      "url": "https://libertycity.net/files/gta-6/251515-the-ultimate-bank-heist-drillable.html",
+      "name": "The Ultimate Bank Heist — drillable vaults, hacking minigame, and small-bank loot",
+      "description": "Download The Ultimate Bank Heist — drillable vaults, hacking minigame, and small-bank loot for GTA 6. Get a drill, pick a bank, and crack the vault yourself. This mod adds a two-gauge drilling minigame for bank vault doors, the Ghostline Alarm Bypass hacking minigame, and loot in the small-bank vaults that the base game leaves empty. Everything i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-ograblenija_1798278718_247543.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-ograblenija_1798278718_340144.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-ograblenija_1798278718_790300.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-ograblenija_1798278718_425059.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-ograblenija_1798278718_332615.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-ograblenija_1798278718_437868.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-ograblenija_1798278718_424378.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-ograblenija_1798278718_460479.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-ograblenija_1798278718_20713.webp"
+      ],
+      "notes": [
+        "Get a drill, pick a bank, and crack the vault yourself. This mod adds a two-gauge drilling minigame for bank vault doors, the Ghostline Alarm Bypass hacking minigame, and loot in the small-bank vaults that the base game leaves empty. Everything is configurable inside the VISE submenus, with automatic keyboard and controller support across five languages.",
+        "Key Features:",
+        "Drillable vault doors: eight mapped bank vaults, plus other bank vault doors detected by their model.",
+        "Two-gauge drilling minigame: use both triggers or keys to hold the right pressure while target levels shift every few seconds (overheating resets your progress and may trip the alarm).",
+        "Ghostline Alarm Bypass: an original hacking minigame offered after destroying CCTV footage, at indoor bank server racks, or in security rooms marked in the menu (9 rotating levels, 3 per run by default, configurable from 1 to 9, plus a practice option).",
+        "Winning Ghostline Alarm Bypass suppresses alarms and wanted stars until 30 seconds after you leave the bank, when the native police search area activates unless a witness reports you first; offers stay active so you can retry if interrupted.",
+        "Drill and charges: collect them at Yasmani’s Smoke Shop, where additional charges cost $5,000 each by default (paid directly from your BuckMe bank account); your first drill comes with one free charge.",
+        "Early access option: enable «Drill vaults before Chapter 3» to get your gear at the Fast Cash pawn shop instead.",
+        "Stand clear after cracking the vault and the door opens.",
+        "Difficulty presets: Easy, Normal, and Hard.",
+        "Multi-language support: English, French, Spanish, German, and Italian, selectable at the top of the VISE menu or during installation (with editable language files).",
+        "In-game VISE settings: language, drill time, bypass levels, security room markers, alarm chance, wanted level, charge price, loot amounts, and more.",
+        "Smart input and rebindable controls: keyboard/mouse and controller prompts switch automatically, and every control can be rebound.",
+        "What Changes in Small Banks:",
+        "Cash cart: stacks of marked bills are placed on the cart (8 by default, configurable from 0 to 16).",
+        "Safe deposit boxes: shoot a box open to see what is inside (by default, 85% of boxes hold one or two items: marked bills, loose cash, or jewellery; configurable from 0 to 100%).",
+        "Normal looting: pick up and bag loot using the game’s own system (the mod adds no prompt and pays no money directly).",
+        "Loot settings apply to vaults opened after you change them; big banks keep their own loot.",
+        "Controls (Keyboard):",
+        "F — start drilling / buy / accept alarm bypass.",
+        "O (hold) — left gauge.",
+        "P (hold) — right gauge.",
+        "X (hold 1s) — stop / decline alarm bypass.",
+        "Controls (Controller):",
+        "Y / Triangle — start drilling / buy / accept alarm bypass.",
+        "L2 (hold) — left gauge.",
+        "R2 (hold) — right gauge.",
+        "B / Circle (hold 1s) — stop / decline alarm bypass.",
+        "All controls can be changed in the VISE menu."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 on PC with VODKA.",
+        "VISE 0.9.8 or newer (the installer includes VISE 0.9.10; the description also mentions installing or upgrading to version 1.0.0).",
+        "Single player only.",
+        "Installation — Option 1 (Installer, recommended):",
+        "Close the game and the runner.",
+        "Unzip the whole download into its own folder (do not run it from inside the zip).",
+        "Double-click install.cmd and select your language in the drop-down menu.",
+        "Wait for the installer to search your drives for runner folders (this can take a few minutes), then pick your folder from the list or click Browse… to select it manually.",
+        "If both options are available, choose Mod only (if you already have VISE) or VISE 0.9.10 and the mod (if VISE is missing, incomplete, or out of date).",
+        "Click Install, confirm, and start the game.",
+        "Installation — Option 2 (Manual, only if VISE 0.9.8+ is already installed):",
+        "Unzip the download.",
+        "Copy the contents of the mod’s scripts folder into the scripts folder in your runner folder, keeping the lib subfolder as it is."
+      ]
+    },
+    {
+      "id": "251514",
+      "url": "https://libertycity.net/files/gta-6/251514-glass-car-screen-working-dashboard.html",
+      "name": "Glass Car Screen — working dashboard touchscreen for cars",
+      "description": "Download Glass Car Screen — working dashboard touchscreen for cars for GTA 6. This mod adds a real, working touchscreen to the dashboards of select cars in GTA VI, featuring apps, maps, live TV and radio, and vehicle controls. It is a separate add-on and does not replace any game or build files. Key Features: Apps: YouTube...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glass-car-screen-rabochijj-sensornyjj_1798278128_814318.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glass-car-screen-rabochijj-sensornyjj_1798278128_679930.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glass-car-screen-rabochijj-sensornyjj_1798278128_876131.webp"
+      ],
+      "notes": [
+        "This mod adds a real, working touchscreen to the dashboards of select cars in GTA VI, featuring apps, maps, live TV and radio, and vehicle controls. It is a separate add-on and does not replace any game or build files.",
+        "Key Features:",
+        "Apps: YouTube, Spotify, and a full web browser playing through the car's speakers.",
+        "Maps: the game's own streets, shops, and buildings, with your route, saved places, and the speed limit.",
+        "Live TV and radio: the game's own channels and stations, with station logos and song names.",
+        "Split screen: up to four apps at once.",
+        "Car controls: doors, windows, bonnet, boot, locks, mirrors, lights, and wipers.",
+        "Custom dash cluster: move, resize, add, or remove everything on it.",
+        "Make it yours: supports skins and your own apps.",
+        "Supported cars: Benefactor Dubsta, Obey Animus, Benefactor Schafter S, and Enus Paragon.",
+        "Your settings and logins are stored in %LOCALAPPDATA%\\Glass car screen — never share that folder."
+      ],
+      "controls": [
+        "F2 or LB + RB on a controller — look at the screen.",
+        "Hold F2 or LB + RB — turn the screen off or on."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 on Windows 10 or 11.",
+        "Microsoft Edge, Chrome, or another Chromium browser.",
+        "VISE 0.9.10 or newer, or LarpMoreBetter 0.8.1.",
+        "Installation with VISE (any build it supports):",
+        "Close the game and install VISE for Windows so its files go beside your build's own .exe.",
+        "Unzip glass-car-screen-0.34.1-VISE.zip.",
+        "Put the plugins and car-screen folders in that same folder, merging plugins when prompted by Windows.",
+        "Installation with LarpMoreBetter 0.8.1:",
+        "Close the game and unzip glass-car-screen-0.34.1-LarpMoreBetter.zip.",
+        "Put the mods and car-screen folders beside larp-launcher.exe, merging mods when prompted by Windows.",
+        "First Launch:",
+        "To use YouTube, Spotify, and other services with your account, open Open car screen in the car-screen folder and sign in before starting the game.",
+        "Start the game, get in one of the four supported cars, and start the engine.",
+        "Press F2 or LB + RB on a controller to look at the screen.",
+        "Updating and Removal:",
+        "To update, close the game and copy the new files over the old ones (your settings, logins, and skins stay).",
+        "To remove, delete car_screen.* and car-screen.json in plugins (or mods), and delete the car-screen folder."
+      ]
+    },
+    {
+      "id": "251512",
+      "url": "https://libertycity.net/files/gta-6/251512-rec-record-video-with-your-in-game-phone.html",
+      "name": "REC — record video with your in-game phone",
+      "description": "Download REC — record video with your in-game phone for GTA 6. The GTA VI phone can only take photos, and REC adds video recording to it. Open the camera, press a button to start recording, and press again to save your video. For offline story mode only; no game files are included or modified. Key Features: ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rec-zapis-video-na-vnutriigrovojj_1798277722_491434.webp"
+      ],
+      "notes": [
+        "The GTA VI phone can only take photos, and REC adds video recording to it. Open the camera, press a button to start recording, and press again to save your video. For offline story mode only; no game files are included or modified.",
+        "Key Features:",
+        "Vertical video (1080 x 1920), ready to share, or square format.",
+        "Game sound only: never captures your microphone or other programs.",
+        "Color correction when playing in HDR.",
+        "REC indicator and timer appear on screen, but never in the recorded video.",
+        "French and English support with configurable button and key.",
+        "Saves videos to your Videos > REC folder.",
+        "The viewfinder and game subtitles may appear in the image.",
+        "In vertical selfie mode, your face may be cut off.",
+        "10 minutes maximum per video.",
+        "Tested only with an NVIDIA card in 1440p HDR."
+      ],
+      "controls": [
+        "X / square in the phone camera (keyboard: K) — start or stop recording."
+      ],
+      "requirements": [
+        "Offline story mode only."
+      ],
+      "installation": [
+        "Close the game.",
+        "Put rec.asi in your plugins folder.",
+        "Put the scripts/rec folder in mods/scripts.",
+        "Launch the game."
+      ]
+    },
+    {
+      "id": "251513",
+      "url": "https://libertycity.net/files/gta-6/251513-sit-anywhere-sit-on-sofas-chairs.html",
+      "name": "Sit Anywhere — sit on sofas, chairs, benches, and walls",
+      "description": "Download Sit Anywhere — sit on sofas, chairs, benches, and walls for GTA 6. This mod lets you sit almost anywhere: sofas, chairs, benches, stools, low walls, and even on the ground when there is nothing nearby. It detects the furniture in front of you, finds the seat and backrest, and sits you down facing the right way. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sit-anywhere-vozmozhnost-sidet-na_1798277867_131723.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sit-anywhere-vozmozhnost-sidet-na_1798277867_604158.webp"
+      ],
+      "notes": [
+        "This mod lets you sit almost anywhere: sofas, chairs, benches, stools, low walls, and even on the ground when there is nothing nearby. It detects the furniture in front of you, finds the seat and backrest, and sits you down facing the right way. For offline story mode only; no game files are included or modified.",
+        "Key Features:",
+        "Automatically detects the seat and backrest of furniture in front of you and faces you the right way.",
+        "Sit on the ground if no suitable surface is nearby.",
+        "Several poses: crossed legs, phone, glass, cigarette, reading, and more.",
+        "Adjustable position using the numpad.",
+        "Gamepad and keyboard support, with French and English languages.",
+        "The first time, the character may shift a little while finding their spot.",
+        "Sitting on the edge of a drop is experimental."
+      ],
+      "controls": [
+        "Hold right arrow / D-pad right (keyboard: * on the numpad) — sit down or stand up.",
+        "Short press once seated (keyboard: / on the numpad) — switch to another pose.",
+        "Numpad keys — adjust position."
+      ],
+      "requirements": [
+        "Offline story mode only."
+      ],
+      "installation": [
+        "Close the game.",
+        "Put the scripts folder in your mods folder.",
+        "Launch the game."
+      ]
+    },
+    {
+      "id": "251507",
+      "url": "https://libertycity.net/files/gta-6/251507-afterdeath-afterdeath-and-manual-respawn.html",
+      "name": "Afterdeath — afterdeath and manual respawn",
+      "description": "Download Afterdeath — afterdeath and manual respawn for GTA 6. The Afterdeath modification expands the standard character death mechanic by introducing dedicated afterdeath functionality along with a manual respawn option. Instead of being immediately pulled into the default automatic recovery flow, the mod ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/afterdeath-rezhim-posle-smerti-i_1798276641_679433.webp"
+      ],
+      "notes": [
+        "The Afterdeath modification expands the standard character death mechanic by introducing dedicated afterdeath functionality along with a manual respawn option. Instead of being immediately pulled into the default automatic recovery flow, the mod gives you greater control over what happens when your character goes down. This makes gameplay feel more flexible, letting you stay in the scene after a shootout or crash and decide exactly when you are ready to jump back into the action.",
+        "Key Features:",
+        "Afterdeath functionality that alters how the game behaves following your character's death.",
+        "Manual respawn option, allowing you to trigger your return to the game world on your own terms."
+      ],
+      "installation": [
+        "Download the archive and extract the mod file.",
+        "Place the mod file directly into your game's scripts folder (script folder).",
+        "Launch the game for the changes to take effect."
+      ]
+    },
+    {
+      "id": "251508",
+      "url": "https://libertycity.net/files/gta-6/251508-bmw-m3-touring.html",
+      "name": "BMW M3 Touring",
+      "description": "Download BMW M3 Touring for GTA 6. This modification brings the BMW M3 CS Touring performance wagon to GTA VI, blending cleanly into the game&#039;s vehicle lineup. It features detailed custom lighting, clean paint and glass finishes, and fully working doors and tailgate. To keep the i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-m3-touring_1798277086_232638.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-m3-touring_1798277086_69524.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-m3-touring_1798277086_482227.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-m3-touring_1798277086_53154.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-m3-touring_1798277086_618947.webp"
+      ],
+      "notes": [
+        "This modification brings the BMW M3 CS Touring performance wagon to GTA VI, blending cleanly into the game's vehicle lineup. It features detailed custom lighting, clean paint and glass finishes, and fully working doors and tailgate. To keep the integration smooth and faithful to the game's atmosphere, the wheels, interior, and engine sound are sourced directly from the base game.",
+        "Key Features:",
+        "Custom headlights, tail lights, and daytime running lights (DRLs).",
+        "Clean paint and glass textures.",
+        "Working doors and tailgate.",
+        "Wheels, interior, and engine sound are from the vanilla game.",
+        "Convenient installer with automatic backup and uninstall support.",
+        "Includes files for mod loaders that read patches.txt."
+      ]
+    },
+    {
+      "id": "251511",
+      "url": "https://libertycity.net/files/gta-6/251511-dress-to-kill-steal-npc-outfits.html",
+      "name": "Dress to Kill — steal NPC outfits",
+      "description": "Download Dress to Kill — steal NPC outfits for GTA 6. This mod lets you knock someone out (or worse), approach the body, and hold a button to kneel down, search them, and leave with all their clothes while they end up in their underwear. For offline story mode only; no game files are included or mod...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dress-to-kill-krazha-odezhdy-u-npc_1798277553_185991.webp"
+      ],
+      "notes": [
+        "This mod lets you knock someone out (or worse), approach the body, and hold a button to kneel down, search them, and leave with all their clothes while they end up in their underwear. For offline story mode only; no game files are included or modified.",
+        "Key Features:",
+        "Full outfit stealing: top, bottom, shoes, hat, glasses, gloves, vest, and more.",
+        "In-game animation with no menu.",
+        "Works with Jason (men's outfits) and Lucia (women's outfits).",
+        "Switch back to your own clothes whenever you want.",
+        "Automatic saves are made with your real clothes.",
+        "French and English support with adjustable controller button and keyboard key.",
+        "Take your clothes back before saving from the pause menu.",
+        "Some NPCs stay dressed when you take their outfit.",
+        "Police officers do not mistake you for one of their own."
+      ],
+      "controls": [
+        "Hold left D-pad or Page Up near a body — search the NPC and steal their outfit.",
+        "Hold left D-pad or Page Up for 1.5 seconds with no body nearby — take your own clothes back."
+      ],
+      "configuration": [
+        "Configuration file is located at scripts/dress-to-kill/config.ini."
+      ],
+      "requirements": [
+        "ViceHook 0.29.2 or newer with Lua support.",
+        "Offline story mode only."
+      ],
+      "installation": [
+        "Install ViceHook 0.29.2 or newer with its Lua support.",
+        "Put the scripts folder from the zip into your mods folder.",
+        "Restart the game."
+      ]
+    },
+    {
+      "id": "251510",
+      "url": "https://libertycity.net/files/gta-6/251510-campfire-tents-lucia-sleeping-outdoors.html",
+      "name": "Campfire – Tents, Lucia & Sleeping Outdoors",
+      "description": "Download Campfire – Tents, Lucia & Sleeping Outdoors for GTA 6. This mod lets you place a campfire wherever you want, pitch a tent, bring Lucia over (or Jason if you play as Lucia), and sleep until morning. For offline story mode only; no game files are included or modified. Key Features: 8 different fires wi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/campfire-koster-palatki-ljusija-i_1798277365_877305.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/campfire-koster-palatki-ljusija-i_1798277365_431764.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/campfire-koster-palatki-ljusija-i_1798277365_620105.webp"
+      ],
+      "notes": [
+        "This mod lets you place a campfire wherever you want, pitch a tent, bring Lucia over (or Jason if you play as Lucia), and sleep until morning. For offline story mode only; no game files are included or modified.",
+        "Key Features:",
+        "8 different fires with adjustable flames and flickering light.",
+        "Small and large tent options.",
+        "Sit facing the fire with actions such as cigarette, drink, phone, yoga, and more.",
+        "Lucia comes to sit next to you (or Jason if you play as Lucia).",
+        "Sleep near the tent until 6 a.m.",
+        "French and English support with adjustable keys.",
+        "Controls (keyboard only):",
+        "Numpad 0 — light / remove the fire.",
+        "Page Down — change fire, or change pose once seated.",
+        "Home — flame size.",
+        "End — sit down / stand up.",
+        "Delete — tents.",
+        "Numpad + — Lucia.",
+        "Numpad — — sleep.",
+        "Flames do not burn anything and do not spread.",
+        "The campsite is not saved."
+      ],
+      "requirements": [
+        "Offline story mode only."
+      ],
+      "installation": [
+        "Close the game.",
+        "Put the scripts folder in your mods folder.",
+        "Launch the game."
+      ]
+    },
+    {
+      "id": "251505",
+      "url": "https://libertycity.net/files/gta-6/251505-tattoo-studio-v1-2-1-custom-tattoo.html",
+      "name": "Tattoo Studio (v1.2.1) — custom tattoo editor for characters",
+      "description": "Download Tattoo Studio (v1.2.1) — custom tattoo editor for characters for GTA 6. Tattoo Studio lets you put your own pictures on Lucia, Jason, and other characters in GTA VI as real tattoos. You can import a PNG image, click the body to place it in place of one of the game&#039;s own tattoos, or edit existing game tattoos. The int...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio-v1-2-1-redaktor_1798276272_669792.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio-v1-2-1-redaktor_1798276272_827935.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio-v1-2-1-redaktor_1798276272_686640.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio-v1-2-1-redaktor_1798276272_199103.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio-v1-2-1-redaktor_1798276272_682924.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio-v1-2-1-redaktor_1798276272_834694.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio-v1-2-1-redaktor_1798276272_650945.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio-v1-2-1-redaktor_1798276272_239962.webp"
+      ],
+      "notes": [
+        "Tattoo Studio lets you put your own pictures on Lucia, Jason, and other characters in GTA VI as real tattoos. You can import a PNG image, click the body to place it in place of one of the game's own tattoos, or edit existing game tattoos. The interface works in English and Brazilian Portuguese.",
+        "Key Features:",
+        "Tattoos follow the skin: designs bend around arms and legs, over the shoulder, and across the waist, with options to roll around a limb or press flat.",
+        "Edit game tattoos: Edit a game tattoo turns an existing tattoo into a design you can move, resize, turn, or fade (the app tells you which few cannot be edited).",
+        "Other people: alongside Lucia and Jason, you can work on 602 adults from the game with their own bodies, heads, and clothes.",
+        "Merging: Merge tattoos combines up to ten designs to count as one, useful for characters who wear a lot.",
+        "Projects: save tattoos on a body under a name and start or resume them via My projects in the menu.",
+        "Undoing changes: Reset tattoos restores the game's own tattoos while keeping your designs inside the app.",
+        "Controls and Usage:",
+        "Choose Lucia, Jason, or Other people in the menu.",
+        "Press Import a PNG and pick a picture with a transparent background.",
+        "Click the body where it should go, drag to move it, and adjust size, turn, and ink strength.",
+        "Under Replaces, pick the game tattoo it takes the place of.",
+        "Close the game and press Put in game (with Modmee, you can put it on your character right away).",
+        "To equip it later, press F5 in the game and go to Wardrobe > Tattoos, or buy it under the replaced tattoo's name in a tattoo parlour if you do not use Modmee."
+      ],
+      "requirements": [
+        "Windows 11 (Windows 10 requires Microsoft Edge WebView2 and is untested).",
+        "About 2 GB of free space for data the app reads from your game.",
+        "GTA VI build 1.0.2.1 on PC with mods switched on and a mod loader in the mods folder: vicerpf (vicerpf_mods.dll, installable via Vice City Studio) or the one bundled with Leonida Outfitters.",
+        "Vice City Studio (Tattoo Studio uses its tools to read and pack game files).",
+        "Optional: Modmee (requires VISE) to wear any tattoo and apply them directly from the app.",
+        "Made on Vodka 0.9.2 (other launchers are untested)."
+      ],
+      "installation": [
+        "Download Tattoo Studio Setup 1.2.1.exe from the releases and run it (Windows may warn about an unknown publisher because the installer is not signed).",
+        "Select your GTA 6 folder, your port's folder (the one containing mods), and your Vice City Studio folder.",
+        "Start Tattoo Studio: the first launch reads tattoos, bodies, and people from your game and can take up to 20 minutes; subsequent launches open in seconds.",
+        "A standalone zip archive is also available: extract it into its own folder and select the three folders when it starts."
+      ]
+    },
+    {
+      "id": "251506",
+      "url": "https://libertycity.net/files/gta-6/251506-honda-civic-type-r-fl5-wide-body-sugoi.html",
+      "name": "Honda Civic Type R FL5 Wide Body (Sugoi)",
+      "description": "Download Honda Civic Type R FL5 Wide Body (Sugoi) for GTA 6. This mod replaces the Sugoi car in GTA VI with a Honda Civic Type R FL5 widebody, including the body, interior, and engine bay. Key Features: FL5 widebody body with wide fenders, plus red Honda logo and TYPE R badge. FL5 interior: steering wheel,...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/honda-civic-type-r-fl5-wide-body-sugoi_1798276448_307626.webp"
+      ],
+      "notes": [
+        "This mod replaces the Sugoi car in GTA VI with a Honda Civic Type R FL5 widebody, including the body, interior, and engine bay.",
+        "Key Features:",
+        "FL5 widebody body with wide fenders, plus red Honda logo and TYPE R badge.",
+        "FL5 interior: steering wheel, console, buttons, pedals, seats, and center screen.",
+        "FL5 engine bay with red engine cover.",
+        "All 4 doors, hood, and trunk open.",
+        "Change color and apply customization parts at the mod shop, including the FL5 rear spoiler (spoiler_01).",
+        "Spawn name: sugoi."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 (LoserWays / VODKA / LARP).",
+        "levels.rpf file size of exactly 76,155,065,056 bytes (if it does not match, the installer will stop on its own without making any changes)."
+      ],
+      "installation": [
+        "If you have previously installed another mod that replaces the Sugoi, remove it first.",
+        "Close the game and launcher.",
+        "Extract the zip file (do not run the installer from inside the zip file).",
+        "Double-click 1-Install.cmd; the installer will find the game folder automatically.",
+        "Wait until it says installation is complete.",
+        "Launch the game and spawn the sugoi car.",
+        "Uninstallation:",
+        "Close the game and launcher, then double-click 2-Uninstall.cmd.",
+        "Notes and Known Limitations:",
+        "The car comes without a rear spoiler; you must add it yourself at the mod shop.",
+        "Gauge needles and numbers on the dashboard are static images.",
+        "Wheels, brakes, and suspension are from the original game.",
+        "Some customization parts may not fit flush against the body.",
+        "All Sugoi cars in the city will change as well.",
+        "If using the C43 (Schafter S) mod as well: install C43 first, then install FL5; when uninstalling, uninstall FL5 first.",
+        "Do not delete the %LOCALAPPDATA%\\FL5-Sugoi-Mod folder because it is needed for uninstalling."
+      ]
+    },
+    {
+      "id": "251504",
+      "url": "https://libertycity.net/files/gta-6/251504-87-football-shirts-shop-for-jason-and.html",
+      "name": "87 Football Shirts Shop for Jason and Lucia — football shirt shop in Endzone",
+      "description": "Download 87 Football Shirts Shop for Jason and Lucia — football shirt shop in Endzone for GTA 6. This mod adds a football shirt shop inside the four Endzone stores in Vice City. You pick a shirt from the rack, see it on your character&#039;s body, buy it, and it stays with you, while the original Endzone clothes remain for sale. Key Features: 87 ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_246190.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_317724.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_506125.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_910475.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_293866.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_473679.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_834123.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_921917.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_904734.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_793344.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_961297.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_201322.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_979426.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/87-football-shirts-shop-for-jason-and_1798275874_133753.webp"
+      ],
+      "notes": [
+        "This mod adds a football shirt shop inside the four Endzone stores in Vice City. You pick a shirt from the rack, see it on your character's body, buy it, and it stays with you, while the original Endzone clothes remain for sale.",
+        "Key Features:",
+        "87 shirts: home and away kits for 39 teams from Brazil's Series A and B, 3 for Brazil, and 6 for the house (Valenza, Vasco, and Joinville).",
+        "For Jason and Lucia; Lucia has three cuts: tied, fitted, and loose.",
+        "Try on instantly: the shirt appears on the body before you buy.",
+        "Shirts on the racks of the four Endzone stores, marked with a map icon (two in Ocean Beach including one in the mall, one in Washington Beach, and one Downtown).",
+        "Buy with in-game money at US$ 150 each.",
+        "Gift option: Jason can buy for Lucia and Lucia for Jason.",
+        "Original Endzone clothes are still for sale.",
+        "If a shirt looks blurry, be patient: the game loads a lightweight version first and then the sharp one (with little free memory on the PC this takes longer, so pause on the shirt for a few seconds and close other programs before playing).",
+        "With the mod installed, do not delete valenza-store.dll or turn off «Native mods», otherwise the game will not open.",
+        "Do not delete the «valenza-store-originais» folder located in the game folder.",
+        "Uninstall before updating the game or VODKA."
+      ],
+      "controls": [
+        "F — open the shop in front of the shirts.",
+        "W, A, S, D — choose.",
+        "Enter — buy, wear, or take off.",
+        "Tab — change the cut (Lucia).",
+        "J and L — rotate the character.",
+        "P — buy as a gift.",
+        "R — exit."
+      ],
+      "requirements": [
+        "PC only, GTA VI 1.0.2.1 running through VODKA (does not work on PS5 or Xbox).",
+        "VISE 0.9.10 installed and «Native mods» enabled in the VODKA launcher.",
+        "Original game files (if another mod has already changed data.rpf, packs.rpf, script.rpf, or decorations_3_3.ttpf, the installer warns you and does not touch anything).",
+        "About 7 GB of free space on the game drive."
+      ],
+      "installation": [
+        "Close the game before starting.",
+        "Extract the .zip to any folder and keep that folder, as the uninstaller is inside it.",
+        "Open «Instalar Valenza Store.bat» and, if prompted, choose the VODKA folder and the game folder (it takes a few minutes).",
+        "Open the game and go to an Endzone store: two in Ocean Beach (one in the mall), one in Washington Beach, and one Downtown.",
+        "Stop in front of the football shirts and press F.",
+        "Uninstallation:",
+        "In the game, take the Valenza Store shirt off the character and save.",
+        "Close the game and open «Desinstalar Valenza Store.bat»."
+      ]
+    },
+    {
+      "id": "251503",
+      "url": "https://libertycity.net/files/gta-6/251503-camroll-working-camera-and-photo.html",
+      "name": "CamRoll — working camera and photo gallery app",
+      "description": "Download CamRoll — working camera and photo gallery app for GTA 6. The handheld camera in GTA VI does not keep the pictures you take with it, and CamRoll changes that. Press the shutter to capture a real photo saved to a dedicated Vice City themed app on your in-game phone. Key Features: Takes real photos with t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/camroll-rabochaja-kamera-i-fotogalereja_1798275628_14393.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/camroll-rabochaja-kamera-i-fotogalereja_1798275628_936684.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/camroll-rabochaja-kamera-i-fotogalereja_1798275628_817781.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/camroll-rabochaja-kamera-i-fotogalereja_1798275628_843092.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/camroll-rabochaja-kamera-i-fotogalereja_1798275628_849081.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/camroll-rabochaja-kamera-i-fotogalereja_1798275628_362396.webp"
+      ],
+      "notes": [
+        "The handheld camera in GTA VI does not keep the pictures you take with it, and CamRoll changes that. Press the shutter to capture a real photo saved to a dedicated Vice City themed app on your in-game phone.",
+        "Key Features:",
+        "Takes real photos with the handheld camera, complete with a shutter click and flash.",
+        "Captures directly from your game window for much sharper photos than the stock 960 x 536 resolution (for example, 1574 x 886 at 1920 x 1080 and 2099 x 1181 at 2560 x 1440).",
+        "Keeps button prompts, the camera icon, and the viewfinder overlay out of your photos.",
+        "Two ways to aim: keep the game's normal viewfinder and filter, or get a clear view with no filter.",
+        "CamRoll phone app with a gator icon, neon sunset theme, and GTA VI style lettering.",
+        "Browse, enlarge, and delete photos directly on the phone's screen in your character's hand.",
+        "Bypasses the stock 32-photo phone gallery limit with an album limited only by disk space.",
+        "Move photos already saved in the phone's own gallery into CamRoll.",
+        "Optional PC export to Pictures > GTA VI Photos (asks first on initial use and saves nothing unless you agree)."
+      ],
+      "controls": [
+        "Aim with the camera's filter: left trigger halfway (controller) / not available (mouse).",
+        "Aim with no filter: left trigger all the way (controller) / right mouse button (mouse).",
+        "Take the photo: right trigger (controller) / left mouse button (mouse).",
+        "Open CamRoll: CamRoll app on the phone (controller) / CamRoll app on the phone or B (keyboard).",
+        "Previous / next photo: D-pad left / right (controller) / Left / Right arrows (keyboard).",
+        "Larger / smaller: Y (controller) / Z (keyboard).",
+        "Delete: X twice (controller) / Delete (keyboard).",
+        "Back / close: B (controller) / Backspace (keyboard).",
+        "Pressing B on the keyboard opens the gallery full screen without the phone."
+      ],
+      "configuration": [
+        "Press Insert or F4 to open the VISE menu, then go to Lua mods > Camera Gallery.",
+        "Open / Close Gallery — opens your photos without the phone.",
+        "Take a Photo — takes a photo of what is on screen at the game's own 960 x 536 size.",
+        "Move Phone Photos — moves photos from the phone's own gallery into CamRoll.",
+        "Flash and Sound — turns the flash and shutter click on or off.",
+        "Clean Photos — keeps the viewfinder look, prompts, and icon out of photos.",
+        "Full Press Clears Filter — turns the clear view on a full trigger pull on or off.",
+        "Save to PC — turns copies in Pictures > GTA VI Photos on or off."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1 running on VODKA (tested on 0.9.2).",
+        "VISE (made and tested with 0.9.10).",
+        "Windows 10 or 11.",
+        "The handheld camera in your character's inventory.",
+        "Story mode only (do not use online)."
+      ],
+      "installation": [
+        "Close the game completely.",
+        "Download the CamRoll zip and extract it.",
+        "Drag the scripts and plugins folders from the download into the scripts and plugins folders for VODKA, merging folders when prompted.",
+        "Start the game and load story mode — the CamRoll app should appear on your phone.",
+        "To update, close the game and copy the new files over the old ones (your photos and settings are kept).",
+        "Notes and Troubleshooting:",
+        "Turn off VODKA's performance panel before taking photos (press F9 until it is gone), along with anything else drawn over the game.",
+        "The brief widening of the view when taking a photo is normal; edges are trimmed afterward to remove on-screen text.",
+        "New photos go to CamRoll rather than the phone's own gallery; deleting in CamRoll is permanent, though copies already saved to your PC stay there.",
+        "Tested at 2560 x 1440 (4K and HDR have not been tested yet).",
+        "CamRoll missing on the phone: check file locations, wait a few seconds after loading in, and press B on the keyboard or open it from the VISE menu if needed.",
+        "Small or blurry photos: make sure camroll_files.asi is in the plugins folder and restart the game.",
+        "Text in photos: turn on Clean Photos in the menu and press F9 to hide VODKA's panel.",
+        "Phone gallery full message: choose Move Phone Photos in the menu.",
+        "Nothing saving to PC: turn on Save to PC in the menu and check Pictures > GTA VI Photos.",
+        "If issues persist, share your VODKA and VISE versions, resolution, and the logs at %LOCALAPPDATA%\\VODKA\\vise.log and %LOCALAPPDATA%\\VODKA\\scripts\\camera_gallery\\companion.log."
+      ]
+    },
+    {
+      "id": "251499",
+      "url": "https://libertycity.net/files/gta-6/251499-powells-construction-and-lumber-hauling.html",
+      "name": "Powell’s Construction and Lumber — hauling jobs and owning your own company",
+      "description": "Download Powell’s Construction and Lumber — hauling jobs and owning your own company for GTA 6. This mod adds a full hauling career at Powell’s Construction &amp; Lumber Supply to GTA VI story mode, letting you work your way up from pickup runs via your phone to buying the warehouse and running the entire business. All money moves through BuckM...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_743982.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_46241.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_576408.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_127482.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_176256.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_799863.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_489146.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_371582.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_716448.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_482559.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_888284.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_470857.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_920558.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/powells-construction-and-lumber-rabota_1798274803_242069.webp"
+      ],
+      "notes": [
+        "This mod adds a full hauling career at Powell’s Construction & Lumber Supply to GTA VI story mode, letting you work your way up from pickup runs via your phone to buying the warehouse and running the entire business. All money moves through BuckMe with no hotkeys and no screen clutter.",
+        "Key Features:",
+        "A Powell’s app on your in-game phone with a load board, delivery sheet, GPS, and pay tracking.",
+        "46 building sites featuring single drops and multi-drops of up to 5 stops.",
+        "Job-matched vehicles: vans and small trucks for houses, flatbeds and big rigs for large sites.",
+        "Includes pickups, vans, flatbeds, tippers, cement mixers, trailers, and big rigs.",
+        "Visible materials on the truck and chains you put on and take off yourself.",
+        "A foreman and crew at the sites who unload your truck and check the load.",
+        "Photo proof: take a picture with your phone and the app verifies it.",
+        "Heavy goods hauling (bulldozers, telehandlers, and mixers on a trailer) unlocks after 15 drops.",
+        "Milestones with cash bonuses.",
+        "Your Own Company:",
+        "Buy the warehouse for $350,000 and manage operations from the office computer.",
+        "Hire staff (each with their own CV) and send them out on loads.",
+        "Track your drivers on a live map.",
+        "Buy more trucks, each with its own parking space in the yard.",
+        "Have a driver escort your load in front with lights on or follow you as a convoy.",
+        "Contracts with five building firms.",
+        "Emails, a company rating, past loads history, and weekly figures.",
+        "All money goes in and out of BuckMe.",
+        "Do not place this mod in your GTA game files or in the mods folder.",
+        "If the mod is not showing up, look for a file called vise.log next to the packages folder — if it is missing, VISE is not working yet."
+      ],
+      "requirements": [
+        "VISE 0.9.7.",
+        "Tested on VODKA through AmericasLauncher.",
+        "Story mode only."
+      ],
+      "installation": [
+        "Install VISE 0.9.7 first, start the game once, then close it.",
+        "Open the folder containing your launcher’s .exe file (vodka.exe for VODKA, or the .exe of whichever other launcher you use).",
+        "Open the packages folder; if it is missing, create a new folder named packages (all lower case).",
+        "Open the zip archive and drag the entire powells_construction folder into packages.",
+        "Verify the structure: packages/powells_construction must contain assets, scripts, and vise.mod.json.",
+        "Start the game from your launcher — the Powell’s app will appear on your phone."
+      ]
+    },
+    {
+      "id": "251501",
+      "url": "https://libertycity.net/files/gta-6/251501-faths-shockwave-rebuilt-explosion.html",
+      "name": "Fath’s Shockwave — rebuilt explosion visual effects",
+      "description": "Download Fath’s Shockwave — rebuilt explosion visual effects for GTA 6. Fath’s Shockwave rebuilds how explosions look: instead of glowing bright orange and vanishing, the fire burns down into thick black smoke that bursts out of the middle of the blast, spreads, and drifts away before fading. It only uses effects tha...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-shockwave-pererabotka-vizualnykh_1798275270_818500.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-shockwave-pererabotka-vizualnykh_1798275270_954828.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-shockwave-pererabotka-vizualnykh_1798275270_249478.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-shockwave-pererabotka-vizualnykh_1798275270_666347.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-shockwave-pererabotka-vizualnykh_1798275270_812847.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-shockwave-pererabotka-vizualnykh_1798275270_483984.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-shockwave-pererabotka-vizualnykh_1798275270_959843.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-shockwave-pererabotka-vizualnykh_1798275270_519385.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-shockwave-pererabotka-vizualnykh_1798275270_387068.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/faths-shockwave-pererabotka-vizualnykh_1798275270_945459.webp"
+      ],
+      "notes": [
+        "Fath’s Shockwave rebuilds how explosions look: instead of glowing bright orange and vanishing, the fire burns down into thick black smoke that bursts out of the middle of the blast, spreads, and drifts away before fading. It only uses effects that are already in the game without replacing any files.",
+        "Key Features:",
+        "Fire and smoke: the fire rolls and burns down into thick black smoke that comes out with the blast rather than after it.",
+        "Shock wave: a ring of squeezed air bends the view as it runs out over the ground.",
+        "Hot air: the view shimmers over the fire.",
+        "Dust on the wind: the blast throws up dust that hangs, then drifts the way the game’s wind really blows and thins out.",
+        "Marks in the ground: sand, dirt, mud, and gravel give way, while concrete and tarmac crack.",
+        "Works on every explosion: cars, trucks, grenades, and the rest, no matter who caused it.",
+        "Only uses effects already in the game with no replaced files."
+      ],
+      "configuration": [
+        "Shockwave.ini appears next to the .asi after the first start, with every setting explained: fire, smoke, dust, dust_time, wind, wave, heat, dents.",
+        "A value of 1 is the normal amount, and 0 turns a part off.",
+        "Changes apply while you play."
+      ],
+      "requirements": [
+        "Xbox Series 1.0.2.1 version (on any other version the mod does nothing).",
+        "Windows 11 for the shock wave and hot air effects.",
+        "VODKA.",
+        "ViceHook.dll version 0.3.2 or newer."
+      ],
+      "installation": [
+        "Close the game.",
+        "In the Vodka launcher, click Mods, then Open folder.",
+        "Put ViceHook.dll (0.3.2 or newer) there if you do not have it yet.",
+        "Put Shockwave.asi from the zip into the same folder and start the game.",
+        "Uninstallation:",
+        "Delete Shockwave.asi and Shockwave.ini.",
+        "Notes and Known Limitations:",
+        "The shock wave and hot air are drawn over the game’s window, so a recording that grabs only the game will not show them; record the whole screen.",
+        "The marks in the ground are shallow and are not deep holes you can stand in.",
+        "If something goes wrong, check Shockwave.log in the mods folder."
+      ]
+    },
+    {
+      "id": "251500",
+      "url": "https://libertycity.net/files/gta-6/251500-valoria-radio-12-real-world-live-radio.html",
+      "name": "Valoria Radio — 12 real-world live radio stations on the radio wheel",
+      "description": "Download Valoria Radio — 12 real-world live radio stations on the radio wheel for GTA 6. Valoria Radio brings real-world internet radio stations to the streets of Vice City in GTA VI. Listen to live broadcasts from around the world in real time directly through the in-game radio wheel, or play your own music library. Key Features: 12...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/valoria-radio-12-realnykh-onlajjn_1798275066_301240.webp"
+      ],
+      "notes": [
+        "Valoria Radio brings real-world internet radio stations to the streets of Vice City in GTA VI. Listen to live broadcasts from around the world in real time directly through the in-game radio wheel, or play your own music library.",
+        "Key Features:",
+        "12 real-world radio stations across 7 countries.",
+        "Seamless integration into the original radio wheel.",
+        "Custom station icons.",
+        "Live internet radio streaming.",
+        "Support for your own music library.",
+        "Keyboard and controller support.",
+        "In-game spatial audio.",
+        "Automatic installation, backup, and restoration.",
+        "Available Radio Stations:",
+        "France — Skyrock, NRJ, Mouv’, FIP, France Inter, franceinfo.",
+        "Belgium — RTBF Tipik.",
+        "Canada — 96.9 CKOI.",
+        "United States — KEXP.",
+        "United Kingdom — NTS Radio.",
+        "Netherlands — NPO 3FM.",
+        "Germany — Deutschlandfunk Nova.",
+        "No copyrighted music is included in this mod; all radio broadcasts and trademarks belong to their respective owners."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1.",
+        "VODKA 0.9.0.",
+        "VISE 1.0.0.",
+        "Internet connection for live radio stations."
+      ],
+      "installation": [
+        "Install VISE 1.0.0.",
+        "Extract the downloaded archive.",
+        "Run Install.cmd and select your vodka.exe.",
+        "Launch the game and enjoy."
+      ]
+    },
+    {
+      "id": "251502",
+      "url": "https://libertycity.net/files/gta-6/251502-prone-instead-of-rest-replace-rest-mode.html",
+      "name": "Prone Instead Of Rest — replace Rest mode with Prone mode",
+      "description": "Download Prone Instead Of Rest — replace Rest mode with Prone mode for GTA 6. This modification tweaks the default character control scheme by reassigning the long-press crouch action. Instead of entering the standard Rest mode, holding the crouch button now puts your character straight into Prone mode. This makes movement...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/prone-instead-of-rest-perekhod-v_1798275404_524997.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/prone-instead-of-rest-perekhod-v_1798275404_973618.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/prone-instead-of-rest-perekhod-v_1798275404_741138.webp"
+      ],
+      "notes": [
+        "This modification tweaks the default character control scheme by reassigning the long-press crouch action. Instead of entering the standard Rest mode, holding the crouch button now puts your character straight into Prone mode. This makes movement feel more responsive and practical in tactical situations, letting you drop down behind low cover, break line of sight, or line up a stealthy shot without fumbling through extra menus or awkward key combinations.",
+        "Key Features:",
+        "Replaces Rest mode activation on hold crouch directly with Prone mode.",
+        "Keeps the native control layout intact with no extra keybinds to memorize."
+      ],
+      "controls": [
+        "Hold crouch — enter Prone mode instead of Rest mode."
+      ],
+      "requirements": [
+        "VISE loader installed (tested with VISE 1.0.0)."
+      ],
+      "installation": [
+        "Extract both the plugins and script folders from the archive directly into your main game directory, merging folders if prompted."
+      ]
+    },
+    {
+      "id": "251494",
+      "url": "https://libertycity.net/files/gta-6/251494-gps-on-screen-road-lines-on-screen-gps.html",
+      "name": "GPS On-screen Road Lines — on-screen GPS navigation lines on the road",
+      "description": "Download GPS On-screen Road Lines — on-screen GPS navigation lines on the road for GTA 6. This mod adds on-screen road navigation lines that direct you to your destination so you do not have to keep looking at the minimap. Just pick your destination on the map and start driving. Key Features: Draws navigation route lines directly on t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-on-screen-road-lines-navigacionnye_1798273948_673226.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-on-screen-road-lines-navigacionnye_1798273948_159563.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-on-screen-road-lines-navigacionnye_1798273948_381803.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-on-screen-road-lines-navigacionnye_1798273948_949366.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-on-screen-road-lines-navigacionnye_1798273948_617586.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-on-screen-road-lines-navigacionnye_1798273948_932591.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-on-screen-road-lines-navigacionnye_1798273948_546227.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gps-on-screen-road-lines-navigacionnye_1798273948_200057.webp"
+      ],
+      "notes": [
+        "This mod adds on-screen road navigation lines that direct you to your destination so you do not have to keep looking at the minimap. Just pick your destination on the map and start driving.",
+        "Key Features:",
+        "Draws navigation route lines directly on the road toward your chosen map destination.",
+        "Customizable line color.",
+        "Customizable line opacity.",
+        "Customizable line thickness and additional options.",
+        "Increase «Start Ahead (m)» to 16 to draw the line ahead of the car."
+      ],
+      "configuration": [
+        "Customize the mod in the ViceHook Menu under Plugins.",
+        "Increase «Start Ahead (m)» to 16 to draw the line ahead of the car."
+      ],
+      "requirements": [
+        "VODKA (tested with version 0.9.2).",
+        "Latest ViceHook and ViceHook-dotnet."
+      ],
+      "installation": [
+        "Install ViceHook.",
+        "Extract the ViceHook-dotnet contents into Vodka/mods.",
+        "Extract the mod file (GpsRoadLine.cs) into the scripts folder.",
+        "Verify the folder structure: Vodka/mods/ViceHook.dll, Vodka/mods/ViceHook.NET.asi, Vodka/dotnet/ViceHook.NET.dll, and Vodka/scripts/GpsRoadLine.cs (not all files are listed).",
+        "Start the game."
+      ]
+    },
+    {
+      "id": "251495",
+      "url": "https://libertycity.net/files/gta-6/251495-unmarked-slick-top-2020-widebody-dodge.html",
+      "name": "Unmarked Slick Top 2020 WideBody Dodge Charger SRT Hellcat",
+      "description": "Download Unmarked Slick Top 2020 WideBody Dodge Charger SRT Hellcat for GTA 6. This mod adds a 2020 WideBody Dodge Charger SRT with an unmarked slick top setup featuring red and blue emergency lighting, working sirens, and additional lighting along the side skirts, front fenders, and rear quarter panels. It also includes Li...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-2020-widebody-dodge_1798274102_890927.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-2020-widebody-dodge_1798274102_610314.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-2020-widebody-dodge_1798274102_345579.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-2020-widebody-dodge_1798274102_222145.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-2020-widebody-dodge_1798274102_756363.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-2020-widebody-dodge_1798274102_10533.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-2020-widebody-dodge_1798274102_581895.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unmarked-slick-top-2020-widebody-dodge_1798274102_32898.webp"
+      ],
+      "notes": [
+        "This mod adds a 2020 WideBody Dodge Charger SRT with an unmarked slick top setup featuring red and blue emergency lighting, working sirens, and additional lighting along the side skirts, front fenders, and rear quarter panels. It also includes Light Studio for customizing emergency lighting patterns.",
+        "Key Features:",
+        "2020 WideBody Dodge Charger SRT Hellcat with an unmarked slick top setup.",
+        "Red and blue emergency lighting and working sirens.",
+        "Additional lighting along the side skirts, front fenders, and rear quarter panels.",
+        "Includes Light Studio to create custom emergency lighting patterns or choose from 15 included presets.",
+        "Customize individual light colors, flash patterns, and daytime and nighttime brightness.",
+        "Spawn name: charger20hc."
+      ],
+      "requirements": [
+        "Vodka.",
+        "VISE.",
+        "S21 Car Loader.",
+        "Installation for Vodka:",
+        "Close GTA VI and Vodka.",
+        "Extract the downloaded ZIP.",
+        "Drag the mods and plugins folders from Install into {YOUR GAME FOLDER}/game/vodka.",
+        "Merge the folders when prompted.",
+        "Installation for LarpMoreBetter:",
+        "Close GTA VI and LarpMoreBetter.",
+        "Extract the downloaded ZIP.",
+        "Open the folder containing larp-launcher.exe (this is {YOUR LMB FOLDER}).",
+        "Copy the contents of Install/mods into {YOUR LMB FOLDER}/mods.",
+        "Copy the contents of Install/plugins into {YOUR LMB FOLDER}/bin/plugins.",
+        "Merge the folders when prompted.",
+        "Known Issues:",
+        "Trunk and hood do not open.",
+        "Minor defects when standing outside of the car."
+      ]
+    },
+    {
+      "id": "251496",
+      "url": "https://libertycity.net/files/gta-6/251496-havenautosalon-custom-car-dealerships.html",
+      "name": "HavenAutoSalon — custom car dealerships and used car lots",
+      "description": "Download HavenAutoSalon — custom car dealerships and used car lots for GTA 6. HavenAutoSalon adds custom car dealerships and used car lots to GTA VI story mode. You can buy displayed cars, motorcycles, and ATVs directly in the game world using your BuckMe account, and create and manage your own dealerships through the F8 m...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/havenautosalon-polzovatelskie_1798274292_609321.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/havenautosalon-polzovatelskie_1798274292_572154.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/havenautosalon-polzovatelskie_1798274292_59466.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/havenautosalon-polzovatelskie_1798274292_610664.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/havenautosalon-polzovatelskie_1798274292_845086.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/havenautosalon-polzovatelskie_1798274292_969125.webp"
+      ],
+      "notes": [
+        "HavenAutoSalon adds custom car dealerships and used car lots to GTA VI story mode. You can buy displayed cars, motorcycles, and ATVs directly in the game world using your BuckMe account, and create and manage your own dealerships through the F8 menu.",
+        "Key Features:",
+        "Buy displayed cars, motorcycles, and ATVs directly in the game world.",
+        "Pay for purchases from your BuckMe account.",
+        "Create dealerships, define their territories, and set prices and discounts through the F8 menu.",
+        "Map icons.",
+        "Swapping dealership license plates.",
+        "Unparking purchased vehicles.",
+        "Czech and English interfaces.",
+        "When updating, keep your own scripts/.data folder so that saved dealerships remain."
+      ],
+      "controls": [
+        "F8 — open the mod menu.",
+        "Num Lock — must be turned on."
+      ],
+      "configuration": [
+        "Set Czech via F8 → Settings → Change language → Čeština."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "Windows x64.",
+        "VODKA and VISE 0.9.7 with Luau or newer."
+      ],
+      "installation": [
+        "Completely shut down the game and extract the ZIP.",
+        "From the plugins folder, copy haven-autosalon-panel.asi and haven-autosalon-plates.asi next to the vise-luau.asi file in the active VISE installation.",
+        "Copy the contents of the scripts folder to the folder from which VISE loads scripts, keeping the lib subfolder and any .data folder with prepared dealerships.",
+        "Start story mode in windowed or borderless windowed mode and turn on Num Lock.",
+        "Open the menu with the F8 key."
+      ]
+    },
+    {
+      "id": "251497",
+      "url": "https://libertycity.net/files/gta-6/251497-plex6-v0-2-15-watch-your-plex-library.html",
+      "name": "Plex6 (v0.2.15) — watch your Plex library on Jason's TV",
+      "description": "Download Plex6 (v0.2.15) — watch your Plex library on Jason's TV for GTA 6. Plex6 lets you watch your Plex library on Jason&#039;s living room TV in Vodka Continued 1.1.1. Start a show from the couch, click L3 to step back into the room, and keep watching while you walk around or use your phone. Key Features: Stream your Plex...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/plex6-v0-2-15-prosmotr-biblioteki-plex_1798274559_258694.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/plex6-v0-2-15-prosmotr-biblioteki-plex_1798274559_60971.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/plex6-v0-2-15-prosmotr-biblioteki-plex_1798274559_864788.webp"
+      ],
+      "notes": [
+        "Plex6 lets you watch your Plex library on Jason's living room TV in Vodka Continued 1.1.1. Start a show from the couch, click L3 to step back into the room, and keep watching while you walk around or use your phone.",
+        "Key Features:",
+        "Stream your Plex library and Continue Watching directly on the in-game TV using libVLC.",
+        "Supports TV view and room view, keeping playback running while you walk around or use your phone.",
+        "Link your account at plex.tv/link using the four-character code shown on the TV.",
+        "Includes a modified VIper In-Game TV receiver that installs from scratch or backs up and replaces the recognized stock 0.1.17 receiver while preserving settings.",
+        "The playback bar hides after three seconds during video and provides pause, skip, audio track, subtitle, and playback speed controls.",
+        "The remote releases automatically after about four seconds of inactivity during playback or 30 seconds while paused or browsing (the phone and GameDeVIce take priority when open).",
+        "Protects the saved link with Windows encryption for the current user."
+      ],
+      "controls": [
+        "Near the TV: X (Watch Plex6) — start the player or return to the current show.",
+        "Remote active: L3 (click and release the left stick alone) — switch camera views between TV and room.",
+        "Browsing: D-pad, A, B — move, select, and go back.",
+        "Library: LB, X, RB — switch server, change playback quality, and refresh.",
+        "Browsing or playing: Y — open TV Settings in room view.",
+        "Playing: D-pad left/right, A — highlight and activate an on-screen control.",
+        "Playing: D-pad up/down — adjust volume.",
+        "Room view: move the left stick to walk away while playback continues."
+      ],
+      "requirements": [
+        "Windows x64 single-player installation of Vodka Continued 1.1.1 in %LOCALAPPDATA%\\vodka-continued with native mods enabled.",
+        "Game build 1.0.2.1.",
+        "VISE version 0.9.8 exactly, with the matching vise_core.dll beside the runner (setup checks this exact version).",
+        "VIper ABI 2 (tested build 0.3.12): native loader at mods\\viper_asi.dll and core under mods\\viper\\core or %LOCALAPPDATA%\\VIper\\core (custom overrides are unsupported).",
+        "VLC 3 for Windows, 64-bit, including its plugins in %ProgramFiles%\\VideoLAN\\VLC (the Plex desktop app and VLC can stay closed).",
+        "An XInput-compatible controller, a Plex account, and an online Plex Media Server accessible over HTTPS."
+      ],
+      "installation": [
+        "Close the game and Plex6, download Plex6-v0.2.15-win64.zip from the release (GitHub's automatic source archives omit the compiled mod), and extract the entire folder to a short local path.",
+        "Run Check installation.cmd, review the file plan, and resolve any reported missing requirements.",
+        "Run Install Plex6.cmd and keep the extracted folder for restore.",
+        "In game, face Jason's TV from nearby or the seating area and choose Watch Plex6 with X when the prompt appears.",
+        "On your phone or computer, sign in at plex.tv/link, enter the four characters shown on the TV (keep the code private), and pick your server, library, or Continue Watching.",
+        "Uninstallation and Restore:",
+        "Close the game and player, then run Restore previous setup.cmd from the extracted package (backups are stored under %LOCALAPPDATA%\\Plex6\\backups).",
+        "Leave the active VIper layout in place until restore finishes; account and resume data remain in your profile.",
+        "Notes and Troubleshooting:",
+        "Setup stops if it finds a different build of a file it would replace; keep only one active copy of the receiver.",
+        "No prompt: check native mods, VISE, and VIper, close any phone or menu, stand closer on the same floor, and face the screen.",
+        "Two audio tracks: turn off the regular broadcast before choosing Plex6 (automatic shutoff works only at close range with a recognized English power prompt and the default F binding using Windows OCR in memory).",
+        "Room picture too bright or too dark: press Y, open Picture, PiP & Performance, and adjust Plex6 Room Brightness (enable emissive glow for the EV setting).",
+        "Trouble linking: run %LOCALAPPDATA%\\Plex6\\Plex6.exe once from Windows to link, close it, then choose Watch Plex6 in game.",
+        "Playback stalls: try a lower stream quality or Direct Play (stream quality and the in-game TV resolution are separate settings).",
+        "Keep your Plex6 profile, linking codes, tokens, and server details private."
+      ]
+    },
+    {
+      "id": "251493",
+      "url": "https://libertycity.net/files/gta-6/251493-hold-start-for-map-open-the-map-by.html",
+      "name": "Hold Start for Map — open the map by holding Start / Options",
+      "description": "Download Hold Start for Map — open the map by holding Start / Options for GTA 6. This modification is designed specifically for controller users who use Back / Touchpad to switch camera views and want quicker access to navigation. It introduces a familiar mechanic from Red Dead Redemption 2, allowing you to open the game map ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hold-start-for-map-otkrytie-karty_1798273794_194811.webp"
+      ],
+      "notes": [
+        "This modification is designed specifically for controller users who use Back / Touchpad to switch camera views and want quicker access to navigation. It introduces a familiar mechanic from Red Dead Redemption 2, allowing you to open the game map directly by holding down the Start / Options button. This removes the need to navigate through the pause menu every time, making open-world exploration noticeably smoother—especially for players already used to Rockstar's control scheme in RDR2.",
+        "Key Features:",
+        "Open the game map by holding Start / Options on a controller, just like in Red Dead Redemption 2.",
+        "Tailored for players who keep Back / Touchpad assigned to changing character camera view."
+      ],
+      "controls": [
+        "Hold Start / Options — open the game map."
+      ],
+      "requirements": [
+        "VISE loader installed."
+      ],
+      "installation": [
+        "Install VISE if you have not already.",
+        "Extract the plugins folder from the archive directly into your game root directory."
+      ]
+    },
+    {
+      "id": "251492",
+      "url": "https://libertycity.net/files/gta-6/251492-2019-bmw-m5-competition-f90.html",
+      "name": "2019 BMW M5 Competition (F90)",
+      "description": "Download 2019 BMW M5 Competition (F90) for GTA 6. This mod replaces the Ocelot Jugular in GTA VI story mode with a 2019 BMW M5 Competition (F90) featuring a full-detail model, working lights, crash damage, and branded details. The installer only reads your game files without modifying them, and ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m5-competition-f90_1798273527_98186.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m5-competition-f90_1798273527_303707.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m5-competition-f90_1798273527_947954.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m5-competition-f90_1798273527_380125.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m5-competition-f90_1798273527_233722.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m5-competition-f90_1798273527_155253.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m5-competition-f90_1798273527_178178.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m5-competition-f90_1798273527_681730.webp"
+      ],
+      "notes": [
+        "This mod replaces the Ocelot Jugular in GTA VI story mode with a 2019 BMW M5 Competition (F90) featuring a full-detail model, working lights, crash damage, and branded details. The installer only reads your game files without modifying them, and anything replaced in the VODKA folder is backed up first.",
+        "Key Features:",
+        "Replaces the stock Ocelot Jugular with the maker's full-detail 2019 BMW M5 Competition (F90) model.",
+        "Working headlights, brake lights, and indicators.",
+        "Crash damage.",
+        "License plate, custom wheels, and BMW wheel caps.",
+        "The installer reads a few game-owned tables directly from your own copy of the game and adds only the mod's changes rather than bundling game files.",
+        "The installer only reads your game files and never changes them.",
+        "Anything replaced in the VODKA folder is backed up first."
+      ],
+      "requirements": [
+        "Your own copy of GTA VI version 1.0.2.1 (story mode).",
+        "VODKA or VODKA Continued.",
+        "VISE 0.9.10 installed in the VODKA folder."
+      ],
+      "installation": [
+        "Click the green Code button on the repository page, choose Download ZIP, and unzip the archive.",
+        "Close the game and the launcher.",
+        "Double-click INSTALL.cmd; if it cannot find your VODKA or game folder, it will ask you to pick it.",
+        "VODKA Continued only: from now on, launch the game using Start with mods.cmd in the VODKA folder, otherwise the logos and wheel caps will be missing.",
+        "Uninstallation:",
+        "Double-click UNINSTALL.cmd to remove the car."
+      ]
+    },
+    {
+      "id": "251491",
+      "url": "https://libertycity.net/files/gta-6/251491-2019-bmw-m2-competition-f87.html",
+      "name": "2019 BMW M2 Competition (F87)",
+      "description": "Download 2019 BMW M2 Competition (F87) for GTA 6. This mod replaces the Cypher in GTA VI story mode with a 2019 BMW M2 Competition (F87) featuring working lights, opening doors, and branded details. The installer only reads your game files without modifying them, and anything replaced in the VOD...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m2-competition-f87_1798273398_503213.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m2-competition-f87_1798273398_915906.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m2-competition-f87_1798273398_324135.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m2-competition-f87_1798273398_70385.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m2-competition-f87_1798273398_766629.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m2-competition-f87_1798273398_342287.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m2-competition-f87_1798273398_810632.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m2-competition-f87_1798273398_497908.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m2-competition-f87_1798273398_299753.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m2-competition-f87_1798273398_804606.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2019-bmw-m2-competition-f87_1798273398_791011.webp"
+      ],
+      "notes": [
+        "This mod replaces the Cypher in GTA VI story mode with a 2019 BMW M2 Competition (F87) featuring working lights, opening doors, and branded details. The installer only reads your game files without modifying them, and anything replaced in the VODKA folder is backed up first.",
+        "Key Features:",
+        "Replaces the stock Cypher with a 2019 BMW M2 Competition (F87).",
+        "Working headlights, brake lights, and indicators.",
+        "Opening doors and windows.",
+        "License plate, black M2 rims, and BMW wheel caps.",
+        "The installer reads a few game-owned tables directly from your own copy of the game and adds only the mod's changes rather than bundling game files.",
+        "The installer only reads your game files and never changes them.",
+        "Anything replaced in the VODKA folder is backed up first."
+      ],
+      "requirements": [
+        "Your own copy of GTA VI version 1.0.2.1 (story mode).",
+        "VODKA or VODKA Continued.",
+        "VISE 0.9.10 installed in the VODKA folder."
+      ],
+      "installation": [
+        "Click the green Code button on the repository page, choose Download ZIP, and unzip the archive.",
+        "Close the game and the launcher.",
+        "Double-click INSTALL.cmd; if it cannot find your VODKA or game folder, it will ask you to pick it.",
+        "VODKA Continued only: from now on, launch the game using Start with mods.cmd in the VODKA folder, otherwise the logos and wheel caps will be missing.",
+        "Uninstallation:",
+        "Double-click UNINSTALL.cmd to remove the car."
+      ]
+    },
+    {
       "id": "251490",
       "url": "https://libertycity.net/files/gta-6/251490-vicewide-ultrawide-support-fov-sliders.html",
       "name": "ViceWide — Ultrawide Support, FOV Sliders and Vehicle Camera Height in an F12 Menu [LMB]",
