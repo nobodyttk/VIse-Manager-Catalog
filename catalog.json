@@ -1,6 +1,219 @@
 {
   "rows": [
     {
+      "id": "251594",
+      "url": "https://libertycity.net/files/gta-6/251594-vss-vanguard-security-services-for-gta-6.html",
+      "name": "VSS — Vanguard Security Services for GTA 6",
+      "description": "Download VSS — Vanguard Security Services for GTA 6 for GTA 6. Vanguard Security Services (VSS) introduces a personal security service to GTA VI. Hire, manage and command your own professional bodyguard squad directly through your in-game smartphone. Recruit up to eight guards, choose their security tier, ma...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vss-vanguard-security-services-lichnaja_1798318565_825579.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vss-vanguard-security-services-lichnaja_1798318565_322386.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vss-vanguard-security-services-lichnaja_1798318565_305849.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vss-vanguard-security-services-lichnaja_1798318565_442517.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vss-vanguard-security-services-lichnaja_1798318565_371477.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vss-vanguard-security-services-lichnaja_1798318565_41656.webp"
+      ],
+      "notes": [
+        "Vanguard Security Services (VSS) introduces a personal security service to GTA VI. Hire, manage and command your own professional bodyguard squad directly through your in-game smartphone. Recruit up to eight guards, choose their security tier, manage contracts and receive protection throughout Vice City."
+      ],
+      "features": [
+        "Dedicated VSS smartphone interface.",
+        "Up to eight bodyguards with randomized identities.",
+        "Three security tiers with different weapons, health and armor.",
+        "Seven-day in-game contracts.",
+        "Free dismissal and recall during active contracts.",
+        "BuckMe payment integration.",
+        "SUV arrivals and automatic vehicle escorts.",
+        "Interactive tactical command wheel.",
+        "Dynamic combat and cover-seeking behavior.",
+        "Melee and armed threat responses.",
+        "Downed guard and revival system.",
+        "Automatic health regeneration and off-duty recovery.",
+        "Adjustable health and armor HUD.",
+        "Configurable hiring prices.",
+        "Keyboard and Xbox controller support.",
+        "Command Wheel:",
+        "Follow",
+        "Spread Follow",
+        "Spread Cover",
+        "Hold PositioRegroup",
+        "Autonomous",
+        "Vehicle Escort",
+        "Revive Ally",
+        "Armed",
+        "Hide Weapons"
+      ],
+      "controls": [
+        "Hold D-Pad Left — Open command wheel.",
+        "Right Stick — Select command.",
+        "X — Change selected guard.",
+        "Hold Z — Open keyboard command wheel.",
+        "F3 — Alternative VSS menu.",
+        "Hold Y / E — Revive a nearby guard."
+      ],
+      "configuration": [
+        "Use Security.ini to customize hiring prices, contract duration, health regeneration, combat settings and other options.",
+        "Important:",
+        "AI behavior, navigation and vehicle coordination are still being improved. Back up your saves before using the mod."
+      ],
+      "credits": [
+        "ACDevkit and Kerosene contributors — Bodyguard behavior and supporting implementations.",
+        "letilav0 — VISE framework."
+      ],
+      "installation": [
+        "Install VISE v0.9.7 or higher with its ViceHook compatibility layer and overlay enabled.",
+        "Download and extract the VSS archive.",
+        "Copy the included plugins folder into your VODKA installation directory containing vise_core.dll.",
+        "Merge existing folders when prompted.",
+        "Disable any standalone bodyguard mods to avoid conflicts.",
+        "Launch the game and load your save.",
+        "Open your smartphone and select the VSS shield icon."
+      ]
+    },
+    {
+      "id": "251593",
+      "url": "https://libertycity.net/files/gta-6/251593-viceppp-pee-poop-puke-v1-for-gta-6.html",
+      "name": "VICEPPP — Pee, Poop, Puke! V1 for GTA 6",
+      "description": "Download VICEPPP — Pee, Poop, Puke! V1 for GTA 6 for GTA 6. This mod brings vomiting back to GTA VI and expands the mechanic with additional character reactions to overeating and drinking. Jason can now experience the consequences of eating too much or consuming excessive amounts of beverages and alcohol....",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceppp-mocheispuskanie-defekacija-i_1798318388_239005.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceppp-mocheispuskanie-defekacija-i_1798318388_738926.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceppp-mocheispuskanie-defekacija-i_1798318388_867919.webp"
+      ],
+      "notes": [
+        "This mod brings vomiting back to GTA VI and expands the mechanic with additional character reactions to overeating and drinking. Jason can now experience the consequences of eating too much or consuming excessive amounts of beverages and alcohol."
+      ],
+      "features": [
+        "Overeating: eat three meals while at full health to trigger a green screen effect, followed by vomiting. Afterward, the character may also experience diarrhea or defecate.",
+        "Beverages and soda: after drinking four beverages, the character may urinate.",
+        "Alcohol: after four alcoholic drinks, the character may urinate. After seven drinks, a green screen effect appears and the character vomits.",
+        "The mod is fully native and does not require a trainer."
+      ],
+      "installation": [
+        "Make sure VISE is installed.",
+        "Place VICEPPP.luau in your scripts folder.",
+        "Launch the game."
+      ]
+    },
+    {
+      "id": "251592",
+      "url": "https://libertycity.net/files/gta-6/251592-full-auto-select-fire-mod-for-gta-6.html",
+      "name": "Full-Auto & Select-Fire Mod for GTA 6",
+      "description": "Download Full-Auto & Select-Fire Mod for GTA 6 for GTA 6. This mod removes the semi-automatic firing limitation of the Hillinger M306 TMR and allows you to switch between single-fire and full-auto modes while playing. It also supports the Hillinger M306 and provides customizable fire rates, controls and...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/avtomaticheskijj-ogon-i-perekljuchenie_1798317872_805460.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/avtomaticheskijj-ogon-i-perekljuchenie_1798317872_107756.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/avtomaticheskijj-ogon-i-perekljuchenie_1798317872_652587.webp"
+      ],
+      "notes": [
+        "This mod removes the semi-automatic firing limitation of the Hillinger M306 TMR and allows you to switch between single-fire and full-auto modes while playing. It also supports the Hillinger M306 and provides customizable fire rates, controls and on-screen notifications.",
+        "Key Features",
+        "Select-Fire: switch between single-fire and full-auto while holding the Hillinger M306 or M306 TMR.",
+        "On-screen notifications: displays the current firing mode and RPM. Four styles are available: Corner Toast, Game HUD Toast, HUD Banner and Banner + Toast.",
+        "Adjustable fire rate: 316 (stock), 500, 650 (default), 700, 750 and 800 rounds per minute. A custom delay can also be configured in M306FullAuto.ini.",
+        "Dead Eye and aiming compatibility: Aim + L3 + R3 for Dead Eye and Aim + R3 for scope/zoom remain unchanged.",
+        "Non-destructive operation: the ViceHook plugin modifies firing behavior directly in memory at runtime. No original game files or .rpf archives are altered, and saves remain untouched. All changes revert automatically when the plugin is unloaded."
+      ],
+      "controls": [
+        "Switch firing modes while holding the Hillinger M306 or M306 TMR:",
+        "Xbox: hold LT (Aim) and click the Left Stick (LS).",
+        "PlayStation: hold L2 and click L3.",
+        "Keyboard and Mouse: hold Right Mouse Button (Aim) and press B. This key can be remapped through ViceMenu or M306FullAuto.ini to V, C, Mouse4, Mouse5, Middle Mouse, Left Ctrl or another custom key."
+      ],
+      "requirements": [
+        "GTA VI for PC.",
+        "ViceHook version 0.12.0 or newer (version 0.33.0 recommended)."
+      ],
+      "installation": [
+        "Make sure ViceHook is already installed.",
+        "Extract the archive.",
+        "Copy M306FullAuto.asi, M306FullAuto.ini and M306FullAuto.manifest.ini into your mods folder, next to ViceHook.dll.",
+        "Start the game. To hot-reload plugins without restarting, press Insert while in-game.",
+        "Optional: open ViceMenu using F4 on the keyboard or RB + D-Pad Right on a controller. Go to Plugins > M306 TMR Full-Auto to customize the fire rate, PC toggle key and notification style.",
+        "Uninstallation",
+        "Delete the following files from your mods folder:",
+        "M306FullAuto.asi",
+        "M306FullAuto.ini",
+        "M306FullAuto.manifest.ini"
+      ]
+    },
+    {
+      "id": "251590",
+      "url": "https://libertycity.net/files/gta-6/251590-build-missions-create-your-own-missions.html",
+      "name": "Build Missions — Create Your Own Missions for GTA 6",
+      "description": "Download Build Missions — Create Your Own Missions for GTA 6 for GTA 6. Build Missions is an in-game mission creator for GTA VI Story Mode. Press HOME to open the editor, assemble objectives, characters and vehicles, then play your own mission with map markers, dialogue, checkpoints and a payout at the end. You can a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-missions-sozdanie-sobstvennykh_1798317367_755135.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-missions-sozdanie-sobstvennykh_1798317367_517886.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-missions-sozdanie-sobstvennykh_1798317367_497351.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-missions-sozdanie-sobstvennykh_1798317367_323575.webp"
+      ],
+      "notes": [
+        "Build Missions is an in-game mission creator for GTA VI Story Mode. Press HOME to open the editor, assemble objectives, characters and vehicles, then play your own mission with map markers, dialogue, checkpoints and a payout at the end. You can also chain missions together to create your own story.",
+        "Beta",
+        "Things can still go wrong. Back up your game folder and save before installing.",
+        "Mission creation:",
+        "33 objective types: go to a location, drive to a destination, kill targets, survive for a set time, lose the cops, create crews that drive in or chase you, threaten, beat up, follow, destroy a vehicle, trigger phone calls and dialogue, display title cards, set time and weather, and award cash.",
+        "Loot and cargo: use the game's own pickups and stash bag, store goods in a car trunk, sell them to a fence, carry boxes and bags with the game's own animations, load and unload vans, and drop cargo from an aircraft.",
+        "Characters: friends, enemies, partners and bystanders. Each can have their own model, weapon, health, vehicle, seat and driving style: careful, in a hurry or reckless.",
+        "Mission chains: link missions into a story, with each new mission unlocked through its own map marker.",
+        "Checkpoints: after failing, press Enter to retry from the last checkpoint or Backspace to quit.",
+        "Characters with independent behavior:",
+        "Friends fight alongside you, including from their vehicles, using whatever weapons they carry.",
+        "Enemies see and hear you, warn each other, call for support and fight back. They also fight the police.",
+        "Chasers stay in their vehicles and pursue you until their car is wrecked or you get away.",
+        "Partners follow you, get into your vehicle and ride along.",
+        "Included:",
+        "Two test missions: Partner & Chase and Cargo & Gear .",
+        "Example missions created with the editor: the Bailey story ( Bad Area , followed by Bad Company ) and Lofra’s Air Drop . All three are played as Lucia.",
+        "A modified build of Kerosene, described below."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 (Xbox build).",
+        "VODKA 0.9.0.",
+        "VISE 0.9.0.",
+        "The mod has only been tested with this setup.",
+        "About the included Kerosene build:",
+        "The archive includes an unofficial modified build of Kerosene 0.14.5-alpha by ACDevkit and the Kerosene contributors (MIT License). Build Missions uses it for the game's own pickups, stash bag items and weapon gifts. Please do not report issues with this modified build to the Kerosene team. The changes are available on the Build Missions author's GitHub page.",
+        "Known issues:",
+        "The game does not allow scripts to delete the vehicles they create. After a mission, these vehicles are moved out of sight beneath the map.",
+        "Phone text messages do not work on VODKA 0.9.0. They appear as notifications instead.",
+        "Mission music is mostly silent.",
+        "Found a bug?",
+        "Describe what happened and include the relevant lines from vise.log in your game folder. Look for entries beginning with [Build Missions]."
+      ]
+    },
+    {
+      "id": "251588",
+      "url": "https://libertycity.net/files/gta-6/251588-tattoo-unlocked-all-tattoos-available.html",
+      "name": "Tattoo Unlocked — All Tattoos Available at Every Tattoo Studio for GTA 6",
+      "description": "Download Tattoo Unlocked — All Tattoos Available at Every Tattoo Studio for GTA 6 for GTA 6. A small VISE plugin for GTA VI Story Mode that unlocks the full selection of tattoos, piercings and grillz at every tattoo studio. Jason&#039;s studios offer all of Jason&#039;s options, while Lucia&#039;s studios offer all of hers. The mod does not add any new...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-unlocked-vse-tatuirovki-dostupny_1798316773_149879.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-unlocked-vse-tatuirovki-dostupny_1798316773_275677.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-unlocked-vse-tatuirovki-dostupny_1798316773_588315.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-unlocked-vse-tatuirovki-dostupny_1798316773_924776.webp"
+      ],
+      "notes": [
+        "A small VISE plugin for GTA VI Story Mode that unlocks the full selection of tattoos, piercings and grillz at every tattoo studio. Jason's studios offer all of Jason's options, while Lucia's studios offer all of hers. The mod does not add any new items; it only unlocks content already available in the game's tattoo shops. It also works alongside the author's Barber Unlocked mod.",
+        "Available selection:",
+        "Jason: 392 tattoos, 13 piercings and 5 grillz.",
+        "Lucia: 381 tattoos, 26 piercings and 5 grillz.",
+        "Features and limitations:",
+        "No menu or configuration required.",
+        "You still have to pay for every tattoo.",
+        "Does not bypass the game's unlock checks, including those for reward tattoos.",
+        "Do not use it together with ExtendedShops.",
+        "Story Mode only. Back up your saves before installation."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy tattoo_unlocked.asi into VISE's plugins folder.",
+        "Start the game and visit a tattoo studio.",
+        "To uninstall, simply delete tattoo_unlocked.asi."
+      ]
+    },
+    {
       "id": "251587",
       "url": "https://libertycity.net/files/gta-6/251587-bike-outfit-trunk-change-clothes-at.html",
       "name": "Bike Outfit Trunk — Change Clothes at Motorcycle Trunks for GTA 6",
