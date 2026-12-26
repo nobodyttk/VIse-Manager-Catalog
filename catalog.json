@@ -1,6 +1,707 @@
 {
   "rows": [
     {
+      "id": "251533",
+      "url": "https://libertycity.net/files/gta-6/251533-vicebox-play-pc-games-like-gta-vice.html",
+      "name": "ViceBox — Play PC Games Like GTA: Vice City on Jason's In-Game TV [VISE]",
+      "description": "Download ViceBox — Play PC Games Like GTA: Vice City on Jason's In-Game TV [VISE] for GTA 6. ViceBox is a GTA 6 (GTA VI) PC mod that turns the TV in Jason&#039;s house into a games console: you can run real PC games on it, such as GTA: Vice City , DirectX 11 and Unity games, as well as a web browser or ordinary Windows apps. The picture goes ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicebox-play-pc-games-like-gta-vice_1798286620_826136.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicebox-play-pc-games-like-gta-vice_1798286620_686965.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicebox-play-pc-games-like-gta-vice_1798286620_36350.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicebox-play-pc-games-like-gta-vice_1798286620_713164.webp"
+      ],
+      "notes": [
+        "ViceBox is a GTA 6 (GTA VI) PC mod that turns the TV in Jason's house into a games console: you can run real PC games on it, such as GTA: Vice City , DirectX 11 and Unity games, as well as a web browser or ordinary Windows apps. The picture goes straight onto the TV's 3D screen in the game world, with in-world lighting, reflections and perspective. It works as a VISE plugin on the VODKA, Vodka Continued, TEQUILA, LARP / LMB and Anachronic runners."
+      ],
+      "features": [
+        "Output to the real 3D TV: the mod hooks the game's Bink2 video stream and feeds frames from the running game into the TV screen texture. A 2D overlay mode is also available.",
+        "A game picker on the TV screen: sit down at the console and choose one of up to 8 games or apps with keyboard, mouse or gamepad.",
+        "Classic DirectX 8 games (32-bit, such as gta-vc.exe) via d3d8.dll and dinput8.dll proxies with gamepad passthrough, modern DirectX 11 and Unity games (64-bit) via dxgi.dll, and browsers (Chrome, Edge, Brave, Firefox) and apps in window capture mode without any proxy.",
+        "Full gamepad support in the picker and settings, with hold combos (LB+Start fullscreen, LB+Y picker, RB+Back settings, LB+Back stop). GTA 6's built-in TV mini-games are blocked while you sit at the console.",
+        "The proxy DLLs stay inactive when you launch those games on their own, outside GTA 6.",
+        "F12 settings menu: FPS and resolution readout, FPS cap, a TV FPS stabilizer, brightness, aspect ratio, a zero-decode fast path, RU/EN language and key rebinding.",
+        "ViceBoxLauncher.exe finds your runner folder, adds games (detecting 32-bit, 64-bit or window capture and installing the right proxies) and turns the mod on or off through VISE's plugins/.disabled folder without losing settings."
+      ],
+      "controls": [
+        "Home — open or close the game picker on the TV.",
+        "F12 — mod settings and key bindings.",
+        "PgDn — switch between the 3D TV and the 2D overlay, PgUp — fullscreen.",
+        "End — stop the running game.",
+        "← / → or A / D — select a card, Enter / click / (A) — launch, Esc / (B) — close the picker. R / B stands Jason up."
+      ],
+      "installation": [
+        "You need a GTA 6 runner (VODKA, Vodka Continued, TEQUILA, LARP / LMB, Anachronic and so on) and VISE (vise_core.dll) installed.",
+        "Extract the archive anywhere and run ViceBoxLauncher.exe (it needs the .NET 10 Desktop Runtime).",
+        "Select your runner folder or click Auto.",
+        "Add your game's exe, for example gta-vc.exe, or a browser, choose the language and click Install / Apply Changes.",
+        "Launch GTA 6, walk up to the console by Jason's TV and sit down.",
+        "The games themselves are not included: you need your own copy. Install-Mod.ps1 and Uninstall-Mod.ps1 are provided for manual installation. Version 1.1.0 makes TV rendering smoother and adds browser and window capture mode, full gamepad support, the built-in mini-game blocker and new default hotkeys."
+      ],
+      "credits": [
+        "ViceBox is a project by spermobak-dev (MIT license). The author thanks letilav0 (VISE), 0x000NULL (ViceHook), skuza (VODKA), ClemEsBot1 (Vodka Continued), recompdev (TEQUILA) and the LARP community."
+      ]
+    },
+    {
+      "id": "251532",
+      "url": "https://libertycity.net/files/gta-6/251532-traffic-plow-launch-npc-cars-out-of.html",
+      "name": "Traffic Plow — Launch NPC Cars Out of Your Lane Without Touching Handling [VISE]",
+      "description": "Download Traffic Plow — Launch NPC Cars Out of Your Lane Without Touching Handling [VISE] for GTA 6. Traffic Plow (开路先锋) is a gameplay mod for single-player GTA 6 (GTA VI) on the PC build: NPC cars that end up in your path get thrown sideways and lifted into the air, while your own car barely loses speed. It is two Luau scripts for VISE . Th...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/traffic-plow-launch-npc-cars-out-of_1798286601_593770.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/traffic-plow-launch-npc-cars-out-of_1798286601_564631.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/traffic-plow-launch-npc-cars-out-of_1798286601_266023.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/traffic-plow-launch-npc-cars-out-of_1798286601_689415.webp"
+      ],
+      "notes": [
+        "Traffic Plow (开路先锋) is a gameplay mod for single-player GTA 6 (GTA VI) on the PC build: NPC cars that end up in your path get thrown sideways and lifted into the air, while your own car barely loses speed. It is two Luau scripts for VISE . The idea comes from the heavy-car effect in GTA San Andreas, but your car's mass, engine torque and grip are never changed: the script predicts a close pass and changes the velocity of the target car instead."
+      ],
+      "features": [
+        "Clears both moving NPC traffic and parked empty cars out of your lane (vehicle types 1–6; larger types are excluded).",
+        "5 strength levels: levels 1–2 nudge a single slow car aside, level 3 (the default) pushes through a queue at a red light, and at 4–5 cars and buses really fly. The author's demo uses level 5.",
+        "Sideways throw, lift and forward kick are calculated separately; at level 3 the forward kick is 1.98 times the closing speed, with a minimum and a cap.",
+        "While you hold W, the script makes up to two forward-speed corrections within 160 ms after a launch. Braking or the handbrake cancels the recovery but leaves the mod on.",
+        "A status bar at the top of the screen for 2.5 seconds: SENT means a launch was requested, LIFT means the target really moved upward, CHECK means no lift was detected.",
+        "Light on performance: each scan looks at up to 10 vehicles, checks at most three in detail and picks one target, with a 1.25-second cooldown per vehicle. Timings are written to vise.log (avg_ms, peak_ms).",
+        "The level and on/off state are remembered for each installation."
+      ],
+      "controls": [
+        "F2 or \\ — toggle the mod (from level 0 it starts at 3).",
+        "[ / ] — lower or raise the level by one; level 0 is off.",
+        "W — normal throttle, keep it held for speed recovery. S or Space — brake.",
+        "Press the shortcuts without Ctrl, Shift or Alt. There is no special ram button and no entry in Kerosene's F4 menu."
+      ],
+      "installation": [
+        "You need GTA 6 build 1.0.2.1 on PC and VISE 1.0.0 with Luau enabled and the matching native profile.",
+        "Close the game and extract the archive.",
+        "Merge the archive's scripts folder into the scripts folder next to vise.ini in the installation you actually launch (there must be no scripts/scripts nesting). Leave your other mods in place.",
+        "Enter offline free roam as the driver of an ordinary car: on a fresh install the mod is already on. Drive straight at a slower car at about 30 km/h, hold W and watch for LIFT.",
+        "This is an early alpha. The author has shown gameplay on the Victory Bogdy runner; on VODKA and Vodka-RDNA the files are deployed but separate verification is still pending. Single-player only. Turn the mod off before missions, as it cannot identify every scripted vehicle. Collisions can still slow you down, and a low roof can cut a target's flight short. To uninstall, remove traffic_plow.luau and lib/traffic_plow_core.luau."
+      ],
+      "credits": [
+        "Traffic Plow is a project by 3150214587 (MIT license)."
+      ]
+    },
+    {
+      "id": "251376",
+      "url": "https://libertycity.net/files/gta-6/251376-apphole-mod-pack-vodka-vise.html",
+      "name": "AppHole Mod Pack [Vodka, VISE]",
+      "description": "Download AppHole Mod Pack [Vodka, VISE] for GTA 6. AppHole Mod Pack for GTA 6: Phone Apps, Spotify-Style Radio, Jet Rental, Air Strikes, Jetpack &amp; Crash Fixes [Vodka, VISE]. AppHole Mod Pack is a GTA 6 PC mod pack for Vodka and Vodka Continued: new phone apps, a Spotify-style radio player, jet an...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_263539.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_139056.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_622323.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_481736.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_270714.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_362504.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_675143.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_398837.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_157564.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_965743.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_125711.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798255895_415989.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798256239_458046.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798256239_261539.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798256239_138414.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798256239_593166.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/apphole-mod-pack-for-gta-6-pc-phone_1798256239_563552.webp"
+      ],
+      "notes": [
+        "AppHole Mod Pack for GTA 6: Phone Apps, Spotify-Style Radio, Jet Rental, Air Strikes, Jetpack & Crash Fixes [Vodka, VISE].",
+        "AppHole Mod Pack is a GTA 6 PC mod pack for Vodka and Vodka Continued: new phone apps, a Spotify-style radio player, jet and helicopter rental, air strikes, a jetpack, Focus driving, and fixes for crashes and stutter. One installer, 17 options, tick only what you want.",
+        "Beta: version 2.0.8. The screenshots and trailer are real in-game footage of AppHole, Leonify, Skyjack and Focus Drive. The last five pictures (SkyBuck, Strikr, Escrowbar, Couché and Tail Bonds) are app previews rendered outside the game. SkyBuck and Strikr have had less time in the real game, and the newest changes in 2.0.8 have only passed offline tests so far. Keep a copy of your save and report problems in the comments.",
+        "GTA 6 phone apps",
+        "AppHole – an app store on your in-game phone. It finds the VISE phone apps you have installed, including ones by other authors, and lets you download them to your home screen.",
+        "Leonify – a Spotify-style music app for the GTA 6 radio. Search 749 songs, play any of them on demand, browse genres, moods and stations, shuffle, repeat, queue, like songs and make playlists. Songs unlock as the radio unlocks them. On foot it plays in your headphones; in a vehicle it takes over the car radio like Bluetooth, and your song pauses for cutscenes and mission music. It plays the game's own tracks; no music is included.",
+        "SkyBuck – rent planes, helicopters and military jets, delivered next to you. 19 aircraft from $3,500 to $50,000. Opens with BuckMe Gold; the top models need BuckMe Premium.",
+        "Strikr – call in an air strike. The map of Leonida marks gang hideouts and major landmarks. Choose one of 8 strikes, from a $9,000 smoke flyover on a gang hideout to a $1,000,000 orbital laser on the city centre. Jets come in low over your head, hit the target and bank round for a second pass.",
+        "Escrowbar, Couché and Tail Bonds – Homestead's homes, furniture and pets, moved out of the pause menu and into real phone apps. Buy and sell homes in Escrowbar, furnish them with Couché and adopt pets in Tail Bonds, all without pausing the game. Needs Homestead 0.2.0-rc.16 (not included, not changed).",
+        "Gameplay",
+        "Focus Drive – use Focus at the wheel: time slows and the car turns and grips far better, like Franklin's ability in GTA 5. Focus on foot is not changed.",
+        "Skyjack Mk I – a wearable jetpack with its own model, fuel and tuning app. Equip it from the gear wheel and hold Jump to fly. Let go and you freefall; hold Jump again to catch yourself in mid-air. It brakes before you hit the ground.",
+        "Performance and stability",
+        "CrowdGuard – made to prevent crashes in crowded places such as Jack of Hearts.",
+        "FrameGuard – targets the stutter that came with Vodka 0.9.1. No graphics settings are changed.",
+        "VoiceGuard – with a DualSense, hear phone calls and GPS in your headphones as well as on the controller.",
+        "Patches for other mods: The original mods are NOT included. You need them installed, and the credit for them belongs to their authors.",
+        "VISE (letilav0) – smoother AppHole home screen, a menu that stays visible on ultrawide, and an optional keyboard-only menu. Made to keep up with VISE updates, see below.",
+        "VI Emotes – mute the music, and see all controls under the wheel for keyboard or controller.",
+        "Palmshift RT – controller support.",
+        "Homestead – shares the pause menu with VISE.",
+        "VISF 0.1.15-wip (fxceless, 18+) – makes VISF and VISE work together: a hook clash with VISE 0.9.8 and newer is avoided and VISF's phone apps show up in AppHole. Also fixes clashes with Vodka 0.9.2 and newer, Mandy's ReLove and Kerosene's Body Shape, and adds Vodka Continued support."
+      ],
+      "requirements": [
+        "Vodka 0.8.1 or newer, or Vodka Continued. If you have both, the installer asks which to use.",
+        "VISE 0.9.8 or newer for the phone apps, Focus Drive and Skyjack.",
+        "Game build 1.0.2.1."
+      ],
+      "installation": [
+        "Extract the ZIP to its own folder and close the game.",
+        "Open AppHole Mod Pack.exe. It finds your Vodka folder, or use Browse.",
+        "Tick the mods you want and press Apply. If something does not fit your version, the installer tells you why and leaves it alone.",
+        "Updated VISE? Just patch it again",
+        "A VISE update removes the VISE patches. Open the installer again and press Apply to put them back. The mod pack works with VISE 0.9.8 and newer and, theoretically, future versions too: just run the installer again after each VISE update. The smoother home screen patch currently fits VISE 0.9.8 to 0.9.10; on a newer version the installer skips it, tells you, and AppHole still works without it.",
+        "Your VISE is backed up before it is patched. Once the game has run with the patched VISE, the installer asks whether you want to delete the backup.",
+        "To remove a mod, untick it and press Apply; the original files are put back.",
+        "The installer works offline, needs no administrator rights and only writes to the Vodka folder you choose. It is not signed, so Windows may show a warning. Its source code and checksums are in the ZIP.",
+        "By MaddaFakkUh. Unofficial fan project, not connected to Rockstar Games or Take-Two.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251531",
+      "url": "https://libertycity.net/files/gta-6/251531-principe-multivia-1200-add-on-based-on.html",
+      "name": "Principe Multivia 1200 [Add-On] ( Based on Ducati Multisrada )",
+      "description": "Download Principe Multivia 1200 [Add-On] ( Based on Ducati Multisrada ) for GTA 6. Principe Multivia 1200 [Add-On] is an adventure motorcycle designed for exploring the back roads and off-road routes of Leonida, based on the Ducati Multistrada 1200. The real Multistrada 1200 belongs to the adventure touring class, combining lon...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/principe-multivia-1200-add-on-based-on_1798286419_745820.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/principe-multivia-1200-add-on-based-on_1798286419_879670.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/principe-multivia-1200-add-on-based-on_1798286419_236134.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/principe-multivia-1200-add-on-based-on_1798286419_99054.webp"
+      ],
+      "notes": [
+        "Principe Multivia 1200 [Add-On] is an adventure motorcycle designed for exploring the back roads and off-road routes of Leonida, based on the Ducati Multistrada 1200. The real Multistrada 1200 belongs to the adventure touring class, combining long-distance comfort with the performance of a powerful road motorcycle. In GTA VI, this bike comes under its own name as an Add-On and does not replace any of the game's original motorcycles.",
+        "The model features an original body design with a fuel tank, side fairings, front beak, windscreen, twin titanium silencers, luggage rack and hand guards. Two versions are included: red and grey, both featuring the «1200» marking on the tank. The main body color is paintable, while the secondary color controls the «1200» lettering on the grey version. The lights and side stand are functional."
+      ],
+      "features": [
+        "Standalone Add-On model that does not replace any original vehicle.",
+        "Two versions: red and grey.",
+        "Customizable primary body color and secondary «1200» lettering color on the grey version.",
+        "Working lights and side stand.",
+        "Optional experimental VISE script that parks a motorcycle near Mount Kalaga."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VODKA for Windows with Native Mods enabled.",
+        "A vehicle-spawning menu that supports spawning by model name, such as Kerosene."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the entire ZIP archive into a separate folder. Do not run the installer from inside the ZIP file.",
+        "Double-click Install.bat.",
+        "Check the two folder paths displayed by the installer, type Y and press Enter.",
+        "Wait until the installer displays Done. This may take a few minutes.",
+        "Start the game and open Kerosene: F4 > Spawner > Vehicle Spawner > Spawn by Model Name.",
+        "Enter the model name: multivia.",
+        "If Mod Loader is missing, the installer will ask before downloading it from its GitHub page.",
+        "Uninstallation: close the game, double-click Uninstall.bat, type Y and press Enter.",
+        "Important:",
+        "This mod is made specifically for GTA VI version 1.0.2.1. A game update may require a new version of the mod.",
+        "Mods that replace the entire vehicle list or handling data may conflict with it.",
+        "The ZIP archive contains no original Rockstar Games files. The engine, skeleton and handling are based on the Esskey and Sanchez; the installer reads the required files from your own game installation.",
+        "The VISE script that parks a motorcycle near Mount Kalaga is optional and experimental."
+      ]
+    },
+    {
+      "id": "251529",
+      "url": "https://libertycity.net/files/gta-6/251529-porsche-911-gt3-replaces-comet-s2.html",
+      "name": "Porsche 911 GT3 [Replaces Comet S2]",
+      "description": "Download Porsche 911 GT3 [Replaces Comet S2] for GTA 6. The Porsche 911 GT3 from the 992 generation is a sports car developed with a focus on performance and track driving. This modification brings the 2022 GT3 version to GTA VI, replacing all Comet S2 vehicles. The model features a detailed exterior ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-911-gt3-replaces-comet-s2_1798285508_880532.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-911-gt3-replaces-comet-s2_1798285508_771506.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-911-gt3-replaces-comet-s2_1798285508_110132.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-911-gt3-replaces-comet-s2_1798285508_128214.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-911-gt3-replaces-comet-s2_1798285508_947895.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-911-gt3-replaces-comet-s2_1798285508_408268.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-911-gt3-replaces-comet-s2_1798285508_261636.webp"
+      ],
+      "notes": [
+        "The Porsche 911 GT3 from the 992 generation is a sports car developed with a focus on performance and track driving. This modification brings the 2022 GT3 version to GTA VI, replacing all Comet S2 vehicles. The model features a detailed exterior and interior, distinctive body details, and racing livery with twin stripes mapped across the body and roof. The rear wing is unstriped. The body can be repainted, and the mod includes its own installer with backup and uninstall options."
+      ],
+      "features": [
+        "Fully detailed GT3 exterior and interior.",
+        "Revised twin-stripe livery mapping across the body and roof.",
+        "Unstriped rear wing.",
+        "Repaintable body.",
+        "Built-in installer with backup and removal options.",
+        "Replaces all Comet S2 vehicles in the game."
+      ],
+      "compatibility": [
+        "GTA VI version 1.0.2.1.",
+        "LoserWays, VODKA, and LARP.",
+        "Known Limitations",
+        "Uses original in-game wheels and brakes.",
+        "Fixed roof — the vehicle is not a convertible.",
+        "The rear wing is part of the model, so selecting a different spoiler in a vehicle shop has no visible effect.",
+        "Other stock liveries may look different.All Comet S2 vehicles are replaced."
+      ],
+      "credits": [
+        "Mod: Kagasaki.",
+        "Base model: Porsche 911 GT3 2022. The original creator and license are not identified in the source file."
+      ],
+      "installation": [
+        "Extract the entire ZIP archive.",
+        "Close the game and launcher.",
+        "Double-click 1-Install.cmd. The installer will automatically detect the game folder.",
+        "Launch the game and spawn the vehicle using comet7.",
+        "Uninstallation",
+        "Close the game and run 2-Uninstall.cmd.",
+        "Installation Check",
+        "Run 3-Check.cmd to verify the installation status.",
+        "Important",
+        "Keep the original backup in %LOCALAPPDATA%GT3-CometS2-Mod.",
+        "If an older version does not have a verified backup, uninstall it first using its own uninstaller.",
+        "Requires levels.rpf with a file size of 76,155,065,056 bytes."
+      ]
+    },
+    {
+      "id": "251528",
+      "url": "https://libertycity.net/files/gta-6/251528-bmw-series-3-e46.html",
+      "name": "BMW Series 3 e46",
+      "description": "Download BMW Series 3 e46 for GTA 6. The BMW 3 Series E46 320d mod brings a separate version of the German BMW 3 Series E46 sedan with a 320d diesel engine to GTA VI. It is added as a standalone vehicle and does not replace any car from the original game. The model features a detail...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-series-3-e46_1798285157_375734.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-series-3-e46_1798285157_12362.webp"
+      ],
+      "notes": [
+        "The BMW 3 Series E46 320d mod brings a separate version of the German BMW 3 Series E46 sedan with a 320d diesel engine to GTA VI. It is added as a standalone vehicle and does not replace any car from the original game. The model features a detailed exterior and interior, including a carefully designed cockpit, as well as multiple levels of detail (LODs)."
+      ],
+      "features": [
+        "Standalone Add-On vehicle with its own spawn name.",
+        "Detailed exterior and interior.",
+        "Multiple levels of detail (LODs).",
+        "Colors and logos are built into the model and use the game's own paint options.",
+        "Spawn name: bmw320d",
+        "Known Limitations",
+        "Wheels are taken from the base game.",
+        "Gauge needles are not animated.",
+        "Handling and sound are based on an existing in-game vehicle."
+      ],
+      "credits": [
+        "Original 3D model: Corsico.",
+        "Conversion to GTA VI: Corsico.",
+        "Installer: vicerpf.",
+        "Found a bug? Leave a comment and include a screenshot."
+      ],
+      "requirements": [
+        "ViceMods",
+        "Mod Loader version 0.2.6 or newer (included with ViceRPF)."
+      ],
+      "installation": [
+        "Close the game completely.",
+        "Download the ZIP archive. Do not extract it.",
+        "Open ViceRPF and go to Changes > Install a mod….",
+        "Select the downloaded ZIP file and wait for the installation to finish. This may take a few minutes.",
+        "Start the game and spawn the vehicle using bmw320d."
+      ]
+    },
+    {
+      "id": "251530",
+      "url": "https://libertycity.net/files/gta-6/251530-ducati-streetfighter-v4-s-replaces.html",
+      "name": "Ducati Streetfighter V4 S [Replaces Lectro]",
+      "description": "Download Ducati Streetfighter V4 S [Replaces Lectro] for GTA 6. The Ducati Streetfighter V4 S is a powerful naked sport motorcycle developed using technology from the Panigale V4 superbike. This modification replaces the Principe Lectro with the Ducati Streetfighter V4 S. The model features a detailed body, e...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ducati-streetfighter-v4-s-replaces_1798285956_915558.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ducati-streetfighter-v4-s-replaces_1798285956_33188.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ducati-streetfighter-v4-s-replaces_1798285956_210465.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ducati-streetfighter-v4-s-replaces_1798285956_33011.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ducati-streetfighter-v4-s-replaces_1798285956_438876.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ducati-streetfighter-v4-s-replaces_1798285956_330217.webp"
+      ],
+      "notes": [
+        "The Ducati Streetfighter V4 S is a powerful naked sport motorcycle developed using technology from the Panigale V4 superbike. This modification replaces the Principe Lectro with the Ducati Streetfighter V4 S. The model features a detailed body, engine, and cockpit, along with custom V4 engine audio."
+      ],
+      "features": [
+        "Detailed Ducati body, engine, and cockpit.",
+        "Custom V4 engine audio.",
+        "Functional dashboard.",
+        "Rotating dry clutch.",
+        "Additional exhaust sounds and other effects through optional VISE features.",
+        "Repaintable body and belly pan.",
+        "Bronze engine finish is retained when repainting.",
+        "Refined radiator trim and LOD details."
+      ],
+      "compatibility": [
+        "LoserWays, VODKA, and LARP.",
+        "Optional scripts require VISE and vise-luau when using LoserWays or VODKA.",
+        "LARP supports the motorcycle and engine audio without scripts.",
+        "Known Limitations",
+        "The clutch uses prop_am_camera_action_01a, which is also replaced by the mod.",
+        "Installation and removal were verified on simulated archives. In-game operation has not been tested with every launcher."
+      ],
+      "installation": [
+        "Extract the complete ZIP archive to a writable folder.",
+        "Run 3-Check.cmd to confirm the game location.",
+        "Close the game and all launchers, then run 1-Install.cmd.",
+        "Press Enter to install scripts for the detected launchers. Alternatively, specify a compatible launcher folder or enter 0 to install for LARP without scripts.",
+        "Once installation is complete, start the game and spawn the motorcycle using lectro.",
+        "Uninstallation",
+        "Close the game and all launchers. Run 2-Uninstall.cmd with the same script targets used during installation.",
+        "Installation Check",
+        "Run 3-Check.cmd to verify the installation status without modifying any game files."
+      ]
+    },
+    {
+      "id": "251527",
+      "url": "https://libertycity.net/files/gta-6/251527-diego-menu-slow-time-for-gta-6.html",
+      "name": "Diego Menu / Slow Time for GTA 6",
+      "description": "Download Diego Menu / Slow Time for GTA 6 for GTA 6. Diego Menu / Slow Time is a GTA 6 modification that lets you slow down time, unleash electric shocks, and interact with nearby NPCs in unusual ways. The world can run up to 100 times slower while your character maintains their normal speed. The m...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/menju-diego-zamedlenie-vremeni-dlja-gta_1798284834_604664.webp"
+      ],
+      "notes": [
+        "Diego Menu / Slow Time is a GTA 6 modification that lets you slow down time, unleash electric shocks, and interact with nearby NPCs in unusual ways. The world can run up to 100 times slower while your character maintains their normal speed. The mod also features water running, powerful hits, and customizable visual effects."
+      ],
+      "features": [
+        "Slow motion: slow down the world by up to 100 times without reducing your character's movement speed.",
+        "Electric shock: shoot lightning bolts from your hands to knock down nearby NPCs.",
+        "Carry NPCs: place people on your shoulders, run while carrying them, then put them down or throw them.",
+        "Custom colors: choose from 10 preset colors or create your own for the trail and lightning effects.",
+        "Money: add cash or funds to your BuckMe account, within its limit.",
+        "Run on water: adjust your speed and use powerful hits that send nearby objects and characters flying.",
+        "Customizable menu: change the menu's size and position.",
+        "Controller support: Xbox, PlayStation 4, and PlayStation 5 controllers are supported."
+      ],
+      "controls": [
+        "Keyboard / PlayStation / Xbox",
+        "Slow motion: E / Cross + Left Arrow / A + Left Arrow.",
+        "Open menu: P / Cross + Right Arrow / A + Right Arrow.",
+        "Electric shock: N / Cross + Up Arrow / A + Up Arrow.",
+        "Carry or put down an NPC: H / Down Arrow + Triangle / Down Arrow + Y.",
+        "Increase speed: T / Right Arrow / Right Arrow.",
+        "Decrease speed: G / Left Arrow / Left Arrow.",
+        "Restore normal speed: Y / Down Arrow / Down Arrow.",
+        "Slow motion must be enabled before using electric shocks, carrying NPCs, or changing speed. You can rebind the keys in quicksilver.ini."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VISE:",
+        "Installation via VODKA",
+        "Close the game and back up your save.",
+        "Install VISE using Install-VISE.cmd, selecting the folder containing vodka.exe.",
+        "Place quicksilver.asi in the plugins folder next to vodka.exe.",
+        "Place quicksilver.ini in the same folder as vodka.exe.",
+        "Launch the game and press P to open the menu.",
+        "If you already have QuicksilverVI installed, remove its quicksilver.asi file first.",
+        "Important",
+        "This modification is for Story Mode only. Do not use it online, as doing so may result in a ban.",
+        "If the menu or lightning effects do not appear, switch the game to borderless windowed mode.",
+        "Any money added by the mod remains in your save files."
+      ]
+    },
+    {
+      "id": "251522",
+      "url": "https://libertycity.net/files/gta-6/251522-golden-vice-blue-sky-and-vivid-colors.html",
+      "name": "Golden Vice — blue sky and vivid colors (no ReShade)",
+      "description": "Download Golden Vice — blue sky and vivid colors (no ReShade) for GTA 6. Golden Vice changes the colors of GTA VI from inside the game itself without ReShade or any menu. During the day, the sky becomes truly blue, the sun gets a warm touch, and the shadows become deeper; when it gets dark, it automatically fades into...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/golden-vice-goluboe-nebo-i-nasyshhennye_1798281371_402466.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/golden-vice-goluboe-nebo-i-nasyshhennye_1798281371_808294.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/golden-vice-goluboe-nebo-i-nasyshhennye_1798281371_506059.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/golden-vice-goluboe-nebo-i-nasyshhennye_1798281371_993154.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/golden-vice-goluboe-nebo-i-nasyshhennye_1798281371_557051.webp"
+      ],
+      "notes": [
+        "Golden Vice changes the colors of GTA VI from inside the game itself without ReShade or any menu. During the day, the sky becomes truly blue, the sun gets a warm touch, and the shadows become deeper; when it gets dark, it automatically fades into a night look with stronger lights and neon without darkening the city.",
+        "Key Features:",
+        "Bluer sky and more vivid colors during the day.",
+        "Separate night look that fades in gradually according to the in-game time.",
+        "Instant toggle with the HOME key so you can compare with the vanilla look.",
+        "No blur, no ReShade, and no menu.",
+        "Does not change the time or weather.",
+        "It is a beta version, tested only on VISE 0.9.8.",
+        "In enclosed and dark places during the day, it still uses the day look.",
+        "It may conflict with other mods that change the game’s colors.",
+        "The photos are from test versions; version 1.0 is a little softer during the day."
+      ],
+      "controls": [
+        "HOME — turn the mod on or off (your choice is remembered)."
+      ],
+      "requirements": [
+        "VISE (tested only on version 0.9.8)."
+      ],
+      "installation": [
+        "Download the ZIP archive.",
+        "Copy the «scripts» folder into the folder where VISE is located.",
+        "Open the game — the mod turns on by itself in about 5 seconds."
+      ]
+    },
+    {
+      "id": "251520",
+      "url": "https://libertycity.net/files/gta-6/251520-stop-shooting-g-d-i-pacifist-and-wait.html",
+      "name": "Stop shooting G.D.I! — pacifist and wait modes for your companion",
+      "description": "Download Stop shooting G.D.I! — pacifist and wait modes for your companion for GTA 6. This mod fixes the issue where your companion shoots at cops, ruins a clean exit, and raises your wanted level when you are trying to evade without casualties. It lets you stop your companion from attacking enemies or tell them to stay put instea...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/stop-shooting-g-d-i-rezhimy-pacifista-i_1798280973_131723.webp"
+      ],
+      "notes": [
+        "This mod fixes the issue where your companion shoots at cops, ruins a clean exit, and raises your wanted level when you are trying to evade without casualties. It lets you stop your companion from attacking enemies or tell them to stay put instead of following you.",
+        "Key Features:",
+        "Pacifist mode — your companion will no longer shoot or attack enemies.",
+        "Wait mode — your companion will no longer follow you."
+      ],
+      "controls": [
+        "D-pad Right — access character options.",
+        "R3 (in character options) — activate Pacifist mode.",
+        "L3 (in character options) — activate Wait mode."
+      ],
+      "installation": [
+        "Drop the files into your mod folder."
+      ]
+    },
+    {
+      "id": "251521",
+      "url": "https://libertycity.net/files/gta-6/251521-quick-open-faster-game-startup.html",
+      "name": "Quick Open — faster game startup",
+      "description": "Download Quick Open — faster game startup for GTA 6. This mod speeds up GTA VI startup by automatically going through the accounts screen, skipping the camera flyover, and cutting idle loading waits so you only touch the game once you can walk. It only acts on startup; missions, story scenes, and r...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/quick-open-uskorennyjj-zapusk-igry_1798281186_712459.webp"
+      ],
+      "notes": [
+        "This mod speeds up GTA VI startup by automatically going through the accounts screen, skipping the camera flyover, and cutting idle loading waits so you only touch the game once you can walk. It only acts on startup; missions, story scenes, and returning after dying stay the same.",
+        "Key Features:",
+        "Goes through the accounts screen automatically.",
+        "Skips the camera flyover before you can walk.",
+        "Cuts two idle 2-second waits.",
+        "Keeps the shader file already in memory.",
+        "Each part has a switch to turn it off in the .ini file.",
+        "Does not touch NVIDIA, DLSS, or Frame Generation.",
+        "On the author’s PC, startup time dropped from about 46 seconds to about 35 seconds; actual time saved varies by PC.",
+        "Tested with DLSS Frame Generation enabled at 3x on an RTX 3080, where it enabled normally in all measured openings."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VISE."
+      ],
+      "installation": [
+        "Close GTA.",
+        "Copy the «plugins» folder from the ZIP to the folder where VISE is installed (in LarpMoreBetter, that is the «bin» folder).",
+        "Open GTA and leave the game window in front without pressing anything.",
+        "Uninstallation:",
+        "Delete AberturaRapida.asi and AberturaRapida.ini from the plugins folder."
+      ]
+    },
+    {
+      "id": "251524",
+      "url": "https://libertycity.net/files/gta-6/251524-gta-4-handling-for-gta-6-body-roll.html",
+      "name": "GTA 4 Handling for GTA 6 – Body Roll, Weight & Drift",
+      "description": "Download GTA 4 Handling for GTA 6 – Body Roll, Weight & Drift for GTA 6. GTA IV Handling for GTA VI – Body Roll, Weight &amp; Drift is a handling modification for GTA 6 that brings vehicle behaviour closer to the driving style of GTA IV. It changes body roll, vehicle weight feel, road grip and drifting behaviour. Wheelspi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fizika-upravlenija-gta-4-dlja-gta-6_1798282518_696851.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fizika-upravlenija-gta-4-dlja-gta-6_1798282518_741945.webp"
+      ],
+      "notes": [
+        "GTA IV Handling for GTA VI – Body Roll, Weight & Drift is a handling modification for GTA 6 that brings vehicle behaviour closer to the driving style of GTA IV. It changes body roll, vehicle weight feel, road grip and drifting behaviour. Wheelspin when pulling away from a standstill is also increased.",
+        "The mod only affects the vehicle you are currently driving. It supports cars, trucks, bikes, boats and aircraft. This is a GTA IV-inspired handling style, not an exact recreation of its physics."
+      ],
+      "features": [
+        "More noticeable body roll when cornering and manoeuvring.",
+        "Altered vehicle weight and handling feel.",
+        "Increased wheelspin when pulling away.",
+        "Switch between GTA IV-style and stock GTA 6 handling while driving.",
+        "All parameters can be adjusted through an INI file, even while playing."
+      ],
+      "controls": [
+        "End — switch between GTA IV-style and stock handling while driving."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1.",
+        "VISE, which includes the required ViceHook.dll.",
+        "Story Mode only.",
+        "The author lists the Xbox Series X, Xbox Series S and PS5 Pro versions of the game."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy gta4_handling.asi and gta4_handling.ini into the plugins folder next to your runner's executable file.",
+        "Launch the game and get into any vehicle."
+      ],
+      "configuration": [
+        "Open gta4_handling.ini. Changes are saved and applied within approximately 2 seconds, even while playing.",
+        "body_roll — increase this value for more body lean. Make small adjustments, as tall vehicles may tip over.",
+        "grip_rear — lower this value to make the rear of the vehicle slide more easily.",
+        "brakes — increase this value for stronger braking.",
+        "Uninstallation:",
+        "Close the game and delete the gta4_handling mod files from the plugins folder.",
+        "Note: This is an early version, tested on one PC using VODKA and VISE 0.9.10. If something goes wrong, the author asks you to provide gta4_handling.log from the plugins folder."
+      ]
+    },
+    {
+      "id": "251403",
+      "url": "https://libertycity.net/files/gta-6/251403-trueautovi-full-auto-for-dsg-heathen.html",
+      "name": "TrueAutoVI - Full-Auto for DSG, Heathen, M306 & M306 TMR",
+      "description": "Download TrueAutoVI - Full-Auto for DSG, Heathen, M306 & M306 TMR for GTA 6. This mod converts four weapons in the GTA VI story mode into fully automatic firearms. The changes are applied in the game&#039;s memory and do not modify any game files. Supported Weapons: Deever Tech DSG — 3-round burst replaced with full-auto fire ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trueautovi-full-auto-for-dsg-heathen_1798219269_303340.webp"
+      ],
+      "notes": [
+        "This mod converts four weapons in the GTA VI story mode into fully automatic firearms. The changes are applied in the game's memory and do not modify any game files.",
+        "Supported Weapons:",
+        "Deever Tech DSG — 3-round burst replaced with full-auto fire (~920 RPM).",
+        "Hillinger Heathen — 3-round burst replaced with full-auto fire.",
+        "Hillinger M306 — full-auto fire with a rate of 725 RPM.",
+        "Hillinger M306 TMR — full-auto fire with a rate of 725 RPM.",
+        "For the DSG and Heathen, the ability to fire a single shot with a short press is preserved. For all four weapons, the firing sounds and the fire-mode indicators in the weapon wheel and compendium have been updated. Reload and weapon-switching times for the M306 and M306 TMR remain unchanged.",
+        "The mod also supports unique variants of these weapons. Other weapons remain unaffected."
+      ],
+      "installation": [
+        "Copy `TrueAutoVI.asi` into the `mods` folder of ViceHook.",
+        "Launch the game.",
+        "Requires ViceHook 0.12.0 or newer."
+      ],
+      "configuration": [
+        "Options are available via the ViceMenu → TrueAutoVI menu. From there, you can enable or disable the mod and the full-auto mode for each individual weapon, re-apply changes, or restore default settings.",
+        "Configuration is saved in `TrueAutoVI.ini`.",
+        "Uninstallation: Delete `TrueAutoVI.asi` and `TrueAutoVI.ini` from the `mods` folder. No game files are modified.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Only after receiving the author's permission Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251360",
+      "url": "https://libertycity.net/files/gta-6/251360-fpv-drone.html",
+      "name": "FPV Drone",
+      "description": "Download FPV Drone for GTA 6. Plug in your real FPV radio or a game controller and fly Leonida in acro. This mod adds three FPV drones with realistic flight physics, crashes, and a world that reacts to you. The drone you get in the game has no acro mode, and as an actual FPV ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_286684.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_290717.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_598531.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_23487.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_638012.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_373969.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_244445.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_102219.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_302030.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_162883.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_751148.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_443616.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_845565.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_379053.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_328518.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_425370.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_576502.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_800810.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_548168.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_234481.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_708546.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fpv-drone_1798271263_881029.webp"
+      ],
+      "notes": [
+        "Plug in your real FPV radio or a game controller and fly Leonida in acro. This mod adds three FPV drones with realistic flight physics, crashes, and a world that reacts to you. The drone you get in the game has no acro mode, and as an actual FPV pilot I wanted something that feels a lot more like the real thing. Everything is configurable inside the VISE menu.",
+        "Key Features:",
+        "5\" quad: flies like a real freestyle, race, or heavy quad, your pick, based on published measurements of real ones. The frame is modelled on Team BlackSheep's open source SOURCE ONE V6 plans.",
+        "65 mm tinywhoop: small and light, for tight gaps and indoors.",
+        "10\" kamikaze: carries a warhead with trigger wires out front. Hit something and it goes off, the camera pulls back to show the blast, and you're back to your character.",
+        "Switch drones any time: from the menu, your controller, or a switch on your radio, even in mid-air.",
+        "Your own radio over USB: read directly with no deadzone. The menu detects your sticks and switches for you and shows them move live.",
+        "Controller support: Xbox and PlayStation controllers work with no setup and level themselves out by default.",
+        "Acro and angle mode: with the rate types you know (actual, betaflight, kiss, quick), expo, throttle curve, and air mode.",
+        "Its own quad physics: 500 steps a second, with motors, props, battery, drag, prop wash, and crashes.",
+        "Three views: FPV from the drone's lens, third person, or line of sight from your character's eyes.",
+        "Camera options: camera angle, field of view, 16:9 or 4:3, fisheye, and HD or analog video with signal loss.",
+        "Lens effects: dirt and water get on the lens and clear up as you fly, and a chipped prop shakes the picture. Smudges and glare are optional.",
+        "Flashlight and night vision: the light shines from the drone's lens, and night vision comes in black and white or the game's own colours.",
+        "Radio stations while you fly: change them with the D-pad, a switch on your radio, or the menu.",
+        "Bring me to the drone: puts your character right next to it.",
+        "Your character can stand still while you fly, or go about their own life if you turn off \"Keep my character still\".",
+        "In-game settings: rates, weight, thrust, gravity, hit strength, blast size, and more.",
+        "How the World Reacts:",
+        "Hits do damage: fly into cars, people, and loose objects. It depends on how fast you hit and what you fly. A tinywhoop is close to harmless, a 5\" at speed can kill.",
+        "Spinning props cut whatever they touch, and limbs can come off (turn off \"Props cut\" in the menu if you don't want that).",
+        "People notice the drone, comment on it, and get out of its way.",
+        "Trees: rip through leaves and small branches. Sometimes one gets caught in a prop until it flies out. Trunks are solid.",
+        "Flying low kicks up dust, and over water you get splashes and a small trail behind you.",
+        "Crashes: hard hits wear down your props, and a really bad one destroys the drone. Arm again and you get a new one.",
+        "Water: go under and the motors die a few seconds later.",
+        "God mode (off by default): nothing can damage your drone.",
+        "Police (off by default): hurting people counts as you doing it. Airports, the prison, and other sensitive places are no-fly zones, so you get a warning, then the police.",
+        "Controls (Controller):",
+        "RB / R1 (hold) + D-pad down: launch the drone, or put it away.",
+        "RB / R1 (hold) + D-pad up: arm and fly, or disarm and go back to your character.",
+        "Left stick: up is throttle (the middle is zero), left and right is yaw.",
+        "Right stick: roll and pitch.",
+        "X / Square: flashlight.",
+        "B / Circle: night vision.",
+        "Y / Triangle: next drone.",
+        "D-pad up: switch between self-levelling and acro.",
+        "D-pad down: reset the drone.",
+        "D-pad right (hold): radio on or off.",
+        "D-pad right / left: next or previous station.",
+        "Controls (FPV Radio):",
+        "Channels 1 to 4: roll, pitch, throttle, and yaw.",
+        "Channel 5: arm switch.",
+        "Launch: \"Launch / put away\" at the top of the FPV Drone menu, or put it on any switch or button.",
+        "Optional switches: reset, drone, flashlight, night vision, music, next station, and detonate.",
+        "All of these can be changed in the VISE menu."
+      ],
+      "requirements": [
+        "Game build 1.0.2.1 on PC with VODKA.",
+        "VISE 0.9.10 or newer.",
+        "A radio in USB joystick mode, a USB joystick, or an Xbox or PlayStation controller.",
+        "Single player only."
+      ],
+      "installation": [
+        "Close the game.",
+        "Unzip the download.",
+        "Copy the plugins and mods folders into your VODKA folder.",
+        "Plug in your radio (choose USB joystick on it) or your controller, and start the game.",
+        "Radio only: press F4 and open FPV Drone > Radio. Use Detect for any stick or switch that isn't right, then save at the bottom.",
+        "Launch the drone, throttle down, and arm.",
+        "Good to Know:",
+        "Only tested on build 1.0.2.1 with VODKA 0.9.2 and VISE 0.9.10. A game update may break it.",
+        "Having the drone out costs some FPS.",
+        "The flashlight doesn't cast shadows.",
+        "Something wrong? Post the lines with \"FPVDrone\" from vise.log."
+      ],
+      "credits": [
+        "Team BlackSheep for the open source SOURCE ONE V6 frame plans (GPL v3).",
+        "letilav0 for VISE.",
+        "The ViceHook SDK.",
+        "Not affiliated with or endorsed by Rockstar Games, Take-Two, Team BlackSheep, or Betaflight.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251519",
+      "url": "https://libertycity.net/files/gta-6/251519-gang-wars-turf-wars-ranks-crew-and-gang.html",
+      "name": "Gang Wars — turf wars, ranks, crew, and gang phone",
+      "description": "Download Gang Wars — turf wars, ranks, crew, and gang phone for GTA 6. Rival gangs hit your turf, and you and your crew hold it. This mod adds turf wars, eight ranks with unlockable bonuses, separate gang cash, and a dedicated gang phone. Key Features: Random wars near you come as an offer: accept it in the menu, le...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gang-wars-vojjny-za-territorii-rangi_1798280515_599615.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gang-wars-vojjny-za-territorii-rangi_1798280515_346778.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gang-wars-vojjny-za-territorii-rangi_1798280515_597115.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gang-wars-vojjny-za-territorii-rangi_1798280515_677653.webp"
+      ],
+      "notes": [
+        "Rival gangs hit your turf, and you and your crew hold it. This mod adds turf wars, eight ranks with unlockable bonuses, separate gang cash, and a dedicated gang phone.",
+        "Key Features:",
+        "Random wars near you come as an offer: accept it in the menu, let it go, or start one yourself.",
+        "Teleport to checked battlegrounds on open ground without bridges, roofs, or water (the mod learns new ones while you drive).",
+        "Three waves on foot and by car, followed by the boss and his guards.",
+        "Enemies fight in roles (riflemen, flankers, heavies, guards) and get tougher as you rank up.",
+        "Air drops with weapons, health, and armour that both sides fight for.",
+        "The boss drops a loot bag with gang cash, your best guns, and a full refill.",
+        "Add your own mp3 songs for the war, or use the built-in tracks.",
+        "Progress:",
+        "Respect and eight ranks: Street Kid, Hustler, Soldier, Enforcer, Lieutenant, Captain, Underboss, Boss.",
+        "Each rank unlocks something: bigger crew, air drops, tougher crew, bigger loot, and phone apps.",
+        "Gang cash is kept apart from your story money (your story money is never touched).",
+        "Gang Phone (LB + D-pad Up / Ctrl+H):",
+        "Wars — pick where to hit.",
+        "Crew — hire up to 8 members and see them in a fight.",
+        "Gear — crew vests, rifles, training, medkits, and air drops.",
+        "Garage — buy gang cars and call them to you.",
+        "Hideout — your base on the map where your crew hangs out.",
+        "Stats — view your statistics.",
+        "Optional: put your own .mp3 songs in mods\\GangWars\\music\\alert, fight, final_wave, win, and lose."
+      ],
+      "controls": [
+        "LB + D-pad Up / Ctrl+H — open the gang phone.",
+        "LB + D-pad Down / Ctrl+G — open the menu (Master On/Off switch, difficulty with Auto following your rank, how often wars come, music volume, street life)."
+      ],
+      "requirements": [
+        "GTA VI on PC through VODKA.",
+        "ViceHook 0.3.5 or newer.",
+        "Optional: Kerosene (district names and armour refills from its Armour Vest)."
+      ],
+      "installation": [
+        "Install VODKA and the ViceHook script hook (0.3.5 or newer).",
+        "Close the game.",
+        "Open the downloaded zip and copy everything inside its «mods» folder into VODKA’s «mods» folder (next to ViceHook.dll) so that you have mods\\GangWars.asi and the mods\\GangWars folder.",
+        "Start the game and load your story save; a notification will say «Gang Wars loaded».",
+        "Use LB + D-pad Down (Ctrl+G) for the menu and LB + D-pad Up (Ctrl+H) for the gang phone."
+      ]
+    },
+    {
       "id": "250770",
       "url": "https://libertycity.net/files/gta-6/250770-damage-received-modifier-difficulty-mod.html",
       "name": "Damage Received Modifier (Difficulty Mod)",
