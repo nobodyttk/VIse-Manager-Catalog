@@ -1,6 +1,128 @@
 {
   "rows": [
     {
+      "id": "251455",
+      "url": "https://libertycity.net/files/gta-6/251455-open-carry-gta-v-style-weapon-wheel-all.html",
+      "name": "Open Carry — GTA V-Style Weapon Wheel: All 94 Weapons With No Carry Limit, Weapon Cards and Rocket Spam [VISE]",
+      "description": "Download Open Carry — GTA V-Style Weapon Wheel: All 94 Weapons With No Carry Limit, Weapon Cards and Rocket Spam [VISE] for GTA 6. Open Carry is a GTA V-style weapon wheel for GTA 6 (GTA VI) story mode, Xbox build 1.0.2.1, running on VISE (recommended 0.9.10) with any launcher that loads VISE. In Instant Swap mode you switch between all 94 supported weapons through the wheel...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/open-carry-gta-v-style-weapon-wheel-all_1798243722_949966.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/open-carry-gta-v-style-weapon-wheel-all_1798243722_784875.webp"
+      ],
+      "notes": [
+        "Open Carry is a GTA V-style weapon wheel for GTA 6 (GTA VI) story mode, Xbox build 1.0.2.1, running on VISE (recommended 0.9.10) with any launcher that loads VISE. In Instant Swap mode you switch between all 94 supported weapons through the wheel with no carry limit, and you can also equip weapons from the VISE menu."
+      ],
+      "features": [
+        "A wheel laid out as in GTA V on the game's own wheel button. It shows the weapons the player owns in the loaded save, wherever they are, plus what the current character carries or keeps in the locker; Unlock All Weapons adds all 94.",
+        "A picked weapon comes into the hand without a trip to the car trunk, with the accessories, version and paint of the player's own weapon of that model.",
+        "Health, stamina and focus bars, money (wallet, BuckMe and the cash box at home early in the story) and the number of Zombix and Adrenaline in the corners; the game slows down and is blurred while the wheel is open, with the game's wheel sounds.",
+        "A weapon card at the lower right like the game's own: damage, accuracy, handling and range on the first page; magazine size, ammo, fire style, maker and caliber on the second, plus icons of the added parts.",
+        "Rocket spam as in GTA V : after a shot, tap LB or Tab and the next round is loaded without the reload animation, or switch it to automatic.",
+        "In vehicles the wheel shows only weapons that can be fired from the seat; in planes and helicopters the button keeps its game function.",
+        "An Open Carry page in the VISE menu: weapons by gun-shop category, accessories (version, muzzle, optic, magazine, foregrip, light, stock), quick slots and favorites, Refill All Ammo, Clear Custom Loadout, infinite ammo and infinite clip, Instant Swap or Keep In Inventory mode, Stow My Own Weapons and a debug log.",
+        "Settings follow Jason, Lucia and model swaps; a given weapon stays with the character that received it. Any menu row can be bound to a key with Ctrl+K."
+      ],
+      "controls": [
+        "Hold LB or Tab: open the wheel; letting go takes the weapon. A short press stays the game's own.",
+        "Right stick, mouse or keys 1-8: pick a slice (1 is melee, then clockwise).",
+        "RT / LT, left / right mouse button or the mouse wheel: next or previous weapon in the slice.",
+        "RS (usually C): turn the weapon card to its other page.",
+        "X / Space and Y / F: take a Zombix or an Adrenaline.",
+        "RB / Q: go on to the game's own weapon wheel, then its items, then back to Open Carry."
+      ],
+      "installation": [
+        "Install VISE (0.9.10 recommended). If its installer asks for a trainer, take one with VISE Menu, because the Open Carry page is in that menu.",
+        "Close the game and copy open_carry.asi into VISE's plugins folder (the folder with vise.ini).",
+        "Start the game. To get every weapon on the wheel, open the VISE menu (Insert, F4 or LB + D-pad right) > Extensions & Custom Menus > Open Carry > Unlock All Weapons, then save the game.",
+        "To remove the mod, use Clear Custom Loadout with each character that received weapons and save, then delete open_carry.asi and scripts\\.data\\open_carry.json. The author also offers the same mod as a Luau script; install only one of the two. The file is not signed, so Windows or an antivirus may ask about it."
+      ],
+      "credits": [
+        "Open Carry is a project by inerthel-agi (MIT license). The plugin contains parts of VISE, Luau and the Roboto font."
+      ]
+    },
+    {
+      "id": "251453",
+      "url": "https://libertycity.net/files/gta-6/251453-wall-phase-interior-explorer-walk-or.html",
+      "name": "Wall Phase & Interior Explorer — Walk or Drive Through Walls, Locked Houses and Bank Vaults [VISE]",
+      "description": "Download Wall Phase & Interior Explorer — Walk or Drive Through Walls, Locked Houses and Bank Vaults [VISE] for GTA 6. Wall Phase &amp; Interior Explorer is a Luau script for GTA 6 (GTA VI) build 1.0.2.1 that runs on VISE (vise-luau.asi), for example in the Vodka runner. Press one key and you can walk or drive straight through locked doors, walls, houses, buildings a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wall-phase-interior-explorer-walk-or_1798243693_547477.webp"
+      ],
+      "notes": [
+        "Wall Phase & Interior Explorer is a Luau script for GTA 6 (GTA VI) build 1.0.2.1 that runs on VISE (vise-luau.asi), for example in the Vodka runner. Press one key and you can walk or drive straight through locked doors, walls, houses, buildings and sealed bank vaults at floor height, without falling through the map; press it again and solid collisions come back at once."
+      ],
+      "features": [
+        "No falling through the floor : while the mode is on, gravity and physics drift are locked, so you glide horizontally at floor level into any locked room, house or vault.",
+        "Vertical control : go up to upper floors and rooftops or down into basements and underground vaults.",
+        "Keyboard and Xbox / PlayStation controller : WASD or the analog sticks and triggers; shooting, jumping and the car throttle are blocked while you phase, so nothing fires by accident.",
+        "On foot and in vehicles : the mode moves your character or the vehicle you are driving and switches between them automatically.",
+        "Safe hotkey : the top-row 0 key does not clash with F1-F12, the VISE menu (F4) or trainer menus.",
+        "A small on-screen status bar with a control reminder while the mode is active (can be turned off)."
+      ],
+      "controls": [
+        "0 (top row): wall phase on / off; solid collisions are restored when you turn it off.",
+        "W / A / S / D or the left stick: glide horizontally through walls and locked doors (7 m/s).",
+        "Space or RT / R2 (hold): go up floors, stairs or onto rooftops (5.5 m/s).",
+        "Ctrl or LT / L2 (hold): go down to floors below, basements or vaults (5.5 m/s).",
+        "Shift or RB / R1 (hold): fast boost, 24 m/s horizontal and 12.1 m/s vertical."
+      ],
+      "configuration": [
+        "The CFG table at the top of scripts/atravesar_edificios.luau sets the hotkey (any Win32 virtual-key code, 0x30 = 0 by default), the walking, fast and vertical speeds and whether the HUD bar is shown. With enable_luau_watch = true in VISE, the script reloads in-game after you save the file."
+      ],
+      "installation": [
+        "Install VISE (v0.9.8 or newer, tested with v0.9.10) with vise-luau.asi in your GTA 6 1.0.2.1 runner, for example Vodka.",
+        "Copy scripts/atravesar_edificios.luau from the archive into the runner's scripts folder, for Vodka %LOCALAPPDATA%\\vodka\\scripts\\atravesar_edificios.luau.",
+        "Start the game, stand in front of a locked house, building or bank vault and press 0.",
+        "The on-screen messages of the script are in Spanish (for example \"Modo Atravesar Muros: ON\")."
+      ],
+      "credits": [
+        "Wall Phase & Interior Explorer (Atravesar Muros) is a project by ProBaishok (MIT license)."
+      ]
+    },
+    {
+      "id": "251454",
+      "url": "https://libertycity.net/files/gta-6/251454-rubblerollback-working-rollback-car.html",
+      "name": "RubbleRollback — Working Rollback Car Carrier: Lowering Bed, Car Loading and Tie-Downs [VISE]",
+      "description": "Download RubbleRollback — Working Rollback Car Carrier: Lowering Bed, Car Loading and Tie-Downs [VISE] for GTA 6. RubbleRollback turns a rollback truck into a working car carrier in GTA 6 (GTA VI). Slide the bed down to the road, drive a car on nose-first or backwards, then raise the bed and haul it away; the game itself handles Hook, Unhook and the four tie...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rubblerollback-working-rollback-car_1798243708_485155.webp"
+      ],
+      "notes": [
+        "RubbleRollback turns a rollback truck into a working car carrier in GTA 6 (GTA VI). Slide the bed down to the road, drive a car on nose-first or backwards, then raise the bed and haul it away; the game itself handles Hook, Unhook and the four tie-downs. It is an ASI plugin for VISE 0.9.10 on the PC build 1.0.2.1 (Windows x64)."
+      ],
+      "features": [
+        "A moving bed : lower and raise it from the cab, pause it partway, empty or loaded; it stays where you leave it, even when the truck moves.",
+        "Five supported trucks with a rollback bed: Declasse D7700 (Tipper #1), Maibatsu Mule (Mule #42), '80 Interstate Yankee (Yankee (1980) #3) with a short bed, JoBuilt Rubble (Rubble #1) and Cartright Biff (Biff #4) with a long bed.",
+        "Automatic Hook secures the car as it crosses the pickup point; if it misses, a tap prompt appears.",
+        "Moving tie-downs and the game's own Unhook prompt to release the load.",
+        "Independent trucks : several trucks parked side by side each keep their own bed position.",
+        "The loaded car keeps its position and direction when the truck goes off camera.",
+        "The plugin recognises the fitted equipment and its mounting point, checks the game build at startup and leaves the game's behaviour alone if it cannot verify the layout. Fixed flatbeds, landscaping bodies, box trucks and tow booms keep their normal controls."
+      ],
+      "controls": [
+        "Lower the bed from the cab: left stick down or Num 5.",
+        "Raise the bed: left stick up or Num 8.",
+        "Pause the bed: centre the stick or release the key.",
+        "Hook if automatic pickup misses: tap D-pad right once, or the key shown for Hook.",
+        "Release the load: the game's Unhook prompt.",
+        "How to load a car",
+        "In VISE open F4 > Vehicle Menu > Vehicle Spawner > Factory Versions and pick one of the numbered trucks (even if the preview shows a different body). Turn off Delete Previous Spawned Vehicle before you spawn the car you want to carry.",
+        "Park on level ground with room behind, stop and lower the bed until its rear edge reaches the road.",
+        "Drive or reverse slowly up the middle. If Hook does not trigger, stop on the deck for half a second and tap it once.",
+        "Check for Unhook and the straps, get back into the truck and raise the bed before driving away. To unload, stop, lower the bed, use Unhook and drive off."
+      ],
+      "installation": [
+        "You need Windows x64, GTA 6 build 1.0.2.1 and VISE 0.9.10 with its matching game profile and native map.",
+        "With the game closed, copy plugins/RubbleRollback.asi into the VISE plugins folder. Keep only one active copy.",
+        "Start the game; vise.log should show \"RubbleRollback | 0.9.2 ready\" and \"Carrier handoff ready\".",
+        "To uninstall, close the game and remove the ASI. Stow any lowered beds before using VISE's Reload Eligible Plugins. The archive also contains the plugin source, the offline test suite and build scripts.",
+        "Version 0.9.2 removes the mesh-ramp controls and door handling and focuses on rollback carriers. The author notes that the in-game measurements were made on the Tipper and the Mule (0.9.1); a loose car can roll off the deck."
+      ],
+      "credits": [
+        "RubbleRollback is a project by BJ-Hawk (GPL-3.0-only). Built with the VISE SDK by letilav0."
+      ]
+    },
+    {
       "id": "251442",
       "url": "https://libertycity.net/files/gta-6/251442-vi-snow-snow-in-leonida-on-f11-using.html",
       "name": "VI-Snow — Snow in Leonida on F11, Using the Game's Own Hidden Snow System",
