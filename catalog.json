@@ -1,6 +1,296 @@
 {
   "rows": [
     {
+      "id": "251557",
+      "url": "https://libertycity.net/files/gta-6/251557-wheel-bridge-racing-wheels-force.html",
+      "name": "Wheel Bridge — Racing Wheels, Force Feedback and Manual Transmission",
+      "description": "Download Wheel Bridge — Racing Wheels, Force Feedback and Manual Transmission for GTA 6. Wheel Bridge adds racing wheel, pedal and shifter support to story mode. Try a hill start with the clutch down, ease off the brake and find the bite point before the car rolls back. If you prefer an automatic, you can save that choice for each ca...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wheel-bridge-racing-wheels-force_1798304448_192652.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wheel-bridge-racing-wheels-force_1798304448_606851.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wheel-bridge-racing-wheels-force_1798304448_700452.webp"
+      ],
+      "notes": [
+        "Wheel Bridge adds racing wheel, pedal and shifter support to story mode. Try a hill start with the clutch down, ease off the brake and find the bite point before the car rolls back. If you prefer an automatic, you can save that choice for each car model.",
+        "Behind the wheel:",
+        "Feel the front tyres lose grip, a kerb under one wheel and changes in road surface through force feedback.",
+        "Use an H-pattern shifter, sequential lever, paddles or an analog handbrake. Clutch-required shifts, stalling, ABS and traction control are optional.",
+        "In first person, turn on View → Cabin → Driver animation to see the driver steer, shift and work the pedals. This feature is experimental and starts off.",
+        "Move and resize the speedometer, pedal bars, tyre display, drift meter and nearby-car radar with the mouse.",
+        "Record a drive and open the included local report to review slides, tyre recovery, steering response and force feedback.",
+        "Requirements and installation:",
+        "For Windows 10/11 x64, GTA VI build 1.0.2.1 in story mode, VODKA 0.7.0+, ViceHook 0.29.2+ and SDL3. Multiplayer is untested.",
+        "Close the game. Install ViceHook and enable SDL3 under System → Runtimes in VODKA.",
+        "Open Mods → Open folder. Copy the contents of the ZIP's outer folder into mods. WheelBridge.asi, WheelBridge.manifest.ini, WheelBridge.ini and the WheelBridge folder should sit beside ViceHook.dll.",
+        "Enable WheelBridge.asi. Disable other plugins that drive the same wheel. Start with low force and release the pedals and handbrake before launching.",
+        "Park, press the backslash key and open Setup & tools → Calibrate pedals. Check your inputs under Button mapping → Button test. Save your game before trying manual shifting.",
+        "Updating: Back up your files outside mods, replace the ASI and manifest, merge the WheelBridge folder and keep your own INI. To remove the mod, close the game and move the Wheel Bridge files and folder out of mods.",
+        "The screenshots show earlier builds, including the 0.9.3 menu. The custom dashboard artwork and car livery are separate from this download.",
+        "Watch the wheel and gameplay side by side · Source and driver guide",
+        "Thanks to jackonick for Manual 6, Ethan Aldrich for ViceHook, trevorkinzer for steering and hardware contributions, and everyone who tested their wheels. Full credits are in NOTICE.md."
+      ]
+    },
+    {
+      "id": "251564",
+      "url": "https://libertycity.net/files/gta-6/251564-volkswagen-constellation-v1-0.html",
+      "name": "Volkswagen Constellation v1.0",
+      "description": "Download Volkswagen Constellation v1.0 for GTA 6. Volkswagen Constellation is a standalone add-on truck for GTA VI. It does not replace any of the game&#039;s original vehicles and is intended for single-player use. The model features a detailed interior with working dashboard dials, functional light...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-constellation-v1-0_1798307815_223947.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-constellation-v1-0_1798307815_516369.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-constellation-v1-0_1798307815_396900.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-constellation-v1-0_1798307815_272892.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-constellation-v1-0_1798307815_714750.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-constellation-v1-0_1798307815_815337.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-constellation-v1-0_1798307815_749488.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-constellation-v1-0_1798307815_920258.webp"
+      ],
+      "notes": [
+        "Volkswagen Constellation is a standalone add-on truck for GTA VI. It does not replace any of the game's original vehicles and is intended for single-player use. The model features a detailed interior with working dashboard dials, functional lighting and truck engine sound. It also includes working windshield wipers, opening doors, front and rear number plates, and crash damage. The truck uses the game's standard paint colours."
+      ],
+      "features": [
+        "Full interior with working dashboard dials.",
+        "Functional headlights, tail lights, brake lights and turn signals.",
+        "Truck engine sound and handling.",
+        "Front and rear number plates.",
+        "Working windshield wipers and opening doors.",
+        "Crash damage.",
+        "Uses the game's standard paint colours.",
+        "Requirements: GTA VI version 1.0.2.1, VODKA or LarpMoreBetter launcher, s21carloader version 1.3 or newer, and a mod menu with a vehicle spawner that supports add-on vehicles."
+      ],
+      "installation": [
+        "Copy the mods folder into your launcher directory.",
+        "Make sure the required mods are enabled in the launcher's settings, then start the game.",
+        "Vehicle code: 0x4D3DCEC4A61935AB (conste).",
+        "Optional spawn menu (beta): If your installed mod menu does not list the truck, you can use the optional spawner. It requires VISE version 0.7.1 or newer. Copy optional-spawner/scripts into your launcher directory. Then press the period key or open the Constellation app on the in-game phone. The key can be changed in scripts/lib/conste_config.luau.",
+        "Full instructions in English and Portuguese are included in README.txt."
+      ]
+    },
+    {
+      "id": "251561",
+      "url": "https://libertycity.net/files/gta-6/251561-lights-out.html",
+      "name": "Lights Out",
+      "description": "Download Lights Out for GTA 6. Lights Out is a GTA VI mod that lets you purchase night vision goggles at Ammu-Nation and use them whenever you want. After purchasing, the goggles appear in the ITEMS wheel, allowing you to put them on or take them off anywhere. When night visio...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lights-out_1798306407_787266.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lights-out_1798306407_101577.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lights-out_1798306407_562657.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lights-out_1798306407_651530.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lights-out_1798306407_269456.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/lights-out_1798306407_994524.webp"
+      ],
+      "notes": [
+        "Lights Out is a GTA VI mod that lets you purchase night vision goggles at Ammu-Nation and use them whenever you want. After purchasing, the goggles appear in the ITEMS wheel, allowing you to put them on or take them off anywhere. When night vision is activated, the tubes flip down over your eyes and the screen takes on the familiar green tint. Hold the button again to flip the tubes back up.",
+        "The goggles cost $1,500 at Ammu-Nation and can be found next to the body armor and bags. The shop features an enlarged preview of the item with a slow animation. The mod uses the game's own goggles model and night vision effect. Since the goggles count as eyewear, they replace your sunglasses while equipped. Controls use the game's native button, so your existing key bindings are respected. Extended Shops is also supported."
+      ],
+      "features": [
+        "Purchase night vision goggles at Ammu-Nation for $1,500.",
+        "Enlarged animated preview in the shop.",
+        "Available in the ITEMS wheel and usable anywhere.",
+        "Goggles tubes physically flip down and up when night vision is toggled.",
+        "Uses the game's original goggles model and night vision effect.",
+        "Counts as eyewear and replaces your sunglasses while equipped.",
+        "Uses the game's native control and follows your key bindings.",
+        "Compatible with Extended Shops.",
+        "How to Use:",
+        "Visit Ammu-Nation and open Ammo & Equipment > Equipment.",
+        "Find the goggles at the end of the list and purchase them.",
+        "Equip them from the ITEMS wheel.",
+        "Hold the button displayed by the game to activate night vision. Hold it again to turn it off. The default keyboard key is the Left Arrow.",
+        "Important:",
+        "Night vision automatically turns off if you remove the goggles, die or start a cutscene.",
+        "Save your game after purchasing the goggles.",
+        "Back up your save before installing.",
+        "If the mod does not work, provide the contents of LightsOut.log, located in your mods folder."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "ViceHook version 0.26.0 or newer."
+      ],
+      "installation": [
+        "Place LightsOut.asi in your mods folder, next to ViceHook.dll."
+      ]
+    },
+    {
+      "id": "251563",
+      "url": "https://libertycity.net/files/gta-6/251563-nissan-gt-r-r35-rocket-bunny.html",
+      "name": "Nissan GT-R R35 Rocket Bunny",
+      "description": "Download Nissan GT-R R35 Rocket Bunny for GTA 6. Nissan GT-R R35 Rocket Bunny is a standalone add-on vehicle for GTA VI Story Mode. It does not replace any of the game&#039;s original vehicles. Version 1.1 by zVipeer features a fully detailed interior with working dashboard dials, functional lightin...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nissan-gt-r-r35-rocket-bunny_1798307286_868176.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nissan-gt-r-r35-rocket-bunny_1798307286_648730.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nissan-gt-r-r35-rocket-bunny_1798307286_338132.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nissan-gt-r-r35-rocket-bunny_1798307286_864085.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nissan-gt-r-r35-rocket-bunny_1798307286_750037.webp"
+      ],
+      "notes": [
+        "Nissan GT-R R35 Rocket Bunny is a standalone add-on vehicle for GTA VI Story Mode. It does not replace any of the game's original vehicles. Version 1.1 by zVipeer features a fully detailed interior with working dashboard dials, functional lighting, turn signals and windshield wipers. The hood, trunk and doors can be opened, and the vehicle has crash damage. It also uses the game's standard paint colours."
+      ],
+      "features": [
+        "Full interior with working dashboard dials.",
+        "Functional headlights, tail lights, brake lights and turn signals.",
+        "Working windshield wipers.",
+        "Opening hood, trunk and doors.",
+        "Crash damage.",
+        "Uses the game's standard paint colours.",
+        "Requirements: GTA VI version 1.0.2.1, VODKA or LarpMoreBetter launcher, s21carloader version 1.3 or newer, and any mod menu with a vehicle spawner that supports add-on vehicles."
+      ],
+      "installation": [
+        "Copy the mods folder into your launcher directory and allow it to merge with the existing folder.",
+        "Make sure s21carloader and nissang are enabled in the launcher's Mods tab.",
+        "Start the game and use a vehicle spawner that supports add-on vehicles.",
+        "Updating from version 1.0: Close the game, copy the new mods folder over the old one and replace the files when prompted.",
+        "Vehicle code: 0x30201F43620E6B84 (nissang).",
+        "Optional spawn menu (beta): Use this if your installed mod menu does not list the vehicle. It requires VISE with the Luau plugin version 0.7.1 or newer. Copy the scripts folder from optional-spawner into your launcher directory. Then press the minus key or open the GT-R app on the in-game phone. The key and phone app can be configured in scripts/lib/nissang_config.luau.",
+        "Troubleshooting:",
+        "If the dashboard dials do not work, another mod may be replacing the game's data.rpf file.",
+        "If the vehicle does not appear, check mods/s21carloader/s21build_sortie.txt for errors.",
+        "Important: Before uninstalling the mod, sell the vehicle if you own it or have it stored in a garage, then save your game. Otherwise, your save may get stuck on a black screen.",
+        "Full installation, configuration, removal and troubleshooting instructions in English and Portuguese are included in README.txt"
+      ]
+    },
+    {
+      "id": "251550",
+      "url": "https://libertycity.net/files/gta-6/251550-rauls-houseboat.html",
+      "name": "Raul's Houseboat",
+      "description": "Download Raul's Houseboat for GTA 6. Raul&#039;s houseboat is restored at its Chapter 3 dock as a home, with a working bed and the game&#039;s own wardrobe. What this mod does Brings the houseboat back. It&#039;s at the same dock as in Chapter 3, inside and out, from Chapter 4 on. Puts the furnitu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rauls-houseboat_1798300602_656789.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rauls-houseboat_1798300602_315382.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rauls-houseboat_1798300602_245507.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rauls-houseboat_1798300602_247501.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rauls-houseboat_1798300602_347991.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rauls-houseboat_1798300602_988509.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rauls-houseboat_1798300602_830338.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rauls-houseboat_1798300602_443519.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rauls-houseboat_1798300602_779981.webp"
+      ],
+      "notes": [
+        "Raul's houseboat is restored at its Chapter 3 dock as a home, with a working bed and the game's own wardrobe.",
+        "What this mod does",
+        "Brings the houseboat back. It's at the same dock as in Chapter 3, inside and out, from Chapter 4 on.",
+        "Puts the furniture back in order. You get the tidy version of the rooms, not the trashed one.",
+        "Opens the gun closet. The locked doors are gone, so you can get to the guns and ammo inside.",
+        "Makes the bed work. It uses the game's own sleep scene. You lie down, pick a wake-up time, the clock moves forward, and your character wakes up rested, with a stamina buff.",
+        "Rests both of you. If Jason and Lucia are both in the room, both wake up rested.",
+        "Lets you use your phone in bed. Lie down and choose Phone .",
+        "Adds the game's own wardrobe, with the same menu and clothes as at a safehouse.",
+        "Adds a map icon with the game's safehouse symbol, named Raul's Houseboat.",
+        "How to use it",
+        "Get there. Follow the Raul's Houseboat icon on the map and walk up the gangway.",
+        "Sleep. Walk to the bed in the main bedroom and use the prompt. Choose Sleep and a time, Phone or Get Up .",
+        "Change clothes. Use the wardrobe prompt in the main bedroom.",
+        "Turn it off for a while. Press Ctrl+Shift+H when you're not on the houseboat. Press it again to bring it back. Loading a save also brings it back.",
+        "Known issues",
+        "The houseboat isn't there before Chapter 4.",
+        "Your partner may stay out of the bed while you sleep. You both still wake up rested.",
+        "If the story puts the houseboat there itself, the mod leaves it alone. Then there's no bed or wardrobe prompt.",
+        "The houseboat stays where it is. You can't sail it.",
+        "If something is wrong",
+        "There's no houseboat. Check that you're in Chapter 4 or later.",
+        "Nothing happens at all. Look for RaulsHouseboat.log in your mods folder. No log means the launcher didn't load the mod, so check that Native mods is on.",
+        "What you need",
+        "GTA VI Xbox 1.0.2.1 (build 1794606036) on Windows, and a launcher that loads native .dll mods. Your save has to be in Chapter 4 or later.",
+        "You don't need ViceHook or VISE.",
+        "INSTALL",
+        "Open your mods folder: Vodka: turn on Native mods , then click Open folder next to Mods folder . larp-more-better and LarpCity: open the mods folder next to the bin folder.",
+        "Vodka: turn on Native mods , then click Open folder next to Mods folder .",
+        "larp-more-better and LarpCity: open the mods folder next to the bin folder.",
+        "Close the game if it's running.",
+        "Unzip the download and copy RaulsHouseboat.dll into that folder.",
+        "Start the game and load your save.",
+        "Remove it",
+        "Leave the boat, close the game and delete RaulsHouseboat.dll and RaulsHouseboat.log from your mods folder."
+      ],
+      "credits": [
+        "Includes adapted ViceHook code by Ethan Aldrich, MinHook by Tsuda Kageyu, and native declarations based on the GTA VI NativeDB. Their licenses are in the licenses folder. This is an independent mod with no affiliation with the makers of GTA VI.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251551",
+      "url": "https://libertycity.net/files/gta-6/251551-otaria-yacht.html",
+      "name": "Otaria Yacht",
+      "description": "Download Otaria Yacht for GTA 6. Mattia&#039;s yacht only shows up in Vice City when the story needs it. This mod brings it back and keeps it there so you can use it as a home. You can walk through all its rooms, sleep in the bed, and change clothes. What this mod does Brings the yac...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otaria-mattias-yacht_1798300979_41634.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otaria-mattias-yacht_1798300979_662618.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otaria-mattias-yacht_1798300979_2289.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otaria-mattias-yacht_1798300979_230347.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otaria-mattias-yacht_1798300979_513366.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otaria-mattias-yacht_1798300979_52483.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otaria-mattias-yacht_1798300979_644313.webp"
+      ],
+      "notes": [
+        "Mattia's yacht only shows up in Vice City when the story needs it. This mod brings it back and keeps it there so you can use it as a home. You can walk through all its rooms, sleep in the bed, and change clothes.",
+        "What this mod does",
+        "Brings the yacht back. It's in the water off Vice City, inside and out, from Chapter 2 on.",
+        "Makes the bed work. It uses the game's own sleep scene. You lie down, pick a wake-up time, the clock moves forward, and your character wakes up rested with a stamina buff.",
+        "Rests both of you. If Jason and Lucia are both in the room, both wake up rested.",
+        "Lets you use your phone in bed. Lie down and choose Phone .",
+        "Adds the game's own wardrobe, with the same menu and clothes as at a safehouse.",
+        "Adds a map icon with the game's safehouse symbol, named Otaria.",
+        "How to use it",
+        "Get there. Follow the Otaria icon on the map. The yacht is out on the water, so take a boat.",
+        "Sleep. Walk to the bed on the lower deck and use the prompt. Choose Sleep and a time, Phone , or Get Up .",
+        "Change clothes. Walk into the closet next to the bedroom and use the prompt.",
+        "Turn it off for a while. Press Ctrl+Shift+Y when you're not on the yacht. Press it again to bring it back. Loading a save also brings it back.",
+        "Known issues",
+        "The yacht isn't there in Chapter 1.",
+        "When you play as Lucia, Jason may not get into bed with her.",
+        "The yacht stays where it is. You can't sail it.",
+        "If something is wrong",
+        "There's no yacht. Check that you're past Chapter 1.",
+        "Nothing happens at all. Look for OtariaMattiasYacht.log in your mods folder. No log means the launcher didn't load the mod, so check that Native mods is on.",
+        "What you need",
+        "GTA VI Xbox 1.0.2.1 (build 1794606036) on Windows, and a launcher that loads native .dll mods. Your save has to be in Chapter 2 or later.",
+        "You don't need ViceHook or VISE.",
+        "I tested it on Vodka. Other launchers haven't been tested. If you try one, tell us how it goes.",
+        "INSTALL",
+        "Open your mods folder: Vodka: turn on Native mods , then click Open folder next to Mods folder . larp-more-better and LarpCity: open the mods folder next to the bin folder.",
+        "Vodka: turn on Native mods , then click Open folder next to Mods folder .",
+        "larp-more-better and LarpCity: open the mods folder next to the bin folder.",
+        "Close the game if it's running.",
+        "Unzip the download and copy OtariaMattiasYacht.dll into that folder.",
+        "Start the game and load your save.",
+        "Remove it",
+        "Leave the boat, close the game, and delete OtariaMattiasYacht.dll and OtariaMattiasYacht.log from your mods folder."
+      ],
+      "credits": [
+        "Includes adapted ViceHook code by Ethan Aldrich, MinHook by Tsuda Kageyu, and native declarations based on the GTA VI NativeDB. Their licenses are in the licenses folder. This is an independent mod with no affiliation with the makers of GTA VI.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251553",
+      "url": "https://libertycity.net/files/gta-6/251553-porsche-gt3-rs-992replaces-comet-s2.html",
+      "name": "Porsche GT3 RS 992(replaces Comet S2)",
+      "description": "Download Porsche GT3 RS 992(replaces Comet S2) for GTA 6. Porsche 911 GT3 RS (992) for GTA VI brings the track-focused version of the iconic Porsche 911 into the game. The mod features the 992-generation GT3 RS and completely replaces the Comet S2 throughout the game world. The car features the distinct...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-gt3-rs-992replaces-comet-s2_1798303683_974828.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-gt3-rs-992replaces-comet-s2_1798303683_476707.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-gt3-rs-992replaces-comet-s2_1798303683_366616.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-gt3-rs-992replaces-comet-s2_1798303683_502457.webp"
+      ],
+      "notes": [
+        "Porsche 911 GT3 RS (992) for GTA VI brings the track-focused version of the iconic Porsche 911 into the game. The mod features the 992-generation GT3 RS and completely replaces the Comet S2 throughout the game world.",
+        "The car features the distinctive GT3 RS aerodynamic design, including a large swan-neck rear wing, a vented front lid and a wide body. Both the exterior and interior are fully detailed. The headlights feature four-point daytime running lights, the rear has a full-width light strip, and a third brake light is positioned beneath the wing. Headlight color follows the color selected in the garage. Body paint and wheels can be changed in-game."
+      ],
+      "features": [
+        "Fully detailed GT3 RS exterior and interior.",
+        "Working lights: four-point daytime running lights, full-width rear light strip and third brake light.",
+        "Headlight color changes according to your garage selection.",
+        "Changeable body color and wheels.",
+        "Replaces every Comet S2 in the city.",
+        "Important:",
+        "Made exclusively for GTA VI version 1.0.2.1.",
+        "Wheels and engine sound are taken from the base game.",
+        "Comet S2 body tuning parts are hidden because they do not fit the GT3 RS body.",
+        "Built and tested on LARP. VODKA compatibility has not been tested.",
+        "Separate files for mod loaders using a cars folder are included but have not yet been tested in-game."
+      ]
+    },
+    {
       "id": "251549",
       "url": "https://libertycity.net/files/gta-6/251549-the-y-hotel-chapter-4-safehouse.html",
       "name": "The Y Hotel - Chapter 4 Safehouse",
