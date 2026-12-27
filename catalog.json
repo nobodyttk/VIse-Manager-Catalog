@@ -1,6 +1,45 @@
 {
   "rows": [
     {
+      "id": "251637",
+      "url": "https://libertycity.net/files/gta-6/251637-dear-diary-mid-mission-saves-mission.html",
+      "name": "Dear Diary — Mid-Mission Saves, Mission Replay From Any Checkpoint and an Unlimited Save Vault [Kerosene]",
+      "description": "Download Dear Diary — Mid-Mission Saves, Mission Replay From Any Checkpoint and an Unlimited Save Vault [Kerosene] for GTA 6. Dear Diary is a GTA 6 (GTA VI) mod that lets you save in the middle of a mission and pick it up again from its checkpoint, replay finished missions from any of their checkpoints and keep as many saves as you like. Everything lives in the game&#039;s o...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dear-diary-mid-mission-saves-mission_1798358557_759118.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dear-diary-mid-mission-saves-mission_1798358557_477882.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dear-diary-mid-mission-saves-mission_1798358557_666900.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dear-diary-mid-mission-saves-mission_1798358557_357113.webp"
+      ],
+      "notes": [
+        "Dear Diary is a GTA 6 (GTA VI) mod that lets you save in the middle of a mission and pick it up again from its checkpoint, replay finished missions from any of their checkpoints and keep as many saves as you like. Everything lives in the game's own Pause menu. The PC build is DearDiary.asi for Kerosene (Windows), made for game version 1.0.2.1.",
+        "The game still contains Rockstar's own mission replay system, but no menu entry opens it. The author reverse engineered how the game receives a replay request, saves its state, reloads and starts the mission, and the mod calls that game code instead of imitating it. On top of that it adds a menu in the Pause screen, the choice of the checkpoint rather than just the mission, and the same launch used in your story, which is how a save made during a mission can resume."
+      ],
+      "features": [
+        "Savegame+ : Save Game during a mission records its checkpoint. Load it later, even after closing the game, and the mission restarts from there in your story; finishing it counts.",
+        "Mission Replay : Rockstar's mission replay switched back on. Pick a mission and a checkpoint, a character (Auto / Lucia / Jason) and a loadout (Vanilla / Pistol / Assault / Arsenal / Stealth). Replays run in a sandbox: at the end you are back at your save. Y gives Story Resume, continuing from the checkpoint in your story.",
+        "113 missions are listed: chapters, story and side missions. Only missions you have finished and checkpoints you have reached are shown, so there are no spoilers (a setting shows them all).",
+        "Save Vault : every save and autosave with a picture, map position, mission, place, completion and time. The game's slot limit is gone.",
+        "All, Favorites, Completion %, Locations and Missions tabs, favorites, a trash bin (deleted saves are kept for 72 hours), a QuickSave key (F2) and autosave history.",
+        "Before a checkpoint is resumed in your story, the current save is backed up and the copy is checked.",
+        "Preview pictures are taken by the mod itself when you save and when you reach a checkpoint. The interface is in English and Italian.",
+        "Controls (Pause menu)",
+        "A / Enter: load the selected save (asks: checkpoint, base save or cancel), open a chapter, launch a checkpoint.",
+        "Y: favorite and delete; Story Resume on checkpoints.",
+        "LB / RB: switch tabs, L3: flip the sort order, B / Esc: back.",
+        "F2 in the world: instant QuickSave (configurable in F4); F4: Kerosene settings such as UI language, QuickSave key and autosave retention."
+      ],
+      "installation": [
+        "Install Kerosene in your game folder.",
+        "Copy mods/DearDiary.asi and mods/Kerosene/addons/githmagl.dear-diary/missions_catalog.json from the archive into your game folder. If you installed a version before 3.8.2 by hand, copy the new files over it: the mission list moved from save_diary/ to the addon folder.",
+        "Start the game: everything is in Pause > Game, and the settings are in Kerosene (F4).",
+        "Good to know: after loading, move the character and the mission starts a few seconds after your first input. A mission restarts from the beginning of the checkpoint, not from the exact spot where you saved. Resuming in your story was tested on five missions, not on every one. On Kerosene the game sometimes froze when B was tapped on the mission failed screen, also with Dear Diary idle, so press A to retry. After a game update, the parts that no longer match switch themselves off."
+      ],
+      "credits": [
+        "Dear Diary is a project by githmagl (GNU GPL v3 with additional credit terms)."
+      ]
+    },
+    {
       "id": "251635",
       "url": "https://libertycity.net/files/gta-6/251635-wardrobe-fashion-wardrobe-menu-clothes.html",
       "name": "Wardrobe Fashion — Wardrobe Menu: Clothes, Hair, Tattoos, Jewelry, 90 Brands and Turning into Any Character",
