@@ -1,6 +1,58 @@
 {
   "rows": [
     {
+      "id": "251653",
+      "url": "https://libertycity.net/files/gta-6/251653-real-florida-gangs-atk-vs-6block.html",
+      "name": "Real Florida Gangs: ATK vs 6Block",
+      "description": "Download Real Florida Gangs: ATK vs 6Block for GTA 6. This mod transforms GTA VI&#039;s Southside (PTT Youngin$) and La Perle / Stockyard (San4San) gangs into real Florida rival factions — ATK vs 6Block (KTA). Key Features: Live EN + RU gang, location, and real weapon renaming. Renames PTT Youngin$ to AT...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-gangs-atk-vs-6block_1798368771_269334.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-gangs-atk-vs-6block_1798368771_938479.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-gangs-atk-vs-6block_1798368771_68739.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-gangs-atk-vs-6block_1798368771_843087.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-florida-gangs-atk-vs-6block_1798368771_754086.webp"
+      ],
+      "notes": [
+        "This mod transforms GTA VI's Southside (PTT Youngin$) and La Perle / Stockyard (San4San) gangs into real Florida rival factions — ATK vs 6Block (KTA).",
+        "Key Features:",
+        "Live EN + RU gang, location, and real weapon renaming. Renames PTT Youngin$ to ATK and San4San to 6Block (KTA) across the HUD, map, subtitles, and all 8 hideouts/studios (ATK Trap House, ATK Compound, ATK Stash Warehouse, 6Block Studio, 6Block Trap House, 6Block Drip Spot, 6Block Garage, 6Block Projects). Also renames firearms to real-world models (Glock 17, Glock 17 Switch, Draco, AK-47, MAC-11, Remington 870, AR-15, Desert Eagle .50, FN SCAR-L, RPG-7, etc.) and equips gang NPCs with authentic Florida loadouts (Draco, Glock 17 Switch, Glock 17, MAC-11, Rem 870) kept holstered until combat.",
+        "23 custom murals, graffiti, and wall tags via DirectStorage RAM hook. Replaces 23 world textures live in memory with zero .rpf editing: 6 memorial billboards & banners (R.I.P Foolio LL6, Long Live 23 / JayDaYoungan, ATK Southside), Yungeen Ace & Ksoo Compound mural, Southside ATK Masked Hoodie mural, 6Block R.I.P Bibby (LLB) memorial, 6Block Studio Foolio + Melvin Park mural, studio signage, \"WHO I SMOKE?\" wall tag, and cleaned ATK / KTA / LL23 block graffiti.",
+        "3D wall-occluded SoundCloud / MP3 music and studio TV loops. Plays ATK and 6Block tracks (8 built-in SoundCloud tracks per faction + local MP3/WAV drop-in support) in 3D stereo at all 8 gang spots and moving gang-member cars (police and empty cars excluded), with real indoor wall muffling and 16:9 music-video loops on indoor studio/trap-house TVs.",
+        "Playable allegiance: Civil / ATK / 6Block. Join ATK or 6Block (KTA) to chill peacefully on your crew's blocks (natural Greet/Taunt reactions, zero aggro when holding weapons or fighting cops) while rival blocks attack on sight. Stay Civil for realism — lingering on gang blocks risks getting pressed and robbed for real cash while turf wars happen around you with no alert spam.",
+        "Turf wars, street cred, backup homies, and 3D phone contacts. 7 gas stations with corner dealing and dynamic capture/defense raids, rival block slide-bys, VCPD shootout patrols, and real GTA VI Wallet + BuckMe Bank cash rewards. Blind-spot outdoor ground spawning (no rooftop spawns, no pop-in). Call ATK OG or 6Block OG from your native 3D GTA VI Phone Contacts (or F8 menu) to summon 3 armed backup homies who enter/exit your car and defend you from attackers, or collect Turf Cut scaled by your Street Cred rank (Outsider to Florida OG). Smooth toggleable overhead combat markers (OPP / ALLY / HOMIE / VCPD) that disappear instantly on death. Clean iOS Liquid Glass F8 menu (Team & Settings, custom hotkey, EN/RU toggle, UI scale, mouse/keyboard/gamepad support).",
+        "7 gas stations with corner dealing and dynamic capture/defense raids, rival block slide-bys, VCPD shootout patrols, and real GTA VI Wallet + BuckMe Bank cash rewards.",
+        "Blind-spot outdoor ground spawning (no rooftop spawns, no pop-in).",
+        "Call ATK OG or 6Block OG from your native 3D GTA VI Phone Contacts (or F8 menu) to summon 3 armed backup homies who enter/exit your car and defend you from attackers, or collect Turf Cut scaled by your Street Cred rank (Outsider to Florida OG).",
+        "Smooth toggleable overhead combat markers (OPP / ALLY / HOMIE / VCPD) that disappear instantly on death.",
+        "Clean iOS Liquid Glass F8 menu (Team & Settings, custom hotkey, EN/RU toggle, UI scale, mouse/keyboard/gamepad support)."
+      ],
+      "controls": [
+        "F8 (customizable in Settings) or VISE Pause Menu — open/close the mod menu.",
+        "Gamepad: LB + D-Pad Right toggles the menu.",
+        "3D GTA VI Phone -> Contacts -> ATK OG / 6Block OG (call backup, start gas raid, collect Turf Cut) + interactive 2-way SMS replies."
+      ],
+      "requirements": [
+        "Windows 10 / 11 (64-bit)",
+        "GTA VI 1.0.2.1 (Vodka / LARP / CNF-LARP / AmericasLauncher)",
+        "VISE (VI Script Extender) v1.0.1 / v1.1.0+: https://github.com/letilav0/VISE/releases"
+      ],
+      "installation": [
+        "Option 1 — Automatic GUI installer (recommended)",
+        "Close GTA VI.",
+        "Extract the entire ZIP archive to any folder.",
+        "Run FloridaRealGangsInstaller.exe and click « Install v1.0 ».",
+        "(Auto-detects your launcher, verifies VISE, copies the .asi + all 23 graffiti textures & 4 TV loops, and enables enable_overlay = true in vise.ini.)",
+        "Option 2 — Manual installation (no EXE required)",
+        "Copy the entire plugins folder from the archive (florida_real_gangs.asi + the florida_real_gangs subfolder) into your GTA VI launcher's plugins folder (next to vise_core.dll).",
+        "Open vise.ini and make sure enable_overlay = true is set.",
+        "Launch GTA VI and press F8 in-game.",
+        "Optional custom music:",
+        "Drop your own .mp3 or .wav files into pluginsflorida_real_gangsmusicatk or music6block — local tracks take priority over built-in SoundCloud streaming.",
+        "Created by tateshima. Full open-source C++20 code (plugin + GUI installer)",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251651",
       "url": "https://libertycity.net/files/gta-6/251651-vice-city-hitman-agent-67-phone-hit.html",
       "name": "Vice City Hitman (Agent 67) — Phone Hit Contracts with Haggling, Ranks, VIP Targets and Car Bombs [VISE]",
