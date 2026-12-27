@@ -1,6 +1,284 @@
 {
   "rows": [
     {
+      "id": "251718",
+      "url": "https://libertycity.net/files/gta-6/251718-leonida-tracker-link-live-100-tracker.html",
+      "name": "Leonida Tracker & Link – Live 100% Tracker & Map Markers",
+      "description": "Download Leonida Tracker & Link – Live 100% Tracker & Map Markers for GTA 6. Leonida Link connects your GTA VI Story Mode save file to Leonida Tracker, a free website that tracks your progress and helps you find everything you still need to complete the game at 100%. The mod reads your save data and links it to the websit...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tracker-link-otslezhivanie_1798404843_526925.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tracker-link-otslezhivanie_1798404843_988682.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tracker-link-otslezhivanie_1798404843_516081.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-tracker-link-otslezhivanie_1798404843_614897.webp"
+      ],
+      "notes": [
+        "Leonida Link connects your GTA VI Story Mode save file to Leonida Tracker, a free website that tracks your progress and helps you find everything you still need to complete the game at 100%. The mod reads your save data and links it to the website, where you can follow your progress across missions, collectibles, stunt jumps, vehicles, animals and other categories. Whenever the game saves, the tracker page updates automatically. Leonida Link can also display markers for undiscovered items directly on the in-game map. You can choose to show them on the pause menu map, the minimap or both. The game also displays a notification whenever a new item is added to your tracker page. An in-game menu, opened with F8, lets you configure the mod using either a keyboard or a controller."
+      ],
+      "features": [
+        "Tracks your GTA VI progress towards 100% completion.",
+        "Markers for undiscovered items on the pause menu map and minimap.",
+        "In-game notifications when new items are added to your tracker.",
+        "Built-in settings menu opened with F8.",
+        "Keyboard and controller support.",
+        "Reads your save file without ever modifying it.",
+        "Your save file stays on your computer.",
+        "No account required and no advertisements.",
+        "Open-source project under the GPL 3.0 license.",
+        "English and French language support.",
+        "Important Notes:",
+        "Map markers are disabled by default. Enable them through the F8 menu.",
+        "Newly collected items appear on the website after the game's next save.",
+        "Tested with Victory. Compatibility with other game ports has not been confirmed.",
+        "This version is for Windows. A Linux version (PengVIn), without map markers, is available on GitHub."
+      ],
+      "installation": [
+        "Install ViceHook version 0.16.0 or newer if you haven't already",
+        "Close the game.",
+        "Open the ZIP archive and copy LeonidaLink.asi into the game's mods folder, next to ViceHook.dll.",
+        "Launch the game and load your save.",
+        "Visit https://trackleonida.pages.dev and click Connect Game . If your browser asks for permission to access your device or local network, allow it.",
+        "To enable map markers, press F8 in the game and open Map Markers .",
+        "If the mod cannot find your save file, create a file named leonida-link.txt next to the mod, enter the path to your saves folder inside it, and restart the game.",
+        "Uninstallation: Close the game and delete LeonidaLink.asi, leonida-link.ini, leonida-places.txt and leonida-link.txt, if present."
+      ]
+    },
+    {
+      "id": "251726",
+      "url": "https://libertycity.net/files/gta-6/251726-vice-living-homes-furniture-cars.html",
+      "name": "Vice Living — Homes, Furniture, Cars, Businesses, Career and Underworld from the Phone [VODKA, VISE]",
+      "description": "Download Vice Living — Homes, Furniture, Cars, Businesses, Career and Underworld from the Phone [VODKA, VISE] for GTA 6. Vice Living is a life sim mod for the PC build of GTA 6 (GTA VI): buy homes, furniture, garages, businesses, cars, boats, aircraft, clothes and pets from the game&#039;s own phone, then live in them. Rearrange your home Sims-style or furnish it with o...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/9485f671cf0f89754092d5b43be7295e.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/5d32ae700072a07dd2d886936bd57203.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/0551b9526166e57be09d53faf1241967.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ce64e96dfc17b88860c85eca739f7da0.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/3462b4fa61226c1dbf3e4984116cffee.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/6123dee21f72dc84aef06c0714a25652.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1ac976dcbe7c5bc559ccd9075b65f91c.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/e96a766b80e1f98e2c0932e2db1a77ec.webp"
+      ],
+      "notes": [
+        "Vice Living is a life sim mod for the PC build of GTA 6 (GTA VI): buy homes, furniture, garages, businesses, cars, boats, aircraft, clothes and pets from the game's own phone, then live in them. Rearrange your home Sims-style or furnish it with one press, have Jason or Lucia move in, park in your own garage and hire staff for your own shop. Version 1.24 adds a Career with eight chapters and an Underworld app. The mod speaks English, Português (Brasil), Español (Latinoamérica), Deutsch, Français, Türkçe and 简体中文. The same release has an optional extra, Character Creator ."
+      ],
+      "features": [
+        "Real Estate : 125 homes, bought outright or as cheaper fixer-uppers, with a look inside first, pay at once or with a loan, rent out or sell again. Also 140 garages, eight motel rooms and a Journey motorhome you can live in.",
+        "Cars : 361 cars, bikes, boats, helicopters and planes delivered near you; bring them to you, sell them, claim insurance, change them in the Mod Shop and the Workshop, or fix up a worn project car and sell it for more.",
+        "Furniture : 4,133 pieces in 20 departments; See It in the Room sets a piece down in front of you before you pay.",
+        "Rearrange House : a free camera over your home as in The Sims: buy, move, turn, recolor or store anything, the house's own furniture too, pick one of six ready-made designs or save your own design to share.",
+        "Businesses : 613 shops, bars, clubs, motels and more that pay every in-game day; hire and upgrade staff, do restock runs, set prices, watch stock and star rating, work delivery shifts.",
+        "Boutique : every piece of clothing the stores sell, about 2,800 more that people of Leonida wear, over 1,300 hairstyles, colors, nails and tattoos, and 101 complete outfits; Get the Look finds what the people around you wear.",
+        "Pets : 56 animals, many with a choice of coats; the big dogs fight on your side.",
+        "Career : eight chapters from a bag and $500 to the whole city, paying $1,500 to $150,000 each, with Crane, a rival whose places you can take over. Start with what you have or from nothing and get it all back afterwards.",
+        "Underworld : take over any of the game's 35 gang hideouts, steal three ordered cars a day and have up to six shops pay for protection; too much heat and the police raid you.",
+        "Life at home with the game's own animations: fridge, stove, coffee machine, shower, workout, sleep; four needs (food, sleep, hygiene, fun) that can be turned off. The one you aren't playing lives with you, sits next to you and comes along when asked.",
+        "Money is settled every in-game midnight: Relaxed, Normal or Hard economy, and Fresh Start from $500."
+      ],
+      "controls": [
+        "Phone: D-pad up or the Up arrow; the mod's apps are on the last home page, press Down past the last row.",
+        "In apps: D-pad or arrow keys to move, A, Enter or Space to choose, B, R or Ctrl to go back.",
+        "In the world: E or D-pad right uses what you look at, hold it for the second action.",
+        "Character Creator: End, on a controller RB + D-pad right."
+      ],
+      "requirements": [
+        "A runner that loads .asi mods, such as VODKA (tested on 0.7.7 and 0.8.1; homes, apps, money and menus also on larp-more-better 0.8.1 and 0.9.1).",
+        "VISE 0.6 or newer for the phone apps (skip VISE 0.9.0; on larp-more-better 0.9 you need VISE 1.1.0 or newer).",
+        "ViceHook in mods only with VISE 0.6 or 0.7; newer VISE brings its own. One ViceHook is enough.",
+        "Microsoft Edge WebView2, built into Windows 10 and 11. Phone-kit and Kerosene are not needed: what the mod uses from them is built in."
+      ],
+      "installation": [
+        "Close the game and extract ViceLiving.zip.",
+        "Run Install.cmd : it looks for your game folder, or you drag the folder onto it. The installer checks every file, backs up what you own first and lists anything that is missing. It never touches the game's own files.",
+        "Start the game and open the phone.",
+        "Optional: copy CharacterCreator.asi and the CharacterCreator folder from CharacterCreator.zip into the folder your runner loads plugins from.",
+        "Updating: run the new Install.cmd the same way; your homes, furniture, cars, garages, businesses, pets and outfits are kept, with a backup in Documents\\Vice Living\\backup. The installer can also ask the author's release page whether a newer version is out and offers to download it only if you type Y. Uninstall.cmd removes the mod and keeps what you own. What you own is stored in the ViceLiving folder, not in the game save.",
+        "Character Creator",
+        "An optional menu that gives Jason or Lucia a face, skin tone, eyes, lashes, teeth and body parts taken from any adult character in the game, including nude ones. The look stays through cutscenes, respawns and loads, and looks can be saved. Once you pick a face from somebody else, the save opens with the face missing without the mod, so keep a copy of your save from before."
+      ],
+      "credits": [
+        "Vice Living is a project by pictoe . It builds in parts of Kerosene with its developer's permission (MIT, ACDevkit and the Kerosene contributors); its phone is a fork of phone-kit 0.3.0 by dazacode (MIT or Apache-2.0). Real Garages VI by korpsicle (MIT) helped with boat delivery spots; the ViceHook SDK is MIT by Ethan Aldrich. The Simplified Chinese translation is by Feng-hua-A. The photos inside the mod are screenshots taken in the game by its own photo studio."
+      ]
+    },
+    {
+      "id": "251717",
+      "url": "https://libertycity.net/files/gta-6/251717-leonida-campfire-campfire-rest-and.html",
+      "name": "Leonida Campfire – Campfire, Rest and Music in GTA 6",
+      "description": "Download Leonida Campfire – Campfire, Rest and Music in GTA 6 for GTA 6. Leonida Campfire is an experimental modification for GTA VI Story Mode that lets you place your own campfire and create a relaxing outdoor atmosphere. The mod features campfire placement, firewood props, particle effects and dynamic lighting, mak...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-campfire-kostjor-otdykh-i_1798404363_237605.webp"
+      ],
+      "notes": [
+        "Leonida Campfire is an experimental modification for GTA VI Story Mode that lets you place your own campfire and create a relaxing outdoor atmosphere. The mod features campfire placement, firewood props, particle effects and dynamic lighting, making the fire feel more natural in the game world. Objects are automatically cleaned up after use. You can also sleep beside the campfire or turn on the radio to listen to music. The modification is built using Lua and Luau for VISE and ViceHook and is currently an experimental work in progress (WIP)."
+      ],
+      "features": [
+        "Place and remove a campfire during gameplay.",
+        "Firewood props and fire particle effects.",
+        "Dynamic lighting from the flames.",
+        "Automatic cleanup of spawned objects.",
+        "Sleep beside the campfire.",
+        "Radio for listening to music."
+      ],
+      "controls": [
+        "L3 + D-Pad Left — place the campfire.",
+        "L3 + D-Pad Down — remove the campfire."
+      ],
+      "installation": [
+        "Copy Leonida Camera.asi into the plugins folder.",
+        "Place the leonida campfire folder into the scripts folder.",
+        "This modification is designed for GTA VI Story Mode. It is an experimental project, so bugs and unstable behaviour may occur."
+      ]
+    },
+    {
+      "id": "251725",
+      "url": "https://libertycity.net/files/gta-6/251725-airpods-max-apple-headphones-in-place.html",
+      "name": "AirPods Max — Apple Headphones in Place of Jason and Lucia's Over-Ear Headphones [VODKA, VISE]",
+      "description": "Download AirPods Max — Apple Headphones in Place of Jason and Lucia's Over-Ear Headphones [VODKA, VISE] for GTA 6. AirPods Max is a clothing mod for the PC build of GTA 6 (GTA VI) that replaces the game&#039;s over-ear headphones with Apple AirPods Max for both Jason and Lucia. Nothing new is added to the stores: you buy or put on the same over-ear headphones as b...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/airpods-max-apple-headphones-in-place_1798409017_713025.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/airpods-max-apple-headphones-in-place_1798409017_138251.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/airpods-max-apple-headphones-in-place_1798409017_538846.webp"
+      ],
+      "notes": [
+        "AirPods Max is a clothing mod for the PC build of GTA 6 (GTA VI) that replaces the game's over-ear headphones with Apple AirPods Max for both Jason and Lucia. Nothing new is added to the stores: you buy or put on the same over-ear headphones as before, and the characters wear the AirPods Max model in their place. It loads through VODKA's mods\\stream folder with VISE."
+      ],
+      "features": [
+        "Replaces the in-game over-ear headphones for Jason and for Lucia.",
+        "Works both on the head and around the neck.",
+        "Comes in every colour the in-game store sells for this headphone model, so the colour you pick in the store carries over to the AirPods Max.",
+        "Separate fitted versions for the male and the female character, each with its high and low detail levels, so the headphones keep their shape up close and far away.",
+        "A model of its own, not a retexture: the author simplified, recoloured and reshaped it to fit the characters and converted it to the game's format."
+      ],
+      "requirements": [
+        "The PC build of the game running through VODKA or VODKA Continued.",
+        "VISE . The author tested the mod with VISE 0.9.7 on game build 1.0.2.1."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the mods folder from the archive into your VODKA folder (the files end up in mods\\stream\\airpods-max).",
+        "Start the game and put the over-ear headphones on.",
+        "To uninstall, delete the mods\\stream\\airpods-max folder.",
+        "The screenshots show Jason with the original headphones and with AirPods Max, and Lucia wearing them on the beach."
+      ],
+      "credits": [
+        "AirPods Max is a mod by VERSACHIinc . It is based on the 3D model \"Airpods max sky blue\" by polyman Studio (Polyman_3D), licensed under CC BY 4.0; changes: simplified, recoloured, reshaped to fit the characters and converted to the game's format."
+      ]
+    },
+    {
+      "id": "251713",
+      "url": "https://libertycity.net/files/gta-6/251713-vice-drive-qol.html",
+      "name": "Vice Drive QoL",
+      "description": "Download Vice Drive QoL for GTA 6. Vice Drive QoL is a bundle of two GTA VI mods combined with a compatibility patch. It improves driving convenience by introducing automatic GPS turn signals and in-car radio volume control. When following a GPS route, the vehicle&#039;s indicators act...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-drive-qol-uluchshenija-upravlenija_1798402744_213361.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-drive-qol-uluchshenija-upravlenija_1798402744_288333.webp"
+      ],
+      "notes": [
+        "Vice Drive QoL is a bundle of two GTA VI mods combined with a compatibility patch. It improves driving convenience by introducing automatic GPS turn signals and in-car radio volume control. When following a GPS route, the vehicle's indicators activate automatically to match the upcoming turns. This feature can be toggled at any time using Ctrl + Shift + I . The second component allows you to adjust the car radio volume directly from inside the vehicle using either a controller or keyboard. This release also includes a universal VISE image-base fallback, allowing both plugins to work with LARP More Better version 0.9.1 and newer, while maintaining compatibility with older LMB and Clancy versions."
+      ],
+      "features": [
+        "Automatic GPS Turn Signals",
+        "Automatically activates turn signals while following a GPS route.",
+        "Toggle the feature on or off at any time with Ctrl + Shift + I .",
+        "In-Car Radio Wheel Volume",
+        "Adjust the car radio volume while driving.",
+        "Supports both controller and keyboard input.",
+        "Radio Volume Controls",
+        "D-Pad Left + Triangle / Circle — PlayStation controls.",
+        "D-Pad Left + Y / B — Xbox controls.",
+        "Q + Up Arrow / Down Arrow — keyboard controls.",
+        "Requirements and Compatibility",
+        "GTA VI version 1.0.2.1.",
+        "VISE.",
+        "A Clancy-based or LARP-based launcher.",
+        "Supports LMB, VODKA, LARP, LarpCity and other compatible launchers."
+      ],
+      "installation": [
+        "Close the game and launcher.",
+        "Extract the downloaded archive.",
+        "Copy the plugins and scripts folders into your launcher directory, merging them with the existing plugins and scripts folders.",
+        "Start the game."
+      ]
+    },
+    {
+      "id": "251716",
+      "url": "https://libertycity.net/files/gta-6/251716-vi-re-grade-no-reshade-color-grading.html",
+      "name": "VI Re-Grade – No ReShade Color Grading",
+      "description": "Download VI Re-Grade – No ReShade Color Grading for GTA 6. VI Re-Grade by OxidMods is a GTA VI Story Mode modification that lets you switch between five different colour grading presets directly in-game. It requires no ReShade, additional DLL files or modifications to the original game files. Each preset...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-re-grade-pjat-variantov_1798403903_963188.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-re-grade-pjat-variantov_1798403903_500164.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-re-grade-pjat-variantov_1798403903_240618.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-re-grade-pjat-variantov_1798403903_305142.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-re-grade-pjat-variantov_1798403903_246697.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vi-re-grade-pjat-variantov_1798403903_470078.webp"
+      ],
+      "notes": [
+        "VI Re-Grade by OxidMods is a GTA VI Story Mode modification that lets you switch between five different colour grading presets directly in-game. It requires no ReShade, additional DLL files or modifications to the original game files. Each preset has its own visual style, ranging from cool blue tones to warm orange colours and neon-inspired shades. You can cycle through the looks with a single key. Transitions are smooth, and your selected preset is saved between sessions. The original Game Default look is also included, allowing you to compare every preset with GTA VI's standard visuals. On the first run, the mod starts with the game's default appearance.",
+        "Available Looks",
+        "Vice Blue — a cool blue tint with a deeper blue sky.",
+        "Vice Sunset — warm orange tones with slightly increased bloom.",
+        "Neon Night — pink and purple colours with more bloom at night.",
+        "Clean Film — brighter visuals, increased contrast and colour saturation, with subtle film grain.",
+        "Bleached Heat — washed-out colours with strong contrast.",
+        "Game Default — the original game appearance without an additional colour grading preset."
+      ],
+      "controls": [
+        "F3 — switch to the next look.",
+        "Insert — open the VISE menu, then navigate to Extensions & Custom Menus > VI Re-Grade . You can also compare all available looks from this menu.",
+        "Transitions between presets are smooth, and your selected look is saved automatically."
+      ],
+      "requirements": [
+        "VISE with VISE Menu.",
+        "Offline Story Mode.",
+        "An SDR display. HDR is not supported."
+      ],
+      "compatibility": [
+        "Tested on LMB 0.9.1 with VISE 1.1.0 and Xbox game version 1.0.2.1. Other launchers that support VISE should also work, but the author asks users to report any issues in the comments."
+      ],
+      "installation": [
+        "Copy vi_regrade.luau into the /scripts folder.",
+        "Start the game and press F3 .",
+        "Uninstallation: close the game and delete vi_regrade.luau."
+      ]
+    },
+    {
+      "id": "251714",
+      "url": "https://libertycity.net/files/gta-6/251714-flitz-ride-hailing-job-with-phone-app.html",
+      "name": "Flitz – Ride-Hailing Job with Phone App",
+      "description": "Download Flitz – Ride-Hailing Job with Phone App for GTA 6. Flitz turns GTA VI into a ride-hailing driver simulator. Everything is managed through a dedicated app on the in-game phone, where you can accept ride requests, choose jobs, track your earnings and manage your driving business. The app, messages ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flitz-rabota-voditelem-taksi-cherez_1798403303_771545.webp"
+      ],
+      "notes": [
+        "Flitz turns GTA VI into a ride-hailing driver simulator. Everything is managed through a dedicated app on the in-game phone, where you can accept ride requests, choose jobs, track your earnings and manage your driving business. The app, messages and passenger dialogue are available in English and German. Flitz automatically follows the game's language, but you can also select one manually under Profile > Settings . You will transport passengers with different personalities and expectations, handle pre-booked rides, shared trips and stops along the way, and even take on food deliveries as a second job. Passengers react to your driving: crashes, running red lights, speeding, driving on the wrong side of the road, mounting pavements, hard braking, jumps and gunshots can all affect their experience. Rides receive star ratings, and your reputation determines the customers you get. You can build a regular customer base, receive complaints and deal with lost property. A poor rating makes your job increasingly difficult: below three stars, you only receive difficult passengers, while dropping below two stars gets you kicked out of that car. Police interactions are also part of the experience. A patrol must actually see your violation before pulling you over, after which you can admit it, make an excuse or show your dashcam recording. The system also includes licence points, suspended licences, retraining and fixed speed cameras. You can call the police if a passenger refuses to leave your vehicle. Three driver plans are available to help improve your earnings. They are paid with in-game money only on days when you work and offer lower commission, included insurance and faster ride requests. The first day is free, and the app tracks how much you have paid and saved. You can earn more in busy districts with higher fares, use destination mode to find rides heading in your preferred direction, earn streak bonuses and enable automatic order acceptance. Vehicle ownership and maintenance also matter: keep your licence and registration valid, pass inspections, refuel or recharge your vehicle, and look after its tyres, brakes and cleanliness. You can hire drivers for your other cars, complete daily goals and manage taxes and fatigue. Your driver account starts with $500 and is separate from your regular in-game wallet, so private money is not used to cover business expenses. You can transfer everything above $500 to your in-game wallet. If you run out of money, you can take an advance or start over.",
+        "Main Features",
+        "Accept or decline ride requests, with dynamic fares based on time, weekends and rain.",
+        "Seven passenger types: normal, in a hurry, tourist, drunk, junkie, scammer and aggressive.",
+        "Shared rides, stops along the way, pre-booked rides and an airport queue.",
+        "Food delivery as a second job.",
+        "Passenger reactions to traffic violations, crashes and dangerous driving.",
+        "A display showing the road name, speed limit and current speed in km/h or mph. It can be turned off.",
+        "Star ratings, five driver ranks, regular customers, complaints and lost property.",
+        "Police stops, licence points, suspended licences and speed cameras.",
+        "Three driver plans, ride streak bonuses and destination mode.",
+        "Vehicle maintenance, additional hired drivers, taxes and fatigue."
+      ],
+      "requirements": [
+        "ViceHook 0.34.0 or newer with ViceLua.asi (not included).",
+        "Designed for VODKA Continued 1.1.2.",
+        "Optional: vicerpf_mods.dll from the ViceHook package for the app icon."
+      ],
+      "installation": [
+        "Close the game. Back up your save files and mods folder.",
+        "Copy ViceHook.dll and ViceLua.asi from ViceHook 0.34.0 or newer into your mods folder.",
+        "Extract Flitz and merge its mods folder with your existing mods folder.",
+        "Optionally, copy vicerpf_mods.dll from the ViceHook package into the mods folder to enable the app icon.",
+        "Start the game, take out your phone and open Flitz . You can also press Page Up to open it without using the phone.",
+        "Go to the Car page to get your licence and register your vehicle. Then open Rides to go online.",
+        "Updating: copy the new files over the old ones and keep scriptsflitzstore.json.",
+        "Uninstallation: delete scriptsflitz, looseflitz and FlitzGeld.asi."
+      ]
+    },
+    {
       "id": "251707",
       "url": "https://libertycity.net/files/gta-6/251707-leonida-viva-a-living-leonida-real.html",
       "name": "Leonida Viva — A Living Leonida: Real Weather, F1–F5 Tornadoes, Hurricanes, 1,407 Residents and a News App [VISE]",
