@@ -1,6 +1,112 @@
 {
   "rows": [
     {
+      "id": "251657",
+      "url": "https://libertycity.net/files/gta-6/251657-trail-light-dynamic-gta-6-flashlight.html",
+      "name": "Trail Light - Dynamic GTA 6 Flashlight for VISE",
+      "description": "Download Trail Light - Dynamic GTA 6 Flashlight for VISE for GTA 6. Trail Light adds a camera-aimed flashlight to GTA VI story mode. Point it at a dark porch, follow a trail or look up into the trees. A bright central spot follows the surface you aim at, while a softer glow lights the area around it. Controls: T ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trail-light-dynamic-gta-6-flashlight_1798372514_488492.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trail-light-dynamic-gta-6-flashlight_1798372514_596383.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trail-light-dynamic-gta-6-flashlight_1798372514_38122.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trail-light-dynamic-gta-6-flashlight_1798372514_928274.webp"
+      ],
+      "notes": [
+        "Trail Light adds a camera-aimed flashlight to GTA VI story mode. Point it at a dark porch, follow a trail or look up into the trees. A bright central spot follows the surface you aim at, while a softer glow lights the area around it."
+      ],
+      "controls": [
+        "T — Turn the flashlight on or off while on foot.",
+        "B — Switch between normal and high power while the light is on.",
+        "Y — Move the nearby glow between your head and right hand. The main beam always follows the camera.",
+        "The flashlight starts off and pauses in vehicles. It adds lighting only, with no wearable model or new hand animation. Use normal power for nearby walls and high power outdoors. Light can spill through thin surfaces. If the camera finds no surface, the script falls back to lights at fixed distances.",
+        "Tested on Windows with VISE 1.1.0 and game build 1.0.2.1 for offline single-player use. Compatibility with the official PC release is unverified."
+      ],
+      "installation": [
+        "Close the game. Make sure VISE is installed with its Luau plugin enabled.",
+        "Extract TrailLight-v2.zip. Find the folder containing vise.ini in your VISE installation.",
+        "Copy TrailLight.luau from the extracted scripts folder into the scripts folder beside vise.ini. Create the folder if needed. The final path should be scripts/TrailLight.luau, with only one scripts folder.",
+        "Start story mode, go on foot and press T. Use B to change brightness and Y to switch the glow between your head and right hand.",
+        "If the light does not turn on, check vise.log for “Trail Light 2 ready” and verify the script location and Luau plugin.",
+        "To uninstall, close the game and remove only scripts/TrailLight.luau. Leave the shared VISE files in place.",
+        "Designed for an unofficial GTA VI PC port. It may be unstable or fail to work. This ZIP contains only the Luau script and README. It contains no Rockstar Games files, no port or files needed to run a port, and no anti-piracy bypass.",
+        "Created with AI coding assistance and tested in game.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251648",
+      "url": "https://libertycity.net/files/gta-6/251648-carryall.html",
+      "name": "CarryAll",
+      "description": "Download CarryAll for GTA 6. CarryAll — stow your long-barreled weapons in a duffel bag and retrieve them whenever you need them. Explore Vice City without carrying weapons in plain sight—no need to navigate menus or swap items; it’s all done with the press of a single butto...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carryall_1798365732_616920.webp"
+      ],
+      "notes": [
+        "CarryAll — stow your long-barreled weapons in a duffel bag and retrieve them whenever you need them. Explore Vice City without carrying weapons in plain sight—no need to navigate menus or swap items; it’s all done with the press of a single button."
+      ],
+      "features": [
+        "Stow long-barreled weapons if your character is carrying a duffel bag.",
+        "Retrieve the same weapon, complete with its current ammo count and attachments.",
+        "Choose between immersive stow/retrieve animations or an instant-switch option.",
+        "Weapon state is preserved when entering or exiting vehicles.",
+        "Selecting a weapon via the standard weapon wheel automatically resets its stowed state.",
+        "If you drop the duffel bag or place it in a vehicle trunk, your weapons will become visible again.",
+        "Supports both keyboard and XInput controller input; controls and input modes are fully customizable.",
+        "The standard weapon wheel remains fully functional.",
+        "Default Controls:",
+        "Keyboard: F12 — stow or retrieve weapon.",
+        "Controller: LT + D-pad Down.",
+        "Emergency Reset: Ctrl + Shift + P.",
+        "To customize controls or settings, close the game and edit the `CarryAll.ini` file.",
+        "Requirements and Installation: Requires Windows x64, the single-player version of GTA VI, and VISE (with ASI plugin support). To install, download the `CarryAll` archive from the Releases section and extract `CarryAll.asi` and `CarryAll.ini` into the `plugins` folder within your VISE directory. If `vise_core.dll` is located in the `bin` folder, place the files in `bin\\plugins`. The `.ini` file must reside in the same folder as the `.asi` plugin. No compilation required.",
+        "Limitations: CarryAll supports one duffel bag per character and one long-barreled weapon at a designated attachment point. The weapon is not moved into your bag's inventory, nor is an additional slot created; the mod simply toggles its visibility while keeping the original item in your inventory. This mod is intended for single-player use only; multiplayer support is not provided.",
+        "If a weapon goes missing or gets stuck in a \"stowed\" state, press Ctrl + Shift + P. CarryAll does not disable the wanted/pursuit system.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251667",
+      "url": "https://libertycity.net/files/gta-6/251667-realdeath-an-ambulance-or-medical.html",
+      "name": "RealDeath — An Ambulance or Medical Helicopter Comes for You Instead of a Hospital Respawn [VISE]",
+      "description": "Download RealDeath — An Ambulance or Medical Helicopter Comes for You Instead of a Hospital Respawn [VISE] for GTA 6. RealDeath is an ASI plugin for GTA 6 (GTA VI) that changes dying in story mode: instead of waking up at the hospital right away, an ambulance or a medical helicopter comes for you and the medics get you back on your feet on the spot. It runs on t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realdeath-an-ambulance-or-medical_1798380096_979962.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realdeath-an-ambulance-or-medical_1798380096_551190.webp"
+      ],
+      "notes": [
+        "RealDeath is an ASI plugin for GTA 6 (GTA VI) that changes dying in story mode: instead of waking up at the hospital right away, an ambulance or a medical helicopter comes for you and the medics get you back on your feet on the spot. It runs on the PC build of the game, version 1.0.2.1, through VISE 1.0.1, in offline story mode only.",
+        "You stay on the ground while an ambulance drives to you with its siren on, and two medics get out to treat you. Out in the middle of nowhere, a helicopter lands next to you instead. Don't feel like waiting? Hold one button and you get the normal respawn."
+      ],
+      "features": [
+        "A real ambulance with a driver and a medic, lights and siren, which also drives off the road to reach you.",
+        "A helicopter with a pilot and two medics when you are more than 100 m from a road, or when the ambulance takes longer than 40 seconds or drives away from you.",
+        "Both show up on your minimap, so you can see them coming.",
+        "Two medics walk to you, treat you and leave again.",
+        "You get up where you died, with half your health.",
+        "Your wanted stars are cleared and everyone leaves you alone until you are up.",
+        "Uses the game's own text and button prompt.",
+        "Skip at any time, on keyboard and controller.",
+        "You still get the normal hospital respawn when you skip, when you are on a mission (the game handles those itself), when you are in water, when there is no road nearby and no open, flat ground for a helicopter to land, or when neither the ambulance nor the helicopter can get to you."
+      ],
+      "controls": [
+        "Skip and respawn at the hospital: hold Backspace on the keyboard or Circle / B on a controller for about a second."
+      ],
+      "installation": [
+        "Install VISE 1.0.1 if you don't have it yet.",
+        "Extract the archive.",
+        "Close the game and copy RealDeath.asi into your VISE plugins folder.",
+        "There is nothing to set up. To update, replace the file; to remove the mod, delete it. RealDeath keeps no files of its own and changes nothing in your save. It checks the game build at startup and does not load on anything other than 1.0.2.1. Windows 10 or 11 x64 is required.",
+        "If something doesn't work, look for lines starting with \"RealDeath:\" in vise.log: \"loaded\" means the mod is running, \"needs GTA VI build 1.0.2.1\" means your game build is not supported, \"rescue: normal respawn\" means you got the normal respawn (with the reason), and \"stopped\" means something went wrong and the mod turned itself off, so restart the game. If nothing happens when you die, turn off god mode in other mods and check that you are not on a mission: other mods that change what happens on death can get in the way.",
+        "What's new in 0.3.0",
+        "A helicopter with two medics that lands near you when you die more than 100 m from a road.",
+        "The helicopter takes over when the ambulance takes longer than 40 seconds or drives away from you.",
+        "Fixed: dying while something kept hurting you could give you the normal respawn."
+      ],
+      "credits": [
+        "RealDeath is a project by itzdaimy (MIT License). The plugin is built on VISE and its SDK by letilav0."
+      ]
+    },
+    {
       "id": "251653",
       "url": "https://libertycity.net/files/gta-6/251653-real-florida-gangs-atk-vs-6block.html",
       "name": "Real Florida Gangs: ATK vs 6Block",
