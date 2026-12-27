@@ -1,6 +1,219 @@
 {
   "rows": [
     {
+      "id": "251625",
+      "url": "https://libertycity.net/files/gta-6/251625-en-vivo-streamer-life-build-a-setup.html",
+      "name": "EN VIVO — Streamer Life: Build a Setup, Upgrade Your PC and Go Live [VISE]",
+      "description": "Download EN VIVO — Streamer Life: Build a Setup, Upgrade Your PC and Go Live [VISE] for GTA 6. EN VIVO is a streamer life mod for GTA 6 (GTA VI) story mode: build a streaming setup in any house, upgrade your PC and go live. It runs on the 1.0.2.1 PC port through larp-more-better and VISE 1.0.1. This is an early version: placing the setup, ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/en-vivo-streamer-life-build-a-setup_1798344169_507456.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/en-vivo-streamer-life-build-a-setup_1798344169_924831.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/en-vivo-streamer-life-build-a-setup_1798344169_192387.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/en-vivo-streamer-life-build-a-setup_1798344169_825494.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/en-vivo-streamer-life-build-a-setup_1798344169_747847.webp"
+      ],
+      "notes": [
+        "EN VIVO is a streamer life mod for GTA 6 (GTA VI) story mode: build a streaming setup in any house, upgrade your PC and go live. It runs on the 1.0.2.1 PC port through larp-more-better and VISE 1.0.1. This is an early version: placing the setup, the PC desktop and the other streamers' channels have been seen working in the game, while the latest fixes (browser, visible and dancing streamers, sitting down) have only been tested outside the game so far, so expect bugs."
+      ],
+      "features": [
+        "Setup. Place a starter desk for $600 of in-game cash in any house, then move each piece or your seat separately. Upgrade the desk, chair, monitors, keyboard and mouse, camera, microphone, lights and speakers.",
+        "Hardware. Processor, graphics card, RAM and internet: better parts mean less lag and better stream quality.",
+        "Sahara shop. Every product has a photo; order it, meet the courier, open the box and install what came.",
+        "Streams. Viewers, followers, donations and timed challenges. The chat reacts to crashes, police, stunts and shooting. Go live at your desk or out in the city.",
+        "The PC. A desktop with a taskbar, start menu, wallpapers and apps for streaming, webcam, shop and settings. Google, YouTube and Spotify open in a real browser window placed over the PC screen.",
+        "NPC channels. Twelve channels with the game's own characters, voices, dances and gestures: follow, donate or ask for a collab. Five stream from the street, three while driving and four from their room; street and car channels load the real place on the map.",
+        "Encounters. Street and car streamers show up near you with a LIVE tag over their head: say hi to appear on their stream and gain followers. Mark a streamer's area on the map from their channel, or turn encounters off in the menu.",
+        "Web games. Seven free 3D games running from their authors' sites (Zombie Town, HexGL, Slow Roads, PolyTrack, Bruno's World, Q1K3, Krunker); your webcam and chat stay beside the game while you are live.",
+        "Guide. Eight short missions for your first stream with small rewards, can be turned off in the menu.",
+        "Interface in English or Spanish.",
+        "Purchases, donations and rewards change your character's story-mode cash, so back up your save first."
+      ],
+      "requirements": [
+        "GTA 6 1.0.2.1 for PC, story mode.",
+        "larp-more-better with VISE 1.0.1 already working.",
+        "For the browser and web games: Microsoft Edge or Google Chrome, internet, and the game in borderless or windowed mode."
+      ],
+      "controls": [
+        "Home (L1 + D-pad down) — open or close the menu; on the PC, turn it off or leave the browser.",
+        "Page Up — start or stop the stream.",
+        "G (Square) — use what you are looking at.",
+        "Arrows (D-pad; on the PC also the mouse or left stick) — move, Enter (Cross) — select, Backspace (Circle) — back.",
+        "In a web game: hold L1 to move the mouse with the left stick and click with Cross; leave with Home or by holding Circle.",
+        "The menu and stream keys can be changed in the AJUSTES table at the top of en_vivo.luau."
+      ],
+      "installation": [
+        "Unzip the archive and close the game.",
+        "Copy everything inside scripts to bin/scripts in your larp-more-better folder; keep en_vivo_img next to en_vivo.luau.",
+        "Copy plugin/en-vivo-web.asi to bin/plugins. The plugin is only needed for the browser, the web games and the mouse on the PC desktop; without it the desktop still takes the keyboard or a controller.",
+        "Start the game and load story mode. Press Home, choose Buy and place setup, aim at the floor and press Enter; near the desk press Page Up to go live and G to turn on the PC.",
+        "Uninstall: delete those files, and %LOCALAPPDATA%\\EnVivoPC if you used the browser. The browser runs with its own separate profile and your normal Windows user permissions; the mod never reads or stores passwords. While the in-game PC is on, the plugin uses a mouse hook to move the cursor on it and removes it when you turn the PC off."
+      ],
+      "credits": [
+        "EN VIVO is a project by ecupe (MIT licence). VISE SDK header by letilav0 (MIT). The web games belong to their authors and run from their own sites. The first screenshot is from the game, the others show the mod's interface."
+      ]
+    },
+    {
+      "id": "251489",
+      "url": "https://libertycity.net/files/gta-6/251489-bluntmenu.html",
+      "name": "BluntMenu",
+      "description": "Download BluntMenu for GTA 6. BluntMenu for GTA 6 BluntMenu is an advanced GTA 6 trainer that expands gameplay with a wide range of customization and control options. Its features cover the player, vehicles, weapons, teleportation, world settings, and entertainment. The menu ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluntmenu-advanced-gta-vi-trainer_1798271549_214634.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluntmenu-advanced-gta-vi-trainer_1798271549_153080.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluntmenu-advanced-gta-vi-trainer_1798271549_161654.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluntmenu-advanced-gta-vi-trainer_1798271549_960310.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluntmenu-advanced-gta-vi-trainer_1798271549_69572.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bluntmenu-advanced-gta-vi-trainer_1798271549_219816.webp"
+      ],
+      "notes": [
+        "BluntMenu for GTA 6",
+        "BluntMenu is an advanced GTA 6 trainer that expands gameplay with a wide range of customization and control options. Its features cover the player, vehicles, weapons, teleportation, world settings, and entertainment. The menu also includes vehicle spawning, superhero abilities, custom mission creation, Lua scripting, and more.",
+        "Important: Requires Windows and a compatible PC installation of GTA 6."
+      ],
+      "features": [
+        "Player and gameplay customization;",
+        "Vehicle controls and spawning;",
+        "Weapon options;",
+        "Teleportation;",
+        "World customization;",
+        "Entertainment features;",
+        "Superhero abilities;",
+        "Custom mission creation;",
+        "Lua scripting support."
+      ],
+      "installation": [
+        "Download BluntMenu v2.6.3 and extract the archive;",
+        "Follow the included installation instructions;",
+        "Complete any required setup steps;",
+        "Launch the application using the provided launcher.",
+        "Version: 2.6.3",
+        "Developer: B1untman420",
+        "Original download: https://github.com/B1untman420/BluntMenu",
+        "Have fun exploring the trainer's features and creating your own gameplay scenarios in GTA 6!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Only after receiving the author's permission Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251418",
+      "url": "https://libertycity.net/files/gta-6/251418-ferrari-laferrari.html",
+      "name": "Ferrari LaFerrari",
+      "description": "Download Ferrari LaFerrari for GTA 6. Ferrari LaFerrari for GTA 6 This mod replaces the Furia with a Ferrari LaFerrari, bringing the iconic hypercar to Vice City with a detailed interior. The vehicle features the LaFerrari body with butterfly doors, while the cabin recreates its mate...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/la-ferrari_1798224533_674568.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/la-ferrari_1798224533_831683.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/la-ferrari_1798224533_774691.webp"
+      ],
+      "notes": [
+        "Ferrari LaFerrari for GTA 6",
+        "This mod replaces the Furia with a Ferrari LaFerrari, bringing the iconic hypercar to Vice City with a detailed interior. The vehicle features the LaFerrari body with butterfly doors, while the cabin recreates its materials and trim with close attention to detail. Separate BAT files handle installation and removal without modifying the game's original files.",
+        "Important: Requires GTA 6 version 1.0.2.1, VODKA, and VISE. Created using VODKA 0.9.2 and VISE 0.9.9."
+      ],
+      "features": [
+        "Ferrari LaFerrari body with butterfly doors;",
+        "Detailed interior featuring gauges, steering wheel, buttons, leather, Alcantara, carbon fiber, and stitching;",
+        "Installer and uninstaller included;",
+        "Does not modify the game's original files;",
+        "The installer fixes a VISE 0.9.9 bug that can leave the dashboard blank;",
+        "The original file is backed up before the fix is applied;",
+        "Run INSTALL.bat again after updating VISE;",
+        "Uses the Furia's original rims;",
+        "Dashboard gauges are a static image, so speed and gear readings do not change."
+      ],
+      "installation": [
+        "Close the game;",
+        "Extract the entire archive;",
+        "Double-click INSTALL.bat;",
+        "Start the game and spawn a Furia.",
+        "Uninstallation:",
+        "Close the game;",
+        "Double-click UNINSTALL.bat. The original Furia will be restored.",
+        "Model by: Marni.",
+        "Enjoy cruising through Vice City in the LaFerrari and turning heads with its striking butterfly doors!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251616",
+      "url": "https://libertycity.net/files/gta-6/251616-ferometer-speedometer-on-the-minimap.html",
+      "name": "Ferometer — Speedometer on the Minimap",
+      "description": "Download Ferometer — Speedometer on the Minimap for GTA 6. Ferometer is a customizable speedometer positioned directly above the minimap and designed to blend naturally into the game&#039;s interface. It displays speed, current gear, engine revs, vehicle condition, and fuel level. The mod offers nine dashboar...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ferometer-speedometer-on-the-minimap_1798338745_722390.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ferometer-speedometer-on-the-minimap_1798338745_501682.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ferometer-speedometer-on-the-minimap_1798338745_866128.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ferometer-speedometer-on-the-minimap_1798338745_228846.webp"
+      ],
+      "notes": [
+        "Ferometer is a customizable speedometer positioned directly above the minimap and designed to blend naturally into the game's interface. It displays speed, current gear, engine revs, vehicle condition, and fuel level. The mod offers nine dashboard styles, additional indicators, and a dedicated drift display. Its interface moves out of the way of navigation hints, area names, and vehicle cards, and supports 12 languages."
+      ],
+      "features": [
+        "Nine speedometer styles: Classic, Vice, Equalizer, Clockwork, Gear Fan, Drift Ball, Magnetic, Fluorescent, and Big Drift;",
+        "Real-time gear and engine rev displays with a flashing rev limiter;",
+        "Boost gauge;",
+        "Vehicle condition and fuel indicators, with battery charge displayed for electric vehicles;",
+        "Big Drift mode displays the drift angle at the top of the screen as a glass tube, arc, or band;",
+        "Color schemes for most styles, including one that matches the vehicle's paint color;",
+        "Speed displayed in km/h or mph, following game settings or selectable through the menu;",
+        "Turn signal and hazard light indicators with manual controls, plus headlight indicators;",
+        "Displays the currently playing car radio track in Equalizer mode;",
+        "Warning bar for stolen vehicles and an enhanced tracker;",
+        "Automatically moves out of the way of navigation hints, area names, and vehicle cards;",
+        "Simplified display for boats, aircraft, trains, and motorcycles;",
+        "Supports 12 languages and follows the game's language setting.",
+        "Important: Requires VODKA and VISE version 1.0.0. Made for GTA 6 version 1.0.2.1. On other game versions, gear display, rev limiter, boost gauge, tracker, and automatic interface repositioning are unavailable. Tested with VISE 1.0.0 at a 16:9 aspect ratio with the game set to German. Other aspect ratios are calculated automatically, but language detection for other languages has not been tested. You can manually set the language near the top of ferometer.luau. Translations have not been checked by native speakers, and corrections are welcome.",
+        "Controls (while driving):",
+        "End / Home — open the menu and switch between speedometer styles;",
+        "Keys 1–9 — select a speedometer style while the menu is open;",
+        "Ctrl + End / Home — change the color scheme;",
+        "Comma / Period — activate the left / right turn signal;",
+        "Minus — activate hazard lights."
+      ],
+      "installation": [
+        "Install VODKA and VISE version 1.0.0;",
+        "Copy the contents of the archive's scripts folder into the scripts folder of VODKA;",
+        "Disable other speedometer mods to prevent overlapping displays;",
+        "Launch the game, get into a vehicle, and press End to choose a style.",
+        "Uninstallation:",
+        "Delete scripts\\ferometer.luau and scripts\\lib\\ferometer_sprachen.luau;",
+        "Delete the scripts\\ferometer folder.",
+        "Permissions: Do not modify, redistribute, or re-upload the mod without the author's permission.",
+        "Enjoy a clean, informative dashboard and keep track of every detail on the road!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251456",
+      "url": "https://libertycity.net/files/gta-6/251456-lamborghini-aventador-svj-roadster.html",
+      "name": "Lamborghini Aventador SVJ Roadster",
+      "description": "Download Lamborghini Aventador SVJ Roadster for GTA 6. Lamborghini Aventador SVJ Roadster for GTA 6 This mod replaces the Vitello with a Lamborghini Aventador SVJ Roadster. The vehicle features a detailed exterior and interior, upward-opening doors, and a removable roof. Installing and uninstalling t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/svj-roadster-gta6_1798245138_642837.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/svj-roadster-gta6_1798245138_381486.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/svj-roadster-gta6_1798245138_423868.webp"
+      ],
+      "notes": [
+        "Lamborghini Aventador SVJ Roadster for GTA 6",
+        "This mod replaces the Vitello with a Lamborghini Aventador SVJ Roadster. The vehicle features a detailed exterior and interior, upward-opening doors, and a removable roof. Installing and uninstalling the mod is straightforward.",
+        "Important: Requires GTA 6 version 1.0.2.1, VODKA, and VISE. Tested with VODKA 0.9.2 and VISE 0.9.9."
+      ],
+      "features": [
+        "Fully detailed exterior and interior;",
+        "Upward-opening doors;",
+        "Removable roof: hold D-pad right or the L key while driving slowly;",
+        "Uses the game's original rims;",
+        "Dashboard gauges are not animated;",
+        "The roof replaces the Vitello's \"Rally Roof Scoop\" part."
+      ],
+      "installation": [
+        "Close the game and extract the archive;",
+        "Double-click INSTALL.bat;",
+        "Launch the game and spawn a Vitello.",
+        "Model by: Marni.",
+        "Enjoy open-top cruising and spectacular drives in the Aventador SVJ Roadster!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251609",
       "url": "https://libertycity.net/files/gta-6/251609-dsg-full-auto-v2-2.html",
       "name": "DSG Full Auto v2.2",
