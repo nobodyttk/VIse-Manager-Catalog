@@ -1,6 +1,649 @@
 {
   "rows": [
     {
+      "id": "251609",
+      "url": "https://libertycity.net/files/gta-6/251609-dsg-full-auto-v2-2.html",
+      "name": "DSG Full Auto v2.2",
+      "description": "Download DSG Full Auto v2.2 for GTA 6. This VISE mod turns the Deever Tech DSG from a three-round burst weapon into a fully automatic SMG. Hold the trigger to empty the entire magazine without the annoying pauses between bursts. The mod also rebalances weapon accuracy and replaces the...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dsg-full-auto-v2-2_1798333195_317840.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dsg-full-auto-v2-2_1798333195_714448.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dsg-full-auto-v2-2_1798333195_218838.webp"
+      ],
+      "notes": [
+        "This VISE mod turns the Deever Tech DSG from a three-round burst weapon into a fully automatic SMG. Hold the trigger to empty the entire magazine without the annoying pauses between bursts. The mod also rebalances weapon accuracy and replaces the firing sounds to properly support continuous automatic fire."
+      ],
+      "features": [
+        "Full automatic fire — removes the three-round burst restriction and the delay between bursts;",
+        "Improved accuracy — spread increases 45% less with each shot;",
+        "Reduced maximum spread — lowered by 30%, keeping longer bursts effective at a distance;",
+        "Faster accuracy recovery — accuracy recovers 20% faster when you stop firing;",
+        "Fixed firing sounds — replaces the original burst audio with the Type 9's automatic firing sounds, eliminating awkward gaps during sustained fire;",
+        "Suppressor support — suppressed and unsuppressed configurations use their respective firing sounds;",
+        "Native weapon behavior — directly modifies the weapon's internal firing properties without simulated trigger presses or input manipulation;",
+        "Balanced gameplay — damage, recoil, base accuracy, magazine capacity, ammunition consumption and reload behavior remain unchanged;",
+        "Always active — no menus, hotkeys or configuration required;",
+        "Controller and keyboard support — uses the game's existing firing controls."
+      ],
+      "controls": [
+        "Left Mouse Button / RT / R2 — hold to fire continuously.",
+        "Important: Requires GTA 6 for Windows x64, build 1.0.2.1, VISE (tested on version 0.9.1), ViceHook.dll, VISE Virtual File System (vise-vfs.asi), Microsoft .NET Framework 4.8 for the included audio builder, and an unmodified audio.rpf from your game installation."
+      ],
+      "installation": [
+        "Close the game completely;",
+        "Extract the entire ZIP archive into a separate folder outside your game directory;",
+        "Run BuildAudio.exe;",
+        "When prompted, locate and select your original audio.rpf file, found alongside game_scarlett_master.exe. Example path: GTA6.Xbox.v1.0.2.1-CYBERLEEK\\audio.rpf;",
+        "Wait for the audio builder to confirm that both files have been successfully verified;",
+        "Open the Install folder included in the download;",
+        "Copy both the plugins and mods folders into your game directory (the folder containing vodka.exe);",
+        "Merge the folders when prompted. Back up any existing files with the same names before replacing them;",
+        "Start the game, equip the DSG and hold down the trigger.",
+        "Your installation should contain the following files:",
+        "plugins/DSGFullAuto.asi;",
+        "mods/audio/config/game.dat581.rel.",
+        "Important: The audio builder is required for the automatic firing sounds to work correctly. Installing only the ASI plugin provides full-auto fire and improved accuracy, but the original burst audio may cut out during sustained fire. The audio builder generates the modified audio configuration using your own game files. It does not modify your original audio.rpf or require replacing any original game archives.",
+        "Known Issues:",
+        "The DSG uses the Type 9's firing sounds because its original audio was designed specifically for three-round bursts;",
+        "NPCs using the DSG may also benefit from the automatic firing mode and accuracy adjustments;",
+        "The gameplay plugin may appear as version 2.1 in vise.log. This is intentional. Version 2.2 bundles the working gameplay plugin with the completed audio fixes."
+      ],
+      "compatibility": [
+        "Incompatible with other mods that modify the DSG's firing mode, burst properties or accuracy values;",
+        "Incompatible with mods that replace mods/audio/config/game.dat581.rel unless their changes are manually merged;",
+        "Not recommended for use with older versions of DSG Full Auto or experimental DSG audio and automatic firing scripts;",
+        "Incompatible with mod loaders that prevent VISE, ViceHook or vise-vfs.asi from loading correctly.",
+        "Troubleshooting:",
+        "DSG still fires in bursts: Check that DSGFullAuto.asi is in your plugins folder and that VISE and ViceHook are loading correctly;",
+        "Firing sounds cut out: Make sure you ran BuildAudio.exe and installed the generated game.dat581.rel file;",
+        "Audio builder fails: Verify that you selected the original, unmodified audio.rpf from game build 1.0.2.1;",
+        "Changes aren't appearing: Completely restart the game. The ASI plugin and audio configuration cannot be reloaded through the script reload function;",
+        "Verify that the mod is running: Look for [DSG] Full auto and accuracy active in vise.log.",
+        "Uninstallation:",
+        "Close the game;",
+        "Delete plugins/DSGFullAuto.asi;",
+        "Delete mods/audio/config/game.dat581.rel;",
+        "Restore any previously backed-up audio configuration files;",
+        "Restart the game.",
+        "Special thanks: letilav0 and contributors for the VISE framework and SDK.",
+        "Source code is included in the download.",
+        "May the Deever Tech DSG finally unleash its full automatic potential!"
+      ]
+    },
+    {
+      "id": "251601",
+      "url": "https://libertycity.net/files/gta-6/251601-smooth-aim-zoom-for-native-render.html",
+      "name": "Smooth Aim Zoom (for Native Render)",
+      "description": "Download Smooth Aim Zoom (for Native Render) for GTA 6. This edition is designed for the experimental Native Renderer mode in GTA 6 builds that support it. When aiming, the camera automatically zooms in smoothly, providing a closer and clearer view during gunfights. Inspired by Resident Evil Requiem, ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/smooth-aim-zoom-for-native-renderer_1798326307_543278.webp"
+      ],
+      "notes": [
+        "This edition is designed for the experimental Native Renderer mode in GTA 6 builds that support it. When aiming, the camera automatically zooms in smoothly, providing a closer and clearer view during gunfights. Inspired by Resident Evil Requiem, the mod activates simply by aiming and smoothly returns to the normal view when you stop. It works with controllers, keyboards and mice, with no need to press R3 or any additional keys. Zoom strength and transition speeds are configurable."
+      ],
+      "features": [
+        "Automatic camera zoom when aiming in third person;",
+        "Smooth zoom-in and zoom-out transitions;",
+        "Support for controllers, keyboards and mice;",
+        "Adjustable zoom strength and transition speeds;",
+        "Toggle the mod on or off with F3;",
+        "Settings reload automatically without restarting the game;",
+        "No changes to first-person aiming or weapon-raising animations.",
+        "Important:",
+        "Requires Windows x64 and GTA 6 version 1.0.2.1;",
+        "Requires ViceHook 0.14.2;",
+        "Experimental: Native PC renderer must be enabled in the launcher;",
+        "Tested on Tequila 0.7.1 with Native PC renderer enabled. Compatibility with other builds supporting Native Renderer has not yet been tested."
+      ],
+      "installation": [
+        "Close the game;",
+        "Install ViceHook.dll in the mods folder;",
+        "Copy instant-aim-tequila.asi and instant-aim.ini into the same folder;",
+        "Before launching, remove any previous Instant Aim ASI versions or test probes from the mods folder, if present;",
+        "Launch the game with Experimental Native Renderer enabled and aim as usual."
+      ],
+      "configuration": [
+        "Edit mods/instant-aim.ini:",
+        "[zoom]",
+        "target_fov=29.487123",
+        "transition_ms=200",
+        "exit_transition_ms=200",
+        "target_fov — field of view while zoomed in. Lower values produce stronger zoom. Range: 10–80;",
+        "transition_ms — zoom-in duration in milliseconds. Range: 0–500;",
+        "exit_transition_ms — zoom-out duration in milliseconds. Range: 0–500.",
+        "Settings reload automatically. Restart the game after replacing the .asi file.",
+        "May every gunfight feel sharper, with targets easier to spot and track!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251615",
+      "url": "https://libertycity.net/files/gta-6/251615-dodge-charger-2018-replace.html",
+      "name": "Dodge Charger 2018 [Replace]",
+      "description": "Download Dodge Charger 2018 [Replace] for GTA 6. This mod replaces the civilian and police versions of the Bravado Buffalo with a 2018 Dodge Charger. The vehicle appears in city traffic and is driven by NPCs. All police livery variants and tuning options are adapted to the model. All lights wor...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dodge-charger-2018-replace_1798337664_98638.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dodge-charger-2018-replace_1798337664_567362.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dodge-charger-2018-replace_1798337664_752704.webp"
+      ],
+      "notes": [
+        "This mod replaces the civilian and police versions of the Bravado Buffalo with a 2018 Dodge Charger. The vehicle appears in city traffic and is driven by NPCs. All police livery variants and tuning options are adapted to the model. All lights work correctly, with no blurring on the headlights or taillights."
+      ],
+      "features": [
+        "Spawns in city traffic and is driven by NPCs.",
+        "All police livery variants are supported.",
+        "All tuning options are adapted to the model.",
+        "Fully working headlights, taillights and other lights.",
+        "Known issues:",
+        "There are minor interior inconsistencies that are only noticeable on close inspection.",
+        "The bumpers do not fall off in crashes, unlike those on the original models."
+      ],
+      "requirements": [
+        "Lqpv model loader (tested with Czft v1.5.0) or another compatible loader.",
+        "VODKA game loader. Other loaders have not been tested.",
+        "Tested with VODKA builds 0.9.0 and 0.9.2."
+      ],
+      "installation": [
+        "Download the mod archive.",
+        "Close the game and launcher.",
+        "Download the model loader.",
+        "Create a separate folder outside the game and launcher directories, for example D:\\\\GTA6-mods. Do not use the regular bin\\\\mods folder, as the game loads very slowly with it.",
+        "Copy the mods folder from the mod archive into the new directory.",
+        "From Czft-v1.5.0.zip, copy carloader.dll into D:\\\\GTA6-mods\\\\mods. It must be next to the carloader folder, not inside it. You do not need to run Czft.exe.",
+        "Open the VODKA launcher settings and select D:\\\\GTA6-mods\\\\mods in the Mods folder (Extra mods folder) field."
+      ]
+    },
+    {
+      "id": "251525",
+      "url": "https://libertycity.net/files/gta-6/251525-raw-physics-based-on-live-leak.html",
+      "name": "RAW — Physics Based on Live Leak",
+      "description": "Download RAW — Physics Based on Live Leak for GTA 6. RAW is a small physics mod for GTA 6 that changes how bodies react exclusively to headshots. After a fatal shot, the muscles go limp and the body collapses under its own weight, without excessive knockback or theatrical movement. All other situat...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raw-live-leak-based-physics_1798335221_327315.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raw-live-leak-based-physics-1-0-0_1798284220_393532.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raw-live-leak-based-physics-1-0-0_1798284220_799224.webp"
+      ],
+      "notes": [
+        "RAW is a small physics mod for GTA 6 that changes how bodies react exclusively to headshots. After a fatal shot, the muscles go limp and the body collapses under its own weight, without excessive knockback or theatrical movement. All other situations retain the original game's physics. Created by CoNDe, author of Live Leak Ragdoll Redone for Red Dead Redemption 2. Version 1.0.0 is the first public release."
+      ],
+      "features": [
+        "Modified headshot reactions: the body goes fully limp approximately 0.1 seconds after a fatal shot;",
+        "Bodies collapse under their own weight, with the head and hips dropping almost together instead of the arms flying upward;",
+        "Reduced bullet knockback: the body usually stays within half a metre of where it was standing;",
+        "Works on stationary and moving targets at any distance;",
+        "Supports shots from pistols, revolvers, SMGs, rifles, shotguns and sniper rifles;",
+        "Three reaction types: a clean drop after an accurate hit, a drop with slight knockback after a stray hit, and the original GTA 6 death reaction;",
+        "Adjustable mix of new and original reactions: by default, 80% of headshots use RAW and 20% retain the original game's physics;",
+        "Mix adjustable from 0 to 100% in 10% increments through the menu, with the selected value saved between sessions;",
+        "No canned animations: every fall is calculated by the game's own physics;",
+        "Body shots, leg shots, explosions, falls, melee and vehicles remain completely unchanged;",
+        "No additional health, endurance or new animations;",
+        "Built-in menu with a mod toggle and a setting for the RAW/original headshot mix."
+      ],
+      "installation": [
+        "Install VISE version 0.9.10 or newer, including its scripts\\lib folder. Download VISE only from its official page;",
+        "Close the game;",
+        "If you use other ragdoll or reaction mods, including Agii's Euphoria, disable or remove them first to avoid conflicts;",
+        "Copy the scripts folder from the archive into your VISE scripts folder and merge the contents. With VODKA, the path is %LOCALAPPDATA%\\VODKA\\scripts. Make sure the following four files are present:;",
+        "scripts\\raw_core.luau;",
+        "scripts\\lib\\raw_panel.luau;",
+        "scripts\\lib\\raw_menu.luau;",
+        "scripts\\lib\\raw_menu.png;",
+        "Launch the game. A green message reading \"RAW 1.0.0 by CoNDe\" confirms that the mod is running.",
+        "Important:",
+        "Tested on GTA 6 version 1.0.2.1 with VODKA and VISE 0.9.10 and 1.0.1;",
+        "RAW communicates only with VISE and should theoretically work with other runners supported by it, including LARP, but only the VODKA setup has been tested;",
+        "The vise-luau.asi file from VISE is required. The author reports Windows Defender false positives affecting some VISE versions. Do not disable your antivirus: use a version it accepts or wait for a fix;",
+        "VISE 1.1.0 was released on December 27, but the mod author has not tested it or confirmed whether the antivirus issue has been resolved;",
+        "If a shot aimed at the head hits the shoulder instead, that particular hit may not trigger the reaction. The next hit works normally;",
+        "People inside vehicles and headshots between NPCs are not covered;",
+        "The archive includes RAW_guide.txt with installation instructions, an explanation of the mod's behaviour, log details and troubleshooting tips."
+      ],
+      "controls": [
+        "Home — open or close the menu;",
+        "Left / Right — adjust the reaction mix. Changes apply immediately, so setting RAW to 0% lets you compare it with the original game in real time.",
+        "Author: CoNDe.",
+        "Special thanks:",
+        "Agnar — for Agii's Euphoria, which served as the starting point for this project;",
+        "letilav0 — for the VISE script loader.",
+        "RAW's source code is open: you can read, modify, use and publish it in your own mods with credit to the author.",
+        "May every headshot look convincing, with physics that never distract from the gameplay!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251604",
+      "url": "https://libertycity.net/files/gta-6/251604-missing-snapmatic-post-fix-grotti.html",
+      "name": "Missing Snapmatic Post Fix (Grotti Cheetah)",
+      "description": "Download Missing Snapmatic Post Fix (Grotti Cheetah) for GTA 6. Never got the &quot;NEW 1010xGROTTI COLLAB&quot; post on Snapmatic? This mod lets you bring it back and complete the 1010 mural hunt to obtain the Grotti Cheetah. The post appears in Chapter 3 and starts the &quot;Find 1010&#039;s Murals&quot; activity. The game stops of...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1010-mural-fix-missing-snapmatic-post_1798330066_625734.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1010-mural-fix-missing-snapmatic-post_1798330066_64690.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1010-mural-fix-missing-snapmatic-post_1798330066_904261.webp"
+      ],
+      "notes": [
+        "Never got the \"NEW 1010xGROTTI COLLAB\" post on Snapmatic? This mod lets you bring it back and complete the 1010 mural hunt to obtain the Grotti Cheetah. The post appears in Chapter 3 and starts the \"Find 1010's Murals\" activity. The game stops offering it late in the chapter, causing many players to miss the murals, garage and car."
+      ],
+      "features": [
+        "Restore the post with one button, even after completing Chapter 3;",
+        "Works through the VISE menu, the Kerosene menu or both at once;",
+        "The Check button tells you whether the post was missed without changing anything;",
+        "Only the specified post is modified — if the conditions aren't met, the mod makes no changes and explains why;",
+        "You still have to find and photograph the murals yourself.",
+        "Important: Requires GTA 6 build 1.0.2.1, Story Mode and the Vodka emulator. Other emulators have not been tested. Requires VISE 1.0.1 or later, or Kerosene 0.10.0 or later."
+      ],
+      "installation": [
+        "VISE: Put mural1010.asi in the game's plugins folder;",
+        "Kerosene: Put mural1010.asi in the mods folder, next to Kerosene.asi;",
+        "Both menus: Place a copy of mural1010.asi in each respective folder.",
+        "How to use:",
+        "Load your Story Mode save and create a manual backup in a spare slot;",
+        "Open 1010 Mural Fix. In VISE, find it under Extensions & Custom Menus; in Kerosene, it's under Addons;",
+        "Press Check the 1010 post. If it says \"Never opened\", press Bring back the 1010 post;",
+        "Save the game and load that save. The 1010 posts will appear after loading, not immediately.",
+        "Taking the photos:",
+        "The black-and-white 1010 mark only indicates where to stand. Photograph the large mural visible from that spot, not the mark itself;",
+        "Use the phone's Camera app. WAiNK photos do not count.",
+        "Good to know: The mod is still being tested. If you encounter any issues, report them in the comments. Before Chapter 3, the check will say \"Too early\" because the game hasn't added the post yet. To uninstall the mod, simply delete mural1010.asi. The restored post remains in your save.",
+        "Special thanks: The VISE , Kerosene and ViceHook teams for the tools and research this mod builds on.",
+        "May you never miss the 1010 murals or the Grotti Cheetah again!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251614",
+      "url": "https://libertycity.net/files/gta-6/251614-bitvice-bitcoin-mining-graphics-cards.html",
+      "name": "BitVice — Bitcoin Mining: Graphics Cards, Home Rigs and a Phone App [VISE]",
+      "description": "Download BitVice — Bitcoin Mining: Graphics Cards, Home Rigs and a Phone App [VISE] for GTA 6. BitVice is a GTA 6 (GTA VI) mod that adds bitcoin mining to story mode. You buy graphics cards, set up mining rigs at home and mine coins, while looking after the power, the heat and the cards that burn out over time. Coins are sold in the BitVic...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bitvice-bitcoin-mining-graphics-cards_1798337074_954435.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bitvice-bitcoin-mining-graphics-cards_1798337074_326479.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bitvice-bitcoin-mining-graphics-cards_1798337074_618841.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bitvice-bitcoin-mining-graphics-cards_1798337074_616381.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bitvice-bitcoin-mining-graphics-cards_1798337074_126765.webp"
+      ],
+      "notes": [
+        "BitVice is a GTA 6 (GTA VI) mod that adds bitcoin mining to story mode. You buy graphics cards, set up mining rigs at home and mine coins, while looking after the power, the heat and the cards that burn out over time. Coins are sold in the BitVice app inside the in-game phone. The mod is a VISE plugin for the PC build of the game 1.0.2.1 and works with a controller."
+      ],
+      "features": [
+        "Four graphics cards with 3D models, sold from the computer shelf in electronics stores.",
+        "Up to four rigs, six slots each, in any house, apartment or garage.",
+        "BitVice , a phone app: price, selling, your rigs and the power bill.",
+        "Power depends on the district: rich areas carry more load and charge more; poor areas are cheap, but the power goes out.",
+        "Real trouble: tripped breakers, outages, heat, wear and burned cards, repaired at the store.",
+        "Everything lives in your save: load an older save and the mining goes back with it.",
+        "The mod follows the game's language: English, French, German, Italian, Spanish, Mexican Spanish, Brazilian Portuguese, Polish, Russian, Korean, Japanese, and Traditional and Simplified Chinese. The translations have not been reviewed by native speakers yet.",
+        "The cards",
+        "Gecko 4G: $600, 30 MH/s, 120 W.",
+        "Gecko 8G: $1,500, 70 MH/s, 200 W.",
+        "Marlin 16G: $3,500, 160 MH/s, 320 W.",
+        "Marlin Ti 24G: $8,000, 340 MH/s, 450 W.",
+        "Rigs cost $5,000, $12,000, $25,000 and $50,000. A home in a rich district carries 3,200 W, an average one 2,000 W and a poor one 1,200 W; rigs in the same home share one breaker.",
+        "How to play",
+        "Buy a rig and cards at Electric Boulevard, Super Friki Inc., ACPC or Simply Sound: GRAPHICS CARDS at the computer shelf.",
+        "Inside a house or garage, open the phone, then BitVice → Rigs → Place here, and choose the spot.",
+        "Walk up to the rig: CARDS fills the slots; CONTROLS has the power switch, cooling and moving.",
+        "Coins land in your BitVice wallet; sell half or all of them.",
+        "Pay the power bill in BitVice → Power: three days without paying and the power is cut.",
+        "If the breaker trips, take some cards out, then CONTROLS → Reset breaker; resetting it while overloaded can burn a card. Over 75 °C a rig earns less, draws more and wears its cards out, so upgrade the cooling. Take a burned card out with CONTROLS → Take out for repair and bring it to the store's REPAIR tab. The bitcoin price is simulated: the mod never goes online and has nothing to do with real money."
+      ],
+      "installation": [
+        "You need GTA 6 1.0.2.1 and VISE installed (tested on 0.9.8).",
+        "Close the game and back up your save folder.",
+        "Extract the archive into your VISE folder (the one with vise_core.dll) and let it merge the plugins and mods folders. You should have plugins/bitvice.asi and eight bitvice_card_* files in mods/stream/addon.",
+        "Start the game and load a save. vise.log shows \"bitvice: version 0.4.3 loaded\" and the BitVice app is on the phone.",
+        "The card models inside the rig need vise-vfs.asi in plugins (not in plugins/.disabled). Updating from 0.4.1: first delete plugins/mineracao.asi and the mineracao_placa_* files, as the two versions must not run together; your rigs, cards and coins stay in your save. Offline story mode only."
+      ],
+      "credits": [
+        "BitVice is a project by pdkomito (MIT license). The loader and 3D model converter are VISE by letilav0; the fonts are under the SIL Open Font License. The graphics cards are fictional."
+      ]
+    },
+    {
+      "id": "251575",
+      "url": "https://libertycity.net/files/gta-6/251575-viled-v0-1-0-native-ps5-lightbar-sync.html",
+      "name": "VILED v0.1.0 — Native PS5 Lightbar Sync for WLED Strips",
+      "description": "Download VILED v0.1.0 — Native PS5 Lightbar Sync for WLED Strips for GTA 6. VILED is a lightweight, open-source ASI plugin that captures native PS5 DualSense lightbar effects directly from the GTA 6 game engine (build 1.0.2.1) and streams them in real time to any WLED-powered LED strip over UDP using the DNRGB protocol. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viled-v0-1-0-native-ps5-lightbar-sync_1798311891_69348.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viled-v0-1-0-native-ps5-lightbar-sync_1798311891_29615.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viled-v0-1-0-native-ps5-lightbar-sync_1798311891_673413.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viled-v0-1-0-native-ps5-lightbar-sync_1798311891_789127.webp"
+      ],
+      "notes": [
+        "VILED is a lightweight, open-source ASI plugin that captures native PS5 DualSense lightbar effects directly from the GTA 6 game engine (build 1.0.2.1) and streams them in real time to any WLED-powered LED strip over UDP using the DNRGB protocol. Lighting reacts to police chases, losing wanted levels, gang territory and scripted events. No physical DualSense controller is required."
+      ],
+      "features": [
+        "Single-file installation using VILED.asi — automatically creates and updates viled.ini next to the plugin;",
+        "In-game Direct2D configuration overlay available during gameplay, in the pause menu and on the map, with full game input blocking;",
+        "Automatic WLED discovery via mDNS and fast LAN scanning through /json/info, automatically importing the controller's IP address, UDP port and LED count;",
+        "Live connection status indicator (Connected / Disconnected) and built-in Test Connection button;",
+        "Live editing of IPv4 address (four octets), UDP port, LED count (1–1000) and WLED timeout without restarting the game;",
+        "Built-in color presets for common addressable LED strips: WS2812B, SK6812 RGBW, WS2811/WS2815, APA102/SK9822, COB/FCOB and Raw 1:1;",
+        "Manual Gamma and RGB sliders with live adjustments;",
+        "Full controller support with automatic PlayStation / Xbox button prompt switching, as well as keyboard support;",
+        "English and Polish localization, automatically detected from Windows.",
+        "Important: Requires Windows 10 / 11 (64-bit), GTA 6 PC build 1.0.2.1 with an ASI- or ViceHook-compatible script loader, and any WLED controller on the local network with UDP DNRGB enabled. The default UDP port is 21324."
+      ],
+      "installation": [
+        "Extract the archive and copy VILED.asi into your script loader's mods or plugins folder;",
+        "Launch the game and open the overlay with F3 or by holding R2 + D-pad Left (RT + D-pad Left on Xbox);",
+        "Switch to the WLED tab (L1/R1 or Q/E) and select \"Discover WLED\", or enter the IP address, port and LED count manually.",
+        "Overlay Controls:",
+        "Open / Close: F3 or Hold R2 + D-pad Left (RT + D-pad Left on Xbox);",
+        "Navigate / Adjust: Arrow Keys / D-pad / Left Stick;",
+        "Confirm / Toggle / Edit IP: Enter / Cross (A);",
+        "Close / Exit IP Edit: Esc / Backspace / Circle (B);",
+        "Switch Tabs: Q / E or L1 / R1 (LB / RB).",
+        "Source code is released under the MIT License.",
+        "Not affiliated with Rockstar Games or Take-Two Interactive.",
+        "May every chase and shootout in GTA 6 bring your gaming room to life!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251613",
+      "url": "https://libertycity.net/files/gta-6/251613-coil-fsd-tesla-fsd-style-self-driving.html",
+      "name": "Coil FSD — Tesla FSD-Style Self-Driving: GPS Routes, Smart Overtaking and a Live Radar Display [VISE / LARP]",
+      "description": "Download Coil FSD — Tesla FSD-Style Self-Driving: GPS Routes, Smart Overtaking and a Live Radar Display [VISE / LARP] for GTA 6. Coil FSD is a self-driving mod for GTA 6 (GTA VI) in the spirit of Tesla Full Self-Driving: set a waypoint and the car drives you across Vice City without you touching the wheel. A clean Tesla FSD-style mini display in the corner shows the road, ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/coil-fsd-tesla-fsd-style-self-driving_1798337043_37714.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/coil-fsd-tesla-fsd-style-self-driving_1798337043_943910.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/coil-fsd-tesla-fsd-style-self-driving_1798337043_758547.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/coil-fsd-tesla-fsd-style-self-driving_1798337043_711991.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/coil-fsd-tesla-fsd-style-self-driving_1798337043_637504.webp"
+      ],
+      "notes": [
+        "Coil FSD is a self-driving mod for GTA 6 (GTA VI) in the spirit of Tesla Full Self-Driving: set a waypoint and the car drives you across Vice City without you touching the wheel. A clean Tesla FSD-style mini display in the corner shows the road, lanes, nearby traffic, turns and lane changes live as you ride. It is made for the PC build of the game 1.0.2.1 and installs into your VISE / LARP folder as an ASI plugin plus Luau scripts."
+      ],
+      "features": [
+        "Set a waypoint and go: mark any spot on the map (or follow a mission route) and the car drives there smoothly, brakes for turns and traffic lights, and parks when you arrive.",
+        "Four driving styles you can switch anytime, even on the move: Street (default) obeys the speed limit and stops at red lights; Cruise drives 25% above the limit and stops at red lights; Fast drives 55% above the limit and runs red lights when clear; Race has no speed cap and passes aggressively.",
+        "Smart overtaking: spots slower cars ahead, checks your blind spot and oncoming traffic, turns on the blinker, draws a dotted amber passing path and slips cleanly back into your lane.",
+        "Live FSD mini display: your speed, the road speed limit, the next turn arrow and distance, curved lanes matched to the real street, nearby traffic (with brake lights, oncoming headlights and blind-spot alerts) and the remaining trip distance.",
+        "Instant takeover: press gas or brake anytime and you have the wheel back.",
+        "Built-in F1 settings menu in game, with keyboard, controller or mouse, in English or Spanish.",
+        "Works on land and sea: cars, motorcycles (with gentler anti-drift), boats and jet skis. Planes, helicopters, trains and bicycles are left alone.",
+        "Optional dots for nearby cars on the game's own minimap, and an optional always-on FSD display inside your vehicle (both off by default)."
+      ],
+      "controls": [
+        "Start or switch mode: LB + D-pad Left/Right or Numpad 1.",
+        "Take over or stop: LT / RT or S / W.",
+        "Settings menu: F1; navigate with LB / RB, D-pad, A, B or Q / E, arrows, Enter, Esc. Game controls are paused while the menu is open.",
+        "Every key and button can be remapped in F1 → Controls. LB + D-pad Up/Down and Numpad 2 / — are left free for other mods."
+      ],
+      "installation": [
+        "Extract the archive directly into your VISE / LARP bin folder. It places plugins/fsd-radar.asi, scripts/fsd.luau and scripts/lib/fsd_ui.luau.",
+        "Launch the game, get in a vehicle, set a waypoint on the map and press LB + D-pad Right (or Numpad 1).",
+        "The fsd-radar.asi plugin only reads game data: it writes no game memory and uses no D3D12/DXGI hooks, so it is safe alongside DLSS, XeSS, FSR and frame generation. The interface is drawn through the VISE overlay. Defaults: English, Street mode, notifications on, widget opacity 80%, widget in the bottom-right corner."
+      ],
+      "credits": [
+        "Coil FSD is a project by sephirods (Valkans), MIT license. The author thanks mirrox1337 (Better Driving, the original autopilot concept), letilav0 (VISE), IkBrian (VI-CopBlips, minimap dots), garuspl (gta6-gps-hud) and Alexr03 (x3GPS) for the game's GPS research."
+      ]
+    },
+    {
+      "id": "251559",
+      "url": "https://libertycity.net/files/gta-6/251559-gore-unified-vi.html",
+      "name": "Gore Unified VI",
+      "description": "Download Gore Unified VI for GTA 6. Gore Unified VI for GTA 6 A story-mode modification for GTA 6 that introduces dismemberment, realistic wounds and advanced blood effects. Built on ViceHook, it allows all features to be configured live through the built-in F8 menu. Settings are a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/b17befa4ba848907866b0ec8b93d6500.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/9c8c206ac03a6e8c7eb9e2acc22b1edf.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/6fdb83d71401a6ae323e273d82ce6c9b.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/c75599ae2564a9f4b7d295280b286659.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/901ef861d03e4c3adaffb9b693cda6aa.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cd3b50c163d78baae94348c35fdddbda.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/101290be2144a760262349819cbfda00.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/8ba7f75cbc8ddc06809e7da711f9ea94.webp"
+      ],
+      "notes": [
+        "Gore Unified VI for GTA 6",
+        "A story-mode modification for GTA 6 that introduces dismemberment, realistic wounds and advanced blood effects. Built on ViceHook, it allows all features to be configured live through the built-in F8 menu. Settings are automatically saved to GoreUnifiedVI.ini.",
+        "Important: Requires ViceHook (ViceHook.dll). Compatible only with the Xbox game build in single-player mode."
+      ],
+      "features": [
+        "Adjustable dismemberment chances for heavy weapons and small arms;",
+        "Full arm and leg severing across joints;",
+        "Post-mortem dismemberment;",
+        "Extended corpse interaction window and removal of dismemberment cooldowns;",
+        "Deep open wounds on the torso and limbs;",
+        "Blade slashes and blast-related wounds;",
+        "Physical flying flesh chunks with configurable stay duration and maximum world limit;",
+        "Heavy blood-soaked clothing;",
+        "Expanding blood pools beneath bleeding corpses with configurable size, refresh interval, duration and maximum tracked bodies;",
+        "Blood pools can persist after corpses disappear;",
+        "NaturalMotion last-breath movements and death spasms, including after limb dismemberment;",
+        "Adjustable death delay, spasm interval and bleeding during the death delay;",
+        "Agony audio is automatically muted for headless peds;",
+        "Fixed knife combat against downed and dead NPCs: proper ground stabs replace kicks;",
+        "Arterial neck blood blasts gradually taper off after headshots;",
+        "Support for picking up and carrying dismembered bodies;",
+        "Built-in F8 menu with live interface size, opacity and screen position settings;",
+        "All settings are automatically saved to GoreUnifiedVI.ini."
+      ],
+      "controls": [
+        "F8 — open or close the menu;",
+        "Up / Down, Num 8 / Num 2 or D-Pad Up / Down — navigate the menu;",
+        "Left / Right, Num 4 / Num 6 or D-Pad Left / Right — adjust values;",
+        "Enter, Num 5 or Controller A — select or toggle;",
+        "Backspace, Num 0, — or Controller B — go back or close the menu."
+      ],
+      "installation": [
+        "Extract GoreUnifiedVI.asi into the mods/ folder next to ViceHook.dll;",
+        "Launch the game and press F8 to open the menu;",
+        "Settings are automatically saved to GoreUnifiedVI.ini in the same folder.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251560",
+      "url": "https://libertycity.net/files/gta-6/251560-realistic-gun-sounds-dynamic-gun-sounds.html",
+      "name": "Realistic Gun Sounds — Dynamic Gun Sounds & Real Weapon Names",
+      "description": "Download Realistic Gun Sounds — Dynamic Gun Sounds & Real Weapon Names for GTA 6. Realistic Gun Sounds for GTA 6 This mod replaces the sounds of all weapons in GTA 6 with louder, heavier and more aggressive audio based on real firearm recordings. Fictional weapon and manufacturer names are also replaced with their real-life co...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-guns-by-back2back-dynamic-gun_1798306302_133405.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-guns-by-back2back-dynamic-gun_1798306302_428229.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-guns-by-back2back-dynamic-gun_1798306302_211433.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-guns-by-back2back-dynamic-gun_1798306302_372145.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-guns-by-back2back-dynamic-gun_1798306302_630704.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-guns-by-back2back-dynamic-gun_1798306302_834928.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-guns-by-back2back-dynamic-gun_1798306511_758849.webp"
+      ],
+      "notes": [
+        "Realistic Gun Sounds for GTA 6",
+        "This mod replaces the sounds of all weapons in GTA 6 with louder, heavier and more aggressive audio based on real firearm recordings. Fictional weapon and manufacturer names are also replaced with their real-life counterparts. Headphones are recommended for the best experience."
+      ],
+      "features": [
+        "Different gunshot sounds indoors, outdoors and under roofs with open sides;",
+        "Echo changes depending on room size;",
+        "Gunshots sound muffled behind walls and clearer through openings;",
+        "Distant gunfire and explosions arrive with a delay, just like in real life;",
+        "Bullets whiz past the player's head when enemies shoot at them;",
+        "New sounds for pistols, revolvers, rifles, SMGs, shotguns, sniper rifles, machine guns, launchers and explosions;",
+        "Separate sounds for suppressed weapons;",
+        "Multiple sound variations for each weapon;",
+        "54 real weapon names and 21 real manufacturer names, including Kozlov KZ-59 renamed to AK-47 and Klose K17 to Glock 17;",
+        "Adjust the volume in-game by pressing END;",
+        "Damage, recoil, weapon handling and save files remain unchanged.",
+        "Important: VISE is required. Tested with VODKA. Story Mode only. Some weapons share manufacturer entries in the game files, so a few brand names may not be entirely accurate. The installer is not digitally signed and runs a PowerShell script, so Windows may display a warning."
+      ],
+      "installation": [
+        "Close GTA 6;",
+        "Extract the downloaded ZIP archive;",
+        "Run Real Guns by Back2Back.exe;",
+        "Select your game from the list and click Install;",
+        "Start GTA 6.",
+        "Uninstallation: Close GTA 6, run the installer again, select your game and restore the original names and sounds.",
+        "Created by Back2Back.",
+        "Please do not reupload without permission. Non-commercial project. Not affiliated with Rockstar Games, VISE or any firearm manufacturer.",
+        "May every shootout in Los Santos sound truly intense!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251608",
+      "url": "https://libertycity.net/files/gta-6/251608-no-forced-scope.html",
+      "name": "No Forced Scope",
+      "description": "Download No Forced Scope for GTA 6. Standalone ViceHook plugin for GTA VI story mode that makes scoped rifles aim in third person by default , while the sights key ( R3 / right-stick click; C or middle mouse on VODKA) still toggles into the scope view and back. Built for the Black ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-forced-scope_1798333154_376635.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-forced-scope_1798333154_908110.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-forced-scope_1798333154_335278.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-forced-scope_1798333154_845522.webp"
+      ],
+      "notes": [
+        "Standalone ViceHook plugin for GTA VI story mode that makes scoped rifles aim in third person by default , while the sights key ( R3 / right-stick click; C or middle mouse on VODKA) still toggles into the scope view and back.",
+        "Built for the Black Eagle Import M306 TMR , the marksman elite rifle whose long-range scope normally forces first-person view the moment you aim."
+      ],
+      "features": [
+        "Third-person aim by default with the M306 TMR's scope: hold aim and the camera stays over the shoulder.",
+        "R3 / C still toggles the scope : press it while aiming to look through the scope, press it again to return to third person. Releasing aim resets to third person for the next aim, like a normal optic.",
+        "Fixes the Black Eagle Import M306 TMR (the 250-range scope feature) and the other long-range scope feature (400).",
+        "Standalone ViceHook plugin : no VISE, no extra menu, no hotkeys, no dependencies.",
+        "Data-only patch : no game code is hooked or modified; it only flips one toggle flag in the loaded scope metadata and reapplies it if the game reloads weapon metadata.",
+        "Optional config : NoForcedScope.ini (Enabled=0 restores the game's default first-person scope behaviour)."
+      ],
+      "requirements": [
+        "GTA VI Xbox build 1.0.2.1 (PE timestamp 1794606036)",
+        "ViceHook 0.28.1 or newer (VODKA / VIctory / larp family)",
+        "Story Mode (single-player)",
+        "Tested on VODKA 0.9.1 with ViceHook 0.28.1."
+      ],
+      "installation": [
+        "Install ViceHook if you do not already have it.",
+        "Copy NoForcedScope.asi (and optionally NoForcedScope.ini) into your mods folder, next to ViceHook.dll.",
+        "Start the game and equip the scoped rifle.",
+        "How to use:",
+        "Hold aim (right mouse button / LT / L2): the M306 TMR stays in third person.",
+        "While aiming, press C / middle mouse (the R3 / right-stick-click binding) to enter the scope view.",
+        "Press it again to return to third person; releasing aim resets to third person for the next aim.",
+        "How to check it loaded:",
+        "Open NoForcedScope.log in the mods folder. An active plugin logs:",
+        "NoForcedScope 1.0.0 loading (game build 1794606036, enabled=1)",
+        "patched scope feature 250 at ... (flag 0 -> 1)",
+        "patched scope feature 400 at ... (flag 0 -> 1)",
+        "active: M306 TMR scope now uses third-person aim; R3/C still toggles the scope",
+        "How it works:",
+        "The game keeps each optic's behaviour in a CWeaponFeatureScopeData record loaded with the weapon metadata. Reflex sights have a toggle flag set, so they aim in third person and R3 switches to the sight view. Long-range scopes have it clear, so aiming enters first person immediately and R3 cannot leave it. On load, NoForcedScope finds the M306 TMR's spec through the weapon catalog, locates the 250-range scope record (and the 400-range one) next to the weapon metadata, and sets that toggle flag. It checks the records every 2 seconds and reapplies the flag if the game reloads the metadata. No executable code is patched and sniper rifles with integral scopes are not affected."
+      ],
+      "compatibility": [
+        "Works alongside other ViceHook plugins; no hooks or code caves are used.",
+        "Does not change saves, missions, weapon stats, recoil or attachments.",
+        "Sniper rifles with integral scopes keep their native first-person view.",
+        "Uninstall:",
+        "Delete NoForcedScope.asi (and optionally NoForcedScope.ini and NoForcedScope.log) from the mods folder.",
+        "Support:",
+        "Discord: _peron",
+        "If you need help, send me on Discord:",
+        "The mod version (1.0.0) and what happened (what you expected vs. what the game did).",
+        "Your GTA VI build and loader: VODKA / VIctory / larp + ViceHook version.",
+        "The files NoForcedScope.log and ViceHook.log from your mods folder.",
+        "A list of your other .asi plugins and a screenshot or short clip of the issue.",
+        "Source:",
+        "Source code and releases: https://github.com/Peron4TheWin/NoForcedScope",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251583",
+      "url": "https://libertycity.net/files/gta-6/251583-vice-knits-stocklngs-collection-for.html",
+      "name": "Vice Knits -  Stocklngs Collection for Lucia",
+      "description": "Download Vice Knits -  Stocklngs Collection for Lucia for GTA 6. Vice Knits adds a collection of 28 thigh-high stocking styles for Lucia in GTA 6 Story Mode. The selection ranges from fine fishnets and sheer black stockings with a back seam to red tartan, lavender butterflies and chunky cable knits. Visit Haml...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-knits-hosiery-collection-for-lucia_1798314968_754305.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-knits-hosiery-collection-for-lucia_1798314968_418436.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-knits-hosiery-collection-for-lucia_1798314968_205486.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-knits-hosiery-collection-for-lucia_1798314968_698348.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-knits-hosiery-collection-for-lucia_1798314968_54206.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-knits-hosiery-collection-for-lucia_1798314968_434674.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-knits-hosiery-collection-for-lucia_1798314968_129534.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-knits-hosiery-collection-for-lucia_1798314968_403591.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-knits-hosiery-collection-for-lucia_1798314968_744477.webp"
+      ],
+      "notes": [
+        "Vice Knits adds a collection of 28 thigh-high stocking styles for Lucia in GTA 6 Story Mode. The selection ranges from fine fishnets and sheer black stockings with a back seam to red tartan, lavender butterflies and chunky cable knits. Visit Hamlet Thrift to preview and purchase a pair for $18 using the game's standard shop and wardrobe menus. Only the stockings are included."
+      ],
+      "features": [
+        "28 thigh-high stocking styles for Lucia;",
+        "Purchase stockings for $18 at Hamlet Thrift;",
+        "Preview each pair with Lucia's current outfit;",
+        "Purchased stockings appear in a dedicated wardrobe category: Bottoms → Vice Knits;",
+        "Uses the game's standard shop and wardrobe menus;",
+        "Future updates are planned to add more patterns, lengths and types of hosiery.",
+        "Where to buy: Play as Lucia and head to Hamlet Thrift, the only store selling Vice Knits. Find the shoe shelf by the red carpet and press Triangle / Y at “Vice Knits & Sneakers”. All 28 pairs are available in the Thigh-high tab. Use the regular shop controls to preview and purchase them.",
+        "Where to wear them: Open Lucia's wardrobe and go to Bottoms → Vice Knits. Purchased stockings appear in their own category, allowing you to change styles without returning to the store.",
+        "Important: Requires GTA 6 version 1.0.2.1. Offline Story Mode only. Back up your saves and use a separate slot before installation. Shop integration is experimental. Avoid other mods that replace the same stocking model or textures. Some shoes may clip through the stockings. If names or patterns are missing, quit without purchasing or saving."
+      ],
+      "installation": [
+        "Close the game and launcher, extract the full ZIP archive and follow INSTALLATION.txt;",
+        "Linux x86_64: Requires PengVIn with Native ABI 1.8. Move any older version of the mod outside the mods folder, then copy Linux/vice-knits to ~/.local/share/PengVIn/mods/ and enable Vice Knits in PengVIn;",
+        "Windows x64: Requires Vodka Continued 1.1.1 and VISE 1.0.1, installed separately. Run Windows/Install.cmd, select your Vodka profile and GTA 6 folders, then enable ViceKnits.asi, vise-vfs.asi and vise-textures.asi in VISE. Start the game as usual through Vodka Continued.",
+        "Compatibility and saves: The author has tested the mod on Windows with a modified build of Vodka Continued 1.1.1 and VISE 1.0.1, and on Linux with PengVIn 0.3.3 (build 868b0c824a88). Linux also supports the optional Leonida Outfitters 2.1.1-pengvin.4 immersive-menu catalog. Windows requires the standard catalog and original game files. The included modified runner installs alongside the original.",
+        "Upgrading and uninstalling: Product IDs remain unchanged, so check Bottoms → Vice Knits before purchasing the stockings again after an update. Removing the mod may affect ownership. Keep a backup and never overwrite your modded save while Vice Knits is disabled.",
+        "Bug reports: If you encounter a bug, leave a comment with your platform, runner version and a description of what happened. Include a screenshot and reproduction steps if possible.",
+        "Created by Poppolouse.",
+        "License: GPL-3.0-or-later.",
+        "Special thanks:",
+        "KLVS and Z-ROX (Modmee) for the clothing methods;",
+        "Villain for adapting them through Villain Wear;",
+        "SirReborn for Leonida Outfitters;",
+        "letilav0 for VISE.",
+        "Support the author via Ko-fi .",
+        "May Lucia always have the perfect pair of stockings for every outfit!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251336",
+      "url": "https://libertycity.net/files/gta-6/251336-vinc-1-0-preview-alpha-mod-menu-mod.html",
+      "name": "VINCØ 1.0 Preview Alpha: Mod menu, mod loader and Lua mods",
+      "description": "Download VINCØ 1.0 Preview Alpha: Mod menu, mod loader and Lua mods for GTA 6. VINCØ is a free mod menu, mod loader and Lua platform for story mode. One key (F4) opens a menu with 566 rows for you, your vehicles, your weapons, the people and the world, and a library of ready-made Lua mods you can switch on one by one. This ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_962131.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_21935.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_282724.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_479166.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_168201.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_143368.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_550298.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_320777.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_460564.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_51416.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_328243.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_407738.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_593047.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinc-1-0-preview-alpha-mod-menu-mod_1798157430_320361.webp"
+      ],
+      "notes": [
+        "VINCØ is a free mod menu, mod loader and Lua platform for story mode. One key (F4) opens a menu with 566 rows for you, your vehicles, your weapons, the people and the world, and a library of ready-made Lua mods you can switch on one by one. This is a preview alpha. It is the newest version and the one to use, but it is not finished. Many mods are a first stage and have mostly run in automatic tests in the game. Expect bugs and back up your saves first. In the mod catalogue every mod is marked as connected, partly connected or groundwork.",
+        "What you get",
+        "Vehicle workshop: paint, wheels, body parts, lights, interior and performance on your car, shown live on the vehicle, with undo for every part",
+        "Wardrobe and body editor: try on clothes from a catalogue with pictures, change body shape and measurements, save whole looks",
+        "Weapon workshop: optics, muzzles, magazines and finishes, with saved builds",
+        "Inspector: look at people, animals, vehicles, weapons and props the catalogue knows, and spawn them (experimental)",
+        "Widgets: speedometer, compass, weather, health and needs, and route arrows on the road to your waypoint",
+        "Better Life: a bundle with 49 parts for a calmer, more real everyday life, such as needs, homes, money, talking to people, traffic stops, prison and more apps on the game's own phone",
+        "20 single mods , among them taxi, courier, police duty, city jobs, bounty, a partner, a crew and a dog",
+        "Your own mods: a mod is a folder with one Lua file. The API has 139 documented functions, and mods reload without restarting the game",
+        "Menu in English, German and Spanish",
+        "Every built-in mod is off until you switch it on. Experimental rows stay locked until you turn on Labs .",
+        "What you need",
+        "The Xbox Series build 1.0.2.1 of the game on PC, run through the layer VODKA . Other layers are not tested with this version. Single-player only."
+      ],
+      "installation": [
+        "Close the game. Back up your saves and your mods folder.",
+        "Copy everything from the mods folder of the archive into the mods folder of your layer: VINCOHook.dll, the folder VINCO and the folder scripts. Always copy all of it, never single files.",
+        "Start the game. If a window says that an old version was loaded first, start the game once more.",
+        "Accept the licence, then press F4.",
+        "You can also use the enclosed script install-vinco.ps1. It keeps a backup, and with -Rollback it brings the version before back.",
+        "Good to know",
+        "Free to use, not for sale (PolyForm Noncommercial 1.0.0)",
+        "Source code, full guide, known problems and bug reports: VINCØ on GitHub",
+        "The project is independent and not affiliated with Rockstar Games or Take-Two Interactive",
+        "Thanks",
+        "VINCØ began as a menu on ViceHook by Ethan Aldrich and learned from Kerosene, VISE, Riptide, MangoMenu, DeepPockets and others. It includes Lua, MinHook, miniz, the GTA VI NativeDB, GTA VI Landmarks Data and Open GTA 6 Map under their own licences. All names are in CREDITS.md and NOTICE.md on GitHub."
+      ]
+    },
+    {
       "id": "251597",
       "url": "https://libertycity.net/files/gta-6/251597-broom-flight-0-2-3-fly-a-broomstick.html",
       "name": "Broom Flight 0.2.3 — Fly a Broomstick over Vice City",
