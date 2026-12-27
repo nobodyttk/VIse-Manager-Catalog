@@ -1,6 +1,473 @@
 {
   "rows": [
     {
+      "id": "251635",
+      "url": "https://libertycity.net/files/gta-6/251635-wardrobe-fashion-wardrobe-menu-clothes.html",
+      "name": "Wardrobe Fashion — Wardrobe Menu: Clothes, Hair, Tattoos, Jewelry, 90 Brands and Turning into Any Character",
+      "description": "Download Wardrobe Fashion — Wardrobe Menu: Clothes, Hair, Tattoos, Jewelry, 90 Brands and Turning into Any Character for GTA 6. Wardrobe Fashion is an F3 wardrobe menu for GTA 6 (GTA VI) on PC: try on clothes, hair, tattoos, jewelry and hats, browse by the game&#039;s brands, or turn into anyone in the game. It is a single WardrobeFashion.asi file that needs no other mod: it l...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wardrobe-fashion-wardrobe-menu-clothes_1798351296_952081.webp"
+      ],
+      "notes": [
+        "Wardrobe Fashion is an F3 wardrobe menu for GTA 6 (GTA VI) on PC: try on clothes, hair, tattoos, jewelry and hats, browse by the game's brands, or turn into anyone in the game. It is a single WardrobeFashion.asi file that needs no other mod: it loads from VODKA's mods folder or from the plugins folder of VISE . It is made for game version 1.0.2.1; with another version it does nothing and says so in its log."
+      ],
+      "features": [
+        "Five sections : Wardrobe (what you wear now, 15 categories of clothes and jewelry, and the game's complete outfits), Brands, Characters, Skin & Body (skin tone, hair, beards, tattoos, makeup and nails) and Settings.",
+        "Brands : clothes, shoes and watches of the game's 90 brands, each with a page for every kind of item it makes, plus pages for Vice City, teams, street artists, cars and food. 31 brands note which real brand players see in them (like Nike for Eris), and search finds them by both names. The brand pictures and lettering are drawn for this mod.",
+        "Sorting : one row is one design; Left and Right go through its colors and styles. Items only NPCs wear are on From NPCs pages. Only what fits my character keeps men's cuts for Jason and women's cuts for Lucia.",
+        "Live try-on : rest on a piece and your character wears it; Enter keeps it on. The card tells you what will come off and whether it goes well with what you wear.",
+        "Layers : Smart (a T-shirt under a shirt, a hoodie over both, jewelry and tattoos add up), Stack everything and One per spot modes. Up to 36 pieces and 40 tattoos, including 6 necklaces, 6 bracelets, 10 rings, 10 earrings and piercings, and 4 watches. No game files are changed; everything happens in memory.",
+        "Camera moves to the body part you are choosing for, turns, rises and zooms, with ten preset views; the smooth camera moves on every frame.",
+        "Search : just type, by name, brand, color, kind of item or hash, and in Characters by name or job.",
+        "Characters : 2,432 people and 261 animals with their own faces, skin, tattoos and clothes. The character you pick stays after loading, dying and restarting until you choose to be yourself again; missions that need the real Jason or Lucia get them. Animals can walk and run but can't wear clothes, drive or shoot. Child characters are left out.",
+        "Kept looks per character: after loading, always or off, plus Repair my look now and Put everything back. Jason and Lucia always keep underwear on, so taking off a top or pants or changing into a dress never leaves them bare."
+      ],
+      "controls": [
+        "F3, or hold View + D-pad down, opens and closes the menu.",
+        "Up/Down (D-pad or left stick) to move, Enter (A / Cross) to put on, take off or open, Delete to take off the highlighted piece, Backspace or Esc (B / Circle) to go back.",
+        "Page Up / Page Down (LB / RB) jump 10 rows, Tab / Shift+Tab (Y / Triangle) switch body part, Insert (X / Square) shows the other side.",
+        "Camera: Numpad 7 and 9 or Ctrl + arrows (right stick); Home and End (triggers) zoom.",
+        "To use another key, put a WardrobeFashion.toml next to the mod with a [keys] section and the line menu = \"F3\". F3 is also used by Kerosene (Clean recording), VIper Multiplayer and Better Bodyguard; with those, give one mod a different key."
+      ],
+      "installation": [
+        "Close the game and open the folder your mods load from: for VODKA, the mods folder beside vodka.exe (in VODKA's launcher, Mods → Folders → Open folder); for VISE, the plugins folder beside the program that runs the game.",
+        "Put WardrobeFashion.asi straight into it, not into a folder of its own. One of the two folders is enough.",
+        "With VODKA, Native mods has to be on in the launcher's Mods tab.",
+        "Start the game: a few seconds after you are in, a message says the wardrobe is ready. Press F3.",
+        "With ViceHook or Kerosene and VISE together, check xinput1_4.dll beside vodka.exe: each of them starts through a file of that name, so the one installed last replaces the other; in that case put the mod into mods. To update, replace the file. To remove, choose Forget what is kept in the menu, then delete the file and the %LOCALAPPDATA%\\WardrobeFashion folder (settings and logs live there). Coming from 0.3.0 or older, delete viper_wardrobe_fashion.dll from %LOCALAPPDATA%\\VIper\\mods."
+      ],
+      "credits": [
+        "Wardrobe Fashion is a project by morechaoskev (GPL-3.0-or-later; the source code is available on the author's page). The author credits KucaMeow's Appearance Menu, Modmee's Character Editor, Better Outfit Layers and the VIper framework (GPL), Kerosene by ACDevkit (MIT), the OpenVI-CE strings database and Vice Viewer VI. Icons from Microsoft Fluent Emoji and Phosphor Icons (MIT); fonts Unbounded, Mr Dafoe, Manrope and about 70 Google Fonts (SIL OFL)."
+      ]
+    },
+    {
+      "id": "251634",
+      "url": "https://libertycity.net/files/gta-6/251634-hud-manager-speed-revs-gear-fuel-range.html",
+      "name": "HUD Manager — Speed, Revs, Gear, Fuel Range, Date, Weather and Character Status on the HUD [VISE]",
+      "description": "Download HUD Manager — Speed, Revs, Gear, Fuel Range, Date, Weather and Character Status on the HUD [VISE] for GTA 6. HUD Manager is a Luau script for VISE that puts on the GTA 6 (GTA VI) story mode HUD what the game knows but never shows: your car&#039;s speed, engine revs, gear and fuel range, the date, weather and temperature, your physique, cardio and focus level...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hud-manager-speed-revs-gear-fuel-range_1798351289_325964.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hud-manager-speed-revs-gear-fuel-range_1798351289_911316.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hud-manager-speed-revs-gear-fuel-range_1798351289_964329.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hud-manager-speed-revs-gear-fuel-range_1798351289_884485.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hud-manager-speed-revs-gear-fuel-range_1798351289_113608.webp"
+      ],
+      "notes": [
+        "HUD Manager is a Luau script for VISE that puts on the GTA 6 (GTA VI) story mode HUD what the game knows but never shows: your car's speed, engine revs, gear and fuel range, the date, weather and temperature, your physique, cardio and focus levels, the duo's relationship, each character's criminal profile and the time left until you can switch. Everything is drawn in the game's own sizes, colors and places, and it shows and hides together with the rest of the HUD. It needs the PC build 1.0.2.1 and VISE (tested on 0.9.8), offline story mode only."
+      ],
+      "features": [
+        "Below health, stamina and focus : physique, a silhouette that follows your body, and a strength bar matching the game's bars.",
+        "Under stamina and focus : cardio and focus levels in four marks under each bar.",
+        "On the minimap's clock line : date, weather and temperature, with the down button.",
+        "Above the minimap while driving: fuel range, engine revs, gear and speed. Revs, gear and their icon go from green to yellow and red; red means it is time to shift.",
+        "Next to the minimap : the duo's relationship, each character's criminal profile and the time left until you can switch, with the down button and for 5 seconds whenever it changes.",
+        "It hides when the game hides: quick navigation, cutscenes, menus and focus mode stay clean.",
+        "It follows the game settings: safe zone, minimap size, text size, units, 12 or 24-hour clock and your own key bindings.",
+        "It learns each car: the game only knows liters, so the mod measures how much every model uses while you drive. The first miles in a new car are a guess.",
+        "Every part can be moved, resized or turned off. A colored edge around the physique icon means the same as around the heart: health has a temporary bonus. Bicycles have no tank, so they show no range.",
+        "The mod only reads the game and changes nothing in your save.",
+        "13 languages, following the game's language: English, French, German, Italian, Spanish, Mexican Spanish, Brazilian Portuguese, Polish, Russian, Korean, Japanese, and Traditional and Simplified Chinese. The translations have not been reviewed by native speakers yet."
+      ],
+      "controls": [
+        "Nothing to set up: drive to see the car part, and press down on the D-pad (or its key) to see the rest along with the game's clock.",
+        "F3 opens the options. Each part has its own mode: with the game's HUD, always, only while driving, or never.",
+        "No keyboard at hand? The game's Settings → Display has a HUD Manager section at the end of the list with on and off switches.",
+        "F3 → General → Move on screen: pick a part, move it with the arrows and change its size; F3 → General → Restore defaults puts everything back. If a part does not line up with the minimap, set F3 → General → Minimap size to the size you use in the game."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the archive into your VISE folder (the one with vise_core.dll) and let it merge the scripts folder. You should have scripts/hud_manager.luau, scripts/hud_manager and scripts/lib/hud_manager.",
+        "Start the game and load a save. Press F3 to open the options; vise.log will have the line hud_manager: loaded, version 1.0.0.",
+        "If F3 does nothing, look for that line in vise.log: if it is missing, hud_manager.luau is not in scripts or VISE is not running. An error mentioning ui_kit means VISE's own files in scripts/lib are missing; reinstall VISE. To update, extract the new archive over the old one; your options stay. To remove, delete scripts/hud_manager.luau, scripts/hud_manager and scripts/lib/hud_manager; your options are in scripts/.data/hud_manager.json."
+      ],
+      "credits": [
+        "HUD Manager is a project by pdkomito (code and icons under the MIT license). VISE by letilav0 (the loader and the menu kit). Fonts Arimo, Outfit, Barlow Condensed, Manrope, Sofia Sans Condensed and Noto Sans JP, KR, SC and TC are under the SIL Open Font License."
+      ]
+    },
+    {
+      "id": "251630",
+      "url": "https://libertycity.net/files/gta-6/251630-immersive-camping-realistic-camping.html",
+      "name": "Immersive Camping — Realistic Camping, Campers and Outdoor Activities for GTA 6",
+      "description": "Download Immersive Camping — Realistic Camping, Campers and Outdoor Activities for GTA 6 for GTA 6. Immersive Camping greatly expands outdoor activities in GTA VI. Campers are no longer just decorative vehicles: you can walk inside, sleep in the game&#039;s own beds, change clothes using wardrobes and build your own campsite. The mod turns trips acr...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/immersive-camping-realistichnyjj_1798348565_656394.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/immersive-camping-realistichnyjj_1798348565_517062.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/immersive-camping-realistichnyjj_1798348565_533875.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/immersive-camping-realistichnyjj_1798348565_91823.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/immersive-camping-realistichnyjj_1798348565_71449.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/immersive-camping-realistichnyjj_1798348565_247091.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/immersive-camping-realistichnyjj_1798348565_179600.webp"
+      ],
+      "notes": [
+        "Immersive Camping greatly expands outdoor activities in GTA VI. Campers are no longer just decorative vehicles: you can walk inside, sleep in the game's own beds, change clothes using wardrobes and build your own campsite. The mod turns trips across the state into a more complete camping experience, with animals, fellow campers and plenty of additional activities.",
+        "Live Inside Your Camper:",
+        "Open the doors and walk inside your recreational vehicle.",
+        "Sleep in beds using the game's own animations and mechanics.",
+        "Change clothes using the built-in wardrobe.",
+        "Four camper models are supported: Journey, Moocher, Trotter and Voyager.",
+        "Save up to eight different layouts for each camper.",
+        "Build Your Own Campsite:",
+        "Set up and customize your own outdoor resting area. Campfires, chairs and string lights are available for free, with 14 additional extensions to expand your campsite. Objects can be moved, rotated and positioned from an overhead view.",
+        "Animals and Pets:",
+        "Adopt and interact with dogs, cats, strays and even a black bear.",
+        "Animals remember how you treat them and react to your actions.",
+        "Large animals can attack enemies when commanded.",
+        "Meet Other Campers:",
+        "NPCs can approach your campfire, share their own stories and join your company. Some visitors may even stay with you for several in-game days. This makes campsites feel more alive and adds another dimension to outdoor activities.",
+        "Ranger Interactions:",
+        "The mod features 27 camping locations, each with a ranger who remembers your previous encounters. Depending on the situation, you can pay, negotiate, offer a bribe or threaten them.",
+        "Additional Features:",
+        "Smartphone application with a campsite map, reviews and weather information.",
+        "Order your next camper through a dealer in the phone app.",
+        "Functional fishing rods.",
+        "Camp shower.",
+        "Gun case.",
+        "Workout corner.",
+        "Diving equipment.",
+        "16 special badges.",
+        "English and German language support.",
+        "Uses the game's existing controls, so there are no additional hotkeys to memorize.",
+        "Known Issues and Limitations:",
+        "Meditating can occasionally leave the character stuck for about a minute.",
+        "There is no animation when petting animals.",
+        "The cooler displays two prompts at once.",
+        "Pillows are slightly misaligned when lying in bed.",
+        "A fishing rod may jump into its stand when put away.",
+        "Sleeping in a tent only skips the in-game time.",
+        "The Journey is too low to stand upright inside. You can sit, rest or sleep, but it has no wardrobe or fridge.",
+        "Paint and some parts of a parked camper are only preserved when using Real Garages VI.",
+        "Controller support has not been tested."
+      ],
+      "compatibility": [
+        "GTA VI version 1.0.2.1.",
+        "VISE version 0.9.0 or newer.",
+        "Made and tested with VODKA 0.9.1.",
+        "Other launchers that support VISE should work, but have not been tested by the author.",
+        "Important: Do not combine Immersive Camping with Working Campers or Sleeping Around – RV Camper. These mods use the same doors and beds and may conflict."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the downloaded archive.",
+        "Press Win + R , type %LOCALAPPDATA% and press Enter.",
+        "Open the VODKA folder containing vodka.exe.",
+        "Copy the scripts and plugins folders from the archive into the VODKA directory. Merge the folders if prompted.",
+        "Launch the game.",
+        "Find a camper in the game world or purchase one through the phone app.",
+        "Park it, walk to the rear of the vehicle and select Set up camp .",
+        "Uninstallation:",
+        "Delete the following files and folders from your VODKA directory:",
+        "scripts\\\\immersive_camping.luau.",
+        "The scripts\\\\camp_life_voices folder.",
+        "All files beginning with camp_life inside scripts\\\\lib.",
+        "plugins\\\\besitz.asi."
+      ]
+    },
+    {
+      "id": "251631",
+      "url": "https://libertycity.net/files/gta-6/251631-relative-speed-crumple-beta.html",
+      "name": "Relative Speed Crumple [Beta]",
+      "description": "Download Relative Speed Crumple [Beta] for GTA 6. The faster you crash, the more your car crumples. Relative Speed Crumple is a VISE plugin for GTA VI (game build 1.0.2.1) that makes vehicle damage more realistic. The modification is based on RealisticDamage by LoronsoDev and is released under t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otnositelnoe-smjatie-kuzova-beta_1798349024_336190.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otnositelnoe-smjatie-kuzova-beta_1798349024_5053.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otnositelnoe-smjatie-kuzova-beta_1798349024_245781.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otnositelnoe-smjatie-kuzova-beta_1798349024_240811.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otnositelnoe-smjatie-kuzova-beta_1798349024_488956.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otnositelnoe-smjatie-kuzova-beta_1798349024_287762.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otnositelnoe-smjatie-kuzova-beta_1798349024_244420.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/otnositelnoe-smjatie-kuzova-beta_1798349024_455729.webp"
+      ],
+      "notes": [
+        "The faster you crash, the more your car crumples.",
+        "Relative Speed Crumple is a VISE plugin for GTA VI (game build 1.0.2.1) that makes vehicle damage more realistic. The modification is based on RealisticDamage by LoronsoDev and is released under the MIT License.",
+        "Damage severity depends on the relative speed of the impact. For example, when two cars collide head-on at 50 km/h each, the game treats it as a 100 km/h crash."
+      ],
+      "features": [
+        "Crashes:",
+        "Speed-based body deformation affects both the player's vehicle and nearby traffic.",
+        "Collisions with walls and other objects are also taken into account, including the impact angle.",
+        "Wheels can bend and break off (enabled by default).",
+        "Bumpers, doors and the bonnet are more securely attached to vehicles. This makes crashes look more impressive, although parts can still come off less frequently (enabled by default).",
+        "Passengers:",
+        "Occupants of other vehicles can die in crashes at speeds of approximately 100 km/h or higher (enabled by default).",
+        "Your passengers can also die (disabled by default).",
+        "Jason, Lucia and mission characters are protected from death (enabled by default). This protection can be disabled for a more hardcore experience.",
+        "Engine Damage:",
+        "When engine health drops below 75%, it continues to deteriorate until the engine fails completely. Driving above 100 km/h accelerates this process (enabled by default).",
+        "A collision above 150 km/h can destroy the engine instantly (disabled by default).",
+        "A separate option is available for mission vehicles.",
+        "Additional Options:",
+        "Halves the damage multiplier for the player's vehicle (disabled by default; this feature has not been tested yet).",
+        "Allows mission vehicles, including vehicles involved in races, to be affected (disabled by default).",
+        "Debug Features",
+        "Three additional options are available in the Debug section of the configuration file:",
+        "CrashLog=1 — records every crash in RelativeSpeedCrumple.log, including the time, vehicle, speed, damage multiplier and number of deaths.",
+        "CrashDisplay=1 — displays your recent crashes in a small in-game window.",
+        "CrashTestMode=1 — enables crash testing using the numeric keypad (NumLock must be enabled).",
+        "Controls in test mode:",
+        "Num 1, 2, 3 — spawns a vehicle 100 metres ahead: facing the same direction, positioned sideways or coming towards the player.",
+        "Num 0 — toggles the speed limiter (starts at 100 km/h).",
+        "Num 6 / Num 4 — increases or decreases the speed by 10 km/h.",
+        "The spawned vehicle uses the same model as your current vehicle. If you are on foot, a Vapid Stanier will appear."
+      ],
+      "configuration": [
+        "All settings are stored in RelativeSpeedCrumple.ini , which is automatically created next to the plugin on its first launch. Each option includes an explanation. You must restart the game or reload the plugin for changes to take effect.",
+        "Known Issues and Limitations",
+        "This is a beta version, so bugs and instability are to be expected.",
+        "Some settings have not been fully tested.",
+        "A vehicle you jump out of while it is moving may not deform.",
+        "Only the 20 closest vehicles are processed.",
+        "The modification is designed exclusively for game build 1.0.2.1."
+      ],
+      "credits": [
+        "Based on RealisticDamage by LoronsoDev (MIT License). The original work belongs to its author.",
+        "Modifications by Kainey, made with the assistance of Claude (AI assistant by Anthropic).",
+        "Tested on Vodka 0.9.1 with VICE Drop folder content placed in Vodka/plugins.",
+        "Never tested on any other runner."
+      ]
+    },
+    {
+      "id": "251624",
+      "url": "https://libertycity.net/files/gta-6/251624-sandevistan-from-cyberpunk-edgerunners.html",
+      "name": "Sandevistan from Cyberpunk: Edgerunners",
+      "description": "Download Sandevistan from Cyberpunk: Edgerunners for GTA 6. This mod brings an Edgerunners-inspired Sandevistan implant to GTA 6. When activated, the world slows down while realistic 3D afterimages follow the player and return to their body one by one when the effect ends. Killing enemies levels up the im...",
+      "images": [],
+      "notes": [
+        "This mod brings an Edgerunners-inspired Sandevistan implant to GTA 6. When activated, the world slows down while realistic 3D afterimages follow the player and return to their body one by one when the effect ends. Killing enemies levels up the implant from Mk.1 to Mk.5, unlocking new bonuses and improving its performance. Progress is saved between sessions.",
+        "Important: Requires GTA 6 for PC version 1.0.2.1 and VODKA 0.9.2, which already includes VISE, the Luau script runtime. Other game versions are untested, and some features may not work. Single-player only."
+      ],
+      "features": [
+        "Slows down the game world when Sandevistan is activated;",
+        "Realistic 3D afterimages that return to the player when the effect ends;",
+        "Five implant levels with progressively improved capabilities;",
+        "Level progression through enemy kills, with saved progress;",
+        "Early deactivation preserves the remaining energy;",
+        "Emergency activation after the energy is depleted restores half a bar at the cost of health. This option can be disabled in the settings;",
+        "Free / Showcase mode with no energy consumption or time limit and access to any level;",
+        "Optional aim assistance that gently moves the view toward an enemy's head while aiming;",
+        "Increased speed for the vehicle being driven while Sandevistan is active;",
+        "3D vehicle afterimages that copy the vehicle model; paint and parts may differ;",
+        "Enemies with their own Mk.1–Mk.5 Sandevistan implants, who retreat when badly injured.",
+        "Levels:",
+        "Mk.1 — 0 kills: 10 seconds of effect, 22-second recharge;",
+        "Mk.2 — 10 kills: 13 seconds of effect, 18-second recharge; nearby enemies shoot less often and less accurately;",
+        "Mk.3 — 30 kills: 17 seconds of effect, 14-second recharge; kills restore energy;",
+        "Mk.4 — 60 kills: 20 seconds of effect, 11-second recharge; activation pushes back nearby enemies;",
+        "Mk.5 — 100 kills: 23 seconds of effect, 8-second recharge; kills restore health and the highlight effect becomes stronger."
+      ],
+      "controls": [
+        "Home — toggle Sandevistan on or off;",
+        "Pressing Home again after the energy is depleted triggers an emergency activation, if enabled in the settings;",
+        "Ctrl + Home — open settings;",
+        "Arrow keys — select and change options;",
+        "Enter — toggle options;",
+        "Backspace — close the menu.",
+        "Additional features:",
+        "DualSense touchpad swipe down: requires EnhancedTriggers. Configure the action in its menu or add swipe_down = key F13 to plugins\\EnhancedTriggers.ini while the game is closed;",
+        "Custom spine images: create the folder scripts\\sandevistan\\spine\\ and place transparent PNG files inside, named 01.png, 02.png, 03.png, and so on without gaps, up to 99.png. A single image fades in and out; multiple images play in sequence. Select Look in the settings to search for the files again."
+      ],
+      "installation": [
+        "Copy the scripts folder from the archive into the game's root directory, where vodka-launcher.exe is located;",
+        "Merge it with the existing scripts folder and overwrite files when prompted;",
+        "The resulting files should include scripts\\sandevistan.luau, scripts\\sandevistan\\EdgeStart.wav, scripts\\sandevistan\\EdgeLoop.wav, and scripts\\sandevistan\\EdgeExit.wav.",
+        "Uninstallation:",
+        "Delete scripts\\sandevistan.luau and the scripts\\sandevistan folder.",
+        "Troubleshooting:",
+        "If problems occur, search for sandevistan in vise.log in the game folder.",
+        "Known Issues:",
+        "Weapon models attached to afterimages may occasionally remain visible after their parent afterimage fades or disappears. Contributions and suggestions from VISE modders are welcome.",
+        "Sound Credits:",
+        "Original EdgeEnter.wav and EdgeExit.wav sounds come from the Cyberpunk 2077 mod \"Edgerunners sandevistan enter and exit sounds\", created by Deppy and uploaded by stahu112: https://www.nexusmods.com/cyberpunk2077/mods/6107;",
+        "EdgeStart.wav and EdgeLoop.wav were processed from EdgeEnter.wav using FFmpeg, with pitch shifting, time stretching, low-pass filtering, and looping.",
+        "Inspired by Cyberpunk: Edgerunners. All rights to original materials remain with their respective owners. This is unofficial fan work and is not affiliated with CD PROJEKT RED, TRIGGER, or Rockstar Games.",
+        "Enjoy high-speed combat, striking afterimages, and complete control over time in true Edgerunners style!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251628",
+      "url": "https://libertycity.net/files/gta-6/251628-leonida-collectibles.html",
+      "name": "Leonida Collectibles",
+      "description": "Download Leonida Collectibles for GTA 6. Leonida Collectibles is a comprehensive companion for finding collectibles and completing additional activities in Grand Theft Auto VI. It places markers directly on the in-game map of Leonida, complete with pictures and clues. You can tick off i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-collectibles_1798348355_827182.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-collectibles_1798348355_588987.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-collectibles_1798348355_79244.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-collectibles_1798348355_244519.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-collectibles_1798348355_601780.webp"
+      ],
+      "notes": [
+        "Leonida Collectibles is a comprehensive companion for finding collectibles and completing additional activities in Grand Theft Auto VI. It places markers directly on the in-game map of Leonida, complete with pictures and clues. You can tick off items as you find them, track what remains, and plan your next route. The mod includes 52 lists with more than 4,000 entries, covering trading cards, flamingos, basketball hoops, doubloons, WAiNK locations, street art, stunt jumps, robberies, vehicles, weapons, animals, safes, and much more.",
+        "Each category has its own map icon with a customizable colour. Hovering over a marker displays its picture and clue, and you can tick it off directly from the map. Items recorded by the game are marked automatically. Remaining collectibles also appear on the minimap when you get close.",
+        "A dedicated Missables page tracks 94 items and events that can be permanently missed. They are organized by chapter, with countdowns during story missions and warnings before opportunities disappear. Later chapters remain hidden until you reach them. The What Next page shows what is still required for 100% completion, prioritizing tasks that are closest to being finished.",
+        "Other features include routes to the nearest collectible, prepared tours with 5–20 stops, a page listing all 55 trophies, session history, search, and an optional on-screen progress box. Each savegame has its own checklist, which is restored when you load that save. There are six menu themes and five languages: English, Spanish, Romanian, German, and Brazilian Portuguese. Spanish and Romanian translations are less complete, so untranslated text appears in English.",
+        "The mod also helps track clothing and footwear. The map includes 68 clothing stores and 17 shoe stores. A store marker disappears once both Jason and Lucia own everything it sells. Hover cards show each character's item count and the first missing pieces. You can also enable 20 gun stores and 69 small shops. The Clothing page lists every item in the F3 menu and shows the nearest store that sells it.",
+        "The interface supports both keyboard and controller, with configurable shortcuts. You can also hide F3 menu pages you don't need and rearrange their order."
+      ],
+      "installation": [
+        "If VISE is not installed yet, install it through your mod loader and launch the game once to make sure it works.",
+        "Close the game.",
+        "Download the latest release of Leonida Collectibles.",
+        "Extract the archive anywhere and double-click install.bat.",
+        "The installer will try to detect your game and mod loader. If it cannot find them, it will ask you to select the folder manually. Installation takes approximately 30 seconds.",
+        "Start the game and press F3 , or R3 + D-pad Down on a controller.",
+        "If VISE is missing, the installer will notify you and make no changes.",
+        "Important: The mod archive does not contain any pictures from the game. During installation, the required images are extracted from your own copy of GTA VI. The installer only reads the game's files. Please do not share folders containing these extracted pictures."
+      ]
+    },
+    {
+      "id": "251621",
+      "url": "https://libertycity.net/files/gta-6/251621-smart-trunk-organize-your-loot-bags.html",
+      "name": "Smart Trunk — Organize Your Loot Bags",
+      "description": "Download Smart Trunk — Organize Your Loot Bags for GTA 6. This mod organizes loot bags in the trunk of your current vehicle by combining their contents and freeing up space without increasing capacity or creating extra items. Simply approach the trunk and press a button. If no bag can be freed, the mod ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/smart-trunk-organize-your-loot-bags-vise_1798342539_359055.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/smart-trunk-organize-your-loot-bags-vise_1798342539_982877.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/smart-trunk-organize-your-loot-bags-vise_1798342539_731987.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/smart-trunk-organize-your-loot-bags-vise_1798342539_441561.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/smart-trunk-organize-your-loot-bags-vise_1798342539_33039.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/smart-trunk-organize-your-loot-bags-vise_1798342539_858656.webp"
+      ],
+      "notes": [
+        "This mod organizes loot bags in the trunk of your current vehicle by combining their contents and freeing up space without increasing capacity or creating extra items. Simply approach the trunk and press a button. If no bag can be freed, the mod leaves everything unchanged. It works with the trunk open or closed and supports both playable characters' current vehicles."
+      ],
+      "features": [
+        "Combines bags only when the loot can fit into fewer bags;",
+        "No extra storage capacity or free items;",
+        "Character interaction animation when the trunk is open;",
+        "Displays a dimmed \"Nothing to tidy\" prompt when no bag can be freed;",
+        "Keeps money, narcotics, and jewelry separate unless mixing them helps free a bag;",
+        "Never touches carried bags or vehicles stored in garages;",
+        "Optional automatic mode, disabled by default: organizes your trunks when you turn it on, when the game starts, and when you put a bag into a trunk;",
+        "Uses Portuguese when the game is set to Portuguese and English otherwise.",
+        "Examples:",
+        "Bags at 30% and 40% capacity combine into one;",
+        "Bags at 60% and 75% capacity cannot be combined;",
+        "Three bags at 75%, 75%, and 50% capacity combine into two;",
+        "Three bags at 75% capacity each cannot be combined."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "VISE (tested with versions 1.0.0 and 1.1.0) or Kerosene 0.15.0 (tested on LarpMoreBetter only);",
+        "Items cannot be split, so a combination may fail even when the remaining space seems sufficient;",
+        "Save your game before using the mod for the first time;",
+        "On other game versions, the mod may not recognize your current vehicles until you enter one and store or retrieve a bag at least once;",
+        "Loot items unknown to the mod are left untouched.",
+        "Install only one of the two versions.",
+        "Installation for VISE:",
+        "Install VISE ;",
+        "Extract the archive into the directory containing VISE's scripts folder, so the file is placed at scripts/smart_trunk.luau. For LarpMoreBetter, use the bin folder.",
+        "Installation for Kerosene:",
+        "Install Kerosene ;",
+        "Extract SmartTrunk.asi from the archive into your mods folder, next to Kerosene.asi;",
+        "If the prompt does not appear after reloading the addons, load your save again."
+      ],
+      "controls": [
+        "Combine trunk bags — A on Xbox, X on PlayStation, Shift on keyboard;",
+        "Toggle automatic mode — hold RB (R1) and press the down arrow twice;",
+        "Options — VISE menu, Extensions > Smart Trunk, or Kerosene menu, Addons > Smart Trunk.",
+        "Uninstallation: Delete scripts/smart_trunk.luau (VISE) or SmartTrunk.asi (Kerosene)."
+      ],
+      "credits": [
+        "Inventory code and item sizes adapted from Merge Da Bags by NaveeleaL (MIT License);",
+        "Inventory structure based on the Stash Bag addon by Maxello1 and Kerosene by ACDevkit (MIT License);",
+        "Source code: GitHub .",
+        "May every getaway leave enough room in the trunk for the next haul!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251623",
+      "url": "https://libertycity.net/files/gta-6/251623-the-ultimate-bank-heist-breaking-into.html",
+      "name": "The Ultimate Bank Heist — Breaking into Bank Vaults on Your Own",
+      "description": "Download The Ultimate Bank Heist — Breaking into Bank Vaults on Your Own for GTA 6. This mod lets you crack bank vaults yourself using a drill and a pressure-control minigame. Eight bank vaults are mapped, while additional vault doors can be detected by their model. Small banks also receive loot that is missing from their vaults...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-mod_1798343613_577134.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-mod_1798343613_481661.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-mod_1798343613_451813.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-mod_1798343613_391575.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-mod_1798343613_266867.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-mod_1798343613_744720.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-mod_1798343613_361048.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-mod_1798343613_495081.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-mod_1798343613_318228.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-mod_1798343613_802521.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-ultimate-bank-heist-mod_1798343613_894505.webp"
+      ],
+      "notes": [
+        "This mod lets you crack bank vaults yourself using a drill and a pressure-control minigame. Eight bank vaults are mapped, while additional vault doors can be detected by their model. Small banks also receive loot that is missing from their vaults in the base game. Every setting is configurable through VISE submenus. Both keyboard and controller are supported. More features are planned for the official 0.3.0 release."
+      ],
+      "features": [
+        "Eight mapped bank vaults, plus additional vault doors detected by their model;",
+        "Two-gauge drilling minigame: use both triggers to maintain the required pressure while target levels shift every few seconds;",
+        "Drill overheating if too much pressure is applied: overheating resets your progress and may trigger the alarm;",
+        "Collect your drill and charges at Yasmani’s Smoke Shop, where extra charges can be purchased for the default price of $5,000 each;",
+        "Your first drill comes with one free charge;",
+        "Alternative gear pickup at the Fast Cash pawn shop when «Drill vaults before Chapter 3» is enabled;",
+        "Vault doors open automatically once cracked — simply step back;",
+        "Three difficulty presets: Easy, Normal, and Hard;",
+        "In-game VISE settings for drilling time, alarm chance, wanted level, charge price, loot amounts, and more;",
+        "Rebindable keyboard and controller controls;",
+        "Installer for installing or updating the mod, with an option to set up VISE version 1.1.0.",
+        "Small-bank loot:",
+        "Cash cart with stacks of marked bills — 8 stacks by default, configurable from 0 to 16;",
+        "Safe deposit boxes that can be shot open; by default, 85% of boxes contain one or two items: marked bills, loose cash, or jewelry. The loot chance can be adjusted from 0 to 100%;",
+        "Standard looting using the game's own pickup and bagging system — the mod adds no extra prompt and does not pay money directly;",
+        "Loot settings apply to vaults opened after the settings are changed;",
+        "Big banks retain their original loot — the mod does not add anything to them."
+      ],
+      "controls": [
+        "F — start drilling or buy gear;",
+        "Hold O — left gauge;",
+        "Hold P — right gauge;",
+        "X — stop drilling;",
+        "Y / Triangle — start drilling or buy gear on a controller;",
+        "Hold L2 — left gauge;",
+        "Hold R2 — right gauge;",
+        "B / Circle — stop drilling."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1 on PC, running with VODKA;",
+        "VISE. The installer can also install version 1.1.0;",
+        "All controls can be remapped in the VISE menu;",
+        "Single-player only.",
+        "Contact and discussion: Mod Discord · Author's Discord .",
+        "May every cracked vault deliver a big score and a clean getaway!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251620",
+      "url": "https://libertycity.net/files/gta-6/251620-trunkmaster-v1-1-0-fixed-200-bag-trunks.html",
+      "name": "TrunkMaster v1.1.0 — Fixed 200-Bag Trunks (Kerosene K + VISE V)",
+      "description": "Download TrunkMaster v1.1.0 — Fixed 200-Bag Trunks (Kerosene K + VISE V) for GTA 6. TrunkMaster increases trunk capacity to 200 bags across all six supported trunk tiers. The package includes two editions for different runtime environments: Kerosene K and VISE V. Both editions provide exactly the same functionality and use a fix...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trunkmaster-k-200_1798341704_328099.webp"
+      ],
+      "notes": [
+        "TrunkMaster increases trunk capacity to 200 bags across all six supported trunk tiers. The package includes two editions for different runtime environments: Kerosene K and VISE V. Both editions provide exactly the same functionality and use a fixed capacity, with no additional configuration options.",
+        "Important: Install only one edition matching your runtime. Never enable K and V together or use TrunkMaster alongside other trunk capacity expansion plugins. Before uninstalling, back up your save, remove any bags exceeding the original capacity, and save the game normally. The mod does not modify save files."
+      ],
+      "features": [
+        "All six supported trunk tiers are fixed at 200 bags at runtime;",
+        "Two editions are available: TrunkMasterK.asi for Kerosene and TrunkMaster-V.asi for VISE;",
+        "No menu, additional settings page, INI file, per-vehicle rules, or toggles;",
+        "Both editions have identical functionality."
+      ],
+      "installation": [
+        "Kerosene K: Place TrunkMasterK.asi in VODKA's mods folder, alongside Kerosene.asi. Requires GTA 6 version 1.0.2.1, Kerosene 0.15.0-alpha, and ViceHook. Perform a cold start after installation;",
+        "VISE V: Place TrunkMaster-V.asi in VISE's plugins folder and launch the game. Requires a VISE host with native hook support.",
+        "Uninstallation:",
+        "Back up your save;",
+        "Remove any bags exceeding the original trunk capacity;",
+        "Save the game normally and exit;",
+        "Delete the corresponding ASI file.",
+        "Version: 1.1.0.",
+        "Enjoy hauling your supplies with maximum trunk capacity and no unnecessary configuration!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251625",
       "url": "https://libertycity.net/files/gta-6/251625-en-vivo-streamer-life-build-a-setup.html",
       "name": "EN VIVO — Streamer Life: Build a Setup, Upgrade Your PC and Go Live [VISE]",
