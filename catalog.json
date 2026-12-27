@@ -1,6 +1,596 @@
 {
   "rows": [
     {
+      "id": "251707",
+      "url": "https://libertycity.net/files/gta-6/251707-leonida-viva-a-living-leonida-real.html",
+      "name": "Leonida Viva — A Living Leonida: Real Weather, F1–F5 Tornadoes, Hurricanes, 1,407 Residents and a News App [VISE]",
+      "description": "Download Leonida Viva — A Living Leonida: Real Weather, F1–F5 Tornadoes, Hurricanes, 1,407 Residents and a News App [VISE] for GTA 6. Leonida Viva is a large story-mode mod for GTA 6 (GTA VI) that brings Leonida to life: Miami&#039;s real climate with tornadoes and hurricanes, residents with names and daily routines, street jobs, nature, and a newspaper on your phone that reports wh...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-viva-a-living-leonida-real_1798401993_858831.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-viva-a-living-leonida-real_1798401993_431475.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-viva-a-living-leonida-real_1798401993_650372.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-viva-a-living-leonida-real_1798401993_371130.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-viva-a-living-leonida-real_1798401993_402226.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-viva-a-living-leonida-real_1798401993_287711.webp"
+      ],
+      "notes": [
+        "Leonida Viva is a large story-mode mod for GTA 6 (GTA VI) that brings Leonida to life: Miami's real climate with tornadoes and hurricanes, residents with names and daily routines, street jobs, nature, and a newspaper on your phone that reports what happens in your world. It needs the 1.0.2.1 PC build and any launcher with VISE 0.9.5 or newer (1.1.0 recommended); it was developed on VIctory Suspect 2.4.0."
+      ],
+      "features": [
+        "Weather : a 10-page Weather app on the phone (now, 24 hours, 7 days, sun and air, beach and tide, storms, season, Pacific, alerts and settings); Miami's weather month by month, El Niño and La Niña, thunder that arrives late depending on distance, tides, waves and beach flags.",
+        "F1 to F5 tornadoes only form when the weather favors them and come down from the game's own clouds; over the sea they become waterspouts, and the rating comes later from the damage survey. To see one right away: Num7 or Alt + 7.",
+        "Category 1 to 5 hurricanes : they appear in the forecast 5 days ahead; the day before there is a phone alert, lines at gas stations and closed beaches, then wind, rising sea, blackouts, the eye and days of cleanup.",
+        "Nature : 56 animal species in their own places and seasons, wildfires, sugarcane burning, Saharan dust, sargassum and insects.",
+        "People : 1,407 residents in 275 homes with names, families, jobs and personalities; 388 types of pedestrians dressed for the weather; workers and 32 street situations, from a marriage proposal to a fender bender and a protest.",
+        "City : a News app, an economy with daily prices (your money is not touched), firefighters, ambulances, the power company, tow trucks and holidays with fireworks.",
+        "Body and car : hunger, thirst, sleep and body temperature on the game's own bars, injuries and hospital, wet roads, hydroplaning, flat tires, overheating, a weak battery, camping, hunting and fishing."
+      ],
+      "controls": [
+        "Everything is switched on the phone: open the Weather app (Tempo) and go to the last page, Settings; ← → or LB / RB change pages, ↑ ↓ and A pick and toggle, B closes. On the keyboard: arrow keys, Enter and Backspace. The mod starts in Portuguese: to switch to English, turn on \"Inglês (ao reabrir o jogo)\" and restart the game. Single parts of the mod are turned off by moving their file from scripts to scripts\\disabled."
+      ],
+      "installation": [
+        "Back up your save and close the game and the launcher.",
+        "Extract the archive, right-click INSTALAR-TUDO.ps1 and choose Run with PowerShell. It finds VIctory Suspect and Vodka by itself; for another launcher, pass the folder with vise.ini using -Pasta.",
+        "Leonida Viva is installed first, then the installer offers optional mods by other authors one by one (Native First Person, Open All Interiors, Hair Control, Surfnida, Real Florida Overhaul and others): they are not in the archive and are downloaded from their authors' pages only if you answer S. Leonida Viva only: 1-leonida-viva\\instalar.ps1; to remove it: desinstalar.ps1.",
+        "Known limits",
+        "Buildings do not collapse: the damage only shows in the survey and the newspaper.",
+        "The same resident may come back with a different face.",
+        "With older VISE versions the autosave froze a few times; with VISE 1.1.0 it did not, but keep a save backup.",
+        "VISE takes 32 scripts, and Leonida Viva uses 20."
+      ],
+      "credits": [
+        "Leonida Viva is a project by XAndromedaXR (MIT license). It uses VISE (letilav0), map data from ViceNet (MIT) and GTA VI Landmarks Data from gtadb.org (CC BY 4.0), and model and command names from ScriptHook VI NativeDB (modpapi, CC BY 4.0) and ragetools. The sounds were made for the mod."
+      ]
+    },
+    {
+      "id": "251709",
+      "url": "https://libertycity.net/files/gta-6/251709-bodysurgery-body-editor-in-the-vise.html",
+      "name": "BodySurgery — Body Editor in the VISE Menu: Height, Fat, Muscle and Proportions for Lucia and Jason [VISE]",
+      "description": "Download BodySurgery — Body Editor in the VISE Menu: Height, Fat, Muscle and Proportions for Lucia and Jason [VISE] for GTA 6. BodySurgery is a lightweight body editor for GTA 6 (GTA VI) that runs on VISE on the PC build. It covers most of the Body category of the Modmee Character Editor, without a window of its own: everything is in the VISE menu. Features Sliders for c...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bodysurgery-body-editor-in-the-vise_1798402007_377092.webp"
+      ],
+      "notes": [
+        "BodySurgery is a lightweight body editor for GTA 6 (GTA VI) that runs on VISE on the PC build. It covers most of the Body category of the Modmee Character Editor, without a window of its own: everything is in the VISE menu."
+      ],
+      "features": [
+        "Sliders for chest, belly, hips, legs, arms, back and neck.",
+        "Height, overall and regional fat and muscle, wet skin.",
+        "Bone proportions, clothes fit, shoulder width, arm length, breast and butt motion.",
+        "Nothing changes on the character until you choose Apply.",
+        "Separate values for Lucia and Jason.",
+        "It never writes to your saves: without the mod, the character is back to normal.",
+        "Menu",
+        "VISE (F4 or Insert) → Extensions & Custom Menus → BodySurgery:",
+        "Status : the current character and how many changes are waiting.",
+        "Apply puts every section on the body; Discard changes goes back to the last applied values.",
+        "Enabled shows or hides the effect and keeps your values.",
+        "Section picks which part of the body is listed below; Return to Defaults / Surprise me affect this section only, and only after Apply.",
+        "Reset everything restores the original body at once.",
+        "\"All parts together\" is added to each part.",
+        "Requirements and installation",
+        "You need VISE with a menu that supports number rows from plugins (menu extension ABI 1.2).",
+        "Close the game and back up your saves.",
+        "Remove modmee.asi from plugins if you have it: BodySurgery pauses while it is loaded.",
+        "Copy BodySurgery.asi from the archive to the VISE plugins folder.",
+        "To uninstall, delete BodySurgery.asi and BodySurgery.ini.",
+        "Known limits",
+        "At large heights the knees can stay bent.",
+        "With longer arms, watches and bracelets may not follow the wrist.",
+        "Cutscenes can show the original body, because the game uses a copy of the character there.",
+        "Proportions, clothes fit and motion need the game's pose routine: if another mod already uses it, Status says \"except fit and motion\" and the rest still works.",
+        "Not included: skin tone and surface, body presets, shape library, anatomy and walking styles."
+      ],
+      "credits": [
+        "BodySurgery is a project by f0rreta (GPL-3.0-or-later). It is built on work by KLVS and Z-ROX, the Modmee Character Editor, SixNG (holdmysocks) and VISE (letilav0)."
+      ]
+    },
+    {
+      "id": "251708",
+      "url": "https://libertycity.net/files/gta-6/251708-calorieseditor-set-lucias-and-jasons.html",
+      "name": "CaloriesEditor — Set Lucia's and Jason's Calories to Lose or Gain Weight Overnight [VISE]",
+      "description": "Download CaloriesEditor — Set Lucia's and Jason's Calories to Lose or Gain Weight Overnight [VISE] for GTA 6. CaloriesEditor is a VISE plugin for GTA 6 (GTA VI) that sets the calories of the character you are playing to the lowest or highest value, so that the game itself takes off or adds weight when the character sleeps. It runs on the 1.0.2.1 PC build...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/calorieseditor-set-lucias-and-jasons_1798402002_38051.webp"
+      ],
+      "notes": [
+        "CaloriesEditor is a VISE plugin for GTA 6 (GTA VI) that sets the calories of the character you are playing to the lowest or highest value, so that the game itself takes off or adds weight when the character sleeps. It runs on the 1.0.2.1 PC build with VISE 0.5.0 or newer and VISE Menu."
+      ],
+      "features": [
+        "VISE Menu → Extensions & Custom Menus → CaloriesEditor has four rows:",
+        "Status : the current character, their calories and weight level (1 to 4).",
+        "Set Low Calories : lose weight.",
+        "Set High Calories : gain weight.",
+        "Last Change : the result of the last change.",
+        "The game keeps a fitness record for each character. The plugin finds it again for every change, checks it and writes only the calorie balance (-50 to 125, set to -50 or 125), clearing the pending overnight weight change if it goes the other way. When the day ends, a balance below about -5 takes one weight level off, and about 76 or more adds one. The plugin hooks no game functions, does nothing on another game version, and reads the record only while the menu is open or a change is waiting.",
+        "How to use",
+        "Eat or work out that day, so that the game counts the day.",
+        "Set the calories just before going to sleep.",
+        "Sleep. The weight moves one level a night; repeat until it is where you want it.",
+        "Nothing changes when the character is already at the lowest or highest weight, or while the story or a mission locks it."
+      ],
+      "installation": [
+        "Back up your saves: the calories are part of the save. Close the game.",
+        "Extract the archive into the VISE folder, so that CaloriesEditor.asi ends up in plugins.",
+        "To uninstall, delete CaloriesEditor.asi.",
+        "If something does not work, look for the CaloriesEditor lines in vise.log."
+      ],
+      "credits": [
+        "CaloriesEditor is a project by f0rreta (MIT license). The record search and the menu table come from VISE, and the record layout from Kerosene (both MIT); the calorie thresholds were documented by Heavy Weight, none of its code is used."
+      ]
+    },
+    {
+      "id": "251706",
+      "url": "https://libertycity.net/files/gta-6/251706-playtime-calculator-playtime-jason-vs.html",
+      "name": "Playtime Calculator — Playtime, Jason vs Lucia Stats and a Wrapped Story from Your Saves [PC]",
+      "description": "Download Playtime Calculator — Playtime, Jason vs Lucia Stats and a Wrapped Story from Your Saves [PC] for GTA 6. Playtime Calculator is a Windows app that shows how long you have played each of your GTA 6 (GTA VI) saves, split by Jason and Lucia, with detailed stats about your playthrough. It works with PC build saves; decrypted PS5 saves should open too, b...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/playtime-calculator-playtime-jason-vs_1798401978_413803.webp"
+      ],
+      "notes": [
+        "Playtime Calculator is a Windows app that shows how long you have played each of your GTA 6 (GTA VI) saves, split by Jason and Lucia, with detailed stats about your playthrough. It works with PC build saves; decrypted PS5 saves should open too, but this is untested."
+      ],
+      "features": [
+        "For each save: total playtime, time as Jason and as Lucia, 100% completion and story completion.",
+        "Jason and Lucia : their time together and a head-to-head in fighting, crime, lifestyle, money and travel.",
+        "Favorites : your most used cars, weapon, boat, aircraft, food, drink and places.",
+        "Road to 100% : how far you are in each part of 100% completion; Progress : what changed since an earlier save of the same playthrough.",
+        "Trouble (wanted levels, escapes, deaths and arrests), Combat (who you killed and how, shots fired), Getting around (time and distance in vehicles and on foot, stolen vehicles).",
+        "Garage , Money (earned, spent, lost and robbed), Fences (what you sold and how much each fence paid) and Lifestyle (gym, masks, Zombix and animals).",
+        "Wrapped turns a save into an animated story, with a picture to share at the end.",
+        "How to use",
+        "Extract the archive and run GTA6Playtime.exe : there is nothing to install; it needs 64-bit Windows 10 or 11. The window opens in Edge, Chrome or your default browser.",
+        "Choose the folder with your saves: the app remembers it. You can also open or drop single files.",
+        "Pick a save from the list, switch between the tabs, or click Wrapped.",
+        "Emulator saves are files named 0 inside folders that start with SARC.",
+        "Good to know",
+        "The app only reads your saves and never changes them; they never leave your PC. It stores one thing, the path of your folder, in %APPDATA%\\GTA 6 Playtime\\folder.txt.",
+        "When it starts, it asks GitHub for the number of the newest release to tell you about updates; it also works without internet.",
+        "The program isn't signed, so Windows may show a \"Windows protected your PC\" warning: click More info, then Run anyway."
+      ],
+      "credits": [
+        "Playtime Calculator is a project by NottyNo (GPL-3.0 license). The save format, its key and the stat ids come from GTA-6-Save-decrypt, gta6-save-cli and gta-vi-save-tools; the names of vehicles, weapons and places are a changed copy of the list from Save Garage by NotHGM (under its terms). This app is not Save Garage and is not supported by NotHGM."
+      ]
+    },
+    {
+      "id": "251702",
+      "url": "https://libertycity.net/files/gta-6/251702-left-shoulder-cam.html",
+      "name": "Left Shoulder Cam",
+      "description": "Download Left Shoulder Cam for GTA 6. Left Shoulder Cam is a simple GTA VI script that allows you to switch the third-person camera to the character&#039;s left shoulder whenever you want. This is especially useful during stealth, infiltration and situations where you need a better view o...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/left-shoulder-cam-kamera-cherez-levoe_1798400981_999164.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/left-shoulder-cam-kamera-cherez-levoe_1798400981_191678.webp"
+      ],
+      "notes": [
+        "Left Shoulder Cam is a simple GTA VI script that allows you to switch the third-person camera to the character's left shoulder whenever you want. This is especially useful during stealth, infiltration and situations where you need a better view of the area on your left. While in third-person view, double-tap R3 to smoothly move the camera to the left side. The selected position stays active until you switch it again. You can also use D-pad Left while aiming to temporarily change the camera side. Once you stop aiming, the camera automatically returns to the right. Double-tapping R3 allows you to keep the camera on the opposite side."
+      ],
+      "controls": [
+        "Double-tap R3 — switch the camera to the left shoulder and keep the selected side.",
+        "D-pad Left while aiming — temporarily switch the camera side. It returns to the right when you stop aiming."
+      ],
+      "installation": [
+        "Copy VI-LeftShoulderCam.asi into your game's mods folder.",
+        "Start GTA VI."
+      ]
+    },
+    {
+      "id": "251700",
+      "url": "https://libertycity.net/files/gta-6/251700-driveview-driving-camera-fov.html",
+      "name": "DriveView – Driving Camera & FOV",
+      "description": "Download DriveView – Driving Camera & FOV for GTA 6. DriveView is a GTA VI mod for PC that makes driving feel more natural by introducing a dynamic first-person camera. When you steer into a corner, the camera turns slightly in the same direction, helping you see where you are going and follow your...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driveview-driving-camera-fov-1-0_1798400766_987959.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driveview-driving-camera-fov-1-0_1798400766_87865.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driveview-driving-camera-fov-1-0_1798400766_468265.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driveview-driving-camera-fov-1-0_1798400766_948341.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driveview-driving-camera-fov-1-0_1798400766_962410.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driveview-driving-camera-fov-1-0_1798400766_87184.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driveview-driving-camera-fov-1-0_1798400766_142421.webp"
+      ],
+      "notes": [
+        "DriveView is a GTA VI mod for PC that makes driving feel more natural by introducing a dynamic first-person camera. When you steer into a corner, the camera turns slightly in the same direction, helping you see where you are going and follow your driving line. Camera movement is smoothed out to prevent sudden swings, while a dead zone stops minor steering corrections from moving the view. The mod also provides separate field-of-view (FOV) settings for walking and driving, in both first and third person. You can adjust camera behaviour when braking and change its position relative to the steering wheel. Additional vehicle functions, including automatic indicators, brake lights and radio volume, can be managed through one in-game menu. DriveView is disabled by default after installation. Press F6, open the menu and set the first option, DriveView, to On. You can switch it off at any time to restore the game's original camera, and your settings will be saved."
+      ],
+      "features": [
+        "Cornering Camera",
+        "The camera turns into the corner based on your steering and the vehicle's movement.",
+        "Smoothness settings calm down quick left-right movements, allowing the camera to glide instead of swinging.",
+        "Dead zone prevents small steering corrections from moving the camera.",
+        "Camera movement is released when using the right stick, aiming, looking behind, parking or reversing.",
+        "Separate settings for camera strength, response speed, return to centre and starting speed for cars and motorcycles.",
+        "Field of View (FOV)",
+        "Separate settings for walking and driving, in first and third person.",
+        "Wider FOV as your speed increases, with adjustable strength.",
+        "Narrower FOV under hard braking, creating a forward-motion effect. This can be disabled.",
+        "First or Third Person",
+        "Choose the camera view on foot, in cars and on motorcycles.",
+        "Third person is selected by default.",
+        "The launcher's F7 key continues to work.",
+        "The mod never changes the camera view automatically.",
+        "Camera Centering",
+        "In some vehicles, the game's first-person camera places the driver slightly to one side of the steering wheel.",
+        "Manually move the camera left or right by up to 15 cm while looking at the wheel.",
+        "Alternatively, let the mod measure the correct position for each vehicle.",
+        "Disabled by default.",
+        "Vehicle Features",
+        "Automatic indicators.",
+        "Brake lights when stopped.",
+        "Radio volume control.",
+        "Each feature can be switched on or off through the menu.",
+        "These functions rely on three separate mods by their original developer, LoronsoDev: Auto Indicators , Immersive Lights and Radio Volume . They are NOT included with DriveView and must be installed separately.",
+        "The Always on option means that your installed version of the corresponding mod does not yet support switching through the menu. This applies to Radio Volume 1.0.1 and older, for example. A version with the switch is available in the adapted release for VISE and ViceHook.",
+        "Additional Features",
+        "Light, Normal and Strong presets, plus fully customizable settings.",
+        "Slight camera dip when braking, which can be disabled.",
+        "Keep the horizon level while riding motorcycles.",
+        "Experimental option to reduce sun reflections in first-person driving, improving road visibility when driving towards the sun. Disabled by default, requires VISE and affects all reflections.",
+        "English and French menus.",
+        "Keyboard and controller support."
+      ],
+      "controls": [
+        "F6 — Open the DriveView menu.",
+        "Controller: Hold L1 + R1, then press D-pad Up.",
+        "Xbox: Hold LB + RB, then press D-pad Up.",
+        "DriveView is disabled by default. Open the menu and set the first option, DriveView, to On to activate it.",
+        "Requirements and Compatibility",
+        "GTA VI version 1.0.2.1.",
+        "A launcher supporting VISE or ViceHook.",
+        "Supported VISE launchers: Clancy, Tequila, VODKA, Vodka Continued and LarpMoreBetter.",
+        "ViceHook: Victory Bogdy.",
+        "Single-player only.",
+        "On other GTA VI versions, the menu may open, but the camera will remain the game's original camera. Leave the launcher's own FOV setting at its default value: DriveView adds to it rather than replacing it.",
+        "The mod has been driven in-game with Clancy 2.1.0 and Tequila 0.7.2. Other launchers have only been tested outside the game. The newest features — camera centering, narrower FOV while braking and reduced sun reflections — also need further testing. The author welcomes feedback."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the archive into the folder containing vise_core.dll. The file must end up at plugins/DriveView.asi.",
+        "Clancy: mods/vise.",
+        "Tequila, VODKA, Vodka Continued: the launcher's folder where VISE is installed.",
+        "LarpMoreBetter: bin. You can also drag DriveView.asi onto its Mods tab.",
+        "Start the game and press F6, or hold L1 + R1 and press D-pad Up.",
+        "Set the first option, DriveView, to On.",
+        "For Victory Bogdy: Place DriveView.asi in the mods folder, next to ViceHook.dll.",
+        "Additional Information",
+        "DriveView is free and open source under the MIT license. You can use it, modify it or incorporate it into your own mod. Most of the project was written with the help of Claude AI. The mod is unsigned and runs inside the game, so antivirus software may display a warning. The source code is public, and the files are built by GitHub from that source."
+      ]
+    },
+    {
+      "id": "251699",
+      "url": "https://libertycity.net/files/gta-6/251699-infinite-vehicle-control-inf_vehcontrol.html",
+      "name": "Infinite Vehicle Control — INF_VEHCONTROL",
+      "description": "Download Infinite Vehicle Control — INF_VEHCONTROL for GTA 6. Infinite Vehicle Control (INF_VEHCONTROL) is a GTA VI mod that gives you full control over emergency vehicle lights, sirens and additional lighting. You can activate emergency lights without using the siren, switch between siren tones while drivi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/infinite-vehicle-control-upravlenie_1798400356_335647.webp"
+      ],
+      "notes": [
+        "Infinite Vehicle Control (INF_VEHCONTROL) is a GTA VI mod that gives you full control over emergency vehicle lights, sirens and additional lighting. You can activate emergency lights without using the siren, switch between siren tones while driving, use the air horn and even layer a second siren over the first one. All controls are keyboard-based, and key bindings can be customized. The mod also supports turn signals and hazard lights on any road vehicle. A movable on-screen siren control box provides quick access to the available functions and can also be hidden. Additional settings are available through the VISE menu, including volume control, park kill, siren lock and more."
+      ],
+      "features": [
+        "Separate controls for emergency lights and siren, allowing lights-only operation.",
+        "Nine siren tones, selectable directly or cycled through with a single key.",
+        "Air horn, manual siren and a second siren.",
+        "Standard and Fire Truck siren sets.",
+        "Takedown lights.",
+        "Turn signals and hazard lights for any road vehicle.",
+        "Movable and hideable on-screen siren control box.",
+        "Volume control, park kill, siren lock and other options in the VISE menu.",
+        "Customizable key bindings."
+      ],
+      "requirements": [
+        "VISE 1.1.0 or newer.",
+        "GTA 5 for PC — optional, but required for the additional siren sounds.",
+        "No siren audio files are included with the mod. A setup file copies the required sounds from your own GTA 5 installation. Without GTA 5, the emergency lights and siren will still work using each vehicle's original siren sound. However, the extra tones, air horn, manual siren and second siren will be unavailable."
+      ],
+      "controls": [
+        "Q (tap) — Toggle emergency lights.",
+        "Left Alt — Toggle siren on/off.",
+        "Shift + H — Takedown lights.",
+        "- and = — Turn signals.",
+        "Backspace (hold) — Hazard lights.",
+        "With GTA 5 siren sounds installed:",
+        "1–9 — Select a siren tone.",
+        "R — Switch to the next tone; hold to activate the manual siren.",
+        "E (hold) — Air horn.",
+        "Up Arrow — Second siren."
+      ],
+      "installation": [
+        "Extract the downloaded archive.",
+        "Manually copy the packages folder into the directory containing vise_core.dll. Do this manually, as some mod managers may place the files in the wrong location.",
+        "Open packages/inf_vehcontrol and double-click Get GTA 5 sirens.cmd.",
+        "Restart the game.",
+        "Troubleshooting",
+        "The siren control box is not visible: Make sure vise-menu.asi is enabled.",
+        "The vehicle is not recognized: Open the VISE menu and enable Siren box on this vehicle under Extensions & Custom Menus > Inf_Vehcontrol.",
+        "You hear two sirens at once: Enable Use the game's own siren for Wail in the same menu.",
+        "Other issues: Post your vise.log file in the comments."
+      ]
+    },
+    {
+      "id": "251705",
+      "url": "https://libertycity.net/files/gta-6/251705-angelia-answer-your-ai-coding-agent.html",
+      "name": "Angelia — Answer Your AI Coding Agent (Claude Code, Codex, Antigravity) from the In-Game Phone [VISE]",
+      "description": "Download Angelia — Answer Your AI Coding Agent (Claude Code, Codex, Antigravity) from the In-Game Phone [VISE] for GTA 6. Angelia is a GTA 6 (GTA VI) mod that links the in-game phone to your AI coding agent: while you play, Claude Code, Codex, Antigravity or any other agent connected through Diaulos keeps working on your PC, and when it needs your decision, your cha...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/angelia-answer-your-ai-coding-agent_1798401970_457261.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/angelia-answer-your-ai-coding-agent_1798401970_750250.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/angelia-answer-your-ai-coding-agent_1798401970_591404.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/angelia-answer-your-ai-coding-agent_1798401970_618499.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/angelia-answer-your-ai-coding-agent_1798401970_720962.webp"
+      ],
+      "notes": [
+        "Angelia is a GTA 6 (GTA VI) mod that links the in-game phone to your AI coding agent: while you play, Claude Code, Codex, Antigravity or any other agent connected through Diaulos keeps working on your PC, and when it needs your decision, your character gets a text with the possible answers. Pick one or type your own, and the agent goes back to work. It runs on the GTA 6 1.0.2.1 PC build through VISE, Windows only."
+      ],
+      "features": [
+        "The agent's question arrives as a normal text in the Messages app: up to 7 answers plus \"Something else...\" for your own reply.",
+        "Your own reply is typed in a small window over the game (Enter sends, Esc cancels) or, with a controller, on an on-screen keyboard: D-pad and A type, X deletes, Y sends, B cancels.",
+        "The Angelia app on the phone's home screen lists every agent session and its state (working, ready or waiting for you) and lets you write to an agent first.",
+        "The contact is named after the agent, such as \"Claude\", \"Codex\" or \"Claude · folder\" when several sessions write to you; you can set the name yourself with --name.",
+        "A message without choices arrives as a plain text, handy for \"I'm done\".",
+        "Each agent has its own contact picture (game/icons folder), and you can replace it."
+      ],
+      "requirements": [
+        "Windows and the GTA 6 1.0.2.1 PC build with VISE (tested with VISE 1.1.0; vise.ini must say enable_luau_watch = true).",
+        "Python 3.8 or later.",
+        "Diaulos by the same author, the bridge between the agent and the mod, installed separately.",
+        "At least one agent: Claude Code 2.1.234+, Codex CLI 0.149.0+ or Antigravity.",
+        "Installation and use",
+        "Extract the archive to any folder.",
+        "Double-click Start Angelia.cmd and leave its window open. With Tequila Launcher it finds the game by itself; with another launcher it asks once for the folder where VISE is installed.",
+        "Start the game and load a save: the window says \"game linked\".",
+        "Ask your agent to send its questions through Diaulos to ext:gta: the question with its question mark, then the choices numbered 1) 2) 3), one per line.",
+        "When the text arrives, press Up while the notification is on screen and pick a reply.",
+        "To uninstall, stop the relay and delete the files starting with angelia and .data/angelia.json from VISE's scripts folder.",
+        "Limits",
+        "Early version: the author tested it on one PC (Windows 11, Tequila 0.7.2, VISE 1.1.0); Coroq and Kelvaroq were not tried.",
+        "One question at a time per session, 63 bytes per choice, 240 bytes per text.",
+        "Because of VISE 1.1.0, two agent chats do not open one after the other in Messages: switch through the Angelia app instead.",
+        "The reply window needs borderless or windowed mode.",
+        "A reply in the game is not a permission: your agent's permission prompts still stay on the PC."
+      ],
+      "credits": [
+        "Angelia is a project by Dr1mS (Apache-2.0 license). It uses VISE (letilav0, MIT); drawing the app on the phone screen follows VIPhoneApp and Snake by grosskeks. The Claude contact picture is fan art of Claude Code's mascot; the other characters were drawn for the mod."
+      ]
+    },
+    {
+      "id": "251698",
+      "url": "https://libertycity.net/files/gta-6/251698-dance-with-me-1-0-0.html",
+      "name": "Dance With Me 1.0.0",
+      "description": "Download Dance With Me 1.0.0 for GTA 6. Dance With Me is a GTA VI mod for PC, designed for Story Mode. Jason and Lucia can now invite people at clubs to dance with them. Approach someone in a club and ask them to dance. If they accept, the character will follow you and join you on the ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dance-with-me-1-0-0-tancy-s_1798398348_536119.webp"
+      ],
+      "notes": [
+        "Dance With Me is a GTA VI mod for PC, designed for Story Mode. Jason and Lucia can now invite people at clubs to dance with them. Approach someone in a club and ask them to dance. If they accept, the character will follow you and join you on the dance floor. You can then dance together, including close dancing animations similar to those performed by Jason and Lucia. This mod makes club visits more interactive and gives you another way to interact with characters around the city."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1. On any other game version, the mod automatically disables itself and will not work until an update becomes available.",
+        "ViceHook version 0.19 or newer, or BBC Mods with its own ViceHook.",
+        "Kerosene version 0.13.5 or newer. The mod will not work without it."
+      ],
+      "installation": [
+        "Close the game and back up your save.",
+        "Copy DanceWithMe.asi to the folder containing your other ViceHook plugins (.asi files).",
+        "For BBC Mods, place the file in mods\\\\BBCVIHook\\\\vice.",
+        "Start the game.",
+        "Removal",
+        "Close the game and delete DanceWithMe.asi."
+      ]
+    },
+    {
+      "id": "251696",
+      "url": "https://libertycity.net/files/gta-6/251696-leonida-nights-golden-moon-pink-sky.html",
+      "name": "Leonida Nights – Golden moon, pink sky, empty streets, and blackout 1.0",
+      "description": "Download Leonida Nights – Golden moon, pink sky, empty streets, and blackout 1.0 for GTA 6. Leonida Nights is an atmospheric GTA VI mod that transforms nighttime, making it more detailed, immersive and varied. It is part of the same series as Leonida Skies: while Skies handles the weather, Nights focuses on the night sky, lighting, stre...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-nights-zolotaja-luna-rozovoe_1798397406_478943.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-nights-zolotaja-luna-rozovoe_1798397406_324357.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-nights-zolotaja-luna-rozovoe_1798397406_510661.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-nights-zolotaja-luna-rozovoe_1798397406_4521.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-nights-zolotaja-luna-rozovoe_1798397406_223368.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-nights-zolotaja-luna-rozovoe_1798397406_896897.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-nights-zolotaja-luna-rozovoe_1798397406_99110.webp"
+      ],
+      "notes": [
+        "Leonida Nights is an atmospheric GTA VI mod that transforms nighttime, making it more detailed, immersive and varied. It is part of the same series as Leonida Skies: while Skies handles the weather, Nights focuses on the night sky, lighting, street activity and unusual nighttime events. There are no menus or hotkeys to use — everything happens automatically, so simply play the game and let nightfall come. The mod introduces a larger golden moon with visible craters and stronger moonlight illuminating the ground. More stars appear in the night sky, especially far from the city or after rainfall. Shooting stars can occasionally be spotted, and a meteor shower occurs on one night out of every 30. During dusk and dawn, the sky takes on pink and purple shades. Distant lightning occasionally flashes along the horizon, followed by thunder a few seconds later. The city itself also changes after dark: streets gradually empty out starting at 10 PM, becoming almost deserted between 2 AM and 5 AM. Traffic returns to normal by 7 AM. Vehicles and pedestrians only disappear when they are outside the player's view or very far away, while police, parked vehicles and the player's own car remain unaffected. Most stores close overnight, and bars shut their doors at 3 AM, while gas stations, 24/7 stores, the gym and Pay 'n' Spray remain open. Wind picks up during the early morning hours, with its strength varying from night to night. Fog can appear in the Grassrivers area between 3 AM and 6 AM on two out of every three nights. Another special feature is the occasional blackout during nighttime storms. Roughly one in five storms can cause the city to lose power for around two minutes. Blackouts cannot occur more frequently than once every two hours of gameplay. Vehicle headlights remain operational, and an on-screen notification appears in Portuguese, English, Spanish or French, depending on the game's language.",
+        "This is a beta version, tested only on VISE 0.9.8.",
+        "Stores and street activity are not changed during missions. Streets also remain unaffected while the player has a wanted level.",
+        "The mod does not write anything to your save file. To uninstall it, simply delete the mod file.",
+        "Some buildings may still have lights on in their windows during a blackout.",
+        "Colors may look slightly different if you use another color modification or ReShade.",
+        "Store doors are locked at night, but the interior lights remain on.",
+        "Do not use this mod together with other modifications that close stores or change traffic. Disable the corresponding features here if necessary.",
+        "Blackouts require rain during nighttime storms. Using Leonida Skies increases the chances of rainy weather."
+      ],
+      "features": [
+        "Larger golden moon with visible craters and stronger moonlight.",
+        "More stars in the night sky, especially outside the city and after rain.",
+        "Shooting stars and a meteor shower occurring once every 30 nights.",
+        "Pink and purple skies during dusk and dawn.",
+        "Distant lightning followed by thunder.",
+        "Gradually emptying streets between 10 PM and 7 AM.",
+        "Most stores close from 10 PM to 6 AM, while bars close at 3 AM.",
+        "Gas stations, 24/7 stores, the gym and Pay 'n' Spray remain open.",
+        "Stronger wind during the early morning hours.",
+        "Occasional fog in Grassrivers.",
+        "Rare power outages during nighttime storms."
+      ],
+      "installation": [
+        "Download the mod ZIP archive.",
+        "Extract the archive.",
+        "Copy the scripts folder into your VISE directory.",
+        "Launch the game. The mod works automatically.",
+        "Customization and disabling features",
+        "If you do not want to use certain parts of the mod, open LeonidaNights.luau. At the top of the file, you will find a setting for each feature. Change true to false to disable the corresponding effect.",
+        "GOLDEN_MOON — golden moon and moonlight.",
+        "STARS — stars.",
+        "SHOOTING_STARS — shooting stars and meteor shower.",
+        "PINK_SKY — pink and purple sky.",
+        "SWAMP_FOG — fog in Grassrivers.",
+        "NIGHT_WIND — early morning wind.",
+        "FAR_LIGHTNING — distant lightning.",
+        "BLACKOUT — power outages.",
+        "EMPTY_STREETS — empty streets.",
+        "CLOSED_SHOPS — closed stores."
+      ]
+    },
+    {
+      "id": "251697",
+      "url": "https://libertycity.net/files/gta-6/251697-jetblast-beta-enhanced-jet-blast-and.html",
+      "name": "JetBlast (BETA) — Enhanced Jet Blast and Air Intake Suction for GTA 6",
+      "description": "Download JetBlast (BETA) — Enhanced Jet Blast and Air Intake Suction for GTA 6 for GTA 6. JetBlast (BETA) is an experimental modification for GTA VI that enhances the impact of jet engines on the surrounding environment. Aircraft no longer simply fly over roads or take off from airports: powerful exhaust streams behind their engines c...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jetblast-beta-realistichnaja_1798397523_808751.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jetblast-beta-realistichnaja_1798397523_653437.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jetblast-beta-realistichnaja_1798397523_2206.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jetblast-beta-realistichnaja_1798397523_950683.webp"
+      ],
+      "notes": [
+        "JetBlast (BETA) is an experimental modification for GTA VI that enhances the impact of jet engines on the surrounding environment. Aircraft no longer simply fly over roads or take off from airports: powerful exhaust streams behind their engines can push away vehicles, pedestrians and loose objects, while the air intakes create a suction effect in front of the engines. This makes standing near an operating jet aircraft much more dynamic and unpredictable. The strength of both effects depends on engine RPM, so the higher the engine speed, the stronger the blast and suction become.",
+        "The modification goes beyond simply increasing the force of the jet blast. The airflow can push cars, knock pedestrians down and move nearby objects. It can also make objects spin and tip over, creating more varied physical interactions around aircraft. The suction effect works in front of the engines, simulating the pull of air towards the intake. You can also configure whether the effects should influence the player, pedestrians or surrounding objects.",
+        "JetBlast supports airliners, the military Lazer and private aircraft such as the Shamal and Nimbus. The Pulsebike also features a jet blast effect, although suction is not supported for it. The included JetBlast.ini configuration file allows you to adjust blast strength, suction, object rotation and tipping force. You can also enable an on-screen visualisation of the affected areas to see the blast and intake zones.",
+        "The modification is currently in beta and still needs further development. Some effects and physical interactions may not work perfectly while the author continues improving the system."
+      ],
+      "features": [
+        "Stronger jet blast behind aircraft.",
+        "Air intake suction in front of jet engines.",
+        "Blast and suction strength changes with engine RPM.",
+        "Airflow can push vehicles, pedestrians, loose objects and the player.",
+        "Objects can spin and tip over under the force of the blast.",
+        "Support for airliners.",
+        "Support for the military Lazer.",
+        "Support for private jets: Shamal and Nimbus.",
+        "Jet blast effect for the Pulsebike, without suction.",
+        "Separate settings for affecting the player, pedestrians and objects.",
+        "On-screen visualisation of blast and intake zones.",
+        "Configuration through JetBlast.ini.",
+        "JetBlast.ini Settings:",
+        "BlastPower — controls the strength of the jet blast. Default: 20. A value of 1.0 represents the game's original behaviour.",
+        "SuctionPower — controls the strength of the intake suction. Default: 10. Set to 0 to disable it; maximum value: 50.",
+        "SpinPower — controls how strongly objects rotate when hit by the airflow.",
+        "TipPower — controls how strongly objects are tipped over.",
+        "AffectPlayer — enables or disables the effect on the player.",
+        "AffectPedestrians — enables or disables the effect on pedestrians.",
+        "AffectObjects — enables or disables the effect on surrounding objects.",
+        "ShowZone=1 — displays the jet blast and intake zones on screen."
+      ],
+      "installation": [
+        "Install VISE for GTA VI.",
+        "Download and extract the mod archive.",
+        "Copy JetBlast.asi into your Plugins folder.",
+        "Launch the game. The JetBlast.ini configuration file will be created automatically on the first launch.",
+        "Open the INI file to adjust the settings if needed."
+      ],
+      "requirements": [
+        "VISE.",
+        "GTA VI game build 1.0.2.1."
+      ]
+    },
+    {
+      "id": "251695",
+      "url": "https://libertycity.net/files/gta-6/251695-leonida-skies-realistic-florida-weather.html",
+      "name": "Leonida Skies – Realistic Florida Weather, Storms & Puddles 1.0.1",
+      "description": "Download Leonida Skies – Realistic Florida Weather, Storms & Puddles 1.0.1 for GTA 6. Leonida Skies is an atmospheric modification for GTA VI that brings Florida&#039;s distinctive weather patterns into the game, featuring sudden rain showers, powerful thunderstorms and the quick return of sunny skies. In this region, the weather can c...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_304671.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_523142.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_273449.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_643954.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_238373.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_986567.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_281756.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_160576.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_825111.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_529468.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_324488.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-skies-realistichnaja-pogoda_1798397106_359599.webp"
+      ],
+      "notes": [
+        "Leonida Skies is an atmospheric modification for GTA VI that brings Florida's distinctive weather patterns into the game, featuring sudden rain showers, powerful thunderstorms and the quick return of sunny skies. In this region, the weather can change within minutes: bright sunshine gives way to dark storm clouds, heavy rain begins to fall, streets become covered with puddles, and soon the sun comes out again. The mod is based on real climate data and takes into account the weather characteristics of different regions across the game's map. Each area has its own weather patterns inspired by the real-world locations that served as references for Leonida. Weather changes automatically, including during missions, without requiring any hotkeys or menus. Clouds gradually gather and clear away smoothly, avoiding abrupt transitions. During storms, rainfall becomes heavier, puddles form on the streets, and lightning, wind and sea conditions respond to the changing weather. Rain occurs approximately once every one to two hours of gameplay. Rainfall frequency and timing vary by region, giving each part of the map its own distinct weather character.",
+        "Weather by Region",
+        "Vice City (Miami) — approximately 141 rainy days per year. Heavy thunderstorms occur mostly from late morning to mid-afternoon.",
+        "Leonida Keys (Key West) — approximately 107 rainy days per year. Shorter and lighter showers that can occur at any time.",
+        "Grassrivers (Everglades) — approximately 136 rainy days per year. The longest storms and the highest amount of lightning on the map.",
+        "Ambrosia (Lake Okeechobee) — approximately 135 rainy days per year. Rainfall usually occurs from noon to early evening.",
+        "Port Gellhorn (Pensacola) — approximately 115 rainy days per year. Long storms that can begin at various times.",
+        "Mount Kalaga (Gainesville) — approximately 114 rainy days per year. Sunny afternoons can turn into thunderstorms.",
+        "This is a beta version, tested only on VISE 0.9.8.",
+        "Do not use this mod together with other modifications that change the weather.",
+        "Puddles may remain on the ground for some time after the rain stops.",
+        "Weather region boundaries are approximate.",
+        "If you do not want puddles, open the mod file and change PUDDLES = true to PUDDLES = false."
+      ],
+      "features": [
+        "Automatic weather changes, including during missions.",
+        "Gradual cloud formation and clearing without abrupt transitions.",
+        "Heavier rainfall during thunderstorms.",
+        "Puddles forming on roads and other surfaces after rain.",
+        "Lightning, wind and changing sea conditions during storms.",
+        "Rain occurring approximately once every 1–2 hours of gameplay.",
+        "Regional weather patterns based on real locations in Florida.",
+        "Data Sources",
+        "The number of rainy days is based on official NOAA climate averages from the United States National Oceanic and Atmospheric Administration, covering the period from 1991 to 2020. Rainfall start times are based on ten summers of weather observations (2016–2025) from Florida airport weather stations. The mod uses the rainy season from June to September, but rainfall occurs more frequently than in real life so players can experience the weather effects regularly while playing. Rain intensity and duration are the author's approximations."
+      ],
+      "installation": [
+        "Download the mod ZIP archive.",
+        "Extract the archive.",
+        "Copy the scripts folder into your VISE directory.",
+        "Launch the game. The mod will work automatically."
+      ]
+    },
+    {
+      "id": "251692",
+      "url": "https://libertycity.net/files/gta-6/251692-mercedes-benz-s65-amg-replaces.html",
+      "name": "Mercedes-Benz S65 AMG (Replaces SchafterV12)",
+      "description": "Download Mercedes-Benz S65 AMG (Replaces SchafterV12) for GTA 6. The Mercedes-Benz S65 AMG W222 is a luxury performance sedan from Mercedes-AMG, combining an elegant interior, imposing styling and a powerful character. The model is recognizable by its distinctive front grille and the Mercedes-Benz emblem on th...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mercedes-benz-s65-amg-replaces_1798396092_946356.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mercedes-benz-s65-amg-replaces_1798396092_539281.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mercedes-benz-s65-amg-replaces_1798396092_81569.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mercedes-benz-s65-amg-replaces_1798396092_865792.webp"
+      ],
+      "notes": [
+        "The Mercedes-Benz S65 AMG W222 is a luxury performance sedan from Mercedes-AMG, combining an elegant interior, imposing styling and a powerful character. The model is recognizable by its distinctive front grille and the Mercedes-Benz emblem on the hood. In GTA VI, it replaces the Benefactor Schafter V12. The vehicle features a complete S65 AMG body with its own interior, a chrome grille and the signature hood emblem. The front lighting includes three-line LED daytime running lights. The headlights, taillights, brake lights, turn signals and reversing lights are all functional. An S65 AMG badge is also present on the bodywork. The vehicle uses the original in-game wheels and engine sound. Installation is handled by a dedicated installer that automatically creates backups and includes an uninstall option. Separate files are also provided for mod loaders that use a cars folder."
+      ],
+      "features": [
+        "Full Mercedes-AMG S65 W222 body with its own interior.",
+        "Chrome grille with the Mercedes-Benz hood emblem.",
+        "Three-line LED daytime running lights.",
+        "Working headlights, taillights, brake lights, turn signals and reversing lights.",
+        "S65 AMG badge.",
+        "Automatic backups during installation.",
+        "Dedicated uninstaller for removing the mod.",
+        "Separate files for mod loaders using a cars folder."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 .",
+        "VISE is not required.",
+        "Built and tested on LARP. VODKA compatibility has not been tested yet.",
+        "Installation with the standard installer",
+        "Extract the entire archive into a separate folder.",
+        "Close the game completely.",
+        "Run 1 Install. If prompted, select your GTA VI game directory.",
+        "Launch the game.",
+        "Spawn the vehicle using: schafter3.",
+        "To remove the mod, close the game and run 2 Uninstall. The installer will restore the original files from the backups.",
+        "Installation with Hazey Car Loader",
+        "If you want to use several of the author's vehicles together, you can use Hazey Car Loader, which is included in the download. Important: if you have already installed one of the author's cars using its individual installer, first run 2 Uninstall from that car's folder. You can then enable it through the loader.",
+        "Download and extract Hazey Car Loader.",
+        "Place the ZIP archives of the cars you want into the loader's cars folder. Do not extract the car archives.",
+        "Close the game and the launcher.",
+        "Run Hazey Car Loader.cmd.",
+        "Select your GTA VI game directory containing levels.rpf. You only need to do this once.",
+        "Click OFF next to the car you want to enable. It will turn green and display ON .",
+        "Start the game and find the vehicle in the city or use the spawn name displayed in the application.",
+        "A small black window staying open next to the application is normal.",
+        "Adding more cars: Click + Add car and select a ZIP archive, or place it in the cars folder and reopen the application.",
+        "Removing cars: Close the game, open the loader and click ON next to the car you want to disable, or select Turn all off.",
+        "Always disable the cars installed through the loader before deleting it, updating the game or going online.",
+        "Compatibility and notes",
+        "Every Benefactor Schafter V12 in the game world will be replaced with the Mercedes-Benz S65 AMG.",
+        "This mod may conflict with hazey's BMW M5 E39. To use the S65 AMG and M5 E39 together, you need Hazey Car Loader. Their separate installers cannot be combined.",
+        "Compatible with the author's M3 Touring, RS7-R, Porsche GT3 RS and Golf R mods."
+      ]
+    },
+    {
       "id": "251681",
       "url": "https://libertycity.net/files/gta-6/251681-raw-robot-testing-tool-for-modders-1-0-2.html",
       "name": "RAW Robot - Testing Tool for Modders 1.0.2",
