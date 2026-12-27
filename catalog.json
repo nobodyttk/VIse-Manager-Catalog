@@ -1,6 +1,417 @@
 {
   "rows": [
     {
+      "id": "251651",
+      "url": "https://libertycity.net/files/gta-6/251651-vice-city-hitman-agent-67-phone-hit.html",
+      "name": "Vice City Hitman (Agent 67) — Phone Hit Contracts with Haggling, Ranks, VIP Targets and Car Bombs [VISE]",
+      "description": "Download Vice City Hitman (Agent 67) — Phone Hit Contracts with Haggling, Ranks, VIP Targets and Car Bombs [VISE] for GTA 6. Vice City Hitman (Agent 67) is a GTA 6 (GTA VI) mod that turns your in-game phone into a hitman&#039;s job line. An Unknown Number texts you contracts: accept, haggle or walk away, track down the target, make the hit and get paid into your BuckMe acco...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-hitman-agent-67-phone-hit_1798365856_37121.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-hitman-agent-67-phone-hit_1798365856_494021.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-hitman-agent-67-phone-hit_1798365856_438917.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-hitman-agent-67-phone-hit_1798365856_970645.webp"
+      ],
+      "notes": [
+        "Vice City Hitman (Agent 67) is a GTA 6 (GTA VI) mod that turns your in-game phone into a hitman's job line. An Unknown Number texts you contracts: accept, haggle or walk away, track down the target, make the hit and get paid into your BuckMe account. It is a Luau script for VISE , version 0.9.7 (beta). Some mission messages contain strong language and violence."
+      ],
+      "features": [
+        "Three clients with their own voices and haggling over fees, each with several versions of every message.",
+        "Short, medium and long distance jobs, moving targets and ambush jobs.",
+        "VIP targets with armed bodyguards from Contractor rank; the bodyguards stay with their principal, scan around and watch you up close.",
+        "Indoor targets in some shops and gas stations, tracked by the client.",
+        "A surveillance photo of your target for $200 taken from your fee (F9 takes one too).",
+        "Knife and long-range bonuses, plus \"quiet\" and \"no police\" terms.",
+        "Five ranks with rising pay and stats in the Contracts app.",
+        "Special jobs from Professional rank : find the supply crate marked on your map, collect the sticky bomb and plant it on the target's car or plane before the countdown ends, then get out of sight. Planes leave from five small airfields: Kelly County, Ambrosia, Lummox County, Leonard County and Mariana County. If the target spots you, you set the bomb off too early or they get away, the contract fails.",
+        "How to play",
+        "Press F8, or open your phone and click Contracts twice; contracts are off when the game starts.",
+        "Read the text from Unknown Number, then accept, decline or ask for more.",
+        "Follow the GPS to the Target Zone.",
+        "Find your target from the description and confirm them through binoculars; moving targets are marked for you.",
+        "Make the hit, follow the client's terms and go for the bonus."
+      ],
+      "installation": [
+        "You need GTA VI 1.0.2.1, LarpMoreBetter 8.1 and the VISE 1.0.1 loader; other versions, including VISE 1.1.0, have not been tested. VISE's standard script libraries must be in scripts\\lib: phone_comms, npc_director, world_nav, game_ui, vise_helpers and the files they use.",
+        "Copy hitman_contracts.luau into the bin\\scripts folder. Keep the file name exactly as it is: with spaces or brackets, such as hitman_contracts (2).luau, your rank and stats are not saved.",
+        "In vise.ini, set enable_overlay = true.",
+        "Keep vise-menu.asi enabled in your VISE plugins folder: with frame generation on, the mission countdown and on-screen messages are drawn through it.",
+        "Start the game.",
+        "If you see \"can't start, failed to load from scripts/lib\", the libraries named after that message are missing. For anything else check vise.log; the mod's entries start with hitman."
+      ],
+      "credits": [
+        "Vice City Hitman (Agent 67) is a project by KambleFrost . Location data comes from \"GTA VI Landmarks Data\" by gtadb.org and contributors (CC BY 4.0), via the Kerosene locations list."
+      ]
+    },
+    {
+      "id": "251644",
+      "url": "https://libertycity.net/files/gta-6/251644-better-car-selling-improved-vehicle.html",
+      "name": "Better Car Selling — Improved Vehicle Selling for GTA 6",
+      "description": "Download Better Car Selling — Improved Vehicle Selling for GTA 6 for GTA 6. Better Car Selling is a modification for GTA VI Story Mode that makes selling stolen vehicles much more convenient by removing several of the game&#039;s standard restrictions. You can now get rid of stolen cars faster, without waiting between transac...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-car-selling-uluchshennaja_1798362772_470537.webp"
+      ],
+      "notes": [
+        "Better Car Selling is a modification for GTA VI Story Mode that makes selling stolen vehicles much more convenient by removing several of the game's standard restrictions. You can now get rid of stolen cars faster, without waiting between transactions or worrying about the daily sales limit. The mod improves the selling system at Pay ’n’ Spray shops and Moses, providing a more flexible way to turn stolen vehicles into money. It is particularly useful for players who regularly steal cars, explore the city and use vehicle sales as an additional source of income.",
+        "One of the main changes is the removal of the daily vehicle sales limit at every Pay ’n’ Spray location. The waiting period between transactions is also eliminated, allowing you to sell vehicles without the usual delay at both Pay ’n’ Spray and Moses. In addition, the modification lets you sell cars stolen nearby at any Pay ’n’ Spray, so you don't have to spend extra time searching for suitable vehicles or travelling around the map.",
+        "Other features make preparing vehicles for sale easier. When you get into the driver's seat, the vehicle's tracker is automatically removed, eliminating the need to deal with it separately. The mod also allows you to start keyless vehicles without having to obtain their keys. Together, these changes streamline the entire process of stealing and selling cars, letting you focus on gameplay instead of unnecessary restrictions."
+      ],
+      "features": [
+        "No daily vehicle sales limit at Pay ’n’ Spray.",
+        "No waiting period between sales at Pay ’n’ Spray or Moses.",
+        "Sell vehicles stolen nearby at any Pay ’n’ Spray.",
+        "Automatic tracker removal when entering the driver's seat.",
+        "Start vehicles without needing their keys.",
+        "Each feature can be configured separately through the included INI file.",
+        "All features are enabled by default."
+      ],
+      "configuration": [
+        "The package includes Better car selling.ini, which allows you to enable or disable each feature independently. To turn off a particular option, simply change its value to 0. Set it to 1 to enable it again. Restart the game after changing the configuration."
+      ],
+      "installation": [
+        "Download and extract the archive.",
+        "Close the game if it is running.",
+        "Copy Better car selling.asi and Better car selling.ini into your VODKA plugins folder:",
+        "%LOCALAPPDATA%\\vodka\\plugins",
+        "If updating an existing installation, replace both previous files.",
+        "Launch GTA VI and load Story Mode. All features will be enabled automatically."
+      ],
+      "requirements": [
+        "VISE version 1.0.0 or higher.",
+        "GTA VI game build 1.0.2.1."
+      ]
+    },
+    {
+      "id": "251650",
+      "url": "https://libertycity.net/files/gta-6/251650-home-invasions-break-into-leonidas.html",
+      "name": "Home Invasions — Break into Leonida's Homes: Loot, Residents, Alarms and Police [VI Interiors]",
+      "description": "Download Home Invasions — Break into Leonida's Homes: Loot, Residents, Alarms and Police [VI Interiors] for GTA 6. Home Invasions is a GTA 6 (GTA VI) PC mod that lets you break into the homes of Leonida and rob them. It runs on top of the VI Interiors mod, which gives the houses their insides and residents, and needs VISE . Single-player only. Features Gettin...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/home-invasions-break-into-leonidas_1798365835_934953.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/home-invasions-break-into-leonidas_1798365835_549865.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/home-invasions-break-into-leonidas_1798365835_819660.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/home-invasions-break-into-leonidas_1798365835_10352.webp"
+      ],
+      "notes": [
+        "Home Invasions is a GTA 6 (GTA VI) PC mod that lets you break into the homes of Leonida and rob them. It runs on top of the VI Interiors mod, which gives the houses their insides and residents, and needs VISE . Single-player only."
+      ],
+      "features": [
+        "Getting in is the game's own : run at the door to break it open, loudly, or use the snap gun, quietly. The richest homes only give way to the snap gun.",
+        "Real loot lies on bedside tables, desks and dressers. You pick it up with the game's own button and it goes into the game's own bag: jewels in rich homes, marked bills in shady ones, drugs now and then out in the country. What a fence pays is up to the game; pawn shops only take collectibles.",
+        "Every resident is different : some run out of the house, some hide in a far room and call the police, some give up, some come at you with their fists, and a few are armed. They hear you unless you sneak and see you unless you stay out of sight. At night most are asleep.",
+        "No stars until somebody calls : a call takes seven seconds, and aiming at the caller or knocking them down stops it.",
+        "Alarms in rich and shady homes: first the box beeps, then the siren goes, then the police know.",
+        "Stand still at a door for a moment to notice who is in, whether there is an alarm box and whether the door will give.",
+        "A home you emptied stays empty for about a week of game time."
+      ],
+      "configuration": [
+        "HomeInvasions.ini next to the mod: messages, the short lines on screen (1); alarms, homes can have an alarm (1); alarm_volume, 0 to 100 (50); police, calls and alarms bring the police (1); residents, the people notice you (1); empty_for_minutes, minutes of play before an emptied home has something again (336, a week in the game)."
+      ],
+      "installation": [
+        "Install VISE and VI Interiors 0.7.1-win.11 or newer. Most homes come from its \"141 More Homes\" addition; the mod uses the ones you have.",
+        "Copy the contents of the archive's mods folder (HomeInvasions.asi, HomeInvasions.ini and the HomeInvasions folder with the alarm sounds) into your loader's mods folder.",
+        "Start the game and walk up to a house door.",
+        "This is the first version, 0.1.0. Safes, jobs, mansions and neighbours who call the police are not in it yet; the author plans them for later."
+      ],
+      "credits": [
+        "Home Invasions is a project by CrumbleCode (MIT license). The plugin is built on the ViceHook SDK (Ethan Aldrich, MIT) with the GTA VI NativeDB (CC BY 4.0). The homes, furniture and residents are the work of VI Interiors. The alarm sounds were made for this mod."
+      ]
+    },
+    {
+      "id": "251649",
+      "url": "https://libertycity.net/files/gta-6/251649-dead-line-ten-payphone-contract-hits.html",
+      "name": "Dead Line — Ten Payphone Contract Hits Across Leonida with Strict Rules [ViceHook]",
+      "description": "Download Dead Line — Ten Payphone Contract Hits Across Leonida with Strict Rules [ViceHook] for GTA 6. Dead Line is a story mod for GTA 6 (GTA VI): ten contract hits handed out by a voice on a street payphone. Each completed contract unlocks the next, and every rule is strict: break one and the hit fails, it never only costs money. It is an ASI pl...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dead-line-ten-payphone-contract-hits_1798365813_383955.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dead-line-ten-payphone-contract-hits_1798365813_424258.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dead-line-ten-payphone-contract-hits_1798365813_881855.webp"
+      ],
+      "notes": [
+        "Dead Line is a story mod for GTA 6 (GTA VI): ten contract hits handed out by a voice on a street payphone. Each completed contract unlocks the next, and every rule is strict: break one and the hit fails, it never only costs money. It is an ASI plugin for ViceHook (built against the ViceHook 0.16.0 SDK) for story mode on game build 1.0.2.1."
+      ],
+      "features": [
+        "A contract board showing the terms, and a mission HUD that tracks objectives, time left and failure reasons.",
+        "Payphones all over Leonida : all 382 payphones on the map (five prop_am_phonebox models) are built into the plugin; a bank of phones on one wall counts as one, for 327 places to answer. The nearest one rings when a contract waits, and a phone within 5 m is marked. The small yellow wall boxes are collectibles and are left alone. A missing payphone can be added by hand in the [Phones] section of the .ini.",
+        "A taken contract marks its site and routes the game's GPS there while you drive; on foot the mark is your guide.",
+        "A pager in the top left corner with a chirp: a hit going live, a payment, a scene that could not be staged.",
+        "Contract rules : no heat, no bystanders, stay on foot, no firearms, no witnesses near the kill, never spook the target, kill from N m or more, take the package from the body, leave the scene, the bodyguards live. Always enforced: the time limit, dying, switching characters, walking into a story job, losing the target and a kill that is not yours.",
+        "A failed hit stays open and can be retaken after a cooldown (FailCooldownSeconds, 30 s by default); abandoning a contract counts as a failure.",
+        "Rewards : cash on hand stops at $20,000, the rest goes to Jason's stash; a reward neither can take waits in the progress file, marked UNPAID."
+      ],
+      "controls": [
+        "ViceMenu > Plugins > Dead Line opens the board: W/S or the arrows move, Enter takes the open contract (the first press asks, the second takes), Esc closes. There is no standalone key.",
+        "On a pad: hold LB + RB, then use the d-pad, A and B. PadCombo=0 in [Keys] turns the combo off.",
+        "The classic way: walk up to a ringing payphone and stand at it for a moment to answer.",
+        "During a hit the same board is its menu, with \"Abandon the contract\" at the end of the list."
+      ],
+      "installation": [
+        "Install ViceHook .",
+        "Copy PayphoneAssassins.asi and all five WAV files into your ViceHook mods folder.",
+        "Start story mode and open Dead Line from ViceMenu or answer a ringing payphone.",
+        "Next to the plugin you will find PayphoneAssassins.ini (settings; ShowStartBanner and GameObjectiveLine are in [HUD]) and PayphoneAssassins.dat, the progress file with filled contracts, unpaid rewards, kills and failures. Back up the .dat to keep a save point. The author notes that the latest boss arrival change passed the host checks but still needs an in-game retest."
+      ],
+      "credits": [
+        "Dead Line is a project by KingofKFCJamal . The plugin uses parts of Kerosene (ACDevkit and contributors, MIT), the GPS route request from VISE (letilav0, MIT), ViceHook's model list (Ethan Aldrich, MIT) and the GTA VI NativeDB (CC BY 4.0)."
+      ]
+    },
+    {
+      "id": "251643",
+      "url": "https://libertycity.net/files/gta-6/251643-michael-de-santa-play-as-michael-in-gta.html",
+      "name": "Michael De Santa — Play as Michael in GTA 6",
+      "description": "Download Michael De Santa — Play as Michael in GTA 6 for GTA 6. This mod brings one of the main characters from GTA V into the world of GTA VI, allowing you to play as Michael De Santa instead of the default character. The familiar protagonist makes his return in the latest installment of the series. Explore ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igrajjte-za-majjkla-de-santa-v-gta-6_1798362153_174600.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igrajjte-za-majjkla-de-santa-v-gta-6_1798362153_885792.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/igrajjte-za-majjkla-de-santa-v-gta-6_1798362153_942225.webp"
+      ],
+      "notes": [
+        "This mod brings one of the main characters from GTA V into the world of GTA VI, allowing you to play as Michael De Santa instead of the default character. The familiar protagonist makes his return in the latest installment of the series. Explore Vice City, travel freely across the game world and experience the game as Michael.",
+        "Michael De Santa is a former professional bank robber who tried to leave his criminal past behind and build a peaceful life in Los Santos. However, old habits, family troubles and unexpected circumstances continually pull him back into dangerous situations. Bringing Michael into GTA VI offers a different way to experience the new game world and imagine how a character from the previous installment would fit into another city.",
+        "The mod uses the Custom Characters system, which lets you select custom characters directly in-game. Once Michael's character file has been placed in the correct folder, he will appear in the selection menu. There is no need to manually replace the game's character models or edit its main files. Simply install the required components and choose Michael through the in-game menu."
+      ],
+      "features": [
+        "Play as Michael De Santa from GTA V.",
+        "Select the character through the Custom Characters menu.",
+        "Open the menu in-game by pressing F3.",
+        "Install the character using a separate .character file.",
+        "Requires ViceHook and VicePeds.",
+        "Access the character selection menu whenever needed."
+      ],
+      "installation": [
+        "Install Vicehook и Vicepeds",
+        "Download and extract the character ZIP archive.",
+        "Locate Michael De santa.character.",
+        "Copy the file into the mods/Custom Characters folder.",
+        "Launch GTA VI.",
+        "Press F3 to open the menu.",
+        "Navigate to Custom Characters and select Michael De Santa .",
+        "Michael will then be available as your playable character."
+      ]
+    },
+    {
+      "id": "251642",
+      "url": "https://libertycity.net/files/gta-6/251642-volkswagen-golf-r-2025-replace-akane.html",
+      "name": "Volkswagen Golf R 2025 [Replace Akane]",
+      "description": "Download Volkswagen Golf R 2025 [Replace Akane] for GTA 6. The 2025 Volkswagen Golf R is the performance version of the eighth-generation Golf, combining the practicality of a five-door hatchback with the performance of a sporty all-wheel-drive car. This mod brings the vehicle into GTA VI, replacing ever...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-r-2025-replace-akane_1798362118_268979.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-r-2025-replace-akane_1798362118_625416.webp"
+      ],
+      "notes": [
+        "The 2025 Volkswagen Golf R is the performance version of the eighth-generation Golf, combining the practicality of a five-door hatchback with the performance of a sporty all-wheel-drive car. This mod brings the vehicle into GTA VI, replacing every Declasse Akane in the game world. The model features its own body and interior, along with fully functional lighting.",
+        "Model features:",
+        "Full five-door 2025 Volkswagen Golf R body.",
+        "Custom interior.",
+        "Working headlights, taillights, brake lights, indicators and reversing lights.",
+        "Front LED light bar with an illuminated Volkswagen logo.",
+        "Correct driver seating position.",
+        "Wheels and engine sound taken from the base game.",
+        "Every Declasse Akane in the city is replaced with the Golf R.",
+        "Optional upgrades:",
+        "The vehicle is installed without all-wheel drive by default. You can optionally install the separate Engine n’ Drivetrain Swaps mod to change the drivetrain and engine at an in-game workshop.",
+        "To enable all-wheel drive:",
+        "Install the separate Engine n’ Drivetrain Swaps mod.",
+        "Drive the Golf R into an in-game workshop.",
+        "Select Drive Type → All-Wheel Drive for $14,000.",
+        "To increase performance, purchase a larger engine under Engine Swap",
+        "VISE may be required for Engine n’ Drivetrain Swaps.",
+        "Requirements and compatibility:",
+        "GTA VI version 1.0.2.1.",
+        "VISE is not required for the car itself.",
+        "and tested on LARP.",
+        "VODKA compatibility has not yet been tested.",
+        "Separate files are included for mod loaders that use a cars folder."
+      ],
+      "installation": [
+        "Extract the entire ZIP archive and close the game.",
+        "Run 1 Install. If prompted, select your game folder.",
+        "Launch GTA VI.",
+        "Spawn the vehicle using the model name akane.",
+        "Uninstallation:",
+        "Run 2 Uninstall. The installer automatically creates a backup and provides one-click removal. If you use your own mod loader, refer to the included README."
+      ]
+    },
+    {
+      "id": "251641",
+      "url": "https://libertycity.net/files/gta-6/251641-pear-karaoke-synced-lyrics-for-pear.html",
+      "name": "Pear Karaoke — Synced Lyrics for Pear Music",
+      "description": "Download Pear Karaoke — Synced Lyrics for Pear Music for GTA 6. Pear Karaoke is a companion modification for Pear Music in GTA VI that displays synchronized song lyrics near the top center of the screen. Lyrics appear while listening through the Pear Music car radio or using in-game headphones. The modificati...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pear-karaoke-sinkhronizirovannye-teksty_1798362052_265333.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pear-karaoke-sinkhronizirovannye-teksty_1798362052_807474.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pear-karaoke-sinkhronizirovannye-teksty_1798362052_289488.webp"
+      ],
+      "notes": [
+        "Pear Karaoke is a companion modification for Pear Music in GTA VI that displays synchronized song lyrics near the top center of the screen. Lyrics appear while listening through the Pear Music car radio or using in-game headphones. The modification follows the current YouTube Music session in Pear Desktop, allowing you to follow song lyrics while playing. Pear Music must be installed first. This companion does not replace its radio or phone app."
+      ],
+      "features": [
+        "Displays song lyrics while driving or listening through in-game headphones.",
+        "Smooth word or syllable highlighting based on available timestamps.",
+        "Tracks with line-level timing display the entire current line.",
+        "A music symbol appears during instrumental sections.",
+        "Automatically hides lyrics when playback is paused, menus or cutscenes are opened, or Pear Music playback is no longer active.",
+        "Allows you to toggle karaoke directly through the car radio wheel.",
+        "Saves your selected setting between game sessions.",
+        "Displays a control hint directly on the radio wheel.",
+        "Checks Better Lyrics cached timing first, then uses LRCLIB when necessary.",
+        "Automatically checks for updates in the background.",
+        "Includes separate update and uninstall commands with file backups."
+      ],
+      "controls": [
+        "To enable or disable karaoke, open the car radio wheel, hold D-pad Left and press Start. Your setting is saved, so you do not need to activate the feature again every time you launch the game. Once enabled, lyrics work with both the Pear Music car radio and in-game headphones."
+      ],
+      "requirements": [
+        "Pear Music installed and working (tested with version 0.3.0).",
+        "VISE.",
+        "Pear Desktop running YouTube Music.",
+        "Windows 11 x64.",
+        "Internet connection for lyric lookup.",
+        "Before using the modification, start playing a song in Pear Desktop at least once so Windows can detect its active media session. Pear Desktop's Synced Lyrics plugin is not required.",
+        "Tested with Vodka Continued and GTA VI game build 1.0.2.1. Other launchers and game builds have not been verified."
+      ],
+      "installation": [
+        "Install Pear Music first and make sure its car radio and phone app are working correctly.",
+        "Install VISE and start Pear Desktop with YouTube Music playing.",
+        "Close the game and launcher. Locate your launcher folder, from which you run GTA VI. The plugins and scripts folders and vise_core.dll should be located directly inside it. Some setups may also contain a mods folder.",
+        "Download pear-karaoke-0.1.0-windows-x64.zip and extract it using the Windows File Explorer's Extract All option.",
+        "Copy all files and folders from the extracted archive directly into your launcher folder. Merge the plugins and scripts folders if prompted. The CMD and PS1 files must remain in the root launcher folder next to vise_core.dll. Do not place the ZIP archive or an additional enclosing folder there.",
+        "Start a song in Pear Desktop. In the game, select the Pear Music radio station in a vehicle or use your in-game headphones. Lyrics will appear when synchronized timing is available.",
+        "Updating and Uninstallation:",
+        "To update, close the game and launcher, then run Pear Karaoke Update.cmd from the launcher folder. The pear-karaoke-updater.ps1 file must be located next to it.",
+        "To uninstall, run Pear Karaoke Uninstall.cmd. The pear-karaoke-uninstall.ps1 file must be located next to it.",
+        "Both commands create backups of Pear Karaoke files and leave Pear Music installed."
+      ]
+    },
+    {
+      "id": "251640",
+      "url": "https://libertycity.net/files/gta-6/251640-better-wiper-blades.html",
+      "name": "Better Wiper Blades",
+      "description": "Download Better Wiper Blades for GTA 6. Every car drives like its wiper blades are ten years old. This fixes that. Better Wiper Blades is a small modification for GTA VI that allows you to adjust the intensity of the streaks left by windshield wipers. In the original game, these streak...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-wiper-blades-uluchshennye_1798361505_756846.webp"
+      ],
+      "notes": [
+        "Every car drives like its wiper blades are ten years old. This fixes that.",
+        "Better Wiper Blades is a small modification for GTA VI that allows you to adjust the intensity of the streaks left by windshield wipers. In the original game, these streaks can obstruct your view when driving in the rain, especially from the first-person perspective. This mod addresses the issue by introducing a dedicated adjustment slider. You can completely remove the streaks, reduce their intensity or keep the game's original settings."
+      ],
+      "features": [
+        "Streak intensity slider ranging from 0 to 100, with increments of 10.",
+        "0 means no streaks, while 100 restores the game's default setting.",
+        "Changes take effect immediately without restarting the game.",
+        "Only windshield wiper streaks are affected.",
+        "Dirt and mud on your vehicle remain unchanged.",
+        "At 100, the modification gets out of the way and allows the game to use its original effects.",
+        "No game files are modified, and no original game code is included.",
+        "How It Works:",
+        "The game uses a dedicated graphics shader to render windshield wiper streaks. The modification creates ten edited copies of this shader directly in memory and switches between them according to the selected slider value. Before using an edited copy, it checks whether the result matches the tested version. If the verification fails, the game continues using its original shader."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VODKA Continued.",
+        "Kerosene — required for the in-game adjustment slider (optional; without it, settings can be changed through the INI file).",
+        "Tested with GTA VI 1.0.2.1, VODKA Continued 1.1.2 Beta 3, Kerosene 0.15.0-alpha and a Radeon RX 9070 XT in single-player mode. Other game versions and launchers have not been tested."
+      ],
+      "installation": [
+        "Close the game.",
+        "Download BetterWiperBlades-1.0.0.zip from the Releases page.",
+        "Copy BetterWiperBlades.dll and BetterWiperBlades.ini into the mods folder.",
+        "Launch the game and lower the streak intensity. The default value is 100, which matches the original game settings."
+      ],
+      "configuration": [
+        "With Kerosene: Open the Kerosene menu, navigate to Addons → Wipers and adjust Streak Intensity . Your selected setting will be saved for the next game session.",
+        "Without Kerosene: Open BetterWiperBlades.ini using Notepad and change the required value. If the game is running, changes will take effect within one or two seconds after saving the file.",
+        "Note: VISE/ViceHook and Kerosene are not required. However, if you have Kerosene installed, the mod supports its configuration interface.",
+        "Uninstallation: Close the game and delete all files starting with BetterWiperBlades from the mods folder."
+      ]
+    },
+    {
+      "id": "251638",
+      "url": "https://libertycity.net/files/gta-6/251638-no-mission-fail-for-npc-death.html",
+      "name": "No Mission Fail for NPC Death",
+      "description": "Download No Mission Fail for NPC Death for GTA 6. Killing friendly or neutral characters involved in missions no longer causes the mission to fail. You can shoot or kill these characters, and they will actually die, but the game will not register their deaths as a reason to fail the mission. The...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-mission-fail-for-npc-death_1798361086_354873.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-mission-fail-for-npc-death_1798361086_682865.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-mission-fail-for-npc-death_1798361086_334952.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-mission-fail-for-npc-death_1798361086_41801.webp"
+      ],
+      "notes": [
+        "Killing friendly or neutral characters involved in missions no longer causes the mission to fail. You can shoot or kill these characters, and they will actually die, but the game will not register their deaths as a reason to fail the mission.",
+        "The modification also affects your partner: you can kill them without automatically getting wasted, both during missions and in free roam.",
+        "The plugin is compatible with Friendly Fire Mod and Shoot Anyone Anywhere Mod . These modifications allow you to damage characters that are normally protected by the game, while No Mission Fail for NPC Death prevents missions from failing when those characters die."
+      ],
+      "features": [
+        "Killing friendly and neutral mission characters does not cause mission failure.",
+        "Characters actually die instead of simply disappearing or becoming invulnerable.",
+        "You can kill your own partner without automatically ending the game.",
+        "Works both during missions and in free roam.",
+        "Compatible with Friendly Fire Mod and Shoot Anyone Anywhere Mod.",
+        "Important:",
+        "Enemies are still registered as dead, so objectives requiring you to eliminate everyone should work normally.",
+        "If a mission requires you to kill a character who is not normally hostile, the modification may also hide that death from the mission system. You may need to temporarily remove the plugin for that mission.",
+        "Only deaths and hits caused by the player character are hidden. Missions can still fail for other reasons, such as the player character dying.",
+        "The modification has only been tested in a few situations, so compatibility with every mission is not guaranteed.",
+        "If you encounter any issues, the author requests that you include VI-NoMissionFail.log from the mods folder when reporting them. This file is overwritten every time the game starts."
+      ],
+      "installation": [
+        "Install one or both of the following modifications: Friendly Fire Mod or Shoot Anyone Anywhere Mod.",
+        "Copy VI-NoMissionFail.asi into the same mods folder.",
+        "Launch the game."
+      ]
+    },
+    {
+      "id": "251639",
+      "url": "https://libertycity.net/files/gta-6/251639-fast-and-furious-pack-v1-0.html",
+      "name": "Fast and Furious Pack v1.0",
+      "description": "Download Fast and Furious Pack v1.0 for GTA 6. Fast and Furious Pack v1.0 is a collection of four standalone add-on vehicles for GTA VI single-player mode, inspired by the famous Fast &amp; Furious franchise. The pack includes the Toyota Supra, Mazda RX-7 VeilSide, Mitsubishi Lancer Evo and Volks...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fast-and-furious-pack-v1-0-pak_1798361157_111795.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fast-and-furious-pack-v1-0-pak_1798361157_944114.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fast-and-furious-pack-v1-0-pak_1798361157_714359.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fast-and-furious-pack-v1-0-pak_1798361157_878784.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fast-and-furious-pack-v1-0-pak_1798361157_509801.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fast-and-furious-pack-v1-0-pak_1798361157_564473.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fast-and-furious-pack-v1-0-pak_1798361157_615872.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fast-and-furious-pack-v1-0-pak_1798361157_227806.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fast-and-furious-pack-v1-0-pak_1798361157_144363.webp"
+      ],
+      "notes": [
+        "Fast and Furious Pack v1.0 is a collection of four standalone add-on vehicles for GTA VI single-player mode, inspired by the famous Fast & Furious franchise. The pack includes the Toyota Supra, Mazda RX-7 VeilSide, Mitsubishi Lancer Evo and Volkswagen Golf Mk5. All four vehicles are installed as additional cars and do not replace any of the original vehicles in the game. Each model features its own fixed colour scheme and design, which remain unchanged when using the game's standard paint options."
+      ],
+      "features": [
+        "Four standalone vehicles, each with its own individual design.",
+        "Fully detailed interiors with working dashboard instruments.",
+        "Functional headlights, taillights, brake lights and turn signals.",
+        "Working windshield wipers and windows.",
+        "Opening hood, trunk and doors.",
+        "Crash damage support.",
+        "Compatible with any suitable vehicle spawner.",
+        "Vehicle List and Spawn Codes:",
+        "Toyota Supra — andfurious",
+        "Mazda RX-7 VeilSide — tokyodrift",
+        "Mitsubishi Lancer Evo — lancer",
+        "Volkswagen Golf Mk5 — tokyodr"
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VODKA or LarpMoreBetter launcher.",
+        "s21carloader version 1.3 or newer.",
+        "Any mod menu with an add-on vehicle spawner."
+      ],
+      "installation": [
+        "Close the game and copy the mods folder from the archive into your launcher directory. Allow the folders to merge and replace files when prompted. Before starting the game, make sure s21carloader, andfurious, tokyodrift, lancer and tokyodr are enabled in the launcher's Mods tab. You can disable individual vehicles if you do not want to use them.",
+        "Compatibility with Other Vehicles by the Author:",
+        "The pack is compatible with the author's Constellation and GT-R vehicles. When using it together with the Gol G4, you must disable either golg4 or tokyodr, because s21carloader cannot load both vehicles simultaneously. If you install the Gol G4, Constellation or GT-R after this pack, copy the pack's mods folder again.",
+        "Optional Spawn Menu (Beta):",
+        "If your installed mod menu does not display the new vehicles, you can use the optional vehicle spawner. It requires VISE version 0.7.1 or newer with its Luau plugin. Copy the scripts folder from optional-spawner into your launcher directory. Once in the game, press the = key or open the FnF Cars app on your in-game phone. The activation key and phone app settings can be changed in scripts/lib/fnf_config.luau.",
+        "Troubleshooting:",
+        "If the vehicles do not appear, check mods/s21carloader/s21build_sortie.txt for errors.",
+        "If the dashboard instruments do not work, another modification may be replacing the game's data.rpf file.",
+        "Important: Before uninstalling the modification, sell the vehicle if you own it or have it stored in a garage, then save your game. Otherwise, your save file may become stuck on a black screen when loading.",
+        "Full installation, configuration, removal and troubleshooting instructions in English and Portuguese are included in README.txt."
+      ]
+    },
+    {
       "id": "251637",
       "url": "https://libertycity.net/files/gta-6/251637-dear-diary-mid-mission-saves-mission.html",
       "name": "Dear Diary — Mid-Mission Saves, Mission Replay From Any Checkpoint and an Unlimited Save Vault [Kerosene]",
