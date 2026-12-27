@@ -1,6 +1,493 @@
 {
   "rows": [
     {
+      "id": "251681",
+      "url": "https://libertycity.net/files/gta-6/251681-raw-robot-testing-tool-for-modders-1-0-2.html",
+      "name": "RAW Robot - Testing Tool for Modders 1.0.2",
+      "description": "Download RAW Robot - Testing Tool for Modders 1.0.2 for GTA 6. VI Test Robot is a testing tool for GTA 6 modders . It opens the game, puts a person in front of Jason, aims, shoots, measures the fall, takes photos and moves on to the next one, all by itself. It is designed to be used together with an AI agent...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raw-robot-testing-tool-for-modders-1-0-2_1798394512_31676.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raw-robot-testing-tool-for-modders_1798389725_56044.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raw-robot-testing-tool-for-modders_1798389725_860744.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raw-robot-testing-tool-for-modders-1-0-2_1798394512_446190.webp"
+      ],
+      "notes": [
+        "VI Test Robot is a testing tool for GTA 6 modders . It opens the game, puts a person in front of Jason, aims, shoots, measures the fall, takes photos and moves on to the next one, all by itself. It is designed to be used together with an AI agent that reads its data and helps you decide what to change next. It is the tool I build and tune RAW — Live Leak based physics with, and now you can use it for your own mod. Created by CoNDe , author of RAW for GTA 6 and Live Leak Ragdoll Redone for Red Dead Redemption 2.",
+        "VI Test Robot is free. If you find it useful and want to help me keep it growing, you can support me on Ko-fi .",
+        "─────────────────────────────────────────────────────────",
+        "CHANGELOG",
+        "V1.0.2",
+        "Fixed: some people added with O or I came out invisible when the game was slow to create them.",
+        "Fixed: on a busy PC, the camera could stay at the motel door while you were already at the test area.",
+        "V1.0.1",
+        "Changed: sessions are ready in about half the time: the robot starts the game, teleports Jason and gives him the weapons much sooner.",
+        "Changed: \"Hands up\" is now \"On the ground, begging\". The game ignored the order and people just stood there.",
+        "Fixed: people added with O and I now appear in open view, to the right of Jason, and not behind him or behind the panel.",
+        "Fixed: pressing O or I several times in a row no longer loses anyone or hides the panel.",
+        "Fixed: shots to the torso, arms and legs now show the part of the body instead of \"?\".",
+        "V1.0.0",
+        "First public release.",
+        "─────────────────────────────────────────────────────────",
+        "THE IDEA BEHIND THE ROBOT",
+        "Tuning physics by hand is slow: load the game, find someone, shoot, try to remember how the last one fell, change a number and start again. And you never get the same shot twice.",
+        "The robot repeats the same shots, in the same place, at the same distances , as many times as you want. That way you compare two versions of a mod with numbers and photos , not from memory.",
+        "It is made for ragdoll, reaction and weapon mods, but it doesn't include any mod , RAW included. It tests whatever you have installed, or the original game if you have nothing.",
+        "─────────────────────────────────────────────────────────"
+      ],
+      "features": [
+        "1. THE ROBOT TESTS",
+        "Tests on its own: 13 situations (standing, from behind, walking, running, on the ground begging, crouched in fear, fighting back...), 9 weapons, shots to the head, body or legs, from 1 to 25 metres, single shots or bursts.",
+        "Measures every fall: when the body goes limp, when the hips and the head reach the ground, when it stops moving, how far it moves and how much it bounces.",
+        "Takes photos of every fall , frame by frame, up to 15 per second. It can also press the key of your recording program.",
+        "2. YOU PLAY",
+        "Lets you play too: one key swaps between you and the robot. You can't die, there are no police and you never run out of ammo.",
+        "Your own kills count the same: while you play, the tool keeps collecting data in the background. Everyone you kill is measured, photographed and saved just like the robot's tests, with the numbers on screen.",
+        "Changes your mod's values without leaving the game: if your VISE script has lines like local WEIGHT = 0.3 , they show up in the in-game menu. Change them, shoot and compare. One key swaps between your values and the original ones.",
+        "IN BOTH",
+        "Tests a mod without installing it: choose its folder and it is only in the game while the session lasts.",
+        "Saves a report of each session: a page with the photos and the numbers, and tables for Excel.",
+        "─────────────────────────────────────────────────────────",
+        "MADE TO WORK WITH AN AI AGENT",
+        "The robot is only half of the idea. It was designed to work next to a good AI agent that supervises the data and supports the developer .",
+        "That is how I tune RAW:",
+        "The robot tests and writes down every fall as it happens: how the hips, the head, the hands and the whole body move, how long it takes and how far they go, plus the photos, frame by frame.",
+        "The agent supervises: it reads those numbers and photos while you play, compares them with the previous ones, finds what is failing and suggests the next value to try.",
+        "You decide: you play, you look at the fall and you say if it feels right. No number replaces that.",
+        "Everything is saved in formats an agent can read (JSON, CSV, text and JPG), and it can start sessions by itself. The guide has a section written for it. The tool doesn't include any AI: use the agent you prefer, as long as it can read files and look at images. You can also use the robot on your own, but it shines with an agent.",
+        "─────────────────────────────────────────────────────────",
+        "YOUR SAVES AND YOUR MODS ARE SAFE",
+        "It never plays on your save. The first time, it makes its own copy and always uses that one. Yours are not loaded or changed.",
+        "Your mods go back to how they were when the session ends. If you changed any value, it asks you whether to keep it.",
+        "If the game or the PC crashes halfway, open the robot again before playing: it puts everything back.",
+        "It doesn't modify any game file.",
+        "─────────────────────────────────────────────────────────"
+      ],
+      "installation": [
+        "You need GTA 6 1.0.2.1 on VODKA (tested with 0.9.2 , the latest version), and VISE with its scripts\\lib folder. Open the game with VODKA at least once before, with a save where you can walk around freely.",
+        "Extract the whole VI Test Robot folder wherever you want. Don't put it inside the game, VODKA or Program Files.",
+        "Open VI Test Robot.exe . Keep it next to its _internal folder. There are no paths to set: it finds VODKA by itself, wherever you installed it, and the game opens from there.",
+        "To remove it, delete that folder and %LOCALAPPDATA%\\VI Test Robot , where its copy of the save is.",
+        "─────────────────────────────────────────────────────────",
+        "HOW TO USE IT",
+        "Close the game and the VODKA launcher.",
+        "Choose what to test in the window: situations, weapons, distances and tries. Tick \"I play first\" if you want to start yourself.",
+        "Press Start . The game opens and loads by itself : you don't have to open VODKA or choose a save.",
+        "Let it finish loading. Don't touch the mouse or the keyboard yet. The robot starts the game, teleports Jason to the test area and gives him the weapons. It takes about a minute, or more on a slower PC. When its panel appears on the left of the screen, it is ready.",
+        "From there, let the robot work or do the tests yourself . While it's the robot's turn, leave the PC alone: it uses the real mouse, so the game has to be in front. Press P whenever you want to swap. In both cases the data is saved.",
+        "When the robot finishes, the game stays open: play, change something and repeat the tests.",
+        "Close the game or press Stop to end. Everything is in the Sessions folder, by date.",
+        "─────────────────────────────────────────────────────────"
+      ],
+      "controls": [
+        "P: your turn / the robot's turn.",
+        "End: menu, with the tests and your mod's values.",
+        "O: add a person, doing any of the situations you ticked.",
+        "I: add an armed soldier with a helmet and a vest.",
+        "U: original values / your values.",
+        "Delete: remove the people you added.",
+        "You can change them all in the window.",
+        "─────────────────────────────────────────────────────────",
+        "GOOD TO KNOW",
+        "It has only been tested with VODKA 0.9.2 , on my own PC, with GTA 6 1.0.2.1. It doesn't work with other runners for now.",
+        "The program is not signed, so Windows may show a warning the first time. Windows Defender finds nothing in it here. Please don't turn your antivirus off: if yours blocks it, tell me which one.",
+        "It doesn't connect to the internet.",
+        "Test_Robot_guide.txt , included in the archive, explains everything in more detail.",
+        "─────────────────────────────────────────────────────────",
+        "YOUR FEEDBACK",
+        "This tool will grow with what modders need. Tell me what you miss and what doesn't work. If something fails, send me the Data folder of that session. It includes folder paths of your PC, so have a look before sharing it in public.",
+        "─────────────────────────────────────────────────────────"
+      ],
+      "credits": [
+        "Author: CoNDe , creator of RAW — Live Leak based physics for GTA 6 and Live Leak Ragdoll Redone for Red Dead Redemption 2.",
+        "Special thanks to letilav0 for VISE, the script loader the robot runs on, and its catalogue of people, which comes from Kerosene , by ACDevkit.",
+        "Open code: VI Test Robot is free and open source (MIT License), like RAW, and the full code comes in the Source folder. Use it, copy it, change it, put it in your own tool and publish it. No need to ask. The only condition: credit CoNDe and keep the license notice with it.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251678",
+      "url": "https://libertycity.net/files/gta-6/251678-plug-drift-keitsuna-labs.html",
+      "name": "Plug & Drift! - Keitsuna Labs",
+      "description": "Download Plug & Drift! - Keitsuna Labs for GTA 6. Plug &amp; Drift! turns any car in GTA VI into a drift machine, with manual gears, a short nitro boost and a custom speedometer. It works with the game&#039;s own cars and with add-on cars. How it works: Start a drift with the handbrake (Space), or hold C...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/plug-drift-keitsuna-labs_1798386713_296328.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/plug-drift-keitsuna-labs_1798386713_207489.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/plug-drift-keitsuna-labs_1798386713_542126.webp"
+      ],
+      "notes": [
+        "Plug & Drift! turns any car in GTA VI into a drift machine, with manual gears, a short nitro boost and a custom speedometer. It works with the game's own cars and with add-on cars.",
+        "How it works: Start a drift with the handbrake (Space), or hold Control and turn at speed.",
+        "Then pick how you want to drive:",
+        "Control (Ctrl): keeps the drift going, sharpens the steering and helps balance the car.",
+        "Grip (Shift): you keep sliding, but the tyres hold firm for clean long or short corners.",
+        "Nitro (3): one short speed boost per press, then it recharges.",
+        "Gears (E / Q): 5 manual gears, each with its own speed limit.",
+        "What's included:",
+        "3 drift styles: Smooth, Easy Drift and Professional Tsuchiya.",
+        "In-game menu (F8) with sliders for torque, grip, rear bias, steering, handbrake and nitro power.",
+        "Settings saved separately for each car model.",
+        "Speedometer with a speed arc, gear, nitro bar and drift-angle bar. You can change its size and position, or turn it off if you use another one. It hides in the pause menu, map, phone and cutscenes.",
+        "All keys can be changed, in the menu or in Keitsuna.ini.",
+        "15 languages: English, Spanish, Portuguese, French, German, Italian, Japanese, Chinese (Simplified and Traditional), Korean, Russian, Polish, Turkish, Arabic and Dutch.",
+        "Requirements: GTA VI for PC with ViceHook 0.32.0 or newer ( https://github.com/0x000NULL/vicehook ). Tested on the AURA launcher with ViceHook 0.33.0. It should work wherever ViceHook runs, but I haven't tested other launchers yet. If you try one, tell me how it went."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy Keitsuna.asi into your ViceHook mods folder (on AURA: engine\\mods).",
+        "Start the game, get in a car and press F8. If you see the \"KEITSUNA\" menu, it's working.",
+        "The first run creates Keitsuna.ini next to the .asi. You can edit it with the game closed.",
+        "Uninstall: delete Keitsuna.asi (and the .ini files if you want).",
+        "Controls: F8 menu · Space handbrake · Ctrl control · Shift grip · 3 nitro · E / Q gears",
+        "Made by Keitsuna Reanbell & Claude Code. Updates on my page.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251687",
+      "url": "https://libertycity.net/files/gta-6/251687-grand-theft-auto-vi-save-game-with-39.html",
+      "name": "Grand Theft Auto VI save game with 39% progress",
+      "description": "Download Grand Theft Auto VI save game with 39% progress for GTA 6. Grand Theft Auto VI save game with 39% progress , created immediately after Jason and Lucia move to Vice City. It provides a convenient starting point for players who want to explore the main city without replaying the prologue and early missions...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sokhranenie-dlja-grand-theft-auto-vi-s_1798392952_389643.webp"
+      ],
+      "notes": [
+        "Grand Theft Auto VI save game with 39% progress , created immediately after Jason and Lucia move to Vice City. It provides a convenient starting point for players who want to explore the main city without replaying the prologue and early missions. The characters have already arrived at their new home, and the game can be continued from this stage.",
+        "The save features access to the main city, basic vehicles, weapons, and starting funds. You can explore the streets of Vice City, use the available transportation, choose your weapons, and continue developing the characters. The story is still far from complete, leaving plenty of missions and activities ahead. Overall game progress is exactly 39% .",
+        "This save is suitable for players who want to continue from the move to Vice City, progress through the story at their own pace, and discover more of the game without repeating the opening section.",
+        "Compatibility: Vodka 0.9.2."
+      ],
+      "installation": [
+        "Download and extract the archive.",
+        "Locate your version's save folder. It is usually found at C:\\\\Users\\\\YourUsername\\\\AppData\\\\Local\\\\Vodka\\\\data\\\\...\\\\saves or in the saves folder in the game root directory.",
+        "Back up your existing saves before copying any files.",
+        "Copy the files from the archive into the save folder.",
+        "Launch the game and load the save through the in-game menu."
+      ]
+    },
+    {
+      "id": "251686",
+      "url": "https://libertycity.net/files/gta-6/251686-nissan-skyline-gt-r-r34-2-fast-2-furious.html",
+      "name": "Nissan Skyline GT-R R34 – 2 Fast 2 Furious",
+      "description": "Download Nissan Skyline GT-R R34 – 2 Fast 2 Furious for GTA 6. The legendary Nissan Skyline GT-R R34 from 2 Fast 2 Furious is now available in GTA VI on PC. The car features a cinematic entrance sequence: after being called, a special 30-second animation begins, showcasing the vehicle before placing you behi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nissan-skyline-gt-r-r34-2-fast-2-furious_1798390142_33539.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nissan-skyline-gt-r-r34-2-fast-2-furious_1798390142_673048.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nissan-skyline-gt-r-r34-2-fast-2-furious_1798390142_922823.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nissan-skyline-gt-r-r34-2-fast-2-furious_1798390142_170788.webp"
+      ],
+      "notes": [
+        "The legendary Nissan Skyline GT-R R34 from 2 Fast 2 Furious is now available in GTA VI on PC. The car features a cinematic entrance sequence: after being called, a special 30-second animation begins, showcasing the vehicle before placing you behind the wheel. The mod features authentic Skyline engine sounds, a turbo whistle and a dump valve sound when you release the accelerator. It also includes a NOS purge effect with realistic smoke coming from the front fenders. The car recreates its iconic movie appearance with the silver and blue livery, a detailed 3D interior and engine model, as well as blue neon lights underneath. To make the introduction feel more cinematic, the radio is muted and traffic disappears while the animation is playing."
+      ],
+      "features": [
+        "30-second cinematic entrance animation when calling the car.",
+        "Skyline engine sound, turbo whistle and dump valve effect.",
+        "NOS purge with smoke coming from the fenders.",
+        "Iconic 2 Fast 2 Furious movie livery.",
+        "Detailed 3D interior and engine.",
+        "Blue underbody neon lights.",
+        "Radio and traffic are disabled during the entrance animation."
+      ],
+      "controls": [
+        "8 or F9 — call the Nissan Skyline.",
+        "8 during the animation — skip it.",
+        "N — NOS purge while driving.",
+        "H — headlights.",
+        "Gamepad: Circle / B — NOS purge."
+      ],
+      "requirements": [
+        "GTA VI for PC, version 1.0.2.1 — the only version tested.",
+        "VODKA.",
+        "VISE 1.1.0 or newer , with vise-luau, vise-vfs and vise-textures installed."
+      ],
+      "installation": [
+        "Before installing, make sure VODKA and VISE 1.1.0 or newer are already installed and the game launches normally.",
+        "Download the mod archive.",
+        "Close the game completely. The car is loaded only when GTA VI starts.",
+        "Open the ZIP archive and copy the mods and scripts folders into your VODKA directory, next to vodka.exe.",
+        "Accept the folder merge prompt if one appears.",
+        "Launch the game, get out of your vehicle and stand near a straight road.",
+        "Press 8 or F9 to call the Skyline. Once the animation finishes, you will be behind the wheel.",
+        "Skyline does not spawn? Close the game completely and make sure the mods and scripts folders are located directly inside your VODKA directory, not inside another nested folder. Then restart the game. If the problem persists, leave a comment with the message displayed in-game.",
+        "The car is grey or does not appear at all? Update VISE to version 1.1.0 or newer. Older versions may fail to load the textures or 3D files correctly. After updating, close the game completely and launch it again."
+      ]
+    },
+    {
+      "id": "251669",
+      "url": "https://libertycity.net/files/gta-6/251669-nfsmetervi-need-for-speed-2015-style.html",
+      "name": "NFSMeterVI - Need for Speed (2015) Style Speedometer",
+      "description": "Download NFSMeterVI - Need for Speed (2015) Style Speedometer for GTA 6. NFSMeterVI is a lightweight, standalone speedometer for GTA VI, inspired by the tachometer from *Need for Speed* (2015). The plugin appears automatically when you enter a vehicle and disappears when you exit, open the pause menu, or when the scre...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nfsmetervi-need-for-speed-2015-style_1798380980_312783.webp"
+      ],
+      "notes": [
+        "NFSMeterVI is a lightweight, standalone speedometer for GTA VI, inspired by the tachometer from *Need for Speed* (2015). The plugin appears automatically when you enter a vehicle and disappears when you exit, open the pause menu, or when the screen fades to black."
+      ],
+      "features": [
+        "Stylish, NFS (2015)-inspired HUD: a crisp tachometer scale with a dynamic RPM range, an illuminated gear indicator, and a digital speedometer with a blue glow.",
+        "Vehicle adaptation: for aircraft and helicopters, the scale displays RPM from 0 to 100%; for bicycles, it shows pedaling cadence.",
+        "Selectable units of measurement: configurable independently for land, air, and water vehicles—choose between km/h, mph, or knots.",
+        "BOOST and N₂O indicators: a boost gauge appears only when a turbocharger, supercharger, or similar forced-induction system is present. A nitrous oxide (N₂O) indicator displays current levels and active usage.",
+        "Low performance impact: the interface runs on a separate thread, and the configuration file can be modified while the game is running—changes take effect automatically within about a second.",
+        "Plugin management: supports hot-reloading and unloading via ViceHook."
+      ],
+      "configuration": [
+        "The `NFSMeterVI.ini` file allows you to enable or disable the speedometer, select units of measurement, and adjust the size, position, and transparency of the interface. Changes are applied without needing to restart the game."
+      ],
+      "requirements": [
+        "GTA VI for PC (Xbox Series build 1.0.2.1).",
+        "ViceHook version 0.28.1 or newer (tested up to version 0.33.2). Installation",
+        "Extract NFSMeterVI.asi and NFSMeterVI.ini from the archive and place both files into the ViceHook \"mods\" folder. Launch the game — the speedometer will appear automatically when you enter a vehicle.",
+        "Author: Tunnel Flyer",
+        "Version : 1.0",
+        "Intended for single-player mode. Use this mod at your own risk and be sure to back up your save files beforehand.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251682",
+      "url": "https://libertycity.net/files/gta-6/251682-ayla-speedometers-day-night-vise-only.html",
+      "name": "Ayla Speedometers - Day & Night [VISE only]",
+      "description": "Download Ayla Speedometers - Day & Night [VISE only] for GTA 6. Ayla adds 11 speedometers to GTA VI. Pick a default for everyday driving, give your favorite sports car a gauge of its own, and watch the backlighting fade in at dusk. Ayla remembers your choice for every vehicle of the same model. Features: Choo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-speedometers-day-night-vise-only_1798388177_181297.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-speedometers-day-night-vise-only_1798388177_995650.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-speedometers-day-night-vise-only_1798388177_515471.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-speedometers-day-night-vise-only_1798388177_837136.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-speedometers-day-night-vise-only_1798388177_636356.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-speedometers-day-night-vise-only_1798388177_367536.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ayla-speedometers-day-night-vise-only_1798388177_123241.webp"
+      ],
+      "notes": [
+        "Ayla adds 11 speedometers to GTA VI. Pick a default for everyday driving, give your favorite sports car a gauge of its own, and watch the backlighting fade in at dusk. Ayla remembers your choice for every vehicle of the same model."
+      ],
+      "features": [
+        "Choose from eight car gauges, including classic analog dials, a digital arc, a BMW-style display, and a retro speedometer with a trip counter.",
+        "Get dedicated gauges automatically on supported motorcycles, boats, and planes. Boat and plane gauges show speed in knots.",
+        "Preview a gauge from the driver's seat before saving it for that model.",
+        "Place the speedometer at the bottom center or bottom right of the screen and adjust its size from 60% to 160%.",
+        "Choose English, Russian, or Simplified Chinese in the menu.",
+        "Day & night:",
+        "At 6 PM in-game, the backlighting fades in over three seconds. At 6 AM, it fades out. The Retro dial lights up green, a soft red reflection moves across the Ember rim and displays, and the motorcycle screen turns green. The BMW-style gauge keeps the same look around the clock.",
+        "You can set Day starts and Night starts in 30-minute steps. Set both to the same time to keep the daytime look all day.",
+        "Which version should I download?",
+        "Clean — just the speedometer, with no extra icons.",
+        "SmoothPedals — adds two icons that light up when turn signals and smooth steering are enabled in Smooth Pedals. They show your saved settings. The arrows don't flash when you turn. Install Smooth Pedals separately to use the indicators. [SmoothPedals mod link — click]"
+      ],
+      "requirements": [
+        "VISE 0.9.10 or newer together with Kerosene. Offline story mode only."
+      ],
+      "installation": [
+        "Install VISE 0.9.10 or newer together with Kerosene.",
+        "Close the game.",
+        "Copy AylaSpeedometersDayNight.asi into the plugins folder, next to Kerosene.asi.",
+        "Start the game and enter a vehicle."
+      ],
+      "configuration": [
+        "Kerosene — F4 → Addons → Ayla Speedometers — Day & Night",
+        "VISE Menu — Extensions & Custom Menus → Ayla Speedometers — Day & Night",
+        "Tip:",
+        "Want a classic dial in most cars and a digital one in your favorite coupe? Set Default to Classic. Get in the coupe, select Digital arc under For this model, then choose Apply to model. The next time you drive any coupe of that model, the digital gauge will appear automatically.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251670",
+      "url": "https://libertycity.net/files/gta-6/251670-hank-from-madness-combat.html",
+      "name": "Hank from Madness Combat",
+      "description": "Download Hank from Madness Combat for GTA 6. Play as Hank from Madness Combat in GTA VI. He is an extra character and replaces nobody. Features: His long coat and both bandana tails move with the game&#039;s own cloth physics His red goggle lenses glow He is as tall as Jason and keeps his own pr...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hank-from-madness-combat_1798381108_460910.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hank-from-madness-combat_1798381108_152130.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hank-from-madness-combat_1798381108_787571.webp"
+      ],
+      "notes": [
+        "Play as Hank from Madness Combat in GTA VI. He is an extra character and replaces nobody."
+      ],
+      "features": [
+        "His long coat and both bandana tails move with the game's own cloth physics",
+        "His red goggle lenses glow",
+        "He is as tall as Jason and keeps his own proportions",
+        "He can come back by himself after every save, if you want",
+        "An installer, a checker and a remover are included",
+        "Required:",
+        "GTA VI 1.0.2.1 (Xbox version on PC)",
+        "VODKA 0.9.2 (not on drive G:)",
+        "ViceHook 0.20.0 (tested with VISE 0.9.1)",
+        "VicePeds mod 1.0.6",
+        "vicerpf 0.15.0 for Windows (only for installing)",
+        "Other versions may work but were not tested."
+      ],
+      "installation": [
+        "Install VODKA, ViceHook and VicePeds. In the game, F3 must open the VicePeds menu.",
+        "Back up your saves and VODKA's \"mods\" folder. Close the game and the launcher.",
+        "Unpack this archive, then unpack vicerpf into the same folder.",
+        "Run Install.cmd and answer its questions.",
+        "In the game: F3 > Custom Characters > Hank Coat.",
+        "Do not copy the character file by hand: his coat would be stiff.",
+        "Cloth not moving? Run Check.cmd. To uninstall, run Remove.cmd.",
+        "Known Limits:",
+        "In a long stride or deep crouch a bit of leg may show through the coat.",
+        "You are still Jason in cutscenes.",
+        "Swimming, vehicles and ragdoll are not fully tested."
+      ],
+      "credits": [
+        "Model: \"Madness — Hank Skel CG Rig\" by SkelStudio, published on Newgrounds",
+        "Changed for GTA VI: fitted to the game, fewer triangles, moving coat and tails, glowing lenses.",
+        "Character: Hank J. Wimbleton from Madness Combat by Krinkels",
+        "Tools: VicePeds by FrosttysBots, vicerpf and its mod loader by 0x000NULL",
+        "Licence: Creative Commons BY-NC-SA 3.0. Share and change it with credit, under the same licence. Not for sale.",
+        "The links to the original model and the licence are in LICENSE.md in the archive.",
+        "Unofficial fan work, not made or approved by SkelStudio, Krinkels, Rockstar Games or Take-Two.",
+        "Source and help: https://github.com/J0nathan550/hank-gta6",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251671",
+      "url": "https://libertycity.net/files/gta-6/251671-friendly-fire-shoothit-anyone-and.html",
+      "name": "Friendly Fire - Shoot/Hit Anyone and Functional Shootable Clubs",
+      "description": "Download Friendly Fire - Shoot/Hit Anyone and Functional Shootable Clubs for GTA 6. GTA 4 style freedom for GTA VI. Shoot anyone, punch anyone, pull a gun in the middle of the club, and deal with what happens next. Single player only. Shoot anyone and punch anyone! WARNING this mod is still in early development and may break som...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/friendly-fire-shoothit-anyone-and_1798383736_743837.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/friendly-fire-shoothit-anyone-and_1798383736_948509.webp"
+      ],
+      "notes": [
+        "GTA 4 style freedom for GTA VI. Shoot anyone, punch anyone, pull a gun in the middle of the club, and deal with what happens next. Single player only.",
+        "Shoot anyone and punch anyone!",
+        "WARNING this mod is still in early development and may break some intended missiion behaviors which is being worked on",
+        "Shoot anyone , including story characters and your partner.",
+        "Punch anyone, anywhere (new in 0.5). Fists and melee weapons now work in homes, clubs and other places that block them, and on everyone, including story characters. Jason can hit Lucia, and Lucia can hit Jason. Use the normal melee button (R, or B on a controller).",
+        "Anyone can die when you attack them. The game’s hidden « can’t be hurt » protection is removed.",
+        "Use guns anywhere , including homes and other places that block weapons. Sticky bombs go off indoors too.",
+        "Taunt and greet anywhere",
+        "Shoot up a club and the crowd reacts: The normal game never expects a shooting inside a club, so almost nobody reacts to one. Now, when you open fire, the whole room changes:",
+        "Most of the crowd runs. Guests jump up from their chairs and get away from you.",
+        "People who can’t get out take cover. Guests stuck in a booth drop down and duck right there.",
+        "The show stops. Dancers and other staff quit what they are doing. Some duck, some put their hands up.",
+        "Security can fight back.",
+        "Your bullets count. People in the club take damage and can die, and badly wounded people stay down on the floor.",
+        "The fear lasts. Guests don’t sit back down as if nothing happened, and no new guests fill the empty chairs until you leave or it has been quiet for about three minutes.(work in progress may still have some issues)",
+        "The mod starts this panic when you fire a weapon, not when you throw a punch.",
+        "Club Guards: how they work",
+        "In the normal game you can walk into a club with a rifle on your back and nobody cares. Now security does its job. and will also try to stop disturbances within the club like smashing bottles or shoving and hitting the guest. pulling out any weapon will result in finding out",
+        "The police come for you:",
+        "Shooting up a club is a crime now. The normal game doesn’t count it. With this mod you get 2 stars about 6 seconds after the first shot.",
+        "Police bullets hurt you inside. Before, they could shoot at you in a club and nothing happened.",
+        "More stars, more fight. At 2 stars many officers hold back. At 3 stars more of them attack.",
+        "The doors no longer lock you out: Normally, bars and clubs lock their doors as soon as you have stars or cause trouble.",
+        "This mod lifts that restriction at 19 places:",
+        "Get in while you are wanted. Run into a bar in the middle of a chase, shoot your way out, or come back with the police still after you.",
+        "Causing Disturbances no longer locks the bar or club doors .",
+        "Sprint inside while you are wanted. No more forced walking The change happens when you become wanted, so you can still use the clubs like normal.",
+        "No more blocked doorways. While you are wanted, scared people crouching in a doorway can’t jam the door.",
+        "Tested Places: Nine1Nine, The Vault, Jack of Hearts, The Rusty Anchor, Delights, Jacob’s Tavern Bar, Hoodwinks Bar, Top Score Sports Bar, Wild Goat Tavern, Nudist Bar, Tiki Bar, Back Paddlers Raw Bar, Beachie’s Bar, Elements Bar & Lounge, Laurie’s Cocktail Lounge, The Atoll Bar & Grill, Cornerback Sports Bar, Hookah Lounge and Rosa’s Cocktail Bar.",
+        "Good to know:",
+        "U key: turns friendly fire between Lucia and Jason off or on. and you can change the key in GTA4Rules.ini. ( requested by Scooby420",
+        "If someone important to a mission dies, the mission can fail.",
+        "If you kill your partner, the game shows « Wasted ». They can take more punches and shots than other people.",
+        "The game may still say you can’t enter while the cops are nearby. Try the door anyway.",
+        "If you use a mod menu, turn off « Never Wanted » and « Police Ignore You », or the police may not react.",
+        "After a shooting, Clubs can be empty for a while.",
+        "Still in progress:",
+        "A dancer who is killed in the middle of a dance may stay upright at the pole.",
+        "Proper security reactions to a player bringing in firearms",
+        "The crowd was tested most at Nine1Nine and Jack of Hearts, and the doors at The Rusty Anchor, Delights and The Vault. The smaller bars are not tested yet.",
+        "Also not tested yet: inside missions, and shooting Jason from a distance as Lucia.",
+        "Made for GTA VI build 1.0.2.1 with the VISE plugin loader (tested with 0.9.10). On any other build it changes nothing.",
+        "Unofficial, not made by Rockstar Games. Some bar and club positions are from map.gtadb.org (CC BY 4.0).",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251629",
+      "url": "https://libertycity.net/files/gta-6/251629-xbox-trigger-haptics-over-bluetooth-no.html",
+      "name": "Xbox Trigger Haptics over Bluetooth — No Official Receiver Needed (Throttle, Brake & Weapon Pulses)",
+      "description": "Download Xbox Trigger Haptics over Bluetooth — No Official Receiver Needed (Throttle, Brake & Weapon Pulses) for GTA 6. What this does in plain language: This is an Xbox trigger-feedback setup for GTA VI on VODKA. It is tuned so an Xbox Wireless Controller connected by ordinary Bluetooth can use Windows.Gaming.Input trigger vibration without the official Xbox Wire...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/xbox-bluetooth-impulse-triggers-vodka_1798348451_334562.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/xbox-bluetooth-impulse-triggers-vodka_1798348451_553116.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/xbox-bluetooth-impulse-triggers-vodka_1798348451_818268.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/xbox-bluetooth-impulse-triggers-vodka_1798348905_981590.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/xbox-bluetooth-impulse-triggers-vodka_1798348905_609486.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/xbox-bluetooth-impulse-triggers-vodka_1798348905_189419.webp"
+      ],
+      "notes": [
+        "What this does in plain language: This is an Xbox trigger-feedback setup for GTA VI on VODKA. It is tuned so an Xbox Wireless Controller connected by ordinary Bluetooth can use Windows.Gaming.Input trigger vibration without the official Xbox Wireless Adapter. RT throttle depth, LT braking, aim/ADS trigger noise and weapon-fire pulses are separated instead of being mixed into one vague rumble. Tested with an Xbox Wireless Controller over Bluetooth; results can vary with controller firmware, third-party batteries and other input mods.",
+        "Compatibility: VODKA (\"Vodka\") / ViceHook only. This release is built and tested for the GTA VI VODKA/ViceHook + Impulse VI environment. Other launchers, official game launchers and generic ASI loaders are not supported. The generated desktop shortcut only starts helper scripts; RtMixer.asi still requires ViceHook script, pad and native APIs.",
+        "XOX Trigger Mixer is a configurable Xbox trigger-feedback package for the GTA VI VODKA/ViceHook and Impulse VI setup. It separates throttle depth, braking, aiming and weapon-fire feedback instead of sending every left/right trigger event through one shared curve.",
+        "This is a controller-haptics and configuration tool for offline story mode only. It does not include game assets, online cheats or network bypasses. The release was tuned on an Xbox Wireless Controller connected through Bluetooth and Windows.Gaming.Input; results may vary with third-party batteries, controller firmware or other input mods.Thanks to the Impulse VI, VODKA/ViceHook and Enhanced Triggers projects. Parts of the vehicle/native lookup approach reference the open-source Enhanced Triggers project; its GPL license and notices are included in the archive. The package was assembled and tested with AI assistance.The first three screenshots are original, unedited in-game captures from the tested VODKA session: driving with the throttle mixer active, on-foot aiming, and weapon fire. The additional screenshots show the Windows controller device, a live RtMixer diagnostic log, and the RtMixer/Impulse VI INI settings. Trigger feedback is haptic and cannot be shown as a visible screen effect; the archive also includes the trigger-test source, configuration files and diagnostic logs used to verify driving, braking, aiming and weapon-priority states.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ],
+      "features": [
+        "Depth-sensitive RT throttle feedback while driving, with smoothing, a configurable response curve and a full-throttle release shape.",
+        "LT brake/aim separation: braking effects stay active while aim preload and ADS trigger noise are muted.",
+        "An in-process aim check using the game native PED::_IS_PED_AIMING, plus a short hold window for fast aim/brake switching.",
+        "Weapon-fire priority and a grace window so the accepted weapon pulse is not covered by the throttle layer.",
+        "ScrollLock runtime toggle and hot-reloadable INI settings.",
+        "A launcher wrapper, background watchdog, status tool and one-click restore script.",
+        "Trigger connectivity test source (trigger_test.c) for checking Windows.Gaming.Input outside the game; the optional prebuilt test EXE is omitted from this moderated archive."
+      ],
+      "requirements": [
+        "Windows 10/11 and an Xbox-compatible controller.",
+        "A working VODKA/ViceHook GTA VI story-mode setup.",
+        "Impulse VI installed in the VODKA mods folder. Impulse VI, VODKA, ViceHook and the game are not included in this archive."
+      ],
+      "installation": [
+        "Extract the archive.",
+        "Run 双击安装.bat.",
+        "Select your VODKA folder if the installer does not find it automatically.",
+        "Launch the game with the generated desktop shortcut.",
+        "Fully restart the game if it was running during installation.",
+        "The installer backs up impulse_vi.ini, merges the tested baseline values, deploys RtMixer.asi, and creates desktop shortcuts for starting, stopping and restoring the configuration."
+      ]
+    },
+    {
+      "id": "251633",
+      "url": "https://libertycity.net/files/gta-6/251633-vicewide-v0-4-0-ultrawide-hud-fov-mod.html",
+      "name": "ViceWide v0.4.0 - Ultrawide, HUD & FOV Mod (LMB 0.8.1 & 0.9.1)",
+      "description": "Download ViceWide v0.4.0 - Ultrawide, HUD & FOV Mod (LMB 0.8.1 & 0.9.1) for GTA 6. ViceWide is a standalone ultrawide, HUD, and camera mod for GTA VI on Larp More Better (LMB 0.8.1 &amp; 0.9.1), featuring byte-signature detection and an in-game D3D12 menu. Important for LMB 0.9.1 users: Move dxgi.dll out of your bin folder and into...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-v0-4-0-ultrawide-hud-fov-mod_1798351068_149437.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-v0-4-0-ultrawide-hud-fov-mod_1798351068_253051.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-v0-4-0-ultrawide-hud-fov-mod_1798351068_261974.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-v0-4-0-ultrawide-hud-fov-mod_1798351068_903401.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-v0-4-0-ultrawide-hud-fov-mod_1798351068_413214.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewide-v0-4-0-ultrawide-hud-fov-mod_1798351068_529123.webp"
+      ],
+      "notes": [
+        "ViceWide is a standalone ultrawide, HUD, and camera mod for GTA VI on Larp More Better (LMB 0.8.1 & 0.9.1), featuring byte-signature detection and an in-game D3D12 menu.",
+        "Important for LMB 0.9.1 users:",
+        "Move dxgi.dll out of your bin folder and into your LMB root folder (where the launcher executable lives). It will not load from bin on 0.9.1. On LMB 0.8.1 it stays in your bin folder as before.",
+        "What's New in v0.4.0:",
+        "Added LMB 0.9.1 support (LMB 0.8.1 remains fully supported).",
+        "Fixed pause map stretch on LMB 0.9.1: overrides the Series S UI override so the map, cursor ring, icons, and labels align 1:1 on ultrawide.",
+        "Fixed oversized pause-map icons below hud_scale = 0.9 (LMB 0.8.1 & 0.9.1): blips and city labels now scale off camera height instead of the scaled UI height.",
+        "Live safe zones: Safe Zone Min X / Min Y now update live on HUD/menu reopen (no restart required) and reach edge-to-edge at max (>= 0.929).",
+        "In-world prompt & action picker fix: keeps closed interaction prompts and open item pickers anchored in world space when using narrow safe zones.",
+        "Comet glow polish: smoothed edge blend to remove diagonal corner seams."
+      ],
+      "features": [
+        "Automatic ultrawide resolution & aspect ratio (auto_res = true or custom res_x / res_y)",
+        "In-game Vice City D3D12 menu (default F12, live-rebindable hotkey) with FOV, CAMERA, and HUD sections",
+        "Live sliders: Third-Person FOV, First-Person FOV, Vehicle FOV, Cutscene FOV, Vehicle Cam Height, Safe Zone Min X/Y (reopen HUD/menu)",
+        "HUD scaling: adjustable hud_scale (restart required)",
+        "Smooth camera interpolation for FOV and vehicle camera height when entering/exiting vehicles",
+        "Launch toast with live monitor resolution detection",
+        "Dynamic SDR/HDR swapchain detection"
+      ],
+      "requirements": [
+        "GTA VI on Larp More Better (LMB 0.8.1 or 0.9.1)",
+        "Install:",
+        "Extract dxgi.dll from ViceWide-v0.4.0.zip.",
+        "Place dxgi.dll in your LMB bin folder (LMB 0.8.1) or your LMB root folder (LMB 0.9.1).",
+        "Launch the game and press F12 to open the menu. vicewide.ini and vicewide.log are generated automatically.",
+        "Verified live on both LMB 0.8.1 and LMB 0.9.1 at 5120x1440 (32:9).",
+        "Source & updates: https://github.com/HukeGIT/ViceWide",
+        "MIT Licensed. Based in part on outcome/VI-Ultrawide (Copyright (c) 2026 PicaroDL). See LICENSE and THIRD_PARTY_NOTICES.md inside the archive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251677",
       "url": "https://libertycity.net/files/gta-6/251677-kiffeurs-v1-0-0-lucia-pedicure-29.html",
       "name": "Kiffeurs v1.0.0 — Lucia Pedicure, 29 Custom 3D Toe Rings & Anklets, Manicures & Companion App",
