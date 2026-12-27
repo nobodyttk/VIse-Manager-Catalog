@@ -1,6 +1,30 @@
 {
   "rows": [
     {
+      "id": "251597",
+      "url": "https://libertycity.net/files/gta-6/251597-broom-flight-0-2-3-fly-a-broomstick.html",
+      "name": "Broom Flight 0.2.3 — Fly a Broomstick over Vice City",
+      "description": "Download Broom Flight 0.2.3 — Fly a Broomstick over Vice City for GTA 6. Summon a broom and skim under the bridges of Vice City. Hold the throttle to pick up speed, nose down for a faster dive, or pull back and carry the climb through a full loop. Turns get wider at speed. Give yourself room to pull out, or a close pa...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/broom-flight-0-2-3-fly-a-broomstick_1798323098_96809.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/broom-flight-0-2-3-fly-a-broomstick_1798323098_202680.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/broom-flight-0-2-3-fly-a-broomstick_1798323098_411547.webp"
+      ],
+      "notes": [
+        "Summon a broom and skim under the bridges of Vice City. Hold the throttle to pick up speed, nose down for a faster dive, or pull back and carry the climb through a full loop. Turns get wider at speed. Give yourself room to pull out, or a close pass over traffic might end with you on the road.",
+        "First flight:",
+        "Stand on clear ground and press U or hold R3 to take off. Press it again over solid ground to land, or repeat during descent to cancel.",
+        "W or RT to accelerate, A/D or the left stick to turn.",
+        "Left Ctrl or pull back to climb. Left Shift or push forward to dive.",
+        "Release the controls to hover. Brake with S, Space or LT.",
+        "The minimap follows your settings. There’s no controls banner on takeoff. The riding pose was fitted to Lucia. A Pulsebike label may briefly appear when mounting."
+      ],
+      "installation": [
+        "Offline story mode on GTA VI 1.0.2.1 with VODKA 0.7.7 and VISE Luau 0.7.1 with pose support. Close the game and merge the plugins and scripts folders from Broom-Flight-0.2.3.zip into the folder containing vise.ini. Restart the game.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251594",
       "url": "https://libertycity.net/files/gta-6/251594-vss-vanguard-security-services-for-gta-6.html",
       "name": "VSS — Vanguard Security Services for GTA 6",
