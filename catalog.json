@@ -1,6 +1,422 @@
 {
   "rows": [
     {
+      "id": "251861",
+      "url": "https://libertycity.net/files/gta-6/251861-audi-rs5-coupe-replaces-obey-8f-drafter.html",
+      "name": "Audi RS5 Coupe (Replaces Obey 8F Drafter)",
+      "description": "Download Audi RS5 Coupe (Replaces Obey 8F Drafter) for GTA 6. This modification replaces the default Obey 8F Drafter (in-game spawn name: drafter). Supported game version: 1.0.2.1 . The Audi RS5 Coupe is a sporty two-door model from Audi, combining dynamic styling with distinctive design elements from the R...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/audi-rs5-coupe-replaces-obey-8f-drafter_1798488472_611487.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/audi-rs5-coupe-replaces-obey-8f-drafter_1798488472_122109.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/audi-rs5-coupe-replaces-obey-8f-drafter_1798488472_379797.webp"
+      ],
+      "notes": [
+        "This modification replaces the default Obey 8F Drafter (in-game spawn name: drafter). Supported game version: 1.0.2.1 .",
+        "The Audi RS5 Coupe is a sporty two-door model from Audi, combining dynamic styling with distinctive design elements from the RS lineup. This version by hazey recreates the car's exterior appearance and features carefully detailed lighting. Special attention has been given to the front and rear lights, including white-blue matrix-style daytime running lights and RS5-style tail lights with an additional third brake light."
+      ],
+      "features": [
+        "White-blue matrix-style daytime running lights.",
+        "RS5-style tail lights.",
+        "Third brake light.",
+        "Backup and uninstall files included.",
+        "Compatible with the author's other cars."
+      ],
+      "installation": [
+        "There are two installation methods. Use only one of them.",
+        "Extract the archive into a separate folder and keep it on your computer.",
+        "Close the game and launcher.",
+        "Choose one of the following methods:",
+        "Method A — Installer: Run 1 Install and select your game folder.",
+        "Method B — Hazey Car Loader: Open the loader folder, run Hazey Car Loader.cmd, select your game folder and click OFF next to the car to enable it.",
+        "Uninstallation",
+        "Close the game before uninstalling.",
+        "Method A: Run 2 Uninstall from the same folder.",
+        "Method B: Open Hazey Car Loader and click ON next to the car to disable it.",
+        "The loader is optional. It is recommended if you use the author's S65 and M5 E39 together, or if you want to enable and disable different cars from a single window."
+      ]
+    },
+    {
+      "id": "251853",
+      "url": "https://libertycity.net/files/gta-6/251853-endless-beatdown.html",
+      "name": "Endless Beatdown",
+      "description": "Download Endless Beatdown for GTA 6. Endless Beatdown removes the restrictions on melee combat in GTA VI, allowing fights to become much longer and more brutal. You can now knock an opponent to the ground and keep punching them for as long as you want. There is no need to worry abou...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/endless-beatdown_1798485628_480130.webp"
+      ],
+      "notes": [
+        "Endless Beatdown removes the restrictions on melee combat in GTA VI, allowing fights to become much longer and more brutal. You can now knock an opponent to the ground and keep punching them for as long as you want. There is no need to worry about enemies getting back up after a few hits or breaking free from your hold. The outcome of each fight depends entirely on your actions: if you show restraint, the victim will survive, but taking things too far can result in their death. Knives and machetes have received similar changes. You can now keep stabbing without any limits, including opponents who are already lying on the ground. This modification makes close combat more flexible and gives you full control over how long an attack lasts, removing the usual restrictions imposed by the game."
+      ],
+      "features": [
+        "Unlimited punching and stabbing.",
+        "Victims cannot kick you off or break free from your hold.",
+        "The first five punches leave the victim alive. Starting with the sixth punch, the victim dies once you stop attacking and stand up.",
+        "No additional key bindings required. Works with both controllers and keyboards.",
+        "Settings can be adjusted through the INI file or directly in the Kerosene menu (optional)."
+      ],
+      "requirements": [
+        "VISE or ViceHook.",
+        "Story Mode.",
+        "Game version 1.0.2.1."
+      ],
+      "installation": [
+        "You must have either VISE or ViceHook installed and working. The archive contains two separate folders for the respective loaders. Use only the folder that matches your installed loader. Do not install both versions at the same time.",
+        "VISE installation:",
+        "Close the game.",
+        "Open the VISE folder in the downloaded archive.",
+        "Copy EndlessBeatdown.asi and EndlessBeatdown.ini into the plugins folder located next to vise_core.dll.",
+        "Start the game.",
+        "ViceHook installation:",
+        "Close the game.",
+        "Open the ViceHook folder in the downloaded archive.",
+        "Copy both files into your mods folder, where ViceHook.dll is located.",
+        "Start the game.",
+        "If Kerosene is installed, you will see the message Endless Beatdown 1.0 loaded when the mod loads. Without Kerosene, no notification will appear, but the mod will still work.",
+        "Not sure which loader you have? If there is a vise_core.dll file in your game folder, use the version from the VISE folder.",
+        "Uninstallation",
+        "Close the game and delete both mod files."
+      ]
+    },
+    {
+      "id": "251849",
+      "url": "https://libertycity.net/files/gta-6/251849-ramiel-from-evangelion-work-in-progress.html",
+      "name": "Ramiel from Evangelion (Work in Progress)",
+      "description": "Download Ramiel from Evangelion (Work in Progress) for GTA 6. This mod brings one of the most recognizable Angels from the legendary anime series Neon Genesis Evangelion into the world of GTA VI — the Fifth Angel, Ramiel. This mysterious entity has a distinctive geometric shape, making it stand out from the...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ramijel-iz-evangelion-work-in-progress_1798484577_30882.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ramijel-iz-evangelion-work-in-progress_1798484577_483379.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ramijel-iz-evangelion-work-in-progress_1798484577_813677.webp"
+      ],
+      "notes": [
+        "This mod brings one of the most recognizable Angels from the legendary anime series Neon Genesis Evangelion into the world of GTA VI — the Fifth Angel, Ramiel. This mysterious entity has a distinctive geometric shape, making it stand out from the usual characters and creatures found in the game. Ramiel appears on the game map and floats above the ground, creating an unusual atmosphere and turning ordinary exploration into an unexpected encounter with a character from Japanese animation. The Angel reacts to the player's actions: if you shoot at it, Ramiel will fight back and attack the player. To make the encounter feel closer to the original anime, the mod also features audio taken from Neon Genesis Evangelion. This helps recreate the atmosphere of the series and makes the appearance of the Angel even more recognizable. The project is currently a work in progress, and the author plans to release further updates. It is an interesting addition for Evangelion fans and anyone who wants to bring unusual characters and unexpected encounters into the world of GTA VI."
+      ],
+      "installation": [
+        "Drag and drop the mod files into the scripts and mods folders of your preferred GTA VI launcher. Simply copy the archive contents into the corresponding directories. The mod has been tested with Vodka Continued ."
+      ]
+    },
+    {
+      "id": "251858",
+      "url": "https://libertycity.net/files/gta-6/251858-grand-land-lord-real-estate-business-in.html",
+      "name": "Grand Land Lord — Real Estate Business in GTA 6",
+      "description": "Download Grand Land Lord — Real Estate Business in GTA 6 for GTA 6. Now you can try your hand at property management and build your own real estate empire in Vice City. Grand Land Lord adds a dedicated app to your in-game phone, allowing you to purchase houses, evict unwanted occupants, rent out properties, and g...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grand-land-lord-biznes-po-nedvizhimosti_1798486899_590800.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grand-land-lord-biznes-po-nedvizhimosti_1798486899_21655.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grand-land-lord-biznes-po-nedvizhimosti_1798486899_151324.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grand-land-lord-biznes-po-nedvizhimosti_1798486899_647741.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grand-land-lord-biznes-po-nedvizhimosti_1798486899_410862.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grand-land-lord-biznes-po-nedvizhimosti_1798486899_709224.webp"
+      ],
+      "notes": [
+        "Now you can try your hand at property management and build your own real estate empire in Vice City. Grand Land Lord adds a dedicated app to your in-game phone, allowing you to purchase houses, evict unwanted occupants, rent out properties, and gradually increase their value through renovations. You have 16 properties to choose from, ranging from a small $9,500 trailer to a luxurious $4.24 million mansion. Every property has its own interior, which you can explore before making a purchase. You can also set a GPS route to a selected property and save your favorite homes for later.",
+        "However, buying real estate is not always straightforward. Some properties already have unwanted occupants who need to be dealt with before you can settle in. There are eight unique squatters, each with their own story, voice, and personality. Depending on the situation, you can talk to them, pay them to leave, threaten them, or simply throw them out by force. Once you own a property, you can look for tenants among 40 potential residents. Each one has their own appearance, occupation, and personality. Rent is generated every in-game day and can accumulate for up to seven days before you need to collect it. Properties can also be renovated and upgraded through three stages. The highest upgrade level can increase rental income by up to 50%. The Luxury Edition includes additional decorative details such as marble finishes, gold knobs, and even a plastic flamingo.",
+        "The modification also features interactions between Jason and Lucia through text messages. When playing as Jason, Lucia will contact you about your property deals, while playing as Lucia means Jason will send you messages instead. You can choose how to respond. Tenants can also send you messages, sometimes involving the local alligators. All owned properties appear on the game map, displaying their status and daily income. Your homes have unlocked doors, and strangers are kept out. You will not receive a wanted level for entering your own property. However, houses used in story missions are not available for purchase."
+      ],
+      "features": [
+        "Purchase 16 properties through a dedicated in-game phone app.",
+        "Explore house interiors before buying.",
+        "Eight unique squatters with their own stories, voices, and behavior.",
+        "Evict unwanted occupants by negotiating, paying, threatening, or using force.",
+        "40 potential tenants, each with an individual appearance, occupation, and personality.",
+        "Daily rental income that can accumulate for up to seven in-game days.",
+        "Three renovation stages, increasing rental income by up to 50%.",
+        "Additional decorative elements in the Luxury Edition.",
+        "Text conversations between Jason and Lucia, as well as messages from tenants.",
+        "Owned properties displayed on the map with their status and daily income.",
+        "Support for 13 interface and text languages. Voice acting is available in English only.",
+        "Additional Information",
+        "The modification uses the game's own prompts, dialogue lists, subtitles, and phone notifications. All financial transactions are processed through the in-game BuckMe account. This account has a spending limit that increases as you progress through the story, meaning the most expensive mansion is only affordable during the later stages of the game. Your properties, tenants, and rental income are stored in your save file. Loading an older save restores the property ownership and other information to the state recorded in that save.",
+        "If an encounter with a squatter ends badly, you will have to dispose of the body. You have ten minutes to do so. The body must be taken far away from the property, otherwise the police may discover it and turn your investment into a crime scene.",
+        "Known issues:",
+        "Squatters can be heard just as clearly through walls.",
+        "Short stutters may occur near some properties.",
+        "The \"Landlord\" conversation with Jason or Lucia appears at the bottom of the WhatUp chat list.",
+        "The Japanese translation has not been checked in-game, and the other translations have not been reviewed by native speakers.",
+        "Compatibility with other property mods has not been tested. For example, Vice Living may offer the same houses for sale.",
+        "If you encounter a bug, the author asks you to describe what you were doing, specify which property was involved, and attach the relevant lines containing ViceEstate from your vise.log file."
+      ],
+      "requirements": [
+        "GTA VI, version 1.0.2.1. Other versions are not supported.",
+        "VISE 1.1.0 (tested version)."
+      ],
+      "installation": [
+        "Back up your game saves before installing. This modification is currently in beta.",
+        "Close the game.",
+        "Extract the archive into your GTA VI game folder, the one containing vise.ini. Allow the scripts and mods folders to merge.",
+        "Start the game and load your save.",
+        "Open your phone and select the orange Grand Land Lord tile. You can also launch the app by pressing F1 .",
+        "Controls inside the app:",
+        "Navigate the menu — arrow keys or D-pad.",
+        "Select and go back — Enter and Backspace or A and B on a controller.",
+        "Switch tabs — Q and E or LB and RB.",
+        "Save a property to favorites — Space or X.",
+        "Move the app between the phone screen and the side of the screen — Home key or the Wallet tab.",
+        "When interacting with objects in the game world, use the game's standard interaction button.",
+        "Uninstallation",
+        "Before uninstalling, it is recommended to sell all your properties through the app and save your game. After removing the mod, your save will still load, but any properties you have not sold will be lost, and the money spent on them will not be refunded.",
+        "Then close the game and delete the following files and folders:",
+        "scripts/viceestate.luau scripts/viceestate/ scripts/lib/viceestate_*.luau scripts/icons/grandlandlord-*.png scripts/icons/mapa_*.png mods/stream/addon/vgl_en_*.zcd",
+        "The files contain the name viceestate because that was the mod's original name."
+      ]
+    },
+    {
+      "id": "251758",
+      "url": "https://libertycity.net/files/gta-6/251758-speedlimit.html",
+      "name": "SpeedLimit",
+      "description": "Download SpeedLimit for GTA 6. A simple script that helps you keep track of speed limits in the game. The concept is inspired by the &quot;Sorryofficer&quot; mod, in which police could issue fines for speeding. Since road signs are easy to miss, this script adds a HUD element—a speed li...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedlimit_1798440696_888119.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedlimit_1798440696_135674.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedlimit_1798440696_912107.webp"
+      ],
+      "notes": [
+        "A simple script that helps you keep track of speed limits in the game. The concept is inspired by the \"Sorryofficer\" mod, in which police could issue fines for speeding. Since road signs are easy to miss, this script adds a HUD element—a speed limit sign—that always displays the current limit."
+      ],
+      "features": [
+        "Displays the speed limit on-screen.",
+        "Switch between units of measurement: MPH or km/h.",
+        "\"Strict\" speed limit mode.",
+        "Support for keyboard, as well as Xbox and PlayStation gamepads.",
+        "Customizable key bindings and settings via a configuration file."
+      ],
+      "controls": [
+        "Keyboard:",
+        "CTRL + K — Toggle units of measurement (MPH / km/h).",
+        "CTRL + L — Enable or disable \"strict\" speed limit mode. In this mode, the HUD sign turns red.",
+        "Gamepad:",
+        "RB + RS — Toggle units of measurement.",
+        "RB + LS — Enable or disable \"strict\" mode.",
+        "On PlayStation controllers, the corresponding buttons are R1, R3, and L3. The script should automatically detect the connected gamepad, so manual button reconfiguration is likely unnecessary. (Note: PlayStation controller support has not been verified.)",
+        "Configuration and Saving",
+        "Your chosen unit of measurement and key bindings are saved in the following file: `scripts/.data/speedlimit.json`",
+        "If needed, you can manually change the key bindings—please exit the game before doing so. To disable a gamepad shortcut, set its value to `NONE`."
+      ],
+      "requirements": [
+        "VISE",
+        "The script has been tested on \"Vodka RDNA\" using an Xbox 360 controller.",
+        "Installation: Move the contents of the archive into the `scripts` folder of your game runner. Ultimately, the script file should be located at: your_runner/scripts/speedlimit.luau",
+        "All other files and folders must also be placed according to the structure provided in the archive.",
+        "Known characteristics:",
+        "In-game road signs are static decorative objects. Their visual appearance and the speed limits displayed on them may differ from the limits defined in the road graph used for NPC traffic. Consequently, the values ​​shown on the HUD may occasionally not match the limits actually enforced by the game.",
+        "In \"strict\" mode, the speed limit is applied abruptly. This mechanism may be refined in future versions—for instance, by adding the ability to set a custom speed limit or use cruise control.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251845",
+      "url": "https://libertycity.net/files/gta-6/251845-autograph-autograph-aviation-private.html",
+      "name": "Autograph — Autograph Aviation Private Jet Rental v1.1",
+      "description": "Download Autograph — Autograph Aviation Private Jet Rental v1.1 for GTA 6. Experience private aviation in GTA VI. Using a custom in-game phone app, you can rent or purchase private jets, access your personal hangar, and manage your flights. Features Aircraft rentals and purchases: Shamal and Nimbus are available. Custom...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/autograph-arenda-chastnykh-samoljotov_1798482852_255753.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/autograph-arenda-chastnykh-samoljotov_1798482852_380227.webp"
+      ],
+      "notes": [
+        "Experience private aviation in GTA VI. Using a custom in-game phone app, you can rent or purchase private jets, access your personal hangar, and manage your flights."
+      ],
+      "features": [
+        "Aircraft rentals and purchases: Shamal and Nimbus are available.",
+        "Customizable rentals: choose rental durations and create passenger manifests.",
+        "Airport access: automatic access through airport gates and terminals.",
+        "Tarmac security clearance: airport security clearance system.",
+        "Flight history: keeps a record of completed flights.",
+        "Persistent aircraft ownership: purchased aircraft remain available between game sessions."
+      ],
+      "requirements": [
+        "GTA VI PC Port Project",
+        "VODKA",
+        "VISE 1.1 with Luau support",
+        "Phone Kit for the in-game mobile app",
+        "An automatic installer and uninstaller are included. Single-player only."
+      ]
+    },
+    {
+      "id": "251847",
+      "url": "https://libertycity.net/files/gta-6/251847-hazey-car-loader-1-3.html",
+      "name": "Hazey Car Loader 1.3",
+      "description": "Download Hazey Car Loader 1.3 for GTA 6. Enable and disable vehicles with a single click. For PC, game version 1.0.2.1. This is only the vehicle loader. The cars themselves must be downloaded separately from the author&#039;s page. Features: ON/OFF button for each vehicle. UPDATE button for ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hazey-car-loader-1-3-zagruzchik_1798483654_470575.webp"
+      ],
+      "notes": [
+        "Enable and disable vehicles with a single click. For PC, game version 1.0.2.1.",
+        "This is only the vehicle loader. The cars themselves must be downloaded separately from the author's page."
+      ],
+      "features": [
+        "ON/OFF button for each vehicle.",
+        "UPDATE button for installing a newer version of a vehicle.",
+        "The \"Uninstall old car...\" option allows you to remove a previously installed vehicle by selecting its old folder containing the backup.",
+        "Automatically backs up original files before making changes and checks every file it modifies.",
+        "Allows you to use the Mercedes S65 and BMW M5 E39 together.",
+        "No .exe files or internet connection required. You can view the entire source code in Notepad.",
+        "Installation and usage:",
+        "Extract the loader archive.",
+        "Place the vehicle ZIP archives into the cars folder. Do not extract them.",
+        "Close the game and the launcher.",
+        "Run Hazey Car Loader.cmd and select your game folder (the one containing levels.rpf).",
+        "Click the OFF button next to the desired vehicle to enable it.",
+        "Supported vehicles:",
+        "Mercedes S65",
+        "Audi RS5",
+        "Audi RS7-R",
+        "BMW M3 CS Touring",
+        "BMW M5 E39",
+        "Porsche 911 GT3 RS",
+        "Volkswagen Golf R",
+        "Important: The loader only works with vehicles created by hazey."
+      ]
+    },
+    {
+      "id": "251844",
+      "url": "https://libertycity.net/files/gta-6/251844-virtualcockpit-version-1-0-0-digital.html",
+      "name": "VirtualCockpit++ Version 1.0.0 — Digital Dashboard & First-Person HUD",
+      "description": "Download VirtualCockpit++ Version 1.0.0 — Digital Dashboard & First-Person HUD for GTA 6. VirtualCockpit++ is a GTA VI modification that transforms your vehicle&#039;s dashboard into a fully featured digital display. The original instruments are replaced with a screen showing the GPS map, speed, engine RPM, radio, phone calls and various i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/virtualcockpit-v1-0-0-cifrovaja_1798482621_554493.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/virtualcockpit-v1-0-0-cifrovaja_1798482621_696556.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/virtualcockpit-v1-0-0-cifrovaja_1798482621_963115.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/virtualcockpit-v1-0-0-cifrovaja_1798482621_321873.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/virtualcockpit-v1-0-0-cifrovaja_1798482621_163909.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/virtualcockpit-v1-0-0-cifrovaja_1798482621_720397.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/virtualcockpit-v1-0-0-cifrovaja_1798482621_78123.webp"
+      ],
+      "notes": [
+        "VirtualCockpit++ is a GTA VI modification that transforms your vehicle's dashboard into a fully featured digital display. The original instruments are replaced with a screen showing the GPS map, speed, engine RPM, radio, phone calls and various indicators. The same display also appears at the bottom of the screen when using the external camera view. The interface adapts to the shape of each vehicle's dashboard and supports cars from 25 different brands, covering models from 2015 onwards."
+      ],
+      "features": [
+        "Compatible with vehicles from 25 brands, including models released in 2015 or later.",
+        "Digital dashboard designed to match each compatible vehicle.",
+        "Four dashboard styles: Round, Edges, Two Circles and Angular.",
+        "Control all functions using a gamepad or keyboard without leaving the road.",
+        "Map and GPS",
+        "Rotating map that follows the vehicle, displaying your route, next direction and estimated arrival time.",
+        "Four map styles: Original, Maps, 3D View and Waze.",
+        "Day and night colour schemes.",
+        "Place the map on the left, right, centre or expand it to full screen.",
+        "Supports in-game icons and 10 selectable position markers.",
+        "Radio, Music and Calls",
+        "Access all radio stations and shows directly from the digital display.",
+        "View contacts and manage phone calls without taking your phone out.",
+        "Phone call subtitles appear next to the dashboard display.",
+        "Three Driving Modes",
+        "Driving modes can be switched using the adaptive R2 trigger:",
+        "ECO — strong trigger resistance.",
+        "NORMAL — medium trigger resistance.",
+        "RACE — free trigger movement.",
+        "Vehicle performance remains unchanged. The modification only changes the feel of the R2 trigger. This feature requires a controller with adaptive triggers and the corresponding option enabled.",
+        "Additional features:",
+        "Fuel consumption, driving range and mileage displayed in ECO and NORMAL modes.",
+        "Dynamometer available in RACE mode.",
+        "Cruise control: press Square twice (X on Xbox) at speeds of 30 km/h or higher. Press twice again or use the brake to deactivate it."
+      ],
+      "installation": [
+        "Close the game and extract the ZIP archive.",
+        "Open the bin folder. It contains the plugins and scripts folders.",
+        "Copy both folders to the appropriate location for your game launcher:",
+        "VODKA: open the AppData\\\\\\\\Local\\\\\\\\VODKA folder in your Windows user directory.",
+        "VODKA RDNA (AMD): copy them into the folder where the launcher was extracted, next to vodka.exe.",
+        "LARP: copy them into the launcher's bin folder.",
+        "Victory: copy them next to victory-amd.exe, inside %LOCALAPPDATA%/VIctoryBogdy/launcher/versions, in the folder corresponding to your game version.",
+        "Aura: copy them into the engine folder, next to aura.exe.",
+        "Darner: copy them next to darner.exe.",
+        "Coroq: copy them next to vise_kelvaroq_hook.dll.",
+        "If Windows asks to merge or replace files, confirm the operation.",
+        "Launch the game.",
+        "Note: Only VODKA has been fully tested in-game. Compatibility with the other launchers is expected but has not yet been confirmed.",
+        "Required Files",
+        "Make sure the following files are present after installation:",
+        "In the plugins folder:",
+        "Virtualcockpit++.asi",
+        "virtualcockpit_carte.bin",
+        "In the scripts folder:",
+        "virtual_cockpit.luau",
+        "The virtual_cockpit_guide folder",
+        "First-Time Use",
+        "Get into a compatible vehicle and start the engine.",
+        "Hold D-pad Up and press Triangle (Y on Xbox) to open the menus. On keyboard, use Shift + C .",
+        "L1 and R1 switch between tabs, the arrow buttons navigate the options, and Cross (A on Xbox) confirms your selection.",
+        "Hold D-pad Up and press Triangle again to close the menus.",
+        "Hold D-pad Up and press R1 to switch driving modes. On keyboard, use Shift + 1, 2 or 3 .",
+        "To activate cruise control, press Square twice (X on Xbox) at speeds of 30 km/h or higher. Press twice again or use the brake to deactivate it.",
+        "Adaptive R2 Trigger",
+        "To experience the ECO and NORMAL trigger modes, enable adaptive triggers in the game settings and use a DualSense controller.",
+        "Uninstallation",
+        "Close the game and delete the installed files listed in the \"Required Files\" section from the plugins and scripts folders."
+      ]
+    },
+    {
+      "id": "251840",
+      "url": "https://libertycity.net/files/gta-6/251840-leonida-maps-public-transport.html",
+      "name": "Leonida Maps – Public Transport Navigation App",
+      "description": "Download Leonida Maps – Public Transport Navigation App for GTA 6. Leonida Maps adds a navigation app to the in-game phone, made for getting around by public transport. Set a waypoint, open the app, and compare buses, trains, coaches, walking, cycling and driving, with arrival times on the game clock.GTA VI has ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-maps-public-transport_1798480717_30579.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-maps-public-transport_1798480717_464047.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-maps-public-transport_1798480717_183827.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-maps-public-transport_1798480717_608610.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-maps-public-transport_1798480717_866340.webp"
+      ],
+      "notes": [
+        "Leonida Maps adds a navigation app to the in-game phone, made for getting around by public transport. Set a waypoint, open the app, and compare buses, trains, coaches, walking, cycling and driving, with arrival times on the game clock.GTA VI has buses, light rail, trains and coaches that really run across the map, but it is hard to know which one to take and when it comes. This app tells you, and leads you to the right platform. Best used in Vice City , which has the richest public transport in Leonida."
+      ],
+      "features": [
+        "Live arrival times , worked out from where the vehicles really are.",
+        "The whole trip : walking, waiting, riding, the fare and up to one transfer. Bus and train rides are drawn on the map as a green line.",
+        "Messages on the way : your vehicle is here, get off now, wrong line, missed stop.",
+        "Walking routes in 3D : the red line follows pavements, footbridges, stairs, station platforms and more than 450 elevators, and the app tells you which floor to choose.",
+        "Bikes and scooters : find a rental nearby, ride it to the station or from the last stop to your destination.",
+        "Your own car : drive to the station and take the train from there.",
+        "Learns your speed on foot and behind the wheel, so estimates get better as you play."
+      ],
+      "requirements": [
+        "Game build 1.0.2.1",
+        "VISE 1.0.0 ( GitHub )",
+        "Made with the Xbox Series version of the game. Other versions are untested."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the archive into the folder of your VISE runner, where scripts and plugins already are.",
+        "Start the game. Leonida Maps appears on the phone's home screen.",
+        "To uninstall, delete plugins/lmaps_gps.asi, scripts/leonida_maps.luau, the folder scripts/leonida_maps, the files scripts/lib/lmaps_*.luau and scripts/.data/leonida_maps.json.",
+        "How to use:",
+        "Put a waypoint on the map, or select \"Where to?\" in the app.",
+        "Choose a way to go on the Picks page.",
+        "Follow the line: red on foot or on the way to a station, green for the bus or train ride.",
+        "Controls: D-pad or arrow keys to move, LB / RB or Left / Right to change page, A or Enter to select, B or Backspace to close.",
+        "Known issues:",
+        "Traffic and red lights can make a bus or coach ride longer than estimated.",
+        "At Crosstown, the last stop of the Mule City Line, the app may tell you to get off too early. Wait until the train stops.",
+        "If a different line reaches your stop first, the app does not warn you until you are on it.",
+        "App text is in English only.",
+        "About the plugin:",
+        "lmaps_gps.asi draws the lines through the game's GPS and reads vehicle positions from the game's memory. It writes to memory in one place only, a flag that allows longer walking paths. The full source code is on GitHub ."
+      ],
+      "credits": [
+        "VISE, which runs the app.",
+        "Leonida Exchange by Geovannisz (MIT License): the way the phone's screen is replaced is based on it. It credits Palmshift and Phone Kit for the original findings.",
+        "vi-data by ragetools, used to extract part of the map data.",
+        "This is my first mod. Most of the code was written by Claude Code, Anthropic's AI coding tool. I came up with the idea, decided how the app should work, and tested it in the game."
+      ]
+    },
+    {
+      "id": "251764",
+      "url": "https://libertycity.net/files/gta-6/251764-custom-duffel-bags.html",
+      "name": "Custom Duffel Bags",
+      "description": "Download Custom Duffel Bags for GTA 6. Adds Accessories &gt; Bags to Jason and Lucia’s wardrobes: 17 colors plus Default, a rotating 3D preview, and separate saved choices for each protagonist. The selected style applies to newly created loot bags. English and Russian UI. Tested with VOD...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/custom-duffel-bags_1798446869_533146.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/custom-duffel-bags_1798446869_635601.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/custom-duffel-bags_1798446869_666453.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/custom-duffel-bags_1798446869_569453.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/custom-duffel-bags_1798446869_240128.webp"
+      ],
+      "notes": [
+        "Adds Accessories > Bags to Jason and Lucia’s wardrobes: 17 colors plus Default, a rotating 3D preview, and separate saved choices for each protagonist. The selected style applies to newly created loot bags. English and Russian UI.",
+        "Tested with VODKA 1.1.3 (game build 1.0.2.1). Requires VISE 0.9.10, ViceHook 0.29.2 and installed Kerosene resources. Customized Kerosene 0.15.0-alpha and DuffelCloset are included. Back up Kerosene.asi and extract the archive to the game folder; see README for details. The protagonist needs at least one standard wristwatch in the wardrobe.",
+        "Credits: ACDevkit and Kerosene contributors, letilav0 (VISE), Ethan Aldrich (ViceHook). Upstream licenses are preserved; listing permissions apply only to original additions.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251835",
       "url": "https://libertycity.net/files/gta-6/251835-raphal-glucksmann-custom-3d-character.html",
       "name": "Raphaël Glucksmann — Custom 3D Character Skin (Replaces Jason)",
