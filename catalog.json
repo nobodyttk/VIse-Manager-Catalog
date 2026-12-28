@@ -1,6 +1,527 @@
 {
   "rows": [
     {
+      "id": "251835",
+      "url": "https://libertycity.net/files/gta-6/251835-raphal-glucksmann-custom-3d-character.html",
+      "name": "Raphaël Glucksmann — Custom 3D Character Skin (Replaces Jason)",
+      "description": "Download Raphaël Glucksmann — Custom 3D Character Skin (Replaces Jason) for GTA 6. Raphaël Glucksmann — Custom 3D Character Skin (Sucralose, v1.1.0) replaces Jason&#039;s head, hair, and outfit in GTA VI PC (1.0.2.1) under Tequila Native, with an all-in-one Windows installer and instant on/off toggle. Latest Release (v1.1.0): https:...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raphal-glucksmann-custom-3d-character_1798477419_475500.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raphal-glucksmann-custom-3d-character_1798477419_338828.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raphal-glucksmann-custom-3d-character_1798477419_140191.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raphal-glucksmann-custom-3d-character_1798477419_951471.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raphal-glucksmann-custom-3d-character_1798477419_126642.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/raphal-glucksmann-custom-3d-character_1798477419_967761.webp"
+      ],
+      "notes": [
+        "Raphaël Glucksmann — Custom 3D Character Skin (Sucralose, v1.1.0) replaces Jason's head, hair, and outfit in GTA VI PC (1.0.2.1) under Tequila Native, with an all-in-one Windows installer and instant on/off toggle.",
+        "Latest Release (v1.1.0): https://github.com/t12lve/gluckose/releases/latest",
+        "GitHub Repository: https://github.com/t12lve/gluckose",
+        "Full Credits & Licenses: https://github.com/t12lve/gluckose/blob/main/CREDITS.md",
+        "ShutterSix (Captures): https://github.com/t12lve/ShutterSix",
+        "Features and Compatibility:",
+        "GTA VI PC 1.0.2.1 — Offline Story Mode only.",
+        "Tequila Native (0.8.1 bundled) + VISE (1.2.0 bundled). VODKA, Beddie, and Darner are not supported.",
+        "Windows x64, Microsoft Visual C++ 2015–2022 x64, ~7.4 GB free space on the Tequila drive.",
+        "Custom 3D head (Blender 5.3 + KeenTools FaceBuilder) + VISE Luau script (sucralose_tenue.luau) for hair and outfit. Body and animations remain Jason's.",
+        "Non-destructive installer (Sucralose-Setup-v1.1.0.exe): copies 4 local archives to Tequila\\mods\\rpf, applies a 26-byte-range patch with SHA-256 verification, never touches the game folder or saves, and never overwrites an existing Tequila or VISE install.",
+        "Instant enable/disable via Start Menu \"Sucralose\" (Tequila\\Sucralose\\Sucralose.exe) and clean Windows uninstall.",
+        "Zip archive (gluckose-skin-gta6.zip) also includes sucralose_tete_jason.glb (glTF 2.0), sucralose_tenue.luau, readme, licenses, and screenshots."
+      ],
+      "installation": [
+        "Close GTA VI and Tequila.",
+        "Run Sucralose-Setup-v1.1.0.exe (unsigned executable: SmartScreen warning possible).",
+        "Select your Tequila folder (or an empty folder for a fresh Tequila 0.8.1 + VISE 1.2.0 install) and your GTA VI 1.0.2.1 folder.",
+        "First-time Tequila install only: open tequila-launcher.exe, install official runtimes in the Runtimes tab, enable Native PC renderer, and run Prepare Shaders once (30+ min).",
+        "Launch GTA VI through Tequila.",
+        "AI Disclosure:",
+        "Screenshots: No (100% real GTA VI in-game captures and Blender 3D renders).",
+        "Mod creation: Partially (AI-assisted scripts/workflow; 3D geometry built in Blender / KeenTools FaceBuilder and integrated locally).",
+        "Credits and Licenses:",
+        "Tequila 0.8.1 (recompdev/tequila, GPL-3.0-or-later) · VISE 1.2.0 (letilav0/VISE, MIT)",
+        "ViceHook & vicerpf (Ethan Aldrich, MIT) · VicePeds (FrosttysBots, MIT)",
+        "KLVS and Z-ROX (mandatory attribution — GPL-3.0-or-later, section 7(b))",
+        "Modmee (GPL-3.0) · Kerosene (ACDevkit, MIT) · Luau (Roblox Corporation & Lua.org, PUC-Rio, MIT)",
+        "Tools: Blender 5.3, Baku, KeenTools FaceBuilder, Jasonifier, ShutterSix",
+        "Full notices: https://github.com/t12lve/gluckose/blob/main/CREDITS.md",
+        "Parody & Legal Notice:",
+        "Satirical parody, independent fan project not affiliated with Rockstar Games or Take-Two Interactive. GTA VI is a trademark of Take-Two Interactive. No game files are distributed: the installer applies a 26-byte-range patch locally to copies of your own archives in Tequila\\mods\\rpf without ever modifying the game directory or save files.",
+        "Note: the direct archive (gluckose-skin-core.zip, 4.6 MB) is for existing Tequila + VISE setups; for the full all-in-one installer bundling Tequila 0.8.1 + VISE 1.2.0 + .glb (83.9 MB), use Mirror 1 / Mirror 2 (GitHub Releases v1.1.0).",
+        "Launch Trailer (16:9):",
+        "Short (9:16):",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251778",
+      "url": "https://libertycity.net/files/gta-6/251778-vanta-radio-your-own-music-on-the-car.html",
+      "name": "VANTA Radio - Your Own Music on the Car Radio",
+      "description": "Download VANTA Radio - Your Own Music on the Car Radio for GTA 6. Drop songs in a folder and they become a real station on the GTA VI radio wheel, with its own name and picture. Made for the VODKA, Tequila and VIctory launchers. Features: Each music folder is its own station Next, previous, pause, rewind, fast ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vanta-radio-your-own-music-on-the-car_1798451734_76687.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vanta-radio-your-own-music-on-the-car_1798451734_328827.webp"
+      ],
+      "notes": [
+        "Drop songs in a folder and they become a real station on the GTA VI radio wheel, with its own name and picture. Made for the VODKA, Tequila and VIctory launchers."
+      ],
+      "features": [
+        "Each music folder is its own station",
+        "Next, previous, pause, rewind, fast forward and volume on the radio menu",
+        "Bass Boost with levels: Off, 1, 2, 3, 4 and LOUD",
+        "Song name, artist and time under the station's name",
+        "Plays in the car, outside near the car, and in headphones on foot",
+        "Muffled from outside while the car's doors are closed",
+        "VANTA Stream (experimental): a station that controls Spotify, YouTube in your browser or another music app open on the same PC. No login needed",
+        "PlayStation, Xbox and keyboard buttons",
+        "Drag-and-drop install"
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1, single player",
+        "VISE 0.9.10 or newer: https://github.com/letilav0/VISE/releases",
+        "VODKA, Tequila or VIctory. Tried on VODKA and Tequila; VIctory should work but isn't tried yet",
+        "Installation: (DRAG AND DROP)",
+        "Install VISE in your launcher if you don't have it.",
+        "Close the game and extract the ZIP.",
+        "Drag the plugins folder into your launcher's folder, the one with vodka.exe, tequila.exe or victory.exe in it. Say yes if Windows asks to merge. Don't put it in mods.",
+        "Put MP3s in plugins\\VantaRadio\\music. Without songs the station doesn't show up.",
+        "Start the game, get in a car and switch stations until VANTA Radio comes up.",
+        "Update the same way; your songs and settings stay. To remove it, delete plugins\\VantaRadio.asi."
+      ],
+      "controls": [
+        "Open the radio menu on one of your stations. PlayStation / Xbox / keyboard:",
+        "Next song: Square / X / N",
+        "Previous song: R3 / RS / J",
+        "Pause or play: Circle / B / K",
+        "Rewind and forward: L2 R2 / LT RT / [ ]",
+        "Volume: D-pad up and down / D-pad up and down / — =",
+        "Bass Boost: Triangle / Y / B",
+        "Switch app on VANTA Stream: L3 / LS / M",
+        "LOUD is really loud. Turn the volume down first if you wear headphones.",
+        "Known Issues:",
+        "Each station replaces one of the game's own while you play.",
+        "Short hitches are possible.",
+        "VANTA Stream is new. Bass Boost there needs Windows 11 or a late Windows 10. While you listen, the app shows 0 or 1% in Windows' volume mixer; it goes back when you leave the station. If the game crashes, start it once more.",
+        "MP4 and M4A are untested.",
+        "No music is included.",
+        "Support:",
+        "Questions or bugs? Ask in the VANTA Discord: https://discord.gg/rZmXXbKWd",
+        "Send your plugins\\VantaRadio\\radio.log with bug reports.",
+        "Credits: Free. Closed source. Please don't re-upload, edit or reuse it. Made by VANTA. Uses the VISE headers, dr_libs, stb_vorbis and the Barlow font; their licenses are in the ZIP.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251772",
+      "url": "https://libertycity.net/files/gta-6/251772-nearby-secrets.html",
+      "name": "Nearby Secrets",
+      "description": "Download Nearby Secrets for GTA 6. Nearby Secrets adds a contact called Lookout to your phone in GTA VI. He texts you when you&#039;re close to something the map doesn&#039;t show. It can be a collectible, drugs you can sell, a luxury watch, a gang hideout or a drug lab. He knows 1,061 plac...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nearby-secrets_1798450032_369104.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nearby-secrets_1798450032_127677.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nearby-secrets_1798450032_104463.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nearby-secrets_1798450032_901276.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nearby-secrets_1798450032_890014.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nearby-secrets_1798450032_721677.webp"
+      ],
+      "notes": [
+        "Nearby Secrets adds a contact called Lookout to your phone in GTA VI. He texts you when you're close to something the map doesn't show. It can be a collectible, drugs you can sell, a luxury watch, a gang hideout or a drug lab. He knows 1,061 places.",
+        "Most of these things have no icon, so it's easy to drive past them for the whole game. Now you can close the interactive map on your second screen, go wherever you like and find them on the way.",
+        "How it works:",
+        "Lookout sends a message when you get close, on foot or in a car.",
+        "Choose the place in the message, and a search circle appears on your map.",
+        "Look around inside the circle. If a card is locked in a safe, the message has the code.",
+        "When you've taken it, the circle goes away.",
+        "He stays quiet during missions and while you're wanted. Call him to choose what he texts about or to switch to Russian."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1 on VODKA 0.8 or newer",
+        "VISE 0.9.1 or newer"
+      ],
+      "installation": [
+        "Install or update VISE (in the VODKA launcher, Mods -> VISE).",
+        "Close the game and extract the archive into the VODKA folder, the one with vodka.exe.",
+        "Load your save. The first message comes soon after.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251765",
+      "url": "https://libertycity.net/files/gta-6/251765-stockyard-garage.html",
+      "name": "Stockyard Garage",
+      "description": "Download Stockyard Garage for GTA 6. Stockyard Garage expands the existing Stockyard workshop (Immortal Workshop on the map), bringing compatible tuning parts from 44 shop categories into one place. Customize bodywork, paint, wheels, interior and engine without visiting several shop...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/stockyard-garage_1798447774_985564.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/stockyard-garage_1798447774_636484.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/stockyard-garage_1798447774_562342.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/stockyard-garage_1798447774_676853.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/stockyard-garage_1798447774_244756.webp"
+      ],
+      "notes": [
+        "Stockyard Garage expands the existing Stockyard workshop (Immortal Workshop on the map), bringing compatible tuning parts from 44 shop categories into one place. Customize bodywork, paint, wheels, interior and engine without visiting several shops. The stock game’s Hot Rods specialty label is cosmetic; the expanded catalog is not limited to hot rods.",
+        "Tested on VODKA 1.1.3, game build 1.0.2.1, VISE 0.9.10. Install: close the game and copy plugins/Stockyard.asi into the launcher’s plugins folder. Optional: copy optional/scripts/immortal.luau into scripts with VISE Luau enabled for the localized map name, description and icon. Back up files first; README included.",
+        "Location: X -250.4, Y 1957.7. English and Russian labels; credits to the VISE contributors.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251787",
+      "url": "https://libertycity.net/files/gta-6/251787-leonida-speedoworks-1-1-for-all-cars.html",
+      "name": "Leonida Speedoworks 1.1 - For All Cars",
+      "description": "Download Leonida Speedoworks 1.1 - For All Cars for GTA 6. Leonida Speedoworks gives every vehicle in the game its own dial. No two cars share one: chrome and wood for the old cars, green digits for the eighties, glass screens for the new ones, knots for boats, and airspeed, height and heading for aircra...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-speedoworks-1-0-for-all-cars_1798453764_316318.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-speedoworks-1-0-for-all-cars_1798453764_770163.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-speedoworks-1-0-for-all-cars_1798453764_507837.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-speedoworks-1-0-for-all-cars_1798453764_781310.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-speedoworks-1-0-for-all-cars_1798453764_71929.webp"
+      ],
+      "notes": [
+        "Leonida Speedoworks gives every vehicle in the game its own dial. No two cars share one: chrome and wood for the old cars, green digits for the eighties, glass screens for the new ones, knots for boats, and airspeed, height and heading for aircraft."
+      ],
+      "features": [
+        "290 vehicles, 290 different dials, all drawn from zero for this mod",
+        "Speed, rpm with the red zone, gear and fuel",
+        "Nitro, and turbo or supercharger pressure, only on cars that have them",
+        "A boost gauge that matches the style of each dial",
+        "Lights for the handbrake, engine, headlights, siren and alarm",
+        "The dials light up at night",
+        "Hides on foot, with the phone in your hand, in cutscenes and cinematic views",
+        "Stands beside the game's button hints and moves up for messages and calls",
+        "km/h or mph, size, position and opacity in one small ini file, changes show while you play",
+        "Vehicles from other mods get a standard dial that fits",
+        "Only reads the game: nothing in it or in your save is changed, no internet"
+      ],
+      "requirements": [
+        "VISE 1.1.0 or newer",
+        "Made for game version 1.0.2.1. On other versions the dials work, but gear, nitro, turbo and temperature are missing or simpler.",
+        "Tested on Vodka Continued 1.1.3"
+      ],
+      "installation": [
+        "Copy LeonidaSpeedoworks.asi into the \"plugins\" folder of your game.",
+        "Take other speedometer mods out, or you will see both.",
+        "Start the game and get into something.",
+        "Removal: Delete LeonidaSpeedoworks.asi and LeonidaSpeedoworks.ini from \"plugins\".",
+        "Settings: Open plugins\\LeonidaSpeedoworks.ini. It is made at the first start.",
+        "Author: Wnonymoux. Thanks to letilav0 (VISE) and the authors of ViceHook and Kerosene.",
+        "Source code: https://github.com/wnonymoux-rgb/leonida-speedoworks",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251803",
+      "url": "https://libertycity.net/files/gta-6/251803-tierfang-catch-collect-wildlife-with-3d.html",
+      "name": "Tierfang – Catch & Collect Wildlife with 3D Capture Spheres",
+      "description": "Download Tierfang – Catch & Collect Wildlife with 3D Capture Spheres for GTA 6. TIERFANG – catch the wildlife of Leonida (Beta 1.2.1). Throw a high-tech capture sphere, watch it open and pull the animal in, and collect more than 280 species in your suitcase. Features: R eal 3D cyberpunk capture spheres that sit in your hand,...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tierfang-catch-collect-wildlife-with-3d_1798463151_181406.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tierfang-catch-collect-wildlife-with-3d_1798463151_927450.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tierfang-catch-collect-wildlife-with-3d_1798463151_112569.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tierfang-catch-collect-wildlife-with-3d_1798463151_48260.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tierfang-catch-collect-wildlife-with-3d_1798463151_383754.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tierfang-catch-collect-wildlife-with-3d_1798463151_986607.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tierfang-catch-collect-wildlife-with-3d_1798463151_117552.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tierfang-catch-collect-wildlife-with-3d_1798463151_536767.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tierfang-catch-collect-wildlife-with-3d_1798463151_460883.webp"
+      ],
+      "notes": [
+        "TIERFANG – catch the wildlife of Leonida (Beta 1.2.1). Throw a high-tech capture sphere, watch it open and pull the animal in, and collect more than 280 species in your suitcase."
+      ],
+      "features": [
+        "R eal 3D cyberpunk capture spheres that sit in your hand, fly, bounce and open while catching- Six sphere types with their own strengths, for example for aquatic or large, dangerous animals- Suitcase with a catch book: browse animals by class, release them or call one as a companion- Levels and skills: tracking sense, radar, trails, sonar, bait and more- Hunting book with tasks, a daily task, bestiary, combos, rare golden catches, expeditions and a training camp- Keyboard or mouse control- Interface in English, German, French and Spanish",
+        "Changing the language: The interface language automatically follows your game's language. If it's wrong: open the suitcase with O, then press T to switch the language. Animal names always stay in English."
+      ],
+      "controls": [
+        "U: draw or put away the sphere",
+        "Right mouse: aim",
+        "Left mouse: throw",
+        "O: open or close the suitcase",
+        "In the suitcase: arrows select, hold Enter to release, T changes the language, B calls a companion, R shows level and skills, Q/E picks book, camp, expedition or help",
+        "L: change sphere type (sphere in hand)",
+        "H: bait (once learned)"
+      ],
+      "requirements": [
+        "Unofficial PC version of GTA VI with VODKA",
+        "VISE 0.9.0 or newer with vise-luau and vise-vfs",
+        "Single player only"
+      ],
+      "installation": [
+        "Close the game and the VODKA launcher.",
+        "Extract the ZIP file to any folder.",
+        "Open your VODKA folder. This is the folder that contains the file vodka.exe.",
+        "Copy the three folders scripts, plugins and mods from the extracted ZIP into the VODKA folder. If Windows asks, confirm merging the folders. Other mods are kept.",
+        "Start the game, load your save and press U. If a sphere appears in your hand, everything is installed correctly.",
+        "On/off switch also works via your launcher's mod list: Tierfang.dll lists Tierfang there as its own entry with a toggle.",
+        "Good to know:",
+        "Only tested with VODKA. Whether it works with other PC versions or loaders is unknown.",
+        "Beta, tested on a single PC.",
+        "Expect bugs.",
+        "Changing the language: see the section above (open the suitcase, press T).",
+        "The mod sends nothing to the internet.",
+        "License: all rights reserved, see the included LIZENZ.txt."
+      ],
+      "credits": [
+        "VISE (script platform and 3D model tool), VODKA and Kerosene (animal model list).Spheres, scripts and sounds are self-made. Scripts and pictures were created with the help of AI tools.Unofficial fan project, not affiliated with Rockstar Games or Take-Two Interactive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251836",
+      "url": "https://libertycity.net/files/gta-6/251836-stable-relationship-slower-relationship.html",
+      "name": "Stable Relationship — slower relationship decay for Jason and Lucia",
+      "description": "Download Stable Relationship — slower relationship decay for Jason and Lucia for GTA 6. In the base game, 5 points are taken off Jason and Lucia’s relationship about every 6 game hours (roughly every 30 minutes of play), causing Hot Together to fade quickly. Stable Relationship slows this decay down to 1 point every 24 game hours, s...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/stable-relationship-zamedlenie_1798479178_755906.webp"
+      ],
+      "notes": [
+        "In the base game, 5 points are taken off Jason and Lucia’s relationship about every 6 game hours (roughly every 30 minutes of play), causing Hot Together to fade quickly. Stable Relationship slows this decay down to 1 point every 24 game hours, so you can take your time doing your own thing without losing your relationship level.",
+        "What Changes:",
+        "Decay is slowed from 5 points about every 6 game hours to 1 point every 24 game hours.",
+        "Before: about 1.5 hours of play from a full bar to losing the top level.",
+        "Now: about 30 hours of play.",
+        "What Stays the Same:",
+        "Time together still brings them closer.",
+        "Ignored calls, leaving your partner behind, and bad behavior still cost you points.",
+        "Story moments and the locked level at the end remain unchanged.",
+        "Nothing to set up and nothing shown on screen.",
+        "The game’s clock counts, so any mod that changes how fast time passes affects this as well.",
+        "After sleeping or reaching a new level, the next point can take a few game hours longer.",
+        "A small penalty that lands exactly on the full hour can be refunded by mistake.",
+        "The relationship is part of your save, so keep a backup of it."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VISE 1.2.0 or newer."
+      ],
+      "installation": [
+        "Install VISE 1.2.0 or newer.",
+        "Open the zip and copy the stable-relationship folder into VISE’s packages folder.",
+        "Start the game — nothing else is needed.",
+        "Uninstallation:",
+        "Delete the stable-relationship folder to return the game to its original pace."
+      ]
+    },
+    {
+      "id": "251837",
+      "url": "https://libertycity.net/files/gta-6/251837-no-adrenaline-effect-remove-adrenaline.html",
+      "name": "No Adrenaline Effect — Remove Adrenaline Visual Effects",
+      "description": "Download No Adrenaline Effect — Remove Adrenaline Visual Effects for GTA 6. This mod removes the unwanted visual effects that appear after using an adrenaline shot in GTA VI. No more yellow flashes, screen blur, colour distortion, shaking or film grain. Your screen stays clear throughout the game. Features Adrenaline wor...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-adrenaline-effect-otkljuchenie_1798479362_848747.webp"
+      ],
+      "notes": [
+        "This mod removes the unwanted visual effects that appear after using an adrenaline shot in GTA VI. No more yellow flashes, screen blur, colour distortion, shaking or film grain. Your screen stays clear throughout the game."
+      ],
+      "features": [
+        "Adrenaline works exactly as before: its strength, duration, animation and sound remain unchanged.",
+        "Knockout, Focus, death and drunk effects are not affected.",
+        "No game files or save files are modified.",
+        "Optional settings allow you to completely disable the yellow tint and blur, reduce their intensity by half, or keep the game's original effects."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "VISE",
+        "Tested on VODKA. For other ports, only the installation procedure has been tested."
+      ],
+      "installation": [
+        "Automatic installation:",
+        "Close the game and extract the ZIP archive.",
+        "Run No_Adrenaline_Effect-Setup.exe. The installer will automatically detect your port. If it fails, click Choose and manually select your port's EXE file.",
+        "Click INSTALL . If VISE is not installed, the installer can download it for you.",
+        "Manual installation:",
+        "Open the plugins folder inside the archive.",
+        "Copy both files into the plugins folder located next to your port's EXE file.",
+        "Make sure VISE is already installed."
+      ],
+      "configuration": [
+        "Open plugins/No_Adrenaline_Effect.ini. You can choose one of three options for the yellow tint and blur effects:",
+        "Off — completely disables the effect.",
+        "Half — reduces the intensity by half.",
+        "Game — keeps the game's original settings.",
+        "Restart the game after changing the settings.",
+        "Uninstallation",
+        "To remove the mod, click Remove in the installer or manually delete the two installed files from the plugins folder.",
+        "Note: The installer is not digitally signed, so Windows may display a warning when you launch it."
+      ]
+    },
+    {
+      "id": "251830",
+      "url": "https://libertycity.net/files/gta-6/251830-extended-radios-add-your-own-music-to.html",
+      "name": "Extended Radios – Add Your Own Music to GTA 6 Radio Stations",
+      "description": "Download Extended Radios – Add Your Own Music to GTA 6 Radio Stations for GTA 6. Extended Radios lets you add your own music to GTA VI&#039;s existing radio stations and clubs. Enjoy your favourite tracks through the game&#039;s native radio system without an internet connection, streaming services or a desktop music player running in ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extended-radios-rasshirenie_1798476395_124871.webp"
+      ],
+      "notes": [
+        "Extended Radios lets you add your own music to GTA VI's existing radio stations and clubs. Enjoy your favourite tracks through the game's native radio system without an internet connection, streaming services or a desktop music player running in the background. Custom songs play everywhere the game uses radio, including your own vehicles, NPC vehicles, world speakers, bars and clubs. The mod preserves the game's original playback system, track durations, artist names, song scheduling and beat/mood markers, allowing NPCs to react to the music and dance.",
+        "A dedicated Windows Builder application is used to convert your local audio files into a format compatible with the game's radio stations. Once processed, your tracks join the regular rotation of selected stations alongside the original songs. The mod does not create a separate virtual radio station, stream audio over the internet or require a browser or music application running in the background.",
+        "Main Features:",
+        "Add your own songs to existing radio stations and music venues.",
+        "Native GTA VI audio playback using the AWC format.",
+        "Works in player vehicles, NPC vehicles, through world speakers and in venues.",
+        "Custom songs are integrated into the standard radio station rotation.",
+        "Uses native game music records, artist names and track durations.",
+        "Supports beat sections and mood markers that NPCs can react to.",
+        "Fully offline operation with no internet connection required.",
+        "Original radio station branding, names, logos and stock songs remain unchanged.",
+        "How It Works:",
+        "Uses Existing Radio Stations. Custom songs are added to the rotation of existing stations. Each station keeps its original name, logo, radio wheel entry and stock songs.",
+        "Shared Songs Across Multiple Stations. The same track can be assigned to several stations, including bars and clubs. Only one native song record and one AWC file are created, with every assigned station referencing the same slot.",
+        "Native Playback. The game decodes and plays custom music just like its original songs. The mod does not use audio streaming or audio capture.",
+        "Native Timing and Labels. Track duration, song boundaries, next-track scheduling, titles and artist names are handled by the game's own radio system.",
+        "Native Beat and Mood Markers. Each song contains information about beat sections, mood, intro and outro markers. The game's beat and mood systems use this data, preserving NPC reactions, including dancing.",
+        "World Radio Support. Custom music is available through the same radio stations and music pools used by vehicles, NPC drivers, world speakers and venue stations.",
+        "No Game Archive Modifications. Original music and game text data remain untouched. To restore the original radio system, simply remove the plugin files.",
+        "Builder Application: The package includes a dedicated Windows application that converts your own music files into a format compatible with GTA VI's radio system."
+      ]
+    },
+    {
+      "id": "251815",
+      "url": "https://libertycity.net/files/gta-6/251815-grotti-carbonizzare-steering-wheel.html",
+      "name": "Grotti Carbonizzare Steering Wheel Overhaul",
+      "description": "Download Grotti Carbonizzare Steering Wheel Overhaul for GTA 6. Replaces the Grotti Carbonizzare steering wheel in GTA VI with a detailed Portofino V8 steering wheel, complete with embedded PBR textures (BC1 diffuse / BC5 normal / specular) across both HI and MID LODs. Installation: If you do NOT have LNcarLo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grotti-carbonizzare-steering-wheel_1798471188_720674.webp"
+      ],
+      "notes": [
+        "Replaces the Grotti Carbonizzare steering wheel in GTA VI with a detailed Portofino V8 steering wheel, complete with embedded PBR textures (BC1 diffuse / BC5 normal / specular) across both HI and MID LODs."
+      ],
+      "installation": [
+        "If you do NOT have LNcarLoader installed yet: Copy the \"mods\" folder from \"Optional_LNcarLoader_v1.0.1\" into your mods directory (so you have modsLNcarLoaderLNbuild.exe).",
+        "Install this mod: Copy the \"mods\" folder from the root of this archive into your mods directory.",
+        "Enjoy!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Only after receiving the author's permission Is it allowed to edit or update the file and upload its updated versions separately? Allowed without additional conditions. Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed without additional conditions. Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251834",
+      "url": "https://libertycity.net/files/gta-6/251834-snake-phone-app.html",
+      "name": "Snake — Phone App",
+      "description": "Download Snake — Phone App for GTA 6. A classic Snake game as a phone app for VISE (GTA VI 1.0.2.1). Compatible with all installation methods and ports supported by VISE. The game appears on the iFruit home screen as a regular app. Pressing its icon opens a cloned stock app screen, w...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/zmejjka-prilozhenie-dlja-telefona_1798477123_962254.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/zmejjka-prilozhenie-dlja-telefona_1798477123_942205.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/zmejjka-prilozhenie-dlja-telefona_1798477123_74268.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/zmejjka-prilozhenie-dlja-telefona_1798477123_759561.webp"
+      ],
+      "notes": [
+        "A classic Snake game as a phone app for VISE (GTA VI 1.0.2.1). Compatible with all installation methods and ports supported by VISE. The game appears on the iFruit home screen as a regular app. Pressing its icon opens a cloned stock app screen, which the mod takes control of. The game itself is rendered directly on the phone held in the player's hand (690×1206 render target), never as a separate screen overlay."
+      ],
+      "installation": [
+        "Extract the archive and merge its scripts folder into the scripts folder in your game directory. Overwrite files when prompted.",
+        "Archive contents:",
+        "scripts\\serpent.luau — main game script.",
+        "scripts\\lib\\phone_clone_pool.luau — shared stock-screen allocator.",
+        "scripts\\lib\\phone_glyphs.luau — font metrics for the rendered text.",
+        "scripts\\media\\serpent.png — app icon.",
+        "scripts\\media\\serpent_*.png — game board, snake head, apple and visual effect images.",
+        "scripts\\media\\phone_glyphs.png — font atlas image.",
+        "scripts\\media\\phone_px.png — 8×8 pixel sprite.",
+        "banner.png — project banner.",
+        "portwatch-verify-tibxhjgkx6z2",
+        "No other files are required. Restart the game or hot-reload by editing the script, then open the phone.",
+        "More Tiles — Additional Plugin",
+        "Installing More App Slots is recommended if you use many phone apps.",
+        "Place vise-more-tiles.asi in the plugins folder, then restart the game. The plugin increases the core registry capacity from 32 to 64 tiles and removes stock-clone collisions. Snake works both with and without this plugin."
+      ],
+      "controls": [
+        "Arrows / D-pad — steer the snake. The first press starts the game.",
+        "A / ENTER — start the game or retry after a game over.",
+        "B / BACKSPACE — close the app. Closing the phone pauses the game.",
+        "Eat apples to grow longer. Hitting a wall or your own tail ends the run. Your best score is saved in vise.storage under the best key. Clone selections are not persisted.",
+        "Game Modes and Settings",
+        "There are 15 individual game modes:",
+        "Classic",
+        "Borderless",
+        "Wall",
+        "Portal",
+        "Cheese",
+        "Twin",
+        "Winged",
+        "YinYang",
+        "Key",
+        "Sokoban",
+        "Poison",
+        "Minesweeper",
+        "Statue",
+        "Light",
+        "Shield",
+        "There are also mixed Blender presets that combine multiple modes: Dark Portals, Wrap Walls, Glass Cannon and Chaos.",
+        "Additional settings:",
+        "Apples per run: 1 / 3 / 5.",
+        "Speed: Slow / Normal / Fast.",
+        "Board size: 13×13 / 17×17 / 21×21.",
+        "Every new session starts with the default settings: Classic mode, 1 apple, Normal speed and Normal board. Selected modes and settings are not saved after leaving the app. You can change them through the menu or pause menu.",
+        "How It Works",
+        "App tile: a free stock app screen is cloned and allocated through phone_clone_pool. All apps share a FIFO queue. The clone appears on the next grid fill and persists across subsequent phone openings. Existing live tiles are adopted during hot reload. Claims are session-only and are never saved.",
+        "Opening and closing: events are detected on the same game tick through the phone's UIEVENTS channel. ACTION_OPEN, ACTION_CLOSE and ACTION_BACK are intercepted before the stock screen is built. The screen_state is also used to confirm focus.",
+        "Game display: the image is drawn directly by the script using sprites and its own font atlas, then rendered into a render target linked to the phone entity. While the game is open, phone navigation is disabled every tick and input messages are removed from the queue, keeping the underlying stock screen inactive. When the phone is closed, its previous render target is restored and the game's render target is released.",
+        "App name: the tile label comes from registration. The stock screen's label hash is overridden with Serpent when the tile is claimed, before the phone is ever opened. This ensures the correct name is displayed from the very first launch.",
+        "Important: when editing the game logic, do not modify the queue, launch detection, render-target, input or back-handling blocks. These are the proven multi-app-safe and reopen-safe components. Only change the snake gameplay, board, drawing, text and menu code.",
+        "Validation and Testing",
+        "To validate the script, run:",
+        "python tools\\vise-manage.py validate scripts\\serpent.luau",
+        "In-game, check that vise.log contains the following messages:",
+        "[stock-pool] serpent: tile … cloned from stock … [Serpent] opened via event open allocated RT … handset linked to Serpent RT …",
+        "Start a game, close the phone mid-run (the game should pause), then reopen it and resume. After losing, check that retry works. Close and reopen the phone again, then press the app tile once more. Every cycle should behave consistently."
+      ]
+    },
+    {
+      "id": "251814",
+      "url": "https://libertycity.net/files/gta-6/251814-driveable-trains.html",
+      "name": "Driveable Trains",
+      "description": "Download Driveable Trains for GTA 6. Allows Players to Freely Drive the Grand Theft Auto VI Trains, such as Freight Trains, Passenger Trains, Metro, etc. Features: Speed Up, Brake, Emergency Brake, Reverse, Horn. Configurable Settings in the .ini VISE or ViceHook is required (Not bo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driveable-trains_1798469622_964018.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driveable-trains_1798469622_345972.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driveable-trains_1798469622_757946.webp"
+      ],
+      "notes": [
+        "Allows Players to Freely Drive the Grand Theft Auto VI Trains, such as Freight Trains, Passenger Trains, Metro, etc."
+      ],
+      "features": [
+        "Speed Up, Brake, Emergency Brake, Reverse, Horn.",
+        "Configurable Settings in the .ini",
+        "VISE or ViceHook is required (Not both at once)",
+        "Enjoy!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251826",
+      "url": "https://libertycity.net/files/gta-6/251826-longerburnout-longer-lasting-and.html",
+      "name": "LongerBurnOut — longer-lasting and thicker burnout smoke",
+      "description": "Download LongerBurnOut — longer-lasting and thicker burnout smoke for GTA 6. In the base game, most puffs of burnout smoke disappear after half a second to two seconds. With this mod they stay 3 times longer, with more and larger puffs. It still uses the game’s own smoke, so it looks and moves the way it always did. Key F...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/longerburnout-bolee-dolgijj-i-gustojj_1798475034_462290.webp"
+      ],
+      "notes": [
+        "In the base game, most puffs of burnout smoke disappear after half a second to two seconds. With this mod they stay 3 times longer, with more and larger puffs. It still uses the game’s own smoke, so it looks and moves the way it always did.",
+        "Key Features:",
+        "Longer: smoke stays 3 times longer (configurable up to 10 times).",
+        "Thicker: 1.5 times as many puffs, and each one is a quarter bigger (configurable up to 4 times as many).",
+        "Works on both cars and bikes.",
+        "No menu, no keys, and no script hook required — it works on its own.",
+        "Settings (mods\\LongerBurnoutSmoke.ini, editable in Notepad even while playing — changes apply a few seconds after saving):",
+        "On — 1 is on, 0 restores the game’s own smoke.",
+        "Longer — 1 to 10 (default 3).",
+        "Thicker — 1 to 4 (default 1.5).",
+        "Only burnouts change — drift and skid smoke remain as they are.",
+        "Original game files are not modified.",
+        "If the game slows down in the smoke, lower the Thicker value first."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1, single-player.",
+        "A mod loader that loads .dll files from a mods folder."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the mods folder from the zip into your game folder.",
+        "Start the game and do a burnout.",
+        "Uninstallation:",
+        "Close the game and delete LongerBurnoutSmoke.dll, LongerBurnoutSmoke.ini, and LongerBurnoutSmoke.log from the mods folder."
+      ]
+    },
+    {
       "id": "251821",
       "url": "https://libertycity.net/files/gta-6/251821-invasion-extraterrestre-chapitre-3.html",
       "name": "Invasion extraterrestre – Chapitre 3 : L’Enlèvement — alien invasion (Chapter 3: The Abduction)",
