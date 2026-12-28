@@ -1,6 +1,192 @@
 {
   "rows": [
     {
+      "id": "251821",
+      "url": "https://libertycity.net/files/gta-6/251821-invasion-extraterrestre-chapitre-3.html",
+      "name": "Invasion extraterrestre – Chapitre 3 : L’Enlèvement — alien invasion (Chapter 3: The Abduction)",
+      "description": "Download Invasion extraterrestre – Chapitre 3 : L’Enlèvement — alien invasion (Chapter 3: The Abduction) for GTA 6. The sequel to «Alien Invasion» and «The Hunt» by kiki for GTA VI. Tonight the mothership came for you — wake up on their operating table and get out alive. Chapters 1 and 2 are included in this download so you can play all three. Key Features: A ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/invasion-extraterrestre-chapitre-3_1798473003_8503.webp"
+      ],
+      "notes": [
+        "The sequel to «Alien Invasion» and «The Hunt» by kiki for GTA VI. Tonight the mothership came for you — wake up on their operating table and get out alive. Chapters 1 and 2 are included in this download so you can play all three.",
+        "Key Features:",
+        "A night cutscene featuring the mothership arriving over the city and the abduction.",
+        "Explore the inside of the ship: maze, laboratory, and alien city.",
+        "Puzzles to solve to move forward.",
+        "A laser pistol and new creatures.",
+        "The fight with the queen and the theft of the cube.",
+        "An escape at the controls of a ship through the debris all the way to Earth.",
+        "An ending to be continued in Chapter 4.",
+        "Menu and subtitles in French and English.",
+        "Chapters 1 and 2 are included in the download so you can play all three.",
+        "Warning: contains violent and scary scenes."
+      ],
+      "controls": [
+        "F8 — open the menu, choose Chapter 3, and start it.",
+        "Enter or Space — skip a cutscene.",
+        "Movement keys — walk and fly the ship (other keys are shown on screen when needed).",
+        "F8, then «Stop chapter 3» — stop everything and return to where you were."
+      ],
+      "requirements": [
+        "VODKA.",
+        "VISE 1.1.0 or newer (vise-luau, vise-vfs, vise-textures).",
+        "KIKI MENU (free mod by kiki).",
+        "Tested with Lucia on GTA VI version 1.0.2.1."
+      ],
+      "installation": [
+        "Install VISE 1.1.0 or newer, then install KIKI MENU.",
+        "Close the game completely.",
+        "Copy the mods and scripts folders into your VODKA folder (if you already have Chapter 1 or 2 installed, accept to replace the files).",
+        "Restart the game.",
+        "Go outside on foot, press F8, choose Chapter 3, and start it."
+      ]
+    },
+    {
+      "id": "251729",
+      "url": "https://libertycity.net/files/gta-6/251729-club-perks-darner-edition.html",
+      "name": "Club Perks — Darner Edition",
+      "description": "Download Club Perks — Darner Edition for GTA 6. This is an unofficial, independently compiled fork of larp-club-perks v1.0.0 , originally created by amirhanbarabanov . I am not the original author. The Darner compatibility patch adds persistent diagnostic logging for the native loader while re...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/club-perks-darner-edition_1798410790_708368.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/club-perks-darner-edition_1798410790_846182.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/club-perks-darner-edition_1798410790_815527.webp"
+      ],
+      "notes": [
+        "This is an unofficial, independently compiled fork of larp-club-perks v1.0.0 , originally created by amirhanbarabanov . I am not the original author. The Darner compatibility patch adds persistent diagnostic logging for the native loader while retaining the original offline Story Mode mod logic.",
+        "Membership benefits",
+        "The original membership benefits include:",
+        "'90 Annis Venturas BLVD Elegy: a custom widebody sports car.",
+        "Crosstown District Garage: a single-car garage with a weapon locker and fence, starting in Chapter 3.",
+        "+10% vehicle sale value.",
+        "10% discounts at participating weapon, clothing, hair, tattoo and vehicle modification shops.",
+        "Scooter Bros Premium: upgraded vehicle care services.",
+        "RydeMe Membership: premium rideshare access.",
+        "Free scooter and bike rentals and Leonida public transit perks.",
+        "Some rewards are gated by story progression. Not all benefits have been individually tested with this build.",
+        "Tested with Darner",
+        "The native DLL loaded successfully, with 7/7 diagnostic hooks installed. The vehicle sale menu displayed $2,365 instead of $2,150, and a clothing item displayed $23 instead of $26. A separate shop test confirmed that disabling the membership setting restored the original price. The two gameplay screenshots are genuine captures; the first image is clearly labeled, AI-generated promotional cover artwork, not a gameplay screenshot."
+      ],
+      "installation": [
+        "Close the game and Darner.",
+        "Extract the archive and place club_perks.dll in Darner's native mods directory. Remove any older copy of the same plugin.",
+        "Launch the game normally through Darner in Native mode.",
+        "Open Settings → Account. If TITLE+ shows ON, the game is reporting the enabled membership state.",
+        "For offline Story Mode only. Use with your own lawfully obtained game. The archive includes the exact tested DLL, the full plugin source, build instructions, original MIT license, dependency notices and SHA256.txt. A clean rebuild matched the DLL byte-for-byte; this is not a guarantee of security. Native code hooks can trigger security heuristics, and a VirusTotal report for this exact diagnostic build has not been verified. Keep security protections enabled."
+      ],
+      "credits": [
+        "Original author: amirhanbarabanov (larp-club-perks v1.0.0, MIT). The uploader, vasiman1, is responsible for the Darner compatibility/diagnostic fork only. Thanks to TrustNo1 and the Darner project. This is not an official release from either upstream project or the game publisher."
+      ]
+    },
+    {
+      "id": "251819",
+      "url": "https://libertycity.net/files/gta-6/251819-coil-shocker-shop-buy-the-stun-gun-buy.html",
+      "name": "Coil Shocker Shop – Buy the Stun Gun — buy the stun gun at gun shops",
+      "description": "Download Coil Shocker Shop – Buy the Stun Gun — buy the stun gun at gun shops for GTA 6. Buy the Coil Shocker (stun gun) directly from the GTA VI gun shops’ native menu, just like any other weapon, with no trainer or extra mod menu required. The weapon already exists in the game but is not offered in stores; the mod adds it to the na...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/coil-shocker-shop-buy-the-stun-gun_1798472708_703894.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/coil-shocker-shop-buy-the-stun-gun_1798472708_385330.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/coil-shocker-shop-buy-the-stun-gun_1798472708_408378.webp"
+      ],
+      "notes": [
+        "Buy the Coil Shocker (stun gun) directly from the GTA VI gun shops’ native menu, just like any other weapon, with no trainer or extra mod menu required. The weapon already exists in the game but is not offered in stores; the mod adds it to the native menu in offline story mode while purchasing, money, and inventory remain handled by the game.",
+        "Key Features:",
+        "Native purchase using the game’s gun shop menu, with the weapon’s image, stats, price, and checkmark.",
+        "Coil Shocker added to the pistols section for $450.",
+        "Checkmark shown when the weapon is owned or equipped.",
+        "A new weapon comes with 12 rounds.",
+        "Ammo in store: 4 rounds for $20.",
+        "Up to 36 rounds (12 in the magazine, 24 in reserve) instead of 12.",
+        "Price, pack size, and ammo limit are editable in coil-shocker.ini."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 on PC, offline (story mode).",
+        "VISE for Windows (required).",
+        "Tested with VISE 0.9.10 on Anachronic 1.0.3."
+      ],
+      "installation": [
+        "Close the game and back up your saves.",
+        "Copy coil-shocker.asi and coil-shocker.ini into VISE’s plugins folder next to your runner’s .exe file (bin\\plugins with Larp More Better and Anachronic); do not use the mods folder.",
+        "Launch the game and enter a gun shop.",
+        "Known Limitations (beta):",
+        "The weapon cannot be customized: the game contains no parts for it.",
+        "Not all gun shops have been tested.",
+        "A brief stutter is possible during loading.",
+        "If you put the Coil Shocker away, the shop may offer it again — do not pay for it twice."
+      ]
+    },
+    {
+      "id": "251820",
+      "url": "https://libertycity.net/files/gta-6/251820-invasion-extraterrestre-chapitre-2-la.html",
+      "name": "Invasion extraterrestre – Chapitre 2 : La Traque — alien invasion (Chapter 2: The Hunt)",
+      "description": "Download Invasion extraterrestre – Chapitre 2 : La Traque — alien invasion (Chapter 2: The Hunt) for GTA 6. The sequel to the author kiki&#039;s «Alien Invasion» mod for GTA VI. The city has fallen, and now the invaders are coming down looking for you. Chapter 1 is included in this download so you can play both. Key Features: A cutscene of about 60 seconds ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/invasion-extraterrestre-chapitre-2-la_1798472859_319022.webp"
+      ],
+      "notes": [
+        "The sequel to the author kiki's «Alien Invasion» mod for GTA VI. The city has fallen, and now the invaders are coming down looking for you. Chapter 1 is included in this download so you can play both.",
+        "Key Features:",
+        "A cutscene of about 60 seconds at the airport, after which you return to the city.",
+        "Terrifying creatures with red eyes hunting people down.",
+        "Giant war machines armed with lasers and lightning.",
+        "Police and special units fighting back.",
+        "Menu, subtitles, and voices in French and English.",
+        "Chapter 1 is included in the download so you can play both chapters.",
+        "Warning: contains violent scenes with blood."
+      ],
+      "controls": [
+        "F8 — open the menu, choose Chapter 2, and start it.",
+        "Enter or Space — skip the cutscene.",
+        "F8, then «Stop chapter 2» — stop everything in Chapter 2."
+      ],
+      "requirements": [
+        "VODKA.",
+        "VISE 1.1.0 or newer (vise-luau, vise-vfs, vise-textures).",
+        "KIKI MENU (free mod by kiki).",
+        "Tested on GTA VI 1.0.2.1."
+      ],
+      "installation": [
+        "Install VISE 1.1.0 or newer, then install KIKI MENU.",
+        "Close the game completely.",
+        "Copy the mods and scripts folders into your VODKA folder (if you already have Chapter 1 installed, accept to replace the files).",
+        "Restart the game.",
+        "Go outside on foot, press F8, choose Chapter 2, and start it."
+      ]
+    },
+    {
+      "id": "251818",
+      "url": "https://libertycity.net/files/gta-6/251818-melee-carry-carry-melee-weapons-on-your.html",
+      "name": "Melee Carry — carry melee weapons on your belt and back",
+      "description": "Download Melee Carry — carry melee weapons on your belt and back for GTA 6. GTA VI makes you throw your machete, bat, or hammer on the ground as soon as you put it away. Melee Carry lets you carry one melee weapon on your belt and one on your back, visibly equipped on your character. Key Features: Belt slot: machete, cle...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/melee-carry-noshenie-kholodnogo_1798472564_764883.webp"
+      ],
+      "notes": [
+        "GTA VI makes you throw your machete, bat, or hammer on the ground as soon as you put it away. Melee Carry lets you carry one melee weapon on your belt and one on your back, visibly equipped on your character.",
+        "Key Features:",
+        "Belt slot: machete, cleaver, baton, hammers, wrenches, crowbar, and pipe.",
+        "Back slot: bats, sledgehammer, shovels, pool cue, and racket.",
+        "Put your weapon away as usual and it attaches to your character.",
+        "If the slot is already taken, the two weapons swap places.",
+        "Weapons remain saved when you restart the game.",
+        "Hidden while inside vehicles.",
+        "Your knife and guns are unaffected.",
+        "Controls (L2 + D-pad Down or Page Down):",
+        "Tap — put away / take back.",
+        "Hold (weapon in hand) — drop it.",
+        "Hold (empty hands) — take the weapon on your back, or throw away the one on your belt.",
+        "Numpad — adjust the weapon position."
+      ],
+      "requirements": [
+        "VODKA and ViceHook 0.30.0 or newer (with Lua).",
+        "Story Mode only.",
+        "This is a ViceHook mod: it will not load from VISE’s scripts folder."
+      ],
+      "installation": [
+        "Put scripts\\melee-carry into mods\\scripts."
+      ]
+    },
+    {
       "id": "251813",
       "url": "https://libertycity.net/files/gta-6/251813-zombix-plus-increased-zombix-bottle.html",
       "name": "Zombix Plus — increased Zombix bottle limit and full health restore",
