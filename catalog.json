@@ -1,6 +1,401 @@
 {
   "rows": [
     {
+      "id": "251813",
+      "url": "https://libertycity.net/files/gta-6/251813-zombix-plus-increased-zombix-bottle.html",
+      "name": "Zombix Plus — increased Zombix bottle limit and full health restore",
+      "description": "Download Zombix Plus — increased Zombix bottle limit and full health restore for GTA 6. Carry up to 20 bottles of Zombix instead of the default 5, and restore your entire health bar with a single bottle. Works automatically for both characters with no menu or keybinds required. Key Features: Carry up to 20 bottles of Zombix instead ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/zombix-plus-uvelichenie-limita-butylok_1798466751_549886.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/zombix-plus-uvelichenie-limita-butylok_1798466751_698623.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/zombix-plus-uvelichenie-limita-butylok_1798466751_74869.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/zombix-plus-uvelichenie-limita-butylok_1798466751_122457.webp"
+      ],
+      "notes": [
+        "Carry up to 20 bottles of Zombix instead of the default 5, and restore your entire health bar with a single bottle. Works automatically for both characters with no menu or keybinds required.",
+        "Key Features:",
+        "Carry up to 20 bottles of Zombix instead of 5 (buying and picking them up work as usual).",
+        "One Zombix fills your entire health bar.",
+        "Displays the real bottle count in the weapon wheel.",
+        "Works for both Jason and Lucia.",
+        "No menu and no keys — install it and play.",
+        "Settings (plugins\\ZombixPlus.ini, restart the game after editing):",
+        "MaxBottles — how many bottles you can carry, from 5 to 99 (default 20).",
+        "FullHeal — 1 = one Zombix heals you completely, 0 = normal healing (default 1).",
+        "The full heal takes effect about 1.5 seconds after using a Zombix.",
+        "Before removing the mod, get down to 5 bottles and save first — with more than 5 bottles and no mod, they may stop counting down when used.",
+        "On any other game version, the carry limit stays at 5.",
+        "Make a backup of your save before installing mods."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 (PC), story mode.",
+        "VISE 1.0.1 or newer (tested with VODKA 0.9.1 and VISE 1.0.1)."
+      ],
+      "installation": [
+        "Close GTA VI (plugins are only loaded when the game starts).",
+        "Open the folder where VISE is installed (with VODKA it is usually C:\\Users\\ \\AppData\\Local\\VODKA).",
+        "Copy both files from the download's plugins folder (ZombixPlus.asi and ZombixPlus.ini) into the plugins folder there.",
+        "Start the game."
+      ]
+    },
+    {
+      "id": "251811",
+      "url": "https://libertycity.net/files/gta-6/251811-accurate-airpods-max-clef-headphones.html",
+      "name": "Accurate AirPods Max — Clef Headphones replacement for Lucia and Jason",
+      "description": "Download Accurate AirPods Max — Clef Headphones replacement for Lucia and Jason for GTA 6. Replaces the Clef Headphones in GTA VI with AirPods Max for Lucia and Jason. All six Clef colors are supported through the usual in-game selector. Key Features: Replaces Clef Headphones with AirPods Max for both Lucia and Jason. All six Clef colo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/accurate-airpods-max-zamena-naushnikov_1798464349_275509.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/accurate-airpods-max-zamena-naushnikov_1798464349_687345.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/accurate-airpods-max-zamena-naushnikov_1798464349_201581.webp"
+      ],
+      "notes": [
+        "Replaces the Clef Headphones in GTA VI with AirPods Max for Lucia and Jason. All six Clef colors are supported through the usual in-game selector.",
+        "Key Features:",
+        "Replaces Clef Headphones with AirPods Max for both Lucia and Jason.",
+        "All six Clef colors work through the standard in-game selector (pick White for the silver finish shown in the screenshots)."
+      ],
+      "requirements": [
+        "Tequila launcher.",
+        "VISE and its VFS plugin enabled."
+      ],
+      "installation": [
+        "Close the game and make sure VISE and its VFS plugin are enabled in Tequila.",
+        "Move any previous AirPods Max or Clef headphone replacement outside your mods folder as a backup.",
+        "Extract the download and merge its mods folder into the folder containing tequila.exe while keeping your other mods in place.",
+        "Check that mods/stream/AirPodsMax contains 18 .zdd files.",
+        "Launch the game and select Clef Headphones at Beta Audio or in your wardrobe."
+      ]
+    },
+    {
+      "id": "251810",
+      "url": "https://libertycity.net/files/gta-6/251810-simple-vehicle-camera-keitsuna-labs.html",
+      "name": "Simple Vehicle Camera - Keitsuna Labs",
+      "description": "Download Simple Vehicle Camera - Keitsuna Labs for GTA 6. A custom third-person camera for cars and bikes. Get closer, get lower, and take the shot you want. Keitsuna Camera gives you your own camera for cars, quads, and bikes, made for cruising, photos, and videos. Features: • Orbit your ride with the ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/simple-vehicle-camera-keitsuna-labs_1798464295_481437.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/simple-vehicle-camera-keitsuna-labs_1798464295_748084.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/simple-vehicle-camera-keitsuna-labs_1798464295_719692.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/simple-vehicle-camera-keitsuna-labs_1798464295_286269.webp"
+      ],
+      "notes": [
+        "A custom third-person camera for cars and bikes.",
+        "Get closer, get lower, and take the shot you want. Keitsuna Camera gives you your own camera for cars, quads, and bikes, made for cruising, photos, and videos."
+      ],
+      "features": [
+        "• Orbit your ride with the mouse or stick, down to low ground shots",
+        "• Keeps out of walls and ground",
+        "• No automatic recentering by default: your shot stays where you leave it",
+        "• Separate settings for cars and bikes",
+        "• Distance, height, side, zoom (FOV), sensitivity, smoothness, and more",
+        "• Hold C to look back",
+        "• Pink & teal in-game menu in 9 languages"
+      ],
+      "controls": [
+        "7 = menu | 8 = camera on/off (both can be changed) | C = look back"
+      ],
+      "installation": [
+        "Copy keitsuna_camera.luau into your scripts folder (AURA: enginescripts), get in a vehicle, and press 7."
+      ],
+      "requirements": [
+        "ViceHook with ViceLuau. Tested on AURA (build 1.0.2.1); other setups have not been checked yet.",
+        "Modders: the code is commented in English. If you use it, please credit me and link back to my page.",
+        "Made by Keitsuna Reanbell & Claude Code.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Only after receiving the author's permission Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251812",
+      "url": "https://libertycity.net/files/gta-6/251812-scroll-wheel-movement-speed-control.html",
+      "name": "Scroll Wheel Movement Speed Control — mouse wheel walking pace and vehicle throttle",
+      "description": "Download Scroll Wheel Movement Speed Control — mouse wheel walking pace and vehicle throttle for GTA 6. A mod for GTA VI Story Mode that lets you control your on-foot pace and (optionally) vehicle throttle using the mouse wheel. Runs as a modified TrueKeys 0.6.3 FidelityFX stand-in DLL. Key Features — On Foot: Ten steps from a very slow walk throug...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/scroll-wheel-movement-speed-control_1798464527_614870.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/scroll-wheel-movement-speed-control_1798464527_691551.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/scroll-wheel-movement-speed-control_1798464527_114885.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/scroll-wheel-movement-speed-control_1798464527_970570.webp"
+      ],
+      "notes": [
+        "A mod for GTA VI Story Mode that lets you control your on-foot pace and (optionally) vehicle throttle using the mouse wheel. Runs as a modified TrueKeys 0.6.3 FidelityFX stand-in DLL.",
+        "Key Features — On Foot:",
+        "Ten steps from a very slow walk through a brisk walk, jog, and run to a full sprint (the last step uses the game’s sprint action).",
+        "Starts at step 4 (a walking pace) and eases between walking and running speeds over 140 ms in either direction.",
+        "Hold your usual sprint key to sprint immediately from any pace and release it to return to your selected speed.",
+        "During ordinary on-foot keyboard play, scrolling replaces weapon cycling (use your weapon wheel to switch weapons); aim, phone, and menus keep their usual wheel functions.",
+        "The subtle speed bar appears for 1.2 seconds when you change pace.",
+        "Optional Vehicle Throttle (in 1.2.1):",
+        "Off by default — to enable it, add scroll_vehicle = on under [options] in truekeys.ini (recommended).",
+        "Ten levels ranging from 10% to 100% with a short smooth transition: scroll down for less power or up for more, with or without holding the accelerator.",
+        "Your usual accelerator or pedal key (normally W) applies the selected power; release it to coast.",
+        "Starts at full power each session, is shared between supported vehicles, and scales your existing throttle input (including any Trigger Pressure adjustment).",
+        "Designed for cars, motorcycles, bicycles, and boats (aircraft and passenger controls are unchanged).",
+        "With vehicle control enabled, radio, aiming, and menus retain their wheel controls.",
+        "Walking Improvements Since 1.0.0:",
+        "Fixed the jump from walking straight to sprinting when scrolling up so you can reach jog and run without sprinting first.",
+        "Expanded the speed range from eight to ten steps with 140 ms easing between walking and running speeds.",
+        "Starts at step four (a walking pace).",
+        "This modified TrueKeys runtime also scales the Trigger Pressure display to 67% and replaces any other custom version of the same DLL.",
+        "An official TrueKeys update may replace this mod’s DLL — only use a build made for your TrueKeys and game version.",
+        "Actual vehicle speed still depends on gearing, terrain, and momentum; pedal and rowing actions may behave like buttons on some vehicles.",
+        "The game’s movement settings and scripted restrictions may affect speed.",
+        "The walking feature (play-tested in 1.1.0) and vehicle features (including adjusting throttle while coasting in 1.2.1) were tested in game, though specific vehicle types tested were not recorded."
+      ],
+      "controls": [
+        "Mouse Wheel Up / Down — increase or decrease walking speed (or vehicle throttle when scroll_vehicle is enabled).",
+        "] (right square bracket) — toggle the subtle speed bar on foot and independently while driving.",
+        "Optional Settings ([options] in truekeys.ini):",
+        "scroll_vehicle = on — enables vehicle throttle adjustment (set to off or omit to keep default vehicle controls).",
+        "scroll_walk = off — disables on-foot scroll control independently.",
+        "walk_meter_key = RBracket — sets the HUD toggle key for both modes (leave empty to remove the shortcut)."
+      ],
+      "requirements": [
+        "Existing TrueKeys 0.6.3 FidelityFX stand-in installation.",
+        "Windows x64 and GTA VI build 1.0.2.1 only (tested with VODKA 0.9.2; other runners are untested).",
+        "VISE and ViceHook are optional."
+      ],
+      "installation": [
+        "Close GTA VI, confirm game version 1.0.2.1, and install or verify TrueKeys 0.6.3 from the official release.",
+        "Find the game folder containing game_scarlett_master.exe and confirm amd_fidelityfx_loader_xbox_original.dll is present (if missing, complete the official TrueKeys setup first).",
+        "Back up the current amd_fidelityfx_loader_xbox.dll somewhere outside the game and runner folders.",
+        "Copy the supplied amd_fidelityfx_loader_xbox.dll into the game folder, replacing only that file while keeping _original.dll and your current truekeys.ini.",
+        "Launch Story Mode as usual — the mod starts at step 4 of 10.",
+        "Uninstallation:",
+        "Close the game, remove any options added for this version from truekeys.ini, and put back the backed-up amd_fidelityfx_loader_xbox.dll."
+      ]
+    },
+    {
+      "id": "251808",
+      "url": "https://libertycity.net/files/gta-6/251808-no-flying-altitude-restrictions-raised.html",
+      "name": "No Flying Altitude Restrictions — raised flight ceiling for aircraft",
+      "description": "Download No Flying Altitude Restrictions — raised flight ceiling for aircraft for GTA 6. No Flying Altitude Restrictions raises the default flight ceiling in GTA VI from 875 meters to 5,000 meters, allowing you to fly planes and helicopters at significantly higher altitudes. The mod integrates directly with the game’s flight physics,...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-flying-altitude-restrictions_1798464147_505872.webp"
+      ],
+      "notes": [
+        "No Flying Altitude Restrictions raises the default flight ceiling in GTA VI from 875 meters to 5,000 meters, allowing you to fly planes and helicopters at significantly higher altitudes. The mod integrates directly with the game’s flight physics, minimap, and flight HUD, keeping altitude indicators consistent with the new flight ceiling.",
+        "Key Features:",
+        "Increases the maximum flight altitude from 875 m to 5,000 m.",
+        "Supports planes and helicopters.",
+        "Configurable altitude limit through an optional INI file.",
+        "Adjusts the minimap and flight HUD accordingly.",
+        "Preserves the original flight behavior near the altitude limit.",
+        "Works automatically without menus or keybinds."
+      ],
+      "configuration": [
+        "You can customize the maximum flight altitude between 875 and 5,000 meters using the included configuration template available on GitHub."
+      ],
+      "requirements": [
+        "GTA VI Story Mode only.",
+        "Xbox build 1.0.2.1.",
+        "VISE with plugin interface 1.6 or later: https://github.com/letilav0/VISE ."
+      ],
+      "installation": [
+        "Close GTA VI.",
+        "Download no-flying-altitude-restrictions.asi.",
+        "Locate your VISE plugins folder, next to vise.ini.",
+        "Copy no-flying-altitude-restrictions.asi into the plugins folder.",
+        "Launch GTA VI with VISE enabled — the mod activates automatically with no additional keybinds or configuration required.",
+        "Known Limitations:",
+        "Mission-specific altitude indicators may still appear.",
+        "Aircraft may temporarily exceed the configured altitude due to momentum.",
+        "Helicopter support has been tested offline only."
+      ]
+    },
+    {
+      "id": "251809",
+      "url": "https://libertycity.net/files/gta-6/251809-deposit-anytime-atm-pending-top-ups.html",
+      "name": "Deposit Anytime (ATM Pending Top-Ups) — unlimited ATM cash deposits",
+      "description": "Download Deposit Anytime (ATM Pending Top-Ups) — unlimited ATM cash deposits for GTA 6. This mod fixes the issue where BuckMe tells you your account is full. You can deposit as much cash as you like at any ATM: whatever does not fit in your account goes to pending transactions, and the game pays it in for you over time. Everything e...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/deposit-anytime-atm-pending-top-ups_1798464249_231195.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/deposit-anytime-atm-pending-top-ups_1798464249_447367.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/deposit-anytime-atm-pending-top-ups_1798464249_504945.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/deposit-anytime-atm-pending-top-ups_1798464249_971959.webp"
+      ],
+      "notes": [
+        "This mod fixes the issue where BuckMe tells you your account is full. You can deposit as much cash as you like at any ATM: whatever does not fit in your account goes to pending transactions, and the game pays it in for you over time. Everything else stays exactly as it is.",
+        "Key Features:",
+        "Deposit any amount of cash at any ATM without hitting the account limit.",
+        "Overflow funds go into pending transactions and are credited automatically by the game over time.",
+        "Everything else in the game remains unchanged."
+      ],
+      "requirements": [
+        "VISE (tested with 1.1.0).",
+        "GTA VI build 1.0.2.1."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy DepositAnytime.asi into VISE’s plugins folder.",
+        "Start the game and deposit at any ATM.",
+        "Uninstallation:",
+        "Delete DepositAnytime.asi from the plugins folder."
+      ]
+    },
+    {
+      "id": "251806",
+      "url": "https://libertycity.net/files/gta-6/251806-bmw-k1600-gtl.html",
+      "name": "BMW K1600 GTL",
+      "description": "Download BMW K1600 GTL for GTA 6. A true add-on BMW K1600 GTL motorcycle for GTA VI that gets its own spawn name and replaces nothing in the game. Converted using the author&#039;s own software from their own Assetto Corsa mod. Spawn name: k1600. Key Features: Standalone add-on with i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-k1600-gtl_1798463829_173092.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-k1600-gtl_1798463829_190532.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-k1600-gtl_1798463829_583378.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-k1600-gtl_1798463829_490438.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-k1600-gtl_1798463829_215010.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-k1600-gtl_1798463829_967201.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-k1600-gtl_1798463829_579989.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-k1600-gtl_1798463829_379363.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bmw-k1600-gtl_1798463829_526232.webp"
+      ],
+      "notes": [
+        "A true add-on BMW K1600 GTL motorcycle for GTA VI that gets its own spawn name and replaces nothing in the game. Converted using the author's own software from their own Assetto Corsa mod. Spawn name: k1600.",
+        "Key Features:",
+        "Standalone add-on with its own spawn name (k1600) that replaces no vanilla vehicles.",
+        "Working paint.",
+        "Working tire swap.",
+        "Working window tint.",
+        "Functional lights.",
+        "Exhaust effects.",
+        "Proper hand placement.",
+        "More updates and additional motorcycles are planned.",
+        "The passenger clips slightly (moving them much further forward breaks the arms)."
+      ],
+      "requirements": [
+        "GTA VI on PC, version 1.0.2.1.",
+        "larp-more-better or Vodka (tested on larp-more-better; Vodka should work but is untested).",
+        "vicerpf 0.4.0.",
+        "carloader.dll 0.3.0 (comes with Czft).",
+        "A mod menu that spawns vehicles by name, such as VISE."
+      ],
+      "installation": [
+        "Close the game.",
+        "Unzip k1600.zip into a normal folder, such as one on your desktop.",
+        "Copy vicerpf.exe and carloader.dll into that same folder.",
+        "Open Bike Installer.exe.",
+        "Choose your game folder (the one with data.rpf in it).",
+        "Choose your mods folder: Vodka’s mods folder, or your larp-more-better folder.",
+        "Press Install and wait for «k1600 is installed».",
+        "How to Spawn:",
+        "Open your mod menu, choose to spawn a vehicle by name, and type k1600."
+      ]
+    },
+    {
+      "id": "251807",
+      "url": "https://libertycity.net/files/gta-6/251807-homestead-estates-rent-your-homestead.html",
+      "name": "Homestead Estates — rent your homestead properties",
+      "description": "Download Homestead Estates — rent your homestead properties for GTA 6. Turn your owned Homestead properties into a steady source of passive income. This mod adds a dedicated smartphone app to GTA VI that lets you manage your real estate portfolio, set daily rental rates, host NPC tenants, and collect automatic daily...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/homestead-estates-sdacha-v-arendu_1798464019_545815.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/homestead-estates-sdacha-v-arendu_1798464019_337898.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/homestead-estates-sdacha-v-arendu_1798464019_344381.webp"
+      ],
+      "notes": [
+        "Turn your owned Homestead properties into a steady source of passive income. This mod adds a dedicated smartphone app to GTA VI that lets you manage your real estate portfolio, set daily rental rates, host NPC tenants, and collect automatic daily payouts straight to your BuckMe account.",
+        "Key Features:",
+        "Custom in-game phone app ($ RENTALS $) to access all your owned properties.",
+        "Automatic property sync powered by a lightweight bridge DLL (homestead_rentals_bridge.dll) that detects houses bought in the Homestead mod automatically with no manual setup required.",
+        "Flexible daily pricing to adjust the daily rent rate individually for each property.",
+        "Scheduled daily payouts at 12:00 in-game time credited automatically to your BuckMe account, with a live countdown timer and total daily income tracker inside the app.",
+        "Dynamic NPC tenants: rented properties spawn proximity-based NPC tenants matched to the property’s rent tier.",
+        "Automatic in-game localization: detects your game’s active language in real time and translates the entire app (supports English, Portuguese, Spanish, French, German, Italian, and Polish; non-Latin game languages automatically fall back to English).",
+        "Controls (in app):",
+        "UP / DOWN — navigate properties and menu options.",
+        "LEFT / RIGHT — adjust daily rent price.",
+        "ENTER — open property details / toggle rental status.",
+        "BACKSPACE — go back / close app.",
+        "In some properties NPC tenants appear to be missing (the author notes this may be fixed in the future)."
+      ],
+      "requirements": [
+        "VISE Framework.",
+        "Homestead Mod (required to purchase properties): https://gta6-mods.fr/en/homestead-buy-and-customise-properties/ ."
+      ],
+      "installation": [
+        "Download and extract .zip.",
+        "Copy the mods and scripts folders directly into your VISE root directory (e.g. «vodka-win64»), merging folders if prompted.",
+        "Launch the game, open your in-game phone, and select the $RENTALS$ app."
+      ]
+    },
+    {
+      "id": "251801",
+      "url": "https://libertycity.net/files/gta-6/251801-true-hulls-realistic-boat-handling.html",
+      "name": "True Hulls — realistic boat handling, planing physics, and bigger splashes",
+      "description": "Download True Hulls — realistic boat handling, planing physics, and bigger splashes for GTA 6. True Hulls is a Luau script and a small plugin for VISE that makes boats in Grand Theft Auto VI handle like real boats. Floor it and the bow rises, the boat climbs over its own bow wave, then levels out and planes; let go of the throttle and it k...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/true-hulls-realistichnaja-fizika-lodok_1798462814_154849.webp"
+      ],
+      "notes": [
+        "True Hulls is a Luau script and a small plugin for VISE that makes boats in Grand Theft Auto VI handle like real boats. Floor it and the bow rises, the boat climbs over its own bow wave, then levels out and planes; let go of the throttle and it keeps gliding for a while before settling back into the water.",
+        "Key Features:",
+        "Supports all 29 boats in the game that have an engine (21 have their own values, 20 of them tuned by hand in the game).",
+        "Every value can be customized for every type of boat.",
+        "Bigger splashes: bow spray is 60% bigger, propeller spray is 20% bigger, and the foam trail behind the boat is larger as well.",
+        "On the fastest boats, the bow spray keeps growing up to 126 km/h.",
+        "Built-in boat page: shows speed and bow angle, toggles the mod on or off, resets values to default, and spawns any of the game's 32 boats ahead of you (the mod does nothing for the three without an engine: the kayak, the flamingo, and the towring).",
+        "In a boat, your changes apply to every boat of that type; on foot, you edit the shared values used by boats without values of their own.",
+        "The same settings are available in the VISE menu under Extensions & Custom Menus with plus and minus buttons instead of sliders.",
+        "How It Works:",
+        "The script does not edit any boat data: top speed is set with the game's own MODIFY_VEHICLE_TOP_SPEED function, while everything else is a small force applied to the hull each tick only while you are at the wheel, in the water, and with the engine running.",
+        "Planing behavior uses a table for a real 35 ft centre console (calculated with Savitsky's planing formulas and checked against published measurements of real boats), scaled to each boat's length using the Froude number so small boats get on plane at lower speeds than big ones.",
+        "Splashes are handled by the plugin: once the game loads its spray sizes, it modifies those numbers in memory only if they match the vanilla values, with no files altered so launching without the plugin restores the game's splashes.",
+        "Seaplanes and submarines share the same numbers, so their spray is bigger too.",
+        "Jet skis and boats that never plane, such as the pontoon, skip the effects that do not suit them.",
+        "First Run and Controls:",
+        "F3 or LB + D-pad right — open the boat page while playing while keeping throttle control so you can feel changes at full speed (if VISE's own menu is already bound to LB + D-pad right, rebind it or use F3).",
+        "Extra top speed is a percentage of each boat's own top speed, so the mod measures it once per boat type: hold full throttle in a straight line on open water until the page stops saying «measuring its top speed» (everything else works right away)."
+      ],
+      "requirements": [
+        "VISE with its menu (vise-menu.asi); developed and played on VISE 0.9.10 (the settings page was tested outside the game against VISE 1.1.0 libraries, but the mod has not been played on 1.0 or 1.1 yet).",
+        "A runner supported by VISE (developed and played on VODKA 0.9 with game version 1.0.2.1; other runners are untested).",
+        "Game version 1.0.2.1 for the splashes (on any other version, splashes remain vanilla)."
+      ],
+      "installation": [
+        "Extract the zip into the folder containing your runner's .exe so that true_hulls.luau ends up in scripts and true_hulls_splash.asi in plugins.",
+        "Start the game and get in a boat.",
+        "Updating and Removal:",
+        "Update: replace the old files with the new ones (your settings are kept).",
+        "Uninstall: delete scripts\\true_hulls.luau and plugins\\true_hulls_splash.asi (delete only plugins\\true_hulls_splash.asi to restore the game's own splashes).",
+        "To remove your settings as well, delete scripts\\.data\\true_hulls.json (the mod does not change any game files or saves)."
+      ]
+    },
+    {
+      "id": "251805",
+      "url": "https://libertycity.net/files/gta-6/251805-kiki-menu-shared-menu-for-the-authors.html",
+      "name": "KIKI MENU — shared menu for the author's mods",
+      "description": "Download KIKI MENU — shared menu for the author's mods for GTA 6. The shared menu for all of the author&#039;s GTA VI mods, required to use them. The menu automatically finds your installed compatible mods and lets you manage them from a single interface. Key Features: Automatically detects the author&#039;s installed mo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kiki-menu-obshhee-menju-dlja-modov_1798463695_709472.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kiki-menu-obshhee-menju-dlja-modov_1798463695_946403.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kiki-menu-obshhee-menju-dlja-modov_1798463695_999280.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kiki-menu-obshhee-menju-dlja-modov_1798463695_794494.webp"
+      ],
+      "notes": [
+        "The shared menu for all of the author's GTA VI mods, required to use them. The menu automatically finds your installed compatible mods and lets you manage them from a single interface.",
+        "Key Features:",
+        "Automatically detects the author's installed mods.",
+        "Chapters: start the alien invasion, skip the cutscene, or stop it.",
+        "Car mods: bring the Golf 7 R or the Skyline R34.",
+        "Set your keys: pick your own keys, with a warning if a key is already taken.",
+        "French and English language support.",
+        "Mapping: coming soon."
+      ],
+      "controls": [
+        "F8 — open the menu (the key can be changed inside the menu).",
+        "Compatible Mods:",
+        "Golf 7 R Stage 4 (V7).",
+        "Skyline GT-R R34 (V6).",
+        "Alien invasion (V1.2)."
+      ],
+      "requirements": [
+        "VODKA.",
+        "VISE 1.1.0 or newer."
+      ],
+      "installation": [
+        "Make sure you have VODKA and VISE 1.1.0 (or newer) installed.",
+        "Close the game completely.",
+        "Open the .zip archive and copy the «scripts» folder into your VODKA folder (next to vodka.exe), accepting to merge folders.",
+        "Start the game and press F8."
+      ]
+    },
+    {
       "id": "251794",
       "url": "https://libertycity.net/files/gta-6/251794-malice-menu-and-qol-enhancements-mod.html",
       "name": "Malice Menu and QoL Enhancements — mod menu and quality-of-life additions for PS5",
