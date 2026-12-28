@@ -1,6 +1,414 @@
 {
   "rows": [
     {
+      "id": "251722",
+      "url": "https://libertycity.net/files/gta-6/251722-ballistika-realistic-weapon-sounds.html",
+      "name": "BALLISTIKA — Realistic Weapon Sounds",
+      "description": "Download BALLISTIKA — Realistic Weapon Sounds for GTA 6. BALLISTIKA replaces GTA VI&#039;s gunfire with my own realistic weapon recordings. Every gun gets its own shot and tail. Features: A unique sound for each weapon: pistols, revolvers, SMGs, rifles, snipers, shotguns and LMGs Real outdoor tails that rol...",
+      "images": [],
+      "notes": [
+        "BALLISTIKA replaces GTA VI's gunfire with my own realistic weapon recordings. Every gun gets its own shot and tail."
+      ],
+      "features": [
+        "A unique sound for each weapon: pistols, revolvers, SMGs, rifles, snipers, shotguns and LMGs",
+        "Real outdoor tails that roll through the streets, plus separate indoor shots and tails for tunnels and buildings",
+        "Distance handling: far shooters sound distant, and you can still hear their tails across the map",
+        "Suppressor sounds, supersonic bullet cracks passing by, and bolt-action variants",
+        "Enemy fire reacts to the environment — someone in the same tunnel or room sounds close and loud, while walls shuffle shots coming from other rooms",
+        "Fully tweakable: open the .ini files to adjust volumes, enemy levels, tails and reflections"
+      ],
+      "installation": [
+        "Extract the zip into your GTA VI folder — it already includes the \"mods\" folder.",
+        "Launch the game.",
+        "Press the End key in-game to switch between the mod and the base game audio",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251741",
+      "url": "https://libertycity.net/files/gta-6/251741-black-leather-trench-coat.html",
+      "name": "Black Leather Trench Coat",
+      "description": "Download Black Leather Trench Coat for GTA 6. This mod gives Jason a long black leather coat. Features: Black leather all over, sleeves included About 24 cm longer than the game&#039;s lab coat, and open at the chest so your shirt shows Moves like a real coat when you walk, run and drive Only Jas...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/black-leather-trench-coat_1798424214_952288.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/black-leather-trench-coat_1798424214_63582.webp"
+      ],
+      "notes": [
+        "This mod gives Jason a long black leather coat."
+      ],
+      "features": [
+        "Black leather all over, sleeves included",
+        "About 24 cm longer than the game's lab coat, and open at the chest so your shirt shows",
+        "Moves like a real coat when you walk, run and drive",
+        "Only Jason gets it: doctors, lab workers and other NPCs keep their normal coats",
+        "No keys or scripts, just put it on in the wardrobe",
+        "Open the wardrobe as Jason and pick Lab Coat (White & Light Gray). The name and picture still show the white coat.",
+        "You need:",
+        "GTA VI on PC (game build 1.0.2.1) with VODKA, LarpCity or LMB",
+        "Wardrobe Studio (made for 1.0.8), with VISE or ViceHook",
+        "About 6 GB of free space",
+        "Close the game, extract the whole zip, run LeatherCoatInstaller.exe and press Install. The same exe also uninstalls it. Your original game files are never changed.",
+        "Good to know:",
+        "Made and tested on VODKA. Not tried in game on LarpCity or LMB yet.",
+        "Works alongside my Batman mod.",
+        "My Punisher mod (v1.10.0 or newer) already includes this coat, so you only need one of them. On v1.9.0 or older? Uninstall that first.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251734",
+      "url": "https://libertycity.net/files/gta-6/251734-waink-native-discord-presence.html",
+      "name": "WAiNK Native Discord Presence",
+      "description": "Download WAiNK Native Discord Presence for GTA 6. Shows what you are doing in GTA VI on your Discord profile: your character, what you are doing (driving which car at what speed, swimming, working out, watching TV...), where you are, the radio station, wanted level, the game&#039;s clock and weather....",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-native-discord-presence_1798415295_594182.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-native-discord-presence_1798415295_916290.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-native-discord-presence_1798415295_944606.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-native-discord-presence_1798415295_479981.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-native-discord-presence_1798415295_706539.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/waink-native-discord-presence_1798415295_790198.webp"
+      ],
+      "notes": [
+        "Shows what you are doing in GTA VI on your Discord profile: your character, what you are doing (driving which car at what speed, swimming, working out, watching TV...), where you are, the radio station, wanted level, the game's clock and weather. It uses Discord's own Grand Theft Auto VI application, so your profile shows the game's official name and art.",
+        "Latest version, source code and checksums: GitHub releases . Every release there is built by GitHub Actions from the public source; the archive here holds the v0.3.2 release files exactly as GitHub built them.It is a single DLL with no dependencies : no VISE, ViceHook, ScriptHook, ASI loader or plugin host, no Discord SDK or bridge program, no runtime to install. The runner loads it like any other mod.",
+        "What your profile shows",
+        "With the default preset:Grand Theft Auto VI",
+        "Jason · Driving Vapid '70 Ganado at 54 mph · Downtown, Vice City · Flash FM",
+        "★★☆☆☆☆ · 7:05 pm · Clear 70°F",
+        "12:34 elapsed",
+        "Choose the game's box art or icon as the picture (in the menu or the settings file) and hovering over it shows your runner and graphics settings, for example larp-more-better 0.8.1 · 3840×2160 · High End PC · DLSS RR Balanced · DLSS FG 2x · 60 fps.",
+        "In-game settings menu",
+        "Press Insert in the game to change the settings without leaving it: the preset, time played, picture, hover text, clock, units, song names and the experimental parts. Q/E change the tab, the arrows move and change, Escape closes. Each change is saved to the settings file at once and shows on Discord within seconds, and the foot of the menu shows, live, what your profile now says, emoji and all. It sits on the right of the game window, clear of x3GPS's menu; menu_key picks another key."
+      ],
+      "features": [
+        "Character : Jason or Lucia.",
+        "What you are doing :",
+        "In menus, Loading, Paused, Wasted",
+        "In a vehicle: Driving (with the vehicle's in-game name and speed), Flying, Boating, Riding, Cycling, On a train, Idling when stopped",
+        "On foot: Running, Sprinting, Climbing, Swimming, Diving, Skydiving, Parachuting, Fishing, Using binoculars, Taking photos, On the phone, Brandishing a weapon, Sitting, Sleeping, Working out",
+        "At home: Watching TV with the channel name (Watching Weazel, Watching Megamundo...) and Playing the console game by name (Playing DeZombifier...)",
+        "Wanted level as stars",
+        "Radio station you are listening to",
+        "District you are in (Rockridge, Port Gellhorn, Mariana County...)",
+        "Clock, weather and temperature , in 12/24-hour and °F/°C as the game shows them",
+        "Speed in mph or km/h, following the game's setting",
+        "In-game settings menu on Insert, with a live preview of your profile",
+        "Runner and graphics (resolution, quality preset, DLSS/FSR/XeSS mode, frame generation, fps) in the hover text, over the box art or icon",
+        "Experimental, off by default, game build 1.0.2.1 only : the song playing on the radio, completion percentage, chapter and money. On other builds these stay off by themselves rather than risk a crash.",
+        "Presets:",
+        "One line in the settings file, or one row of the in-game menu, picks how much your profile shows:",
+        "simple: only what happens in the game (character, activity, location)",
+        "standard (default): adds radio station, wanted level, clock and weather",
+        "detailed: adds the song, completion and chapter",
+        "full: adds money as well",
+        "xbox: copies what Discord shows for a game played on Xbox (title, art and time played only)",
+        "Everything can be changed beyond the presets: each Discord line is a template, each part has its own format, any status can be renamed ([labels]), and weapons and seats can be given your own names. The settings file explains every option."
+      ],
+      "requirements": [
+        "GTA VI on PC through a runner that loads DLLs from a mods folder: Vodka, larp, larp-more-better, LarpCity, Dagorhir, Clancy, Darner, VIctory, Mothercore and similar.",
+        "The Discord desktop app running on the same PC (Discord in a browser cannot receive game activity), with activity sharing turned on: User Settings → Activity Privacy."
+      ],
+      "installation": [
+        "Copy waink-native-discord-presence.dll into your runner's mods folder. Copy waink-native-discord-presence.ini too if you want to change settings (optional).",
+        "Vodka : mods beside vodka.exe",
+        "larp-more-better : mods beside larp-launcher.exe",
+        "larp, LarpCity, Dagorhir : mods in the runner's folder, or %LOCALAPPDATA%\\larp\\mods",
+        "Clancy : mods in the runner's folder, or %LOCALAPPDATA%\\clancy\\mods",
+        "Darner : %LOCALAPPDATA%\\darner\\mods",
+        "VIctory : %LOCALAPPDATA%\\victory\\mods",
+        "Mothercore : %LOCALAPPDATA%\\mothercore\\mods",
+        "Start the Discord desktop app.",
+        "Start the game. Your status appears within a few seconds and goes away when the game closes.",
+        "To uninstall, delete the DLL. If nothing shows on Discord, look at waink-native-discord-presence.log beside the DLL; it says what the mod found and what it sent.",
+        "Open and checkable:",
+        "The mod is open source (MIT). Releases are built by GitHub Actions, never uploaded by hand, and the build is reproducible. The archive includes SHA256SUMS and BUILD-INFO.txt (the commit and build run each file came from), and each GitHub release carries a signed build provenance record you can check with gh attestation verify. The included README.txt explains how."
+      ],
+      "credits": [
+        "Alexr03 's x3 mods ( x3GPS , x3Vice and the rest) showed how a DLL can hook the game without a framework; the 1.0.2.1 engine addresses, mission list, vehicle and stat names come from x3Vice.",
+        "The native scan follows VISE 's.",
+        "Native names and hashes are from the GTA VI NativeDB .",
+        "District landmarks are GTA VI Landmarks Data by gtadb.org and contributors, as carried by x3Vice.",
+        "Not affiliated with Rockstar Games, Take-Two or Discord."
+      ]
+    },
+    {
+      "id": "251748",
+      "url": "https://libertycity.net/files/gta-6/251748-jacket-over-armor-joa-keep-your-jacket.html",
+      "name": "Jacket Over Armor (JOA) — Keep Your Jacket On While Wearing Body Armor [VODKA]",
+      "description": "Download Jacket Over Armor (JOA) — Keep Your Jacket On While Wearing Body Armor [VODKA] for GTA 6. Jacket Over Armor (JOA) is a small mod for GTA 6 (GTA VI) on PC that stops your jacket from being taken off when you put on body armor, so the jacket and the armor stay visible together. It works for both Jason and Lucia, including your companion...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jacket-over-armor-joa-keep-your-jacket_1798430495_3537.webp"
+      ],
+      "notes": [
+        "Jacket Over Armor (JOA) is a small mod for GTA 6 (GTA VI) on PC that stops your jacket from being taken off when you put on body armor, so the jacket and the armor stay visible together. It works for both Jason and Lucia, including your companion when the two are together. The mod is a single JacketArmorLayer.dll for the loader's mods folder; VISE is not required. The author tested it in-game on VODKA Continued 1.1.3; other game builds and loaders are not yet verified."
+      ],
+      "features": [
+        "An eligible jacket stays equipped over body armor.",
+        "Independent jacket tracking for Jason and Lucia, including your companion when both protagonists are together.",
+        "Handles character switching and repeated armor equip and remove cycles.",
+        "Supported glasses and headwear can be changed: the mod does not deliberately replace those accessories.",
+        "A compact JacketArmorLayer.log that reports equipment changes.",
+        "Single-DLL installation.",
+        "Important",
+        "JOA is not compatible with Auto Jacket Restore (AJR) by the same author, which brings your jacket back after you remove armor. Choose one of the two and remove the other mod's DLL from the mods folder.",
+        "Start with your jacket on and armor off: a jacket that was already missing at startup cannot be inferred.",
+        "For dual-character play, bring both protagonists together and wait five seconds before equipping armor.",
+        "Unsupported or ambiguous outfits may remain unchanged, and clipping or other unexpected visuals are possible. The log describes equipment state, not what is rendered on screen."
+      ],
+      "installation": [
+        "Close the game and its loader.",
+        "Remove any older JOA DLL and Auto Jacket Restore (AJR) from the loader's mods folder.",
+        "Put JacketArmorLayer.dll from the archive into the mods folder.",
+        "Start the game normally.",
+        "To uninstall, close the game and delete the DLL from mods. A full game restart is required when replacing or removing the mod. When reporting an issue, include your loader version, the affected character, steps to reproduce and JacketArmorLayer.log.",
+        "About version 1.0.0",
+        "The first stable release: the in-game tested 0.1.0-beta.1 promoted without behavior changes. During development the mod passed 87 simulated scenarios and 21 accessory checks. The author tested it on an AMD Ryzen 5 5600, a GeForce RTX 5070 and Windows 11; that is the test setup, not a minimum requirement."
+      ],
+      "credits": [
+        "Jacket Over Armor is a project by kAly-59 (MIT License), built on the clothing research from Auto Jacket Restore."
+      ]
+    },
+    {
+      "id": "251693",
+      "url": "https://libertycity.net/files/gta-6/251693-ultimate-realistic-gun-sounds-53-weapon.html",
+      "name": "Ultimate Realistic Gun Sounds — 53-Weapon True Acoustics Overhaul",
+      "description": "Download Ultimate Realistic Gun Sounds — 53-Weapon True Acoustics Overhaul for GTA 6. This is hands-down the strongest, most realistic GTA VI gun sound overhaul on the internet right now. Every single firearm sound in the game has been completely rebuilt from scratch—every gun now has its own authentic, brutal, jaw-dropping audio ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ultimate-realistic-gun-sounds-53-weapon_1798396223_488526.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ultimate-realistic-gun-sounds-53-weapon_1798396223_102663.webp"
+      ],
+      "notes": [
+        "This is hands-down the strongest, most realistic GTA VI gun sound overhaul on the internet right now. Every single firearm sound in the game has been completely rebuilt from scratch—every gun now has its own authentic, brutal, jaw-dropping audio taken directly from real-world firearm recordings.",
+        "No more weak, recycled vanilla gunshots that all sound the same. Every shot hits louder, heavier, sharper, and truly alive.",
+        "53 Weapons — Truly Independent Real-World Recordings: 45 independent unsuppressed weapon slots + 38 independent suppressed slots (415 high-definition 48kHz WAV files).",
+        "Every platform and caliber sounds unmistakably like its real-life counterpart, with multiple shot variations per weapon:",
+        "Pistols (7 independent groups): Glock, SIG, Beretta, M1911 .45, .38, .22 LR & more",
+        "Revolvers & Heavy Handguns (5 groups): .50 Desert Eagle, .357 Magnum, .38 Police",
+        "SMGs (8 fully independent): MP5, MP7 4.6mm, P90 5.7mm, TMP, Thompson .45, Uzi, MAC-10, Type 9",
+        "Assault & Battle Rifles (9 groups): 5.56 AR, 7.62 AK, G3, FAL, FAMAS, AKM, L85, BAR, 1903",
+        "Shotguns (9 groups): Pump-action, tactical semi-auto, mag-fed, double-barrel, sawed-off",
+        "Sniper Rifles (5 groups): .308, K98k, .338 Lapua, .50 BMG anti-materiel",
+        "LMGs (2 groups): 5.56 SAW, .30 heavy machine gun",
+        "Dynamic real-time acoustics system:",
+        "Powered by real-time 3D ray-traced acoustics (300 rays per shot), the mod dynamically reads the environment around both you and every shooter (including NPCs up to 600m away):",
+        "Open Outdoors: Wide, natural stereo terrain reflections and rolling distant tails with zero metallic comb-filtering or fake echo loops.",
+        "Semi-Open / Shooting Range Canopy: Tight overhead slap reflections combined with open-field distant tails.",
+        "Enclosed Indoors: Dense, punchy room reverb tailored to interior spaces without outdoor bleed.",
+        "Obstacles & Distance Muffling: Gunfire from inside buildings or behind walls sounds naturally muffled until you have a clear opening.",
+        "Bullet Cracks & Whiz: Hear supersonic bullet cracks and air whiz when rounds snap past you in a firefight.",
+        "Authentic Suppressor Physics (Subsonic Vs. Supersonic)",
+        "No lazy universal \"pew-pew\" filter. Every suppressible firearm uses its own real suppressed dry recording and calibrated outdoor tail.",
+        "Subsonic calibers (.22 / 9mm / .45) deliver crisp mechanical action and realistic short-range outdoor reflections.",
+        "Supersonic rifles & snipers (5.56 / 7.62 / .308 / .50) retain authentic supersonic ballistic crack and outdoor decay.",
+        "Vanilla Audio-leak bug fixed:",
+        "Eliminates GTA VI's ~27ms delayed vanilla low-frequency \"drum/thud\" sub-layer leak on pistols, revolvers, shotguns, and snipers, while keeping reloads, shell casings, bullet impacts, and ambient sounds 100% intact.",
+        "Controls and compatibility:",
+        "Press [End] anytime in-game to toggle between Mod Audio and Vanilla Audio for instant A/B comparison.",
+        "Damage, recoil, weapon handling, and save files are completely untouched.",
+        "Works with ViceHook / compatible VISE loaders (Story Mode / Single-Player only).",
+        "Supports live hot-reload tuning via the included .ini file.",
+        "Feedback:",
+        "If any specific weapon sounds too loud, too quiet, or could be pushed even further, leave a comment below! Let me know the weapon name and whether you were indoors, outdoors, or under a canopy—I'll keep refining it.",
+        "Credits and notice:",
+        "Created by kisskk. Please do not re-upload or redistribute without permission. Non-commercial single-player fan project. Not affiliated with Rockstar Games or any firearm manufacturer.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251701",
+      "url": "https://libertycity.net/files/gta-6/251701-sinfrontera-bank-heist-rob-the-biggest.html",
+      "name": "Sinfrontera Bank Heist — Rob the Biggest Bank in Vice City [VISE, VODKA] 1.0.1",
+      "description": "Download Sinfrontera Bank Heist — Rob the Biggest Bank in Vice City [VISE, VODKA] 1.0.1 for GTA 6. Rob Sinfrontera National Bank in free roam. The biggest bank in Vice City is now a full heist, with $1,840,000 in marked bills inside, very high security and your partner helping you carry the bags. This is not one of the 8 banks from Bank Heist ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sinfrontera-bank-heist-rob-the-biggest_1798400955_17708.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sinfrontera-bank-heist-rob-the-biggest_1798400955_380631.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sinfrontera-bank-heist-rob-the-biggest_1798400955_495576.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sinfrontera-bank-heist-rob-the-biggest_1798400955_332171.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sinfrontera-bank-heist-rob-the-biggest_1798400955_469413.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sinfrontera-bank-heist-rob-the-biggest_1798400955_675250.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sinfrontera-bank-heist-rob-the-biggest_1798400955_664951.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sinfrontera-bank-heist-rob-the-biggest_1798400955_906927.webp"
+      ],
+      "notes": [
+        "Rob Sinfrontera National Bank in free roam. The biggest bank in Vice City is now a full heist, with $1,840,000 in marked bills inside, very high security and your partner helping you carry the bags.",
+        "This is not one of the 8 banks from Bank Heist Mod or Perfect Heist. It adds a heist to Sinfrontera National Bank.",
+        "What the mod adds:",
+        "A bank icon on the map with its own info card. A clock on the icon means the bank is closed for now.",
+        "Two ways into the big vault: aim at the manager and he walks you there and opens it, or drill the door yourself.",
+        "A small vault too. Blow its door up, with a sticky bomb for example.",
+        "Trays of cash. Each press fills one bag worth $115,000 and throws it out of the vault.",
+        "Your partner picks the bags up and loads them into a NOOSE truck in the garage.",
+        "When you drive off, the police lose you for 25 seconds.",
+        "The bank stays closed for 24 hours of game time after a robbery."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1, running with VODKA",
+        "VISE 0.9.5 or newer (tested with 0.9.5)",
+        "The first main mission of chapter 3 finished: Welcome to Vice City"
+      ],
+      "installation": [
+        "Install VISE.",
+        "Close the game completely.",
+        "Make a folder called packages next to vodka.exe, if you do not have one.",
+        "Put the folder sinfrontera_bank into packages. Do not rename it.",
+        "Start the game and load your save. The bank icon is on the map.",
+        "Good to know:",
+        "Sell the bags to a buyer who takes marked bills, such as Yasmani, before you close the game. Bags left in the truck are lost.",
+        "You can switch the mod off or open the bank again in the VISE menu, under Extensions & Custom Menus.",
+        "To remove the mod, delete the folder sinfrontera_bank.",
+        "Offline single player only."
+      ],
+      "credits": [
+        "Door and drill code and the drill sound: Bank Heist Mod by SIEMIPIER (MIT licence)",
+        "How a bag is put on the player: Stash Bag by Maxello1 (MIT licence)",
+        "VISE by letilav0",
+        "The licences are in LICENSES.txt inside the archive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251690",
+      "url": "https://libertycity.net/files/gta-6/251690-trust-me-bank-shadow-bank-for-your-phone.html",
+      "name": "Trust Me Bank - Shadow Bank for Your Phone",
+      "description": "Download Trust Me Bank - Shadow Bank for Your Phone for GTA 6. A role-play mod made in the style and humor of GTA 6. Trust Me Bank adds a new app. Move money out of BuckMe when it hits the limit, earn a little every day, and try to work out who in Messages wants to rob you. Sometimes it is us. Your money is ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trust-me-bank-shadow-bank-for-your-phone_1798395255_55368.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trust-me-bank-shadow-bank-for-your-phone_1798395255_15884.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trust-me-bank-shadow-bank-for-your-phone_1798395255_893958.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trust-me-bank-shadow-bank-for-your-phone_1798395255_7211.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trust-me-bank-shadow-bank-for-your-phone_1798395255_332444.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trust-me-bank-shadow-bank-for-your-phone_1798395255_946171.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trust-me-bank-shadow-bank-for-your-phone_1798395255_979182.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trust-me-bank-shadow-bank-for-your-phone_1798395255_519166.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trust-me-bank-shadow-bank-for-your-phone_1798395255_66868.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trust-me-bank-shadow-bank-for-your-phone_1798395255_766006.webp"
+      ],
+      "notes": [
+        "A role-play mod made in the style and humor of GTA 6. Trust Me Bank adds a new app. Move money out of BuckMe when it hits the limit, earn a little every day, and try to work out who in Messages wants to rob you. Sometimes it is us.",
+        "Your money is safe. Probably."
+      ],
+      "features": [
+        "Vault. Move money from BuckMe to the bank and back. No limit on our side.",
+        "Investments. Six stocks, from GatorCoin to Invisible Shoes.",
+        "Good deeds. Seven charities that always need a little more. The first one notices you at $100,000, the last ones at $1,000,000. They do give gifts.",
+        "Messages. Fake bank security, money sent by mistake, Uncle Gary and other people who really need your money. You can refuse, but they will insist.",
+        "Random events. Never during missions, and you can turn events off.",
+        "Looks like a real app. Opens on the phone screen itself, with its own icon, animations and ten different startup screens.",
+        "Three languages. English, Russian and Simplified Chinese.",
+        "Open to other mods. Other mods can add their own tab, send messages, pay you and sell services.",
+        "How to use:",
+        "Take out your phone and open the Trust Me Bank icon, or press F7 with the phone out.",
+        "Open Vault and move some money from BuckMe.",
+        "Come back the next in-game day for your interest, news and messages.",
+        "Save the game as usual. Your deposit is kept inside the save."
+      ],
+      "controls": [
+        "F7 — open the bank while the phone is out",
+        "Up / Down — move, Left / Right — change the amount",
+        "Enter — select or skip the startup screen",
+        "Backspace — back",
+        "Gamepad — D-pad, A and B",
+        "F4 > Addons > Trust Me Bank — language, open key, sounds, random events, other mods",
+        "Requirements: VISE 0.9.10 or newer with Kerosene"
+      ],
+      "installation": [
+        "Install VISE and choose Kerosene in the installer.",
+        "Make a copy of your saves and close the game.",
+        "Copy TrustMeBank.asi and the TrustMeBank folder into the plugins folder, next to Kerosene.asi.",
+        "Start the game, load story mode and take out your phone.",
+        "Updating: Close the game and copy the new files over the old ones. Your deposit, investments and messages stay in the game save.",
+        "Uninstalling: First take your money out of Investments and the Vault and save the game. Then delete TrustMeBank.asi and the TrustMeBank folder.",
+        "For mod authors:",
+        "Your mod can live inside the bank:",
+        "add its own tab",
+        "send messages with buttons",
+        "sell items and services",
+        "pay salaries and rewards",
+        "change karma",
+        "react to bank events: a new day, scams, bankruptcy",
+        "No design needed: your mod sends text and prices, the bank draws everything. The player always confirms a payment. Everything is in a separate archive, TrustMeBank-for-modders: the bank itself, documentation in one file that you can give to your AI, and a ready example mod, Gator Pizza. Take the archive with the same version number as the bank.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251747",
+      "url": "https://libertycity.net/files/gta-6/251747-vice-city-3d-stereoscopic-3d-story-mode.html",
+      "name": "Vice City 3D — Stereoscopic 3D Story Mode for AR Glasses, 3D TVs and Projectors [Tequila, VODKA, LMB]",
+      "description": "Download Vice City 3D — Stereoscopic 3D Story Mode for AR Glasses, 3D TVs and Projectors [Tequila, VODKA, LMB] for GTA 6. Vice City 3D is a mod for the GTA 6 (GTA VI) story mode on PC that renders the game in stereoscopic 3D: side-by-side or top-and-bottom output for AR glasses, a 3D TV or a 3D projector. No VR headset is needed. The mod is a single vice_city_3d.dll...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-3d-stereoscopic-3d-story-mode_1798430488_10137.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-3d-stereoscopic-3d-story-mode_1798430488_539087.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-3d-stereoscopic-3d-story-mode_1798430488_364908.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-3d-stereoscopic-3d-story-mode_1798430488_122957.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-3d-stereoscopic-3d-story-mode_1798430488_63459.webp"
+      ],
+      "notes": [
+        "Vice City 3D is a mod for the GTA 6 (GTA VI) story mode on PC that renders the game in stereoscopic 3D: side-by-side or top-and-bottom output for AR glasses, a 3D TV or a 3D projector. No VR headset is needed. The mod is a single vice_city_3d.dll loaded by the program that runs your game: Tequila (native engine, recommended by the author), Vodka Continued (normal renderer) or Larp More Better. It needs game build 1.0.2.1; with another build 3D stays off and the mod tells you why."
+      ],
+      "features": [
+        "Full 3D draws every frame twice, once for each eye, with real depth.",
+        "Fast 3D builds both eyes from one picture and its depth: it costs about as much as 2D, but near objects get soft edges.",
+        "The crosshair and markers sit at the distance of whatever they point at, while the map lies in the screen plane.",
+        "Each eye has its own light, shadows, reflections and DLSS memory, so the two pictures match and stay calm.",
+        "Separate depth for iron sights and for cutscenes.",
+        "Automatic convergence kicks in when something large, such as the phone, comes too far out of the screen.",
+        "Layouts: full side-by-side (on double-width screens such as 3840x1080), half side-by-side (on everything else) and top-and-bottom (chosen in the menu).",
+        "In-game menu on Ctrl+F9, driven by keyboard or gamepad.",
+        "ViceHook notifications, ViceHook mod menus and ReShade show up in both eyes (tested by the author in Tequila)."
+      ],
+      "controls": [
+        "Ctrl+F9 opens the mod menu (arrow keys or D-pad/left stick, B closes it); Ctrl+F8 turns 3D off and on.",
+        "Ctrl+Shift+F9 switches between Full 3D and Fast 3D; Ctrl+F3 / Ctrl+F4 decrease and increase depth; Ctrl+F5 / Ctrl+F6 decrease and increase pop-out.",
+        "Ctrl+F7 swaps the eyes; Ctrl+Shift+F7 toggles automatic convergence; Ctrl+Shift+F8 toggles depth for markers and the crosshair; Ctrl+F2 switches light and shadow between per-eye and shared; Ctrl+F11 saves a picture to the shots folder.",
+        "Requirements and settings",
+        "An NVIDIA RTX card with DLSS on (the mod is not tested on other cards) and a screen that accepts side-by-side or top-and-bottom 3D.",
+        "Frame generation, Frame Warp and HDR must be off, or the 3D picture is wrong. While 3D is on, the mod turns off DLSS frame generation by itself.",
+        "The author recommends DLSS Performance, Ray Reconstruction on, 1920x1080 per eye, a 120 FPS limit or no limit (the frame counter counts each eye), and motion blur, depth of field and vignette off. Full 3D draws everything twice, and on cards with 12 GB or less the mod can use about 1.2 GB more video memory."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy vice_city_3d.dll from the archive into the mods folder of the program that runs your game.",
+        "Set your glasses or TV to side-by-side 3D.",
+        "Start the game and press Ctrl+F9.",
+        "To remove the mod, delete vice_city_3d.dll, s3d.ini, s3d.log and the shots folder. If 3D stays off, read the last lines of s3d.log in the mods folder. The mod was tested on one PC (RTX 4080 Laptop and AR glasses).",
+        "New in 1.0.1",
+        "The menu and notes say Vice City 3D in every program that runs the game; nothing else changed. Copy the new DLL over the old one, your settings stay."
+      ],
+      "credits": [
+        "Vice City 3D is a project by bwcon (GPL-3.0). It builds on VI-vr-port by dariulone (the game locations and the drawing order for the second eye); the menu look comes from Vodka by skuza, and the menu font is Archivo by Omnibus-Type. The author also thanks 3DMigoto, 3d-fixes and Helix Mod, MasterOtaku, VRto3D and UU3D by oneup03, Tequila, Vodka Continued, Larp More Better, larp-vr, ViceHook and ReShade."
+      ]
+    },
+    {
+      "id": "251742",
+      "url": "https://libertycity.net/files/gta-6/251742-subtitlesplus-full-subtitles-for-gta-6.html",
+      "name": "SubtitlesPlus — Full Subtitles for GTA 6",
+      "description": "Download SubtitlesPlus — Full Subtitles for GTA 6 for GTA 6. SubtitlesPlus is a modification that provides subtitles for dialogue and audio content that is not subtitled in GTA VI by default. It uses the game&#039;s original subtitle box, preserving the standard text size and speaker names. Subtitles cover radi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/subtitlesplus-polnye-subtitry-dlja-gta-6_1798424996_307346.webp"
+      ],
+      "notes": [
+        "SubtitlesPlus is a modification that provides subtitles for dialogue and audio content that is not subtitled in GTA VI by default. It uses the game's original subtitle box, preserving the standard text size and speaker names. Subtitles cover radio broadcasts, podcasts, TV shows, phone videos, street conversations and police radio communications. All text is in English, and song lyrics are not included. Each subtitle category has its own toggle in the VISE menu. To prevent the screen from becoming cluttered, TV content and conversations between nearby characters only appear when they are close to the player — within 4 meters by default. This distance can be increased in the mod's settings.",
+        "What gets subtitles",
+        "Radio and podcasts: all 20 podcast episodes, talk shows, DJ lines, jingles, news and advertisements.",
+        "TV and phone: 144 videos, including English subtitles for shows in Spanish.",
+        "Street: conversations involving pedestrians, shop clerks, gang members, police officers, Jason and Lucia.",
+        "Police radio: dispatch messages, helicopter communications and officers' radio conversations.",
+        "Most street dialogue was transcribed by a machine, so some lines may contain inaccuracies or incorrectly recognized words."
+      ],
+      "requirements": [
+        "GTA VI, game build 1.0.2.1.",
+        "VISE 0.9.10 or later.",
+        "Subtitles must be enabled in the game's settings."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the mod archive.",
+        "Run Install.cmd.",
+        "Alternative installation: copy SubtitlesPlus.asi and the SubtitlesPlus folder into VISE's plugins directory.",
+        "If you have radio-subs installed, remove it before installing SubtitlesPlus."
+      ]
+    },
+    {
       "id": "251711",
       "url": "https://libertycity.net/files/gta-6/251711-just-quit.html",
       "name": "Just Quit",
