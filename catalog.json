@@ -1,6 +1,129 @@
 {
   "rows": [
     {
+      "id": "251751",
+      "url": "https://libertycity.net/files/gta-6/251751-1991-honda-crx-si-r-blista-replacement.html",
+      "name": "1991 Honda CRX SI-R (Blista Replacement + Mods)",
+      "description": "Download 1991 Honda CRX SI-R (Blista Replacement + Mods) for GTA 6. Replace the Blista car in GTA VI with a 1991 Honda CRX SI-R. The exterior model is based on the JDM CRX but it is converted to LHD. Interior is still JDM, just LHD. NOTE: I run my own ‘build’ of larp which I manage on my own and therefore did not...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1991-honda-crx-si-r-blista-replacement_1798433942_923498.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1991-honda-crx-si-r-blista-replacement_1798433942_710591.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1991-honda-crx-si-r-blista-replacement_1798433942_61061.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1991-honda-crx-si-r-blista-replacement_1798433942_57602.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1991-honda-crx-si-r-blista-replacement_1798433942_105454.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1991-honda-crx-si-r-blista-replacement_1798433942_255424.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1991-honda-crx-si-r-blista-replacement_1798433942_697840.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1991-honda-crx-si-r-blista-replacement_1798433942_683499.webp"
+      ],
+      "notes": [
+        "Replace the Blista car in GTA VI with a 1991 Honda CRX SI-R. The exterior model is based on the JDM CRX but it is converted to LHD. Interior is still JDM, just LHD.",
+        "NOTE: I run my own ‘build’ of larp which I manage on my own and therefore did not use a mod installer to install this. I copied someone elses mod installer scripts for this so it should work but if the installer doesnt work I suppose let me know and ill see about fixing it as I cant test myself.",
+        "Highlights:",
+        "Car Mods that would ‘break’ the model because theyre from a blista have been converted to « oem » looking so random car spawns do not look broken if they are modded",
+        "Mugen and other bumper options available in Front Splitter/Rear Diffuser",
+        "Multiple Spoiler options",
+        "Blista engine under the hood",
+        "Exterior trim, bumpers, hood are « paintable » seperatly from body color",
+        "Aftermarket steering wheels and seats change the correct items and position correctly",
+        "Still WIP",
+        "Spawn name: blista",
+        "Supported: GTA VI 1.0.2.1 (LoserWays / VODKA / LARP)",
+        "Model Conversion to GTA 6: Me",
+        "Fan-made mod…not affiliated with Honda or Rockstar Games"
+      ],
+      "installation": [
+        "If you have previously installed another mod that replaces Blista, remove it first",
+        "Close the game and launcher",
+        "Extract the zip file (do not run from inside the zip file)",
+        "Double-click 1-Install.cmd",
+        "Select the version you play: LoserWays, VODKA, or LARP",
+        "Select option [1] to write to the game files (recommended)",
+        "Enter the game and spawn the blista car",
+        "Uninstall: Close the game and launcher, then double-click 2-Uninstall.cmd",
+        "Check status: 3-Check.cmd",
+        "Important: Do not delete the crx-backup.dat file created after installation, as it is needed for uninstallation",
+        "If the game is a different version, the installer will stop on its own without modifying anything",
+        "Tip: Change your front/rear bumpers by swapping splitters.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251761",
+      "url": "https://libertycity.net/files/gta-6/251761-vicefpv-fpv-drones-with-fpv-radios.html",
+      "name": "ViceFPV – FPV Drones With FPV Radios",
+      "description": "Download ViceFPV – FPV Drones With FPV Radios for GTA 6. In the video: One flight around the docks, low over the water, through the cement works and out onto the street. You can see a bit of the drone because I had its body switched on. It&#039;s hidden by default. Fly a drone with your own radio: Plug in y...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicefpv-fly-fpv-drones-with-your-own_1798442371_15483.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicefpv-fly-fpv-drones-with-your-own_1798442371_182668.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicefpv-fly-fpv-drones-with-your-own_1798442371_744443.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicefpv-fly-fpv-drones-with-your-own_1798442371_987347.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicefpv-fly-fpv-drones-with-your-own_1798442371_873516.webp"
+      ],
+      "notes": [
+        "In the video:",
+        "One flight around the docks, low over the water, through the cement works and out onto the street. You can see a bit of the drone because I had its body switched on. It's hidden by default.",
+        "Fly a drone with your own radio:",
+        "Plug in your FPV radio and fly a drone in GTA VI. ViceFPV gives the drone from the game's own drone races real acro controls and a tilted FPV camera, and lets you launch it anywhere in free roam.",
+        "GTA physics, as smooth and light as I could make it:",
+        "I fly with a RadioMaster Pocket, and the game's drone races didn't feel like a drone at all, so I made this. It's not perfect, and it's still GTA physics: the drone, the collisions and the world are the game's, so don't expect a full simulator. What I went for is the smoothest flight with the least impact on performance, and for me that's exactly what this is."
+      ],
+      "features": [
+        "Real acro flight with your own radio over USB, on Betaflight's default rates",
+        "Works in the game's drone races, or launch the drone from where you stand, anywhere on the map",
+        "Smooth: the view turns on every single frame the game draws",
+        "Light: about 0.1 to 0.2 ms per frame in my test flights, and next to nothing while you aren't flying",
+        "FPV camera with your own tilt and field of view, a center cross, and the drone's body shown or hidden",
+        "One flight that feels right, with no tuning needed: 7 to 1 thrust-to-weight, up to 140 km/h, with gravity, momentum and drag",
+        "In-game menu with your sticks and channels moving live, so setting up a radio is easy",
+        "Doesn't get in the way: without a radio plugged in, the races are the game's own",
+        "What to expect:",
+        "It's GTA physics. Crashing, sliding along walls and landing are the game's",
+        "Almost exactly upside down you can feel a small bump, because the game tries to turn the drone level again",
+        "There is one drone with one set of rates. I tried more drones and a full motor simulation, and they all flew worse",
+        "It's a young mod, tested on one PC with one radio, so tell me how it flies on yours"
+      ],
+      "requirements": [
+        "GTA VI for PC (build 1.0.2.1), story mode",
+        "A runner supported by ViceHook. Tested on Tequila 0.7.2",
+        "ViceHook 0.24.0 or newer: https://github.com/0x000NULL/vicehook/releases",
+        "An FPV radio with EdgeTX or OpenTX in USB joystick mode. Tested with a RadioMaster Pocket. Others should work but haven't been tried yet. You can't fly it with a gamepad or a keyboard"
+      ],
+      "installation": [
+        "Install ViceHook first, if you have not already.",
+        "Close the game.",
+        "Open the archive and copy ViceFPV.asi from the asi folder into your mods folder (the one with ViceHook.dll in it).",
+        "Start the game.",
+        "Or with ViceHook's installer:",
+        "From a command prompt in the ViceHook folder, run: install.bat -Mod ViceFPV-0.14.1.zip (with the path to the zip, if it is somewhere else).",
+        "First flight:",
+        "Plug the radio in and choose USB Joystick (HID) on it.",
+        "Start a drone race. Or, on foot, hold R1 + D-pad Down for half a second and choose Launch drone.",
+        "Throttle all the way down, then up. Now you're flying."
+      ],
+      "controls": [
+        "Radio channels 1 to 4: roll, pitch, throttle, yaw (AETR). You can change them in the menu",
+        "R1 + D-pad Down, held for half a second (R1 first): open the menu. In the drone, F9 opens it too",
+        "F7: switch between the radio and the game's own controls, in the drone",
+        "Radio buttons: bind one to launch and stop the drone, and one to switch between FPV and the game's view",
+        "Known limits:",
+        "The two radio buttons also act as Circle and Square in a race, but may not reach every screen of the game. Your gamepad always works there",
+        "On foot, your runner may take the radio for a gamepad and move your character. Plug it in when you want to fly",
+        "Don't use it together with another FPV mod, because they take the same drone",
+        "Vice Wheelie, ViceCircuit, Menyoo DX12 and the worldsmith trainer also use R1 + D-pad Down. You can choose other buttons in the menu",
+        "The start of a race can hitch for a moment while the runner builds shaders, with or without this mod",
+        "About virus warnings:",
+        "Some scanners may flag ViceFPV.asi as a \"loader\", as they do with other .asi mods. An .asi is a DLL, and this one changes the running game's code in memory to turn the camera on every frame. It has no network code, and the source is on GitHub, so you can check it or build it yourself.",
+        "Bugs and feedback:",
+        "Please say which radio and runner you use, and include the ViceFPV.asi lines from ViceHook.log (in the mods folder). A short clip helps most.",
+        "Source code, issues and updates:",
+        "https://github.com/Claus-GS/ViceFPV"
+      ],
+      "credits": [
+        "Made by Claus. Built on ViceHook by Ethan Aldrich. Thanks to LeonidaFPV by 0x-denzel, Vice City FPV by bwcon and Grand Theft Drone VI by LinuxStork for finding out how the race drone works, and to EdgeTX. No code from them is used. A fan-made mod, not made by, endorsed by, or affiliated with Rockstar Games or Take-Two Interactive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251754",
       "url": "https://libertycity.net/files/gta-6/251754-volumeplus-separate-audio-volume-control.html",
       "name": "VolumePlus — Separate Audio Volume Control",
