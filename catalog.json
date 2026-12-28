@@ -1,6 +1,49 @@
 {
   "rows": [
     {
+      "id": "251863",
+      "url": "https://libertycity.net/files/gta-6/251863-keep-it-professional-criminal-profile.html",
+      "name": "Keep It Professional — Criminal Profile Rebalance",
+      "description": "Download Keep It Professional — Criminal Profile Rebalance for GTA 6. Cause some chaos, let off steam or have a wild night. In the vanilla game, even a little reckless fun can seriously damage the criminal profile you&#039;ve worked hard to build. Keep It Professional lets you go wild from time to time without immediate...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/keep-it-professional-perebalansirovka_1798489734_904657.webp"
+      ],
+      "notes": [
+        "Cause some chaos, let off steam or have a wild night. In the vanilla game, even a little reckless fun can seriously damage the criminal profile you've worked hard to build. Keep It Professional lets you go wild from time to time without immediately losing your hard-earned reputation.",
+        "Rampages and other negative actions still count towards your criminal profile, but their impact is significantly reduced. Meanwhile, a few good deeds can help you restore your reputation and climb back to the top much faster.",
+        "Climbing Up",
+        "Good deeds count twice as much.",
+        "You become Professional approximately twice as fast.",
+        "Falling Down",
+        "The impact of negative actions is reduced depending on your current criminal profile:",
+        "Professional and Hardened: bad deeds count half as much.",
+        "Violent: bad deeds count one-fifth as much.",
+        "Psycho: bad deeds count one-tenth as much.",
+        "A single mistake can no longer cost you an entire level.",
+        "What This Changes",
+        "It now takes approximately three times as much violence to reach the Psycho status.",
+        "Once you reach that level, the road to the point where Irredeemable becomes a risk is up to ten times longer.",
+        "What Stays the Same",
+        "The criteria for what counts as good or bad behaviour.",
+        "The icons displayed on screen.",
+        "The story.",
+        "Irredeemable is still permanent. The mod does not reverse or reset it.",
+        "Additional Information",
+        "Works for both Jason and Lucia, each with their own criminal profile.",
+        "No additional setup required.",
+        "Do not use it alongside a menu that locks the criminal profile.",
+        "Your criminal profile is stored in your save, so making a backup beforehand is recommended.",
+        "Made for game version 1.0.2.1 ."
+      ],
+      "installation": [
+        "Install VISE version 1.2.0 or newer.",
+        "Open the downloaded archive and copy the keep-it-professional folder into VISE's packages directory.",
+        "Start the game. That's it!",
+        "Uninstallation",
+        "To remove the mod, simply delete the keep-it-professional folder. Your criminal profile will remain as it is, and deeds will once again count according to the game's default rules."
+      ]
+    },
+    {
       "id": "251861",
       "url": "https://libertycity.net/files/gta-6/251861-audi-rs5-coupe-replaces-obey-8f-drafter.html",
       "name": "Audi RS5 Coupe (Replaces Obey 8F Drafter)",
