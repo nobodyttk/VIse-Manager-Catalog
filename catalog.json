@@ -1,6 +1,280 @@
 {
   "rows": [
     {
+      "id": "251711",
+      "url": "https://libertycity.net/files/gta-6/251711-just-quit.html",
+      "name": "Just Quit",
+      "description": "Download Just Quit for GTA 6. Quitting GTA VI shouldn&#039;t take Alt+F4. Just Quit adds a Quit row to the pause menu. What it does: A Quit row in the pause menu, with the game&#039;s own exit icon The game&#039;s own alert asks &quot;Quit the game?&quot; first, so one wrong press costs nothing Close...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/just-quit_1798402360_592939.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/just-quit_1798402360_876476.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/just-quit_1798402360_437789.webp"
+      ],
+      "notes": [
+        "Quitting GTA VI shouldn't take Alt+F4. Just Quit adds a Quit row to the pause menu.",
+        "What it does:",
+        "A Quit row in the pause menu, with the game's own exit icon",
+        "The game's own alert asks \"Quit the game?\" first, so one wrong press costs nothing",
+        "Closes the game the same way the window's close button does",
+        "Follows the game's language: English, French, German, Italian, Spanish, Portuguese (Brazil), Polish, Russian, Korean, Japanese and Chinese. The translations are not checked by native speakers, so corrections are welcome",
+        "Settings (optional):",
+        "With Mod Settings installed, this mod gets a page in the pause menu, where you can turn Ask before quitting off. One press of Quit then closes the game at once, so save first. Without it, Quit always asks."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1 on PC",
+        "VISE , 0.9.9 recommended (0.9.7 or newer works)",
+        "Save before you quit. Anything since your last save is lost.",
+        "Do not put this mod in the mods folder. It runs through VISE."
+      ],
+      "installation": [
+        "Install VISE 0.9.9 (0.9.7 or newer works) and start the game once to check that it works.",
+        "Close the game.",
+        "Extract the zip into the folder with your launcher's .exe (VODKA: the folder with vodka.exe; LMB: the bin folder). You should now have plugins/just-quit.asi.",
+        "Start the game and open the pause menu.",
+        "Optional: install Mod Settings to change this mod's settings in the pause menu. The mod works without it.",
+        "Update: close the game and extract the new version over the old one.",
+        "Uninstall: close the game and delete plugins/just-quit.asi.",
+        "Good to know:",
+        "If picking Quit opens Settings instead, update VISE to 0.9.9.",
+        "With Extras Menu installed the question can't be shown: pick Quit twice within 5 seconds.",
+        "VISE's menu has its own \"Pause Menu: Quit Game\" switch. Leave it off, or you get two rows."
+      ],
+      "credits": [
+        "Alert handling learned from Extras Menu by Vausito (MIT). Closing method from VISE (MIT).",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251737",
+      "url": "https://libertycity.net/files/gta-6/251737-tennis-anyone.html",
+      "name": "Tennis, Anyone?",
+      "description": "Download Tennis, Anyone? for GTA 6. Tennis, Anyone? adds playable tennis. The game has tennis courts, rackets and even a serve animation, but no way to play, so this mod adds the match, the rules, the opponent and new stroke animations.Story mode only. The mod does not change any o...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tennis-anyone_1798421020_990023.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tennis-anyone_1798421020_877835.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tennis-anyone_1798421020_134291.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tennis-anyone_1798421020_935430.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tennis-anyone_1798421020_726993.webp"
+      ],
+      "notes": [
+        "Tennis, Anyone? adds playable tennis. The game has tennis courts, rackets and even a serve animation, but no way to play, so this mod adds the match, the rules, the opponent and new stroke animations.Story mode only. The mod does not change any original game files."
+      ],
+      "features": [
+        "Courts: play in the stadium in Courtland Park, at the courts on your map, or on your own net anywhere with about 25 flat metres in front of you",
+        "Players: play Jason or Lucia, against each other or against somebody from around here, on four levels of difficulty",
+        "Modes: a single match, the Leonida Open (a tournament that gets harder every round) and practice",
+        "Real rules: two serves, faults, lets, deuce, tie-breaks and a change of ends",
+        "Shots: topspin, slice, drop shot, lob, smash and a serve with an optional second press for more speed",
+        "Animations: new strokes for men and women, including a two-handed backhand, slices, lobs and low reaches",
+        "Crowd: spectators follow the ball and clap, and there is an umpire with line judges",
+        "Presentation: TV cameras between points, slow-motion replays of close balls, match statistics, eight scoreboards and night matches",
+        "Clothes: six tennis outfits for Lucia and six for Jason. Your own clothes come back after the match"
+      ],
+      "controls": [
+        "Start: step into a yellow circle and press the button shown, or press T. T also stops a match",
+        "Run and aim: W A S D or the left stick",
+        "Serve and topspin: left click, X or Space / RT or X",
+        "Slice: right click or R / LT or B. Hold S or pull the stick back for a drop shot",
+        "Lob: Q / Y",
+        "Camera: C",
+        "When the ball comes, go to the white ring and swing when it turns yellow."
+      ],
+      "requirements": [
+        "GTA 6 on PC, version 1.0.2.1, story mode",
+        "VISE 1.0.0 or newer, including its scripts/lib folder. The mod was made and played with VISE 1.0.0 on LarpMoreBetter 0.8.0; newer versions have not been tried yet"
+      ],
+      "installation": [
+        "Back up your save folder, as with any mod",
+        "Extract the archive",
+        "Copy the folders scripts and mods into the folder that contains vise.ini and let them merge with the existing ones",
+        "Restart the game. New animation files are only read when it starts",
+        "Uninstallation:",
+        "Delete scripts/tennis_anyone.luau, the folder scripts/tennis_anyone, scripts/lib/tennis_swings.luau and the files mods/stream/addon/tennis_anyone_*.zcd",
+        "Good to know:",
+        "A match costs about 10 % of your frame rate with full stands",
+        "Nobody plays on a wet court. Come back later or wait there until it is dry",
+        "A match does not start while you are wanted, in a car or in a mission",
+        "This is an early release. An upper arm can press slightly into the chest for a moment while one animation blends into the next",
+        "If something breaks, open an issue on GitHub and include the [tennis] lines from vise.log"
+      ],
+      "credits": [
+        "UI built with VISE's UI kit. How the animation files are built was learned from the open tools of VISE",
+        "Albert Sans font, licensed under the SIL Open Font License",
+        "Made with help from Claude",
+        "License: MIT."
+      ]
+    },
+    {
+      "id": "251710",
+      "url": "https://libertycity.net/files/gta-6/251710-better-shopping.html",
+      "name": "Better Shopping",
+      "description": "Download Better Shopping for GTA 6. Buying every piece of clothing in GTA VI means opening the same racks again and again to see what you missed. It shows that before you open anything: on the rack, on the map, and on the store&#039;s card. What it does On the racks A checkmark when you...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-shopping_1798402353_623305.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-shopping_1798402353_422599.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-shopping_1798402353_601126.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-shopping_1798402353_606046.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-shopping_1798402353_877705.webp"
+      ],
+      "notes": [
+        "Buying every piece of clothing in GTA VI means opening the same racks again and again to see what you missed. It shows that before you open anything: on the rack, on the map, and on the store's card.",
+        "What it does",
+        "On the racks",
+        "A checkmark when you own everything on the rack",
+        "A number when you own part of it, like 7/14",
+        "With Jason and Lucia together, each has their own row with their own progress",
+        "On the map",
+        "One checkmark on a store's icon when one of the two owns everything it sells",
+        "Two checkmarks when both do",
+        "Works for stores you have never visited",
+        "On the store's card",
+        "Hover over a store to see Jason's and Lucia's progress , like 41/41 and 24/38",
+        "A checkmark on the portrait of whoever is done",
+        "Your way (optional)",
+        "With Mod Settings installed, this mod gets a page in the pause menu:",
+        "Racks: 3/13, 23%, 10 left, or only the checkmark",
+        "Store cards: 24/36, 66%, 12 left, or off",
+        "Checkmarks on the map: on or off",
+        "Without it, everything works as described above. It uses the game's own prompts, icons and cards, and updates when you buy something. Clothing, shoe and souvenir stores are covered. It never buys anything or changes your save."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1 on PC. On another build the plugin does nothing.",
+        "VISE . Made and tested with 0.9.10.",
+        "Do not put this mod in the mods folder. It runs through VISE."
+      ],
+      "installation": [
+        "Install VISE (made and tested with 0.9.10) and start the game once to check that it works.",
+        "Close the game.",
+        "Extract the zip into the folder with your launcher's .exe (VODKA: the folder with vodka.exe; LMB: the bin folder). You should now have a packages/better_shopping folder there.",
+        "Start the game, wait about half a minute, and open the map.",
+        "Optional: install Mod Settings to change this mod's settings in the pause menu. The mod works without it.",
+        "Update: close the game, delete packages/better_shopping, then install as above.",
+        "Uninstall: close the game and delete packages/better_shopping.",
+        "Good to know",
+        "After loading, give it about half a minute to count everything.",
+        "The map pauses mods. If you just bought something, play a few seconds before you open the map.",
+        "Racks you own nothing from keep the game's normal prompt.",
+        "Gun shops and the bargain stores are not covered yet.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251739",
+      "url": "https://libertycity.net/files/gta-6/251739-atlasvi-in-game-island-editor-terrain.html",
+      "name": "AtlasVI — In-Game Island Editor: Terrain, Roads, 15,600 Objects and Houses [VISE]",
+      "description": "Download AtlasVI — In-Game Island Editor: Terrain, Roads, 15,600 Objects and Houses [VISE] for GTA 6. AtlasVI is an island editor right inside GTA 6 (GTA VI): you fly over your own map, shape the ground, draw roads and place objects, and see the result in the game at once. It runs on the PC build of the game 1.0.2.1 as a VISE 0.9.7 plugin; the au...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/atlasvi-in-game-island-editor-terrain_1798423158_204725.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/atlasvi-in-game-island-editor-terrain_1798423158_324904.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/atlasvi-in-game-island-editor-terrain_1798423158_427155.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/atlasvi-in-game-island-editor-terrain_1798423158_807640.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/atlasvi-in-game-island-editor-terrain_1798423158_450458.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/atlasvi-in-game-island-editor-terrain_1798423158_270515.webp"
+      ],
+      "notes": [
+        "AtlasVI is an island editor right inside GTA 6 (GTA VI): you fly over your own map, shape the ground, draw roads and place objects, and see the result in the game at once. It runs on the PC build of the game 1.0.2.1 as a VISE 0.9.7 plugin; the author tested it with Vodka Continued 1.1.2, VODKA 0.8.1, Suspect 2.4.0 and coroq 1.5.1. Keyboard and mouse are required, there is no controller support yet."
+      ],
+      "features": [
+        "Terrain : raise, lower, smooth, flatten, slope or roughen the land, or grow a new island out of the sea; Alt + click picks a height to flatten other places to.",
+        "Paint the ground with golden sand, mossy sand, fresh grass or jungle leaves.",
+        "Sea : wave colour from turquoise to rose, custom waves or calm water in a chosen area.",
+        "Roads : paths, streets, highways, one-way roads and ramps in six surfaces, on the ground or as bridges, with bends, tunnels and roundabouts; roads that meet become a junction.",
+        "Library : about 15,600 game objects in 12 groups, placed one by one or in a row along a road; 118 of them are whole houses, 25 with furnished rooms. The objects and their thumbnails are generated on your PC from your own copy of the game (the Fill the Library button).",
+        "Theme : light and colours of the map, from Tropical to Winter Wonderland, or your own mix.",
+        "Player : noclip, invincibility, invisibility, run speed, no police and more.",
+        "Open Horizon lifts the game's normal map limit, like the ViceUnbound mod.",
+        "Saving builds the changed land without closing the game: a new hill takes about 8 seconds and you can walk on it right away. The plan autosaves a minute after a change, Ctrl+Z works, and the last 10 saves are kept.",
+        "AtlasVI Travel , a separate AtlasVITravel.asi plugin for your port, asks at startup whether to continue your story in Leonida or open a finished map (yours or someone else's)."
+      ],
+      "controls": [
+        "B opens and closes the editor.",
+        "W A S D, Q, E to fly (Shift is faster), right mouse button to look around, left button to use the tool, mouse wheel for brush size.",
+        "1 to 7 choose a tool, Shift/Ctrl + 1 to 6 set road type and surface, R/F raise or lower a road or object, Tab goes to the next page.",
+        "Ctrl+S saves and builds, Ctrl+Z / Ctrl+Shift+Z undo and redo, O toggles noclip, Esc opens the menu. Most keys can be rebound."
+      ],
+      "installation": [
+        "You need your own copy of the game 1.0.2.1, a port with VISE 0.9.7, a save past the prologue, Python 3.10 or newer, the OpenRage tool and about 8 GB free on an NTFS drive.",
+        "Extract the archive into its own folder (not the game or port folder) and run AtlasVI Launcher.exe. In Settings, set the game, the port, its saves and OpenRage.",
+        "Press Make my Empty Canvas (the open sea every new map starts from, needed once) and Fill the Library.",
+        "Press New map, give it a name and size, then Open. Once you stand on the map, press B.",
+        "The launcher starts Vodka Continued and VODKA by itself; for Suspect and coroq AtlasVI has to be put in by hand for now. Loading a map can take several minutes, 5 or more for a big one. Your game, port and saves are only read: AtlasVI plays on a copy of your save. The author openly warns that this is a hobby project that may have bugs and crashes, so save often and keep copies of your maps. Roads are visual only for now (you drive on the land under them), and building a big map takes a lot of disk space."
+      ],
+      "credits": [
+        "AtlasVI is a project by jazzuui (GPL-3.0 license). Open Horizon builds on ViceUnbound by paulohenriquekavasouza (MIT); loading is handled by VISE by letilav0; thanks to the authors of VODKA (skuza) and Vodka Continued (ClemEsBot1)."
+      ]
+    },
+    {
+      "id": "251712",
+      "url": "https://libertycity.net/files/gta-6/251712-mod-settings.html",
+      "name": "Mod Settings",
+      "description": "Download Mod Settings for GTA 6. One place for your mods&#039; settings. Mod Settings gives each mod a page in the pause menu, in the VISE Plugins list where other plugins already have theirs. What it does A line for each mod in VISE Plugins , and a page with its switches, lists and ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mod-settings_1798402366_913922.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mod-settings_1798402366_566835.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mod-settings_1798402366_877031.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mod-settings_1798402366_789215.webp"
+      ],
+      "notes": [
+        "One place for your mods' settings. Mod Settings gives each mod a page in the pause menu, in the VISE Plugins list where other plugins already have theirs.",
+        "What it does",
+        "A line for each mod in VISE Plugins , and a page with its switches, lists and sliders",
+        "Controller, keyboard and mouse. The game stays paused",
+        "Help for every setting, and one press to go back to the defaults",
+        "Changes are saved as you make them. It asks first if a lower number could delete something",
+        "A gear icon beside VISE Plugins, the only thing it changes in the game",
+        "How to use it",
+        "Pause the game and pick VISE Plugins .",
+        "Pick a mod.",
+        "Change what you like. The text on the right explains the chosen row.",
+        "Go back. Changes are already saved; there is no Apply button. If a lower number could delete something, you are asked first.",
+        "If a row says \"Restart needed\", the mod uses the new value from the next start.",
+        "A mod is not there? Adding one is up to its author, and the mod works fine without it.",
+        "What you see in it",
+        "Each installed mod that supports it is listed. These work with it now: My own mods:",
+        "Better Shopping 1.1.0 or newer: how your progress is shown on racks, store cards and the map",
+        "Better ATMs 1.2.0 or newer: on or off, the starting digit, and what deposits start at",
+        "Just Quit 1.2.0 or newer: ask before quitting, or quit in one press",
+        "Mods by Vause:",
+        "Vehicle Trunk , for Extended Trunk Outfits",
+        "Hair Control , for Hair Control",
+        "Saved Outfits , for More Saved Outfits and Rename",
+        "The last three are by Vause , who agreed to have them here. None of these mods is included. Something wrong in the menu? Tell me, not Vause: the menu is mine. Vause's mods read their settings when the game starts, so restart after a change. With none of them installed, there is nothing to show yet.",
+        "For mod developers",
+        "Give your mod its own page. Pick the way that fits it: Your mod reads a .txt, .ini or .cfg (no code)",
+        "Write one JSON file with your mod's name, your settings file and its rows.",
+        "Ship it with your mod as plugins/mod_settings/your_mod.json.",
+        "Start the game. The page is there, and changes are written to your own file.",
+        "A Luau script",
+        "Put mod_settings.luau in your package's scripts/lib folder.",
+        "Call ModSettings.register with your rows.",
+        "Read a value with settings.get(\"key\"), or use on_change to hear of changes.",
+        "A C++ plugin for VISE",
+        "Add the two headers from sdk/cpp to your project.",
+        "Add your rows and call start when your plugin loads.",
+        "Read a value with settings.get(\"key\").",
+        "Rows can be a switch , a list or a number . If a declaration has a mistake, vise.log says what is wrong. The Luau and C++ libraries also work for players without Mod Settings: your mod then uses the values it knew last, or its defaults. Full guide, examples and SDK: https://github.com/clock-worked/mod-settings"
+      ],
+      "requirements": [
+        "VISE 0.9.8 or newer. Tested in game with 1.0.0",
+        "Do not put this mod in the mods folder. It runs through VISE. Warning: do not use this together with Extras Menu . Both change the same part of the pause menu, and running them at the same time is not supported. Use one or the other."
+      ],
+      "installation": [
+        "Install VISE and start the game once to check that it works.",
+        "Close the game.",
+        "Extract the zip into the folder with your launcher's .exe (VODKA: the folder with vodka.exe; LMB: the bin folder). You should now have plugins/mod-settings.asi and the folder plugins/mod_settings.",
+        "Start the game, open the pause menu and pick VISE Plugins .",
+        "Warning: do not use this together with Extras Menu. If you have it, remove plugins/extras_menu.asi first. Update: close the game and extract the new version over the old one. Your settings are kept. Uninstall: close the game and delete plugins/mod-settings.asi, the folder plugins/mod_settings and scripts/lib/mod_settings.luau.",
+        "Good to know",
+        "Saved Outfits: lowering the number deletes the outfits in the places you remove. The page warns you and asks when you leave it.",
+        "Before it first changes a mod's settings file, it keeps a copy ending in .before-mod-settings.",
+        "The menu follows the game's language: English, French, German, Italian, Spanish, Portuguese (Brazil), Polish, Russian, Korean, Japanese and Chinese. The translations are not checked by native speakers, so corrections are welcome. Each mod's own texts are in the language its author wrote."
+      ],
+      "credits": [
+        "The page follows the look of VISE 's own settings page (MIT). The settings files describe mods by Vausito , partly in the words of Extras Menu (MIT).",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251718",
       "url": "https://libertycity.net/files/gta-6/251718-leonida-tracker-link-live-100-tracker.html",
       "name": "Leonida Tracker & Link – Live 100% Tracker & Map Markers",
