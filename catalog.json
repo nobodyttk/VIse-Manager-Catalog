@@ -1,6 +1,306 @@
 {
   "rows": [
     {
+      "id": "251794",
+      "url": "https://libertycity.net/files/gta-6/251794-malice-menu-and-qol-enhancements-mod.html",
+      "name": "Malice Menu and QoL Enhancements — mod menu and quality-of-life additions for PS5",
+      "description": "Download Malice Menu and QoL Enhancements — mod menu and quality-of-life additions for PS5 for GTA 6. A mod menu for GTA VI on PS5 (PPSA01547 01.003.001) adding quality-of-life features not found in the base game: story mission replay, opening the map by holding the touchpad, first-person view in the camera cycle, and custom music on the radio wh...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_729589.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_707418.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_666472.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_223848.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_364834.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_750340.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_213151.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_206910.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_624573.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_737616.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_918264.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_735362.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_402840.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malice-menu-and-qol-enhancements-mod_1798455487_290265.webp"
+      ],
+      "notes": [
+        "A mod menu for GTA VI on PS5 (PPSA01547 01.003.001) adding quality-of-life features not found in the base game: story mission replay, opening the map by holding the touchpad, first-person view in the camera cycle, and custom music on the radio wheel. Tested with a backup copy on firmware 14.23 and a store copy on firmware 14.42.",
+        "Key Features — Quality of Life:",
+        "Mission replay: Story Recap (pause menu > Progress > Story Recap) normally only lists missions; with this enabled, press X on a finished mission to replay it. You are taken to the mission marker, and once the mission ends or you quit, your story progress is restored and you are returned within a few seconds (failing takes longer so you can use the game's retry). Locked doors near the marker open on arrival (large ones like hangar doors stay open during the mission) and lock again afterward. You may need to switch to Jason or Lucia first, and missions the game starts automatically cannot be replayed. Save before replaying, as money and items awarded are not taken back.",
+        "Hold the touchpad for the map: a ring fills while held, then the map opens directly (a short press keeps its original function).",
+        "First person with the touchpad: adds first-person view as an extra step in the camera cycle on foot and in vehicles when the touchpad is set to camera in the game's settings.",
+        "Malice Radio: adds your own music as a station on the radio wheel with playlists and optional in-game adverts and Weazel News between songs.",
+        "Skip the intro logos when the game starts (Settings, auto loader only).",
+        "Open locked doors near you (Teleport) and close them again.",
+        "Search, favorites, and hotkeys across the entire menu.",
+        "Malice Radio:",
+        "Connect to the PS5 via FTP and create the folder /data/malice/radio.",
+        "Copy your songs into it (MP3, FLAC, OGG, and WAV supported, up to 2000 songs).",
+        "Create subfolders inside it for playlists, such as /data/malice/radio/Rock (up to 32 playlists named after their folders; «All Music» plays everything).",
+        "In the menu, open Malice Radio and switch on Radio station (no music is included with the menu).",
+        "Get into a vehicle, open the radio wheel, and pick Malice Radio.",
+        "In the menu: Next song, Previous song, Next playlist, individual toggles for adverts and Weazel News, Songs between breaks frequency with an instant play button, Shuffle, Same volume for all songs, and per-station Radio volume."
+      ],
+      "controls": [
+        "L3 + Square — open and close the menu.",
+        "R3 (in menu) — search.",
+        "Triangle (in menu) — add a row to Favorites.",
+        "Square (in menu) — assign a hotkey to an on/off row.",
+        "L2 / R2 (while radio wheel is open) — previous / next song on Malice Radio.",
+        "L3 (while radio wheel is open) — next playlist on Malice Radio."
+      ],
+      "requirements": [
+        "PS5 with a homebrew ELF loader and ps5debug(-NG) running on port 744.",
+        "GTA VI PPSA01547 01.003.001 (every game address is for this version only; other versions will crash).",
+        "ps5debug-NG 1.3.5 or newer (recommended for store copies on firmware 14.xx, as older versions can reboot the console).",
+        "Installation and Usage:",
+        "Manual load: load into the game world, then send MaliceLoader/MaliceLoader.elf to the ELF loader (sending a newer build replaces the running menu without restarting the game).",
+        "Auto load: send MaliceLoader/MaliceAutoLoader.elf before starting the game while GTA VI is closed — it waits for the game and loads the menu once you are in the world. It stays active every time you start the game until the console is powered off, and with Settings > Skip intro logos enabled it also skips the Rockstar logo movie.",
+        "Settings, favorites, hotkeys, and saved vehicles are kept in /data/malice; the log is written to /data/malice_loader.log (ending with «menu installed: L3 + Square»).",
+        "Notes — Store Copies and Backup Copies:",
+        "The same file works for both and detects automatically which copy is running.",
+        "On firmware 14.xx, the PS5 locks store-game code so nothing can read or patch it; the menu loads without touching it and greys out only code-patching options: Camera (third- and first-person FOV, no camera shake), Picture (no vignette, dark edges, lens flare, bloom, depth of field, motion blur, heat haze, or yellow tint), Gore (dismemberment, limb loss, explosion dismemberment), Movement (prone, smooth steering), Malice Radio, Quality of Life (friendly fire, X-to-replay in Story Recap), and Skip intro logos.",
+        "In first person, the crosshair can be missing when firing from the hip.",
+        "Backup copies have all features enabled."
+      ]
+    },
+    {
+      "id": "251791",
+      "url": "https://libertycity.net/files/gta-6/251791-winch-front-and-rear-vehicle-winch-for.html",
+      "name": "Winch — front and rear vehicle winch for gta6-ugc-mp servers",
+      "description": "Download Winch — front and rear vehicle winch for gta6-ugc-mp servers for GTA 6. A mod for gta6-ugc-mp servers that gives every car (and quad) a winch at its front and rear. Hook it to a tree, rock, or another vehicle and reel the rope in or out. Motorbikes and bicycles have no winch of their own, though a hook can be attache...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/winch-lebedka-na-perednijj-i-zadnijj_1798454439_16742.webp"
+      ],
+      "notes": [
+        "A mod for gta6-ugc-mp servers that gives every car (and quad) a winch at its front and rear. Hook it to a tree, rock, or another vehicle and reel the rope in or out. Motorbikes and bicycles have no winch of their own, though a hook can be attached to them.",
+        "Key Features:",
+        "Front and rear winch on every car and quad (a player can use one winch at a time).",
+        "Maximum rope length is 40 m; stretched 3 m for one second, it snaps (8 m for three seconds with another player's car on the hook, which responds later).",
+        "A heavier car has a stronger winch, and between two cars the lighter one moves first.",
+        "The mod computes the pull and pushes the vehicles itself: each player's game pushes only the cars it runs, so both move for everyone through normal sync.",
+        "The visible rope is the game's own, kept just long enough to reach so it hangs and swings without pulling (each player's game hangs its own).",
+        "The built-in rear winch that some trucks have is left untouched.",
+        "Rope and strength parameters are configured in config.lua.",
+        "Controls and Commands:",
+        "Winch (E / D-pad Right on controller) — on foot, at the front or rear of any car nobody is driving: take the hook.",
+        "Hook (E) — with the hook, for exactly where you look (a spot on a car, tree, or rock; a dot marks it within 3.5 m).",
+        "Cancel (Hold E) — with the hook: put it away.",
+        "Pull (Hold E) — once hooked, on foot or in a car: reel in while held.",
+        "Release (Hold R / B on controller) — once hooked, on foot or in a car: let rope out while held.",
+        "Unhook (E) — on foot at your hook: take it back in your hand to hook elsewhere; at your car's end: put the winch away; at someone else's hook or held in a car they hooked: release their hook.",
+        "/winch — take, hook, or unhook (the hook cannot be taken from inside a car).",
+        "/winchin and /winchout — reel in or out until typed again.",
+        "/winchoff — put your winch away.",
+        "With testing = true in config.lua (leave off on a public server): logs the pull once a second, /winchpower 1-60 changes how hard your own game pulls, and /winchrope wire 16 sets the type (wire, rope, thin) and thickness in mm."
+      ],
+      "requirements": [
+        "A gta6-ugc-mp server.",
+        "Player Beta 0.1.62 or newer (Ropes and Prompts).",
+        "Between two players' cars: Beta 0.1.65 (Vehicles.runs).",
+        "Notes and Known Limitations:",
+        "Working in-game for one player; still being tested between two players' cars (when a rope snaps, the server log records what each player's game saw).",
+        "Another player's hook shows a rope only once it is hooked, not while they carry it.",
+        "A hook on a loose object stays where it was put when the object moves.",
+        "Cars have no bone for a winch, so the rope starts on the bodywork at the middle of the bumper with no visible winch model on the car.",
+        "Test both halves against a fake game with lua tests/server.lua and lua tests/client.lua (any Lua 5.4)."
+      ]
+    },
+    {
+      "id": "251797",
+      "url": "https://libertycity.net/files/gta-6/251797-save-fuga-move-saves-between-vodka-and.html",
+      "name": "Save Fuga — Move Saves Between Vodka and a Jailbroken PS5, Both Ways [PC, PS5]",
+      "description": "Download Save Fuga — Move Saves Between Vodka and a Jailbroken PS5, Both Ways [PC, PS5] for GTA 6. Save Fuga is a Windows program that moves your GTA 6 (GTA VI) saves between the Vodka PC build and a jailbroken PS5, both ways. Open the program, jailbreak the console and accept: no typing the console&#039;s IP, no opening anything on the PS5 and no ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/save-fuga-move-saves-between-vodka-and_1798459122_459807.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/save-fuga-move-saves-between-vodka-and_1798459122_988236.webp"
+      ],
+      "notes": [
+        "Save Fuga is a Windows program that moves your GTA 6 (GTA VI) saves between the Vodka PC build and a jailbroken PS5, both ways. Open the program, jailbreak the console and accept: no typing the console's IP, no opening anything on the PS5 and no decrypting files by hand. It is portable, so there is nothing to install, and the interface is in English and Spanish."
+      ],
+      "features": [
+        "Finds your PS5 on the local network and recognises it even if its IP changes.",
+        "Waits for the jailbreak and loads the module that reads and writes the saves onto the console by itself.",
+        "Any slot to any slot : your PC slot 2 can go to PS5 slot 3, and the app remembers the pair.",
+        "Tells you which side is ahead and suggests what to copy and where; optionally also writes the moved save to the autosave that \"Continue\" opens.",
+        "Backups : whatever gets replaced is backed up first, then the app reads back what it wrote and checks that it is identical. Backups restore with one button, on the PS5 too; the last 30 PS5 backups are kept.",
+        "Refuses to write while the game is open on the PC or the PS5, and warns you if you are about to lose progress.",
+        "Locks for the slots you don't want touched.",
+        "A Send .elf tab sends other ELF files to the console, for example to update your autoloader."
+      ],
+      "installation": [
+        "Unzip the whole folder and open Save Fuga.exe . The window opens through Microsoft Edge, or in your default browser if Edge is missing.",
+        "The first time, press Download : the app gets the save keys and the PS5 module from their original projects and only uses them if their checksum matches. These two pieces are not included in the archive.",
+        "Jailbreak the PS5 and choose your console when it shows up.",
+        "Close GTA VI on both sides, check what the app suggests and accept.",
+        "On the PS5 you can only write to slots that already exist: to use a new one, save to it once in the game first. On the PC you can write to empty slots too. If Windows asks about the firewall, allow private networks: that is how the console is found. Windows may warn that the publisher is unknown, because the app isn't signed. Your settings and backups are in the \"datos\" folder; don't delete or share it. Apart from fetching those two pieces, the app only talks to your PS5 and doesn't send your saves to the internet.",
+        "Status",
+        "The author tested it on Windows 11 with Vodka Continued 1.1.3 and a PS5 Pro on firmware 14.42. PS5 to PC is tested with a real console; PC to PS5 for a regular slot was tested on the console with the same engine, while writing from the window, autosave included, has only been tested with a simulated console. The game's list may show the old name and time for a save you just moved until the game saves again. Back up anything you don't want to lose. For other emulators, Xbox or a PS5 without a jailbreak, the author recommends Save to Anything : Save Fuga covers a single route, Vodka and a jailbroken PS5."
+      ],
+      "credits": [
+        "Save Fuga is a project by JeisonCadenaC (GPL-3.0 with the additional terms in NOTICE). It is a modified version of Save Garage by NotHGM, not the official one: the save engine and PS5 connection come from chewlord76's save-garage-jb-ps5, the save format from Noamb15's work, parts of the code from spk-c's ViceHex and the save keys from alfizari's project."
+      ]
+    },
+    {
+      "id": "251793",
+      "url": "https://libertycity.net/files/gta-6/251793-moonpool-mod-manager-staging-deploying.html",
+      "name": "Moonpool Mod Manager — staging, deploying, and rolling back GTA VI mods",
+      "description": "Download Moonpool Mod Manager — staging, deploying, and rolling back GTA VI mods for GTA 6. Moonpool is a desktop manager for staging, deploying, and rolling back GTA VI mods, built for Windows first with a Tauri 2 and Rust backend and a React interface. It never replaces a file it does not own or a managed file you edited without askin...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/moonpool-mod-manager-menedzher-modov_1798455167_450785.webp"
+      ],
+      "notes": [
+        "Moonpool is a desktop manager for staging, deploying, and rolling back GTA VI mods, built for Windows first with a Tauri 2 and Rust backend and a React interface. It never replaces a file it does not own or a managed file you edited without asking, and originals are backed up and restored when you disable a mod.",
+        "Adding Mods:",
+        "Git release: GitHub, GitLab, Gitea, Forgejo, and Codeberg, including self-hosted servers.",
+        "Archive: .zip, .vmod, .7z, and .rar files.",
+        "Local folder: watched for changes after import.",
+        "Standalone file: .asi or .dll files.",
+        "Imports are limited to 2 GB uncompressed and 10,000 entries; links, path traversal, encrypted archives, and multipart RAR files are rejected.",
+        "Known folders such as plugins/ and scripts/ are mapped automatically; documentation and other non-runtime files are excluded unless you choose a destination for them.",
+        "Staged versions are read-only and never change; updates reuse your earlier destinations and exclusions.",
+        "Repository downloads are deleted once staged because the version keeps its own copy of the archive; abandoned downloads and import reviews are removed at startup after seven days.",
+        "Deploying and Version Management:",
+        "Moonpool hard links files when both folders share a volume and copies them otherwise; you can require hard links, copies, or symbolic links globally or per mod (symbolic links may need Windows Developer Mode).",
+        "Unowned files, edited files, and files owned by another mod must be resolved before a plan can be applied; existing configuration files are preserved.",
+        "If an operation fails or the app closes partway through, its changes are rolled back.",
+        "Deploy All deploys dependencies first and retries only what failed; missing or incompatible dependencies warn but do not block.",
+        "Versions switches to or removes a staged version; Disable removes a mod's files while keeping its staged versions.",
+        "Health Checks and Settings:",
+        "Deployed files are checked against their recorded hashes when the Library opens or regains focus, and with Verify Files.",
+        "Review deployed changes can restore changed staged files only from a copy whose hash matches and never overwrites game files.",
+        "Linked repositories are checked at startup and on request, and folder mods are compared with their source folder (nothing is staged without your review).",
+        "Launch Game detects LARP and Vodka launchers near the game folder, or uses an executable or Steam URL that you choose.",
+        "VISE, the native mod loader, can be installed and updated from the Dashboard or Settings.",
+        "Exclusions are globs matched against game-relative paths, set globally or per mod.",
+        "Mod Configuration exports repositories, exclusions, dependencies, and strategies; Catalog Backup exports the whole database (neither includes mod files).",
+        "The app is not code-signed, so Windows SmartScreen may warn you when you open it."
+      ],
+      "requirements": [
+        "64-bit Windows 10 or 11.",
+        "WebView2 Runtime (included with Windows 11).",
+        "Getting Started and Installation:",
+        "Download the portable app and run it — there is nothing to install.",
+        "Choose a staging folder (mod versions and backups) and a game folder in the setup wizard (neither may contain the other).",
+        "Use Add Mod to import a mod, then review its ID, name, version, and destinations (staging does not change the game folder).",
+        "Use Deploy in the Library, review the plan, and apply it.",
+        "Updating and Removal:",
+        "To update, close Moonpool and replace the file — your settings are kept.",
+        "To remove, use Disable All in the Library to remove deployed mods and restore your original files, then delete the app and its data folders."
+      ]
+    },
+    {
+      "id": "251788",
+      "url": "https://libertycity.net/files/gta-6/251788-unrestrictedcamera-unrestricted-shower.html",
+      "name": "UnrestrictedCamera — unrestricted shower and photo mode camera",
+      "description": "Download UnrestrictedCamera — unrestricted shower and photo mode camera for GTA 6. A VISE plugin for GTA that unlocks full 360° camera rotation while showering and preserves all photo mode settings when the character is undressed. Each feature can be toggled independently inside the VISE Menu. Key Features: Shower Camera: turns...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unrestrictedcamera-snjatie_1798453959_310203.webp"
+      ],
+      "notes": [
+        "A VISE plugin for GTA that unlocks full 360° camera rotation while showering and preserves all photo mode settings when the character is undressed. Each feature can be toggled independently inside the VISE Menu.",
+        "Key Features:",
+        "Shower Camera: turns the game's own camera a full 360° while the character showers (starts and stops by itself).",
+        "Photo Mode Settings: keeps all photo mode settings when the character is undressed and lets the photo camera turn all the way around the character in small spaces such as the shower.",
+        "How It Works:",
+        "The plugin hooks three game functions and checks their first bytes so that it does nothing on another game version.",
+        "0x00300670 (applies a camera setting) — widens the turning limits during a shower.",
+        "0x03223910 (updates the photo mode state) — keeps the full camera and its settings available.",
+        "0x03222D50 (updates the photo mode camera) — adds the turn the game refused, staying in front of walls.",
+        "A shower is recognized by the outfit slot the game uses for it, or by a limited camera while the character is wet indoors.",
+        "Source structure: src/plugin.cpp (hooks, shower detection, settings, and the VISE Menu page), src/photo_angle.hpp (turns the photo camera around the character when the game refuses to), src/menu_ext.hpp (VISE Menu extension table from the VISE SDK), tests/ (a fake game, menu, and controller for tests).",
+        "Do not use it together with Camera Unlock (camera_unlock_hook.asi) or CutscenePhotoCam.asi, as they hook the same game functions."
+      ],
+      "requirements": [
+        "VISE 0.9.0 or newer."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract UnrestrictedCamera.zip into the VISE folder so that UnrestrictedCamera.asi ends up in plugins/.",
+        "In the game, open VISE Menu > Extensions & Custom Menus > UnrestrictedCamera to switch each feature on or off.",
+        "Settings and Uninstallation:",
+        "Toggles are saved in plugins/UnrestrictedCamera.ini.",
+        "To uninstall, delete the .asi and the .ini files."
+      ]
+    },
+    {
+      "id": "251790",
+      "url": "https://libertycity.net/files/gta-6/251790-bogging-soft-ground-physics-and-mud.html",
+      "name": "Bogging — soft-ground physics and mud bogging for gta6-ugc-mp servers",
+      "description": "Download Bogging — soft-ground physics and mud bogging for gta6-ugc-mp servers for GTA 6. A mod for gta6-ugc-mp servers where soft ground reduces grip and drags at a vehicle, spinning wheels dig it in until it gets stuck, and rain softens the ground further. Key Features: Mud, sand, dirt, and grass each have their own grip and drag; w...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bogging-realistichnaja-fizika_1798454289_1751.webp"
+      ],
+      "notes": [
+        "A mod for gta6-ugc-mp servers where soft ground reduces grip and drags at a vehicle, spinning wheels dig it in until it gets stuck, and rain softens the ground further.",
+        "Key Features:",
+        "Mud, sand, dirt, and grass each have their own grip and drag; water over mud turns it into liquid mud, getting worse the deeper it is.",
+        "Wheelspin digs you in while rolling climbs out again; ease off or rock back and forth before it gets too deep, otherwise you need a tow or a winch.",
+        "Crawling is safe nearly everywhere: only soft and liquid mud swallow a slow car, and very slowly.",
+        "Each wheel has its own ground, hole, mud, and grip, so two wheels on the verge can slip while the other two still pull.",
+        "Tyres matter: mud tyres lose less grip in mud and sand tyres less in sand; muddy tyres slip on tarmac until they have rolled clean.",
+        "Rain soaks the ground over several minutes and it dries again afterward; dirt turns to mud, while loose sand gets firmer.",
+        "SUVs, pickups, and quads bog by default, while everything else drives as the game made it unless an admin says otherwise (motorbikes cannot bog).",
+        "Control Panel:",
+        "F4 or /bogging — open the panel (everyone can view values and open the Debug page, which shows what the mod is doing and can stay on screen while driving).",
+        "Admins with command.bogging.admin (covered by command) can change any value, test it on their own car first, push it to everyone, and revert to one of the last 8 pushes.",
+        "Set each vehicle type to stock, shared values, or its own multipliers.",
+        "Add vehicles that have no type in the game data (such as buggies and trucks) to any type except motorbikes.",
+        "Create up to 8 custom vehicle types containing any vehicles that can bog.",
+        "Choose whether players must use the server's values or may tune their own.",
+        "Hold the ground dry, wet, or soaked, or let it follow the rain.",
+        "Pushes are stored in the server's resource-data/bogging (anything never pushed uses config.lua); players' own values and unpushed admin changes stay on their PC.",
+        "The ground is equally wet across the whole map: the server goes by how hard players' games say it is raining.",
+        "Only the car you drive loses grip; traffic and other players' cars keep theirs.",
+        "The car's drag and whether it is stuck are calculated from all its wheels together.",
+        "Wheelspin is worked out from the pedals and speed, since scripts cannot read the wheels directly."
+      ],
+      "requirements": [
+        "A gta6-ugc-mp server.",
+        "The Vehicles mod.",
+        "Players on Beta 0.1.64 or newer."
+      ]
+    },
+    {
+      "id": "251786",
+      "url": "https://libertycity.net/files/gta-6/251786-saviour-schnapps-native-save-and-load.html",
+      "name": "Saviour Schnapps — native save and load overhaul",
+      "description": "Download Saviour Schnapps — native save and load overhaul for GTA 6. A native save and load overhaul for GTA VI Story Mode, inspired by Kingdom Come: Deliverance II. Preserves vanilla saves, imports older Save83 records, and requires no additional runtime mods. Key Features: 83 save slots: 32 story, 30 manual, 20 ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/saviour-schnapps-pererabotka-sistemy_1798453224_502469.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/saviour-schnapps-pererabotka-sistemy_1798453224_258863.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/saviour-schnapps-pererabotka-sistemy_1798453224_905408.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/saviour-schnapps-pererabotka-sistemy_1798453224_634215.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/saviour-schnapps-pererabotka-sistemy_1798453224_14402.webp"
+      ],
+      "notes": [
+        "A native save and load overhaul for GTA VI Story Mode, inspired by Kingdom Come: Deliverance II. Preserves vanilla saves, imports older Save83 records, and requires no additional runtime mods.",
+        "Key Features:",
+        "83 save slots: 32 story, 30 manual, 20 autosave, and 1 exit.",
+        "Automatic saves on story progression, mission completion, and sleep.",
+        "Precise loading of player position, vehicle, equipment, clothing, time, and weather.",
+        "Native menus with four tabs, screenshot previews, sorting, and lock/favorite protection.",
+        "Save & Exit with disk verification.",
+        "Mission checkpoints and two replay modes: Continue Story and Standalone Replay.",
+        "Preserves vanilla saves and imports older Save83 records.",
+        "Early release: checkpoint/replay and precise-load edge cases need further in-game validation.",
+        "Checkpoints restore a base save plus native checkpoint state."
+      ],
+      "requirements": [
+        "VODKA on Windows x64.",
+        "GTA VI version 1.0.2.1.",
+        "Story Mode only; no additional runtime mods required."
+      ],
+      "installation": [
+        "Back up your saves and close the game.",
+        "Extract the ASI and INI files from the ZIP into VODKA's mods folder.",
+        "Remove Save83.asi if upgrading from an old version."
+      ],
+      "configuration": [
+        "For multiple profiles, set SCID in the INI file.",
+        "Events, Restore, and Replay can be disabled individually.",
+        "Language=auto|en|zh selects the UI language."
+      ]
+    },
+    {
       "id": "251785",
       "url": "https://libertycity.net/files/gta-6/251785-gta-5-to-gta-6-asset-converter-offline.html",
       "name": "GTA 5 to GTA 6 Asset Converter — offline GTA 5 to GTA 6 asset conversion tool",
