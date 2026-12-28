@@ -1,6 +1,256 @@
 {
   "rows": [
     {
+      "id": "251754",
+      "url": "https://libertycity.net/files/gta-6/251754-volumeplus-separate-audio-volume-control.html",
+      "name": "VolumePlus — Separate Audio Volume Control",
+      "description": "Download VolumePlus — Separate Audio Volume Control for GTA 6. VolumePlus is a GTA VI mod that expands the game&#039;s standard volume controls. In the original game, music, podcasts and talk shows share a single volume slider. This modification allows you to adjust each type of audio content independently, givin...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumeplus-razdelnaja-nastrojjka_1798435613_122688.webp"
+      ],
+      "notes": [
+        "VolumePlus is a GTA VI mod that expands the game's standard volume controls. In the original game, music, podcasts and talk shows share a single volume slider. This modification allows you to adjust each type of audio content independently, giving you more control over the sound while driving."
+      ],
+      "features": [
+        "Five volume levels accessible through the radio wheel's Volume button: very low, low, medium, high and maximum.",
+        "Adjust volume without opening the radio wheel using Page Up and Page Down.",
+        "Each vehicle keeps its own music volume level until you close the game.",
+        "Your selected volume levels for podcasts, talk shows and headphones are remembered.",
+        "Uses the game's standard radio wheel interface.",
+        "How to Use",
+        "Open the radio wheel.",
+        "Press Triangle on PlayStation or Y on Xbox while selecting Volume.",
+        "Cycle through the available volume levels.",
+        "Use Page Up and Page Down to adjust volume without opening the wheel.",
+        "TV behaviour: TVs retain their own controls, but the mod changes the game's Media slider while you listen. As a result, a nearby TV may also change its volume along with the selected setting."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1.",
+        "VISE 0.9.10 or newer."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the downloaded archive.",
+        "Run Install.cmd.",
+        "Alternative installation: Copy VolumePlus.asi directly into your VISE plugins folder.",
+        "Important",
+        "If you have VolumeTiers installed, remove it before installing VolumePlus. Both mods use the same volume button, so running them together may cause a conflict."
+      ]
+    },
+    {
+      "id": "251749",
+      "url": "https://libertycity.net/files/gta-6/251749-vicedriftcam-drift-chase-cam-in-car-view.html",
+      "name": "ViceDriftCam – Drift Chase Cam & In-Car View",
+      "description": "Download ViceDriftCam – Drift Chase Cam & In-Car View for GTA 6. This mod adds GTA VI-style drift cameras: a chase cam that swings out with the slide, and an in-car view that leans into it like Assetto Corsa&#039;s NeckFX. It only changes cameras and does not affect car handling. Features: Drift chase cam , updated...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-drift-cam-drift-chase-cam-in-car_1798431066_229874.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-drift-cam-drift-chase-cam-in-car_1798431066_942854.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-drift-cam-drift-chase-cam-in-car_1798431066_645777.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-drift-cam-drift-chase-cam-in-car_1798431066_999140.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-drift-cam-drift-chase-cam-in-car_1798431066_262848.webp"
+      ],
+      "notes": [
+        "This mod adds GTA VI-style drift cameras: a chase cam that swings out with the slide, and an in-car view that leans into it like Assetto Corsa's NeckFX. It only changes cameras and does not affect car handling. Features:",
+        "Drift chase cam , updated every frame the game renders, so it is as smooth as your frame rate",
+        "In-car view from the seat, hood, or bumper (selectable in the menu), with six presets from Steady to Drift, Sharp",
+        "One button: hold D-pad Up to switch to the next camera. A tap still opens the phone",
+        "Light: about 0.2 ms per frame in our test drive, at 56 to 60 FPS",
+        "Why it exists: ViceUnleashed includes everything, including these cameras. Vice Drift Cam is for players who want only the camera, without ViceUnleashed. Choose one: if ViceUnleashed is installed, Vice Drift Cam disables itself. In the video: the game's default camera first, then drift, driver's seat, hood, bumper, the default camera again, and back to drift. The video and screenshots were recorded with ViceUnleashed, which has the same cameras. There, the button also stops at hood and bumper; in Vice Drift Cam, you choose those in the menu. Cameras:",
+        "Drift chase cam: follows the car and swings out with the slide. Enabled from the start",
+        "Driver's seat: first-person view, with your head leaning and looking into the slide",
+        "Hood: over the hood, looking into the slide",
+        "Bumper: low, ahead of the front bumper, looking into the slide",
+        "Game's default camera: the game as it comes",
+        "With the chase cam enabled, the right stick looks left and right, R3 looks behind, and the view turns by itself when you back up from a stop. Each camera swings around smoothly, with no camera cuts. Chase cam settings: swing, swing speed, distance, height, field of view, and reverse view. In-car presets:",
+        "Steady: a fixed view, nothing turns or moves",
+        "Race: calm, with a slight look into the bend",
+        "Standard: NeckFX's default values",
+        "Rally: quicker, looks into slides and bends, with more bumps",
+        "Drift: follows the slide fast and far",
+        "Drift, Sharp: the fastest and farthest look into a slide",
+        "Any changes you make are saved as your own version of that preset. Controls:",
+        "D-pad Up, held for about half a second (keyboard: F11): next camera",
+        "D-pad Up, tapped : phone, when you release it",
+        "Right stick left or right : look to that side (chase cam)",
+        "R3 / RS, held : look behind (chase cam)",
+        "R1 + D-pad Right, held for half a second (keyboard: F12): open/close the menu",
+        "Change how the menu opens: in the menu, press Menu buttons or Menu key , then press the new ones. The key for the next camera is in config.lua. Requirements:",
+        "GTA VI for PC (build 1.0.2.1), story mode",
+        "A runner supported by ViceHook. Tested on Tequila 0.7.2",
+        "ViceHook 0.24.0 or newer , with ViceLua.asi (ViceHook's install.bat places it there): https://github.com/0x000NULL/vicehook/releases",
+        "DualSense on VODKA: set Controls → Controller → PlayStation controller input to SDL"
+      ],
+      "installation": [
+        "Install ViceHook first, if you have not already.",
+        "Close the game.",
+        "Open the archive and copy:",
+        "asiViceDriftCam.asi into your mods folder (the one with ViceHook.dll in it)",
+        "the scriptsvice-drift-cam folder into modsscripts",
+        "Start the game and get in a car.",
+        "Or, using ViceHook's installer from a command prompt in the ViceHook folder: install.bat -Mod pathtoViceDriftCam-1.0.0.zip Known limits:",
+        "Motorbikes and quads have the chase cam, but not the in-car view",
+        "The chase cam does not avoid walls",
+        "With the chase cam enabled, R3 no longer performs the game's default action in a car, because R3 is the look-behind control",
+        "If a camera cannot run, the game's default camera appears, and the menu or ViceHook.log explains why",
+        "About virus warnings: Some scanners may flag ViceDriftCam.asi as a \"loader\". It is a false positive: like every .asi mod, it is a DLL, and this one changes the running game's code in memory to place the cameras and read the D-pad. It has no network code, and the source is open on GitHub , so you can check it or build it yourself. Bugs and feedback: Please say which car, runner, and controller you use, and include the Vice Drift Cam and ViceDriftCam.asi lines from ViceHook.log (in the mods folder). For a camera issue, a short clip helps most. Credits: Made by Claus. Built on ViceHook by Ethan Aldrich. The in-car view is inspired by NeckFX from Custom Shaders Patch for Assetto Corsa, written from scratch. Thanks to FirstPersonRealism by watafoki and fp-drivecam by reqlay for finding the game's cameras. A fan-made mod, not made by, endorsed by, or affiliated with Rockstar Games or Take-Two Interactive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251753",
+      "url": "https://libertycity.net/files/gta-6/251753-four-wheel-motel-sleep-in-your-vehicle.html",
+      "name": "Four Wheel Motel – Sleep in Your Vehicle",
+      "description": "Download Four Wheel Motel – Sleep in Your Vehicle for GTA 6. Four Wheel Motel lets Jason and Lucia sleep right inside a parked vehicle, just like they would in their own bed. Park wherever you like, press N and choose when to wake up: morning (8 AM), midday (12 PM), evening (6 PM) or midnight (12 AM). Befo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/four-wheel-motel-son-v-avtomobile_1798435297_912787.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/four-wheel-motel-son-v-avtomobile_1798435297_42304.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/four-wheel-motel-son-v-avtomobile_1798435297_973794.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/four-wheel-motel-son-v-avtomobile_1798435297_523109.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/four-wheel-motel-son-v-avtomobile_1798435297_357785.webp"
+      ],
+      "notes": [
+        "Four Wheel Motel lets Jason and Lucia sleep right inside a parked vehicle, just like they would in their own bed. Park wherever you like, press N and choose when to wake up: morning (8 AM), midday (12 PM), evening (6 PM) or midnight (12 AM). Before going to sleep, the vehicle's windows roll up, convertible roofs close and the engine shuts off. Jason and Lucia yawn and gradually drift off, while passengers can fall asleep alongside them. During the night, the camera takes different scenic routes depending on the surroundings, travelling over the water, through the city or high into the sky. When it rains outside, you can hear raindrops hitting the vehicle's roof. Once the selected wake-up time arrives, your phone buzzes to wake you up. Sleeping restores health, stamina and focus. The mod supports both keyboard and controller controls."
+      ],
+      "features": [
+        "Sleep inside any parked vehicle.",
+        "Choose a wake-up time: 8 AM, 12 PM, 6 PM or 12 AM.",
+        "Automatic window closing, convertible roof closing and engine shutdown.",
+        "Sleeping and yawning animations for Jason and Lucia.",
+        "Passengers can fall asleep too.",
+        "Different cinematic camera movements during sleep.",
+        "Rain sounds on the vehicle roof during rainy weather.",
+        "Phone vibration when it's time to wake up.",
+        "Restores health, stamina and focus.",
+        "Option to skip the night early."
+      ],
+      "controls": [
+        "Keyboard:",
+        "N — start sleeping.",
+        "Arrow keys — select the alarm time.",
+        "Space — confirm.",
+        "Ctrl — go back.",
+        "Space during sleep — skip the remaining time.",
+        "Controller:",
+        "Hold X (Xbox) or Square (PlayStation) while parked — start sleeping.",
+        "D-pad — select the alarm time.",
+        "A / Cross — confirm.",
+        "B / Circle — go back.",
+        "A / Cross during sleep — skip the remaining time."
+      ],
+      "requirements": [
+        "GTA VI, game build 1.0.2.1.",
+        "VISE (tested with version 1.2.0):",
+        "Important Notes:",
+        "Sleeping is unavailable on motorcycles, during missions or while wanted.",
+        "Sleeping in a vehicle does not save the game."
+      ],
+      "installation": [
+        "Install VISE if you haven't already, then launch the game once to make sure it works.",
+        "Close the game and extract the downloaded archive. You should get a folder named car-sleep.",
+        "Open your VISE installation folder. It should contain vise.ini, as well as the scripts and plugins folders.",
+        "Copy car-sleep into the packages folder. If the folder doesn't exist, create it.",
+        "Check the folder structure. The path should look like this: packages/car-sleep/vise.mod.json.",
+        "Launch the game, load your story, park a vehicle and press N.",
+        "Uninstallation: Delete the car-sleep folder from the packages directory."
+      ]
+    },
+    {
+      "id": "251752",
+      "url": "https://libertycity.net/files/gta-6/251752-standout-customs-unique-vehicle.html",
+      "name": "Standout Customs – Unique Vehicle Customization Kits",
+      "description": "Download Standout Customs – Unique Vehicle Customization Kits for GTA 6. Turn your standout vehicle discoveries into new customization options. Standout Customs expands GTA VI&#039;s vehicle customization system by making the unique appearances of discovered standout vehicles available for purchase. Once you discover a sta...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/standout-customs-unikalnye-komplekty_1798434779_771700.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/standout-customs-unikalnye-komplekty_1798434779_89269.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/standout-customs-unikalnye-komplekty_1798434779_36182.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/standout-customs-unikalnye-komplekty_1798434779_374822.webp"
+      ],
+      "notes": [
+        "Turn your standout vehicle discoveries into new customization options.",
+        "Standout Customs expands GTA VI's vehicle customization system by making the unique appearances of discovered standout vehicles available for purchase. Once you discover a standout vehicle, its appearance becomes available as a Full Kit for other vehicles of the same base model. Instead of introducing a separate customization menu or requiring a trainer, the mod integrates directly into the game's existing customization shops, economy and story progression. To unlock a particular kit, you first need to discover the corresponding standout vehicle, then take another vehicle of the same model to its specialized Customs shop. For example, discovering the Black Widow Emerus unlocks its appearance for purchase on another Emerus. This gives vehicle discoveries an additional purpose while preserving the original progression system and avoiding free upgrades or shortcuts."
+      ],
+      "features": [
+        "Supports 191 of the game's 281 standout vehicles.",
+        "Purchase unique vehicle appearances through the existing Full Kits menu.",
+        "Kits become available after discovering their corresponding standout vehicles.",
+        "Uses the game's native pricing and customization mechanics.",
+        "Respects existing part unlock requirements.",
+        "Takes individual Customs shop specializations into account.",
+        "No separate menus, hotkeys or configuration required.",
+        "How It Works:",
+        "Discover a standout vehicle in the game world.",
+        "Take another vehicle of the same model to its specialized Customs shop.",
+        "Open the Full Kits menu and select the newly unlocked appearance",
+        "Compatibility and Limitations:",
+        "Supports 191 out of 281 standout vehicles.",
+        "Boats, aircraft and vehicles without a compatible specialized Customs shop are generally unsupported.",
+        "Kits containing locked parts may appear as Sold Out ."
+      ],
+      "requirements": [
+        "GTA VI.",
+        "VISE version 1.1.0 or newer."
+      ],
+      "installation": [
+        "Extract the downloaded archive.",
+        "Copy standout_customs.asi into the plugins folder inside your VISE installation directory.",
+        "Launch the game.",
+        "No additional configuration is required.",
+        "Uninstallation: Remove standout_customs.asi from the plugins folder."
+      ]
+    },
+    {
+      "id": "251738",
+      "url": "https://libertycity.net/files/gta-6/251738-open-closed-door.html",
+      "name": "Open Closed Door",
+      "description": "Download Open Closed Door for GTA 6. Walk up to a door, press a button and go inside. OpenClosedDoor is a script mod that gives you a way through the closed doors of the city. Real doors are unlocked and swung open. Doors that lead nowhere get a furnished room, built on the spot to ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/opencloseddoor_1798422479_779622.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/opencloseddoor_1798422479_327758.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/opencloseddoor_1798422479_70851.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/opencloseddoor_1798422479_158750.webp"
+      ],
+      "notes": [
+        "Walk up to a door, press a button and go inside. OpenClosedDoor is a script mod that gives you a way through the closed doors of the city. Real doors are unlocked and swung open. Doors that lead nowhere get a furnished room, built on the spot to suit the building."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 on PC",
+        "VISE , the script loader that runs this mod (tested with VISE 0.9.10)",
+        "You don't need any other mods. Apart from the requirements above, everything the mod needs is in this one download."
+      ],
+      "features": [
+        "Rooms that suit the place. The door, the objects around it and the size of the building decide what is inside. A house gets a home; a factory gets a warehouse or garage.",
+        "11 types of room: living room, bedroom, shop, office, warehouse, garage, bar, diner, barber shop, gym and clinic.",
+        "A door normally keeps its room. Come back later and you should find the same type and layout.",
+        "Don't like the room? Swap it for a different type with one key or from the menu.",
+        "A matching way out. The door inside is the same model as the one outside, when the game has a separate door there.",
+        "Lit and dry. Rooms have their own lights, and falling rain is hidden while you are inside.",
+        "In-game menu for keyboard and controller. Change every key and button; your choices are saved.",
+        "No game files are changed. Rooms are removed when you walk away."
+      ],
+      "controls": [
+        "Open a door / leave the room: O, or hold RB and click the left stick (PlayStation: R1 + L3)",
+        "Different room: Shift + O, or choose it in the menu",
+        "Open the menu: Ctrl + O, or View + D-pad Down (PlayStation: Create + D-pad Down)",
+        "To leave, stand at the door inside the room and use the same button."
+      ],
+      "installation": [
+        "Install VISE if you don't have it yet.",
+        "Extract the archive into the folder where VISE is installed, so that you get scripts/open_any_door.luau there.",
+        "Start the game, stand in front of a door and press O.",
+        "To remove the mod, delete scripts/open_any_door.luau.",
+        "Good to know:",
+        "This is an early version (0.8), for single player only. Save first, and don't use it during a mission.",
+        "A room that does not fit is built in the air above the building. You are moved there and back.",
+        "The mod can't tell a painted-on door from a plain wall, so it also works on walls.",
+        "Some rooms have plain concrete floors.",
+        "If another mod uses the same button, change it in the menu under Controls.",
+        "The menu screenshots were taken just before the mod was renamed, so they show its earlier title and version number.",
+        "Thanks:",
+        "VISE by letilav0 (MIT License), the platform this mod runs on. The list of game controls held back while the menu is open comes from its menu kit.",
+        "vi-interiors by PhialsBasement, which pointed to suitable wall and slab pieces."
+      ]
+    },
+    {
       "id": "251722",
       "url": "https://libertycity.net/files/gta-6/251722-ballistika-realistic-weapon-sounds.html",
       "name": "BALLISTIKA — Realistic Weapon Sounds",
