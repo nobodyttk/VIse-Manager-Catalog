@@ -1,6 +1,642 @@
 {
   "rows": [
     {
+      "id": "250509",
+      "url": "https://libertycity.net/files/gta-6/250509-shiftpoint-vi-1-0-11-driving-hud-and.html",
+      "name": "Shiftpoint VI 1.0.11 — Driving HUD and Keyboard Controls",
+      "description": "Download Shiftpoint VI 1.0.11 — Driving HUD and Keyboard Controls for GTA 6. Shiftpoint VI 1.0.11 — Driving HUD and Keyboard Controls for GTA 6 Shiftpoint VI adds seven dashboard layouts, four adjustable driving modes and a vehicle guide to GTA 6 Story Mode on Windows. Switch between Slow, Comfort, Normal and Sport using ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shiftpoint-vi-1-0-11-driving-hud-and_1797703569_374159.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shiftpoint-vi-1-0-11-driving-hud-and_1797703569_948563.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shiftpoint-vi-1-0-11-driving-hud-and_1797703569_997145.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shiftpoint-vi-1-0-11-driving-hud-and_1797703569_779110.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shiftpoint-vi-1-0-11-driving-hud-and_1797703569_740549.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shiftpoint-vi-1-0-11-driving-hud-and_1797703569_405066.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shiftpoint-vi-1-0-11-driving-hud-and_1797703569_552178.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shiftpoint-vi-1-0-11-driving-hud-and_1797703569_66452.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/shiftpoint-vi-1-0-11-driving-hud-and_1797703569_353209.webp"
+      ],
+      "notes": [
+        "Shiftpoint VI 1.0.11 — Driving HUD and Keyboard Controls for GTA 6",
+        "Shiftpoint VI adds seven dashboard layouts, four adjustable driving modes and a vehicle guide to GTA 6 Story Mode on Windows. Switch between Slow, Comfort, Normal and Sport using Left Alt. Each mode limits how much throttle is applied by pressing W and S, while braking always retains full strength. Optional smooth steering softens the response to A and D, and Drive Memory remembers your preferred mode for each vehicle model."
+      ],
+      "features": [
+        "Seven Dashboards: Choose a dashboard manually or let Auto select one for your current vehicle;",
+        "Four Driving Modes: Slow, Comfort, Normal and Sport, each with a different throttle response limit;",
+        "Smooth Steering: An optional setting softens steering input from A and D;",
+        "Drive Memory: Remembers your preferred driving mode for each vehicle model;",
+        "Night Mode: Switches dashboard colours to warmer tones at dusk;",
+        "Vehicle Guide: Displays shortcuts for the current vehicle and control profile;",
+        "Turn Signals and Hazards: Use the left and right arrow keys or bracket keys for turn signals. Click the mouse wheel to activate hazard lights;",
+        "Version 1.0.11 Updates: Scroll through the Controls tab, preview settings and adjust the guide background;",
+        "Diagnostics: Open Menu → About → Diagnostics to check TrueKeys and vehicle telemetry.",
+        "Important:",
+        "Requires Windows x64 and a game runner with native DLL support;",
+        "The installer is unsigned and downloads missing components;",
+        "Shiftpoint checks GitHub for new releases when the game starts. Updates are installed through Setup;",
+        "TrueKeys 0.6.2 is recommended where supported. Installing it affects all launchers that share the same game folder. To keep using Vice KBM, select it before confirming the changes;",
+        "Mouse wheel tilt input was removed in version 1.0.11 to address stuttering;",
+        "Tested on build 1794606036 with VODKA through Americas Launcher."
+      ],
+      "installation": [
+        "Close GTA 6, extract the ZIP archive and run Shiftpoint-VI-Setup.exe. Select the runner you use to launch the game;",
+        "Review the file changes and choose your keyboard and mouse controls. TrueKeys 0.6.2 is recommended where supported. If you want to keep Vice KBM, select it before confirming;",
+        "Launch Story Mode. In VODKA, F2 opens the settings menu by default, while F1 opens the guide when you are in a vehicle. The screenshots show a custom F3 binding for the guide. Setup displays your selected keys at the end;",
+        "Run Setup again whenever you need to change controls, repair missing files or uninstall the mod and restore the original files.",
+        "Author: LowPolyPigeon.",
+        "Components used: ViceHook — 0x000NULL; ViCore — M4cs; TrueKeys — FiveNine or Vice KBM — Eckanom.",
+        "Make every drive feel just right with a dashboard and driving setup to match your style!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251908",
+      "url": "https://libertycity.net/files/gta-6/251908-paws-found-lost-pet-rescue-phone-app.html",
+      "name": "Paws & Found — Lost Pet Rescue Phone App: Find Dogs, Cats, Alligators and Bears for Rewards [VISE]",
+      "description": "Download Paws & Found — Lost Pet Rescue Phone App: Find Dogs, Cats, Alligators and Bears for Rewards [VISE] for GTA 6. Paws &amp; Found is a Luau script for VISE in GTA 6 (GTA VI) that adds a lost-pet app to your in-game phone. Pick a request, meet the owner, search the area and bring their animal home for a reward. It starts with dogs, cats and chickens and gets wil...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/paws-found-lost-pet-rescue-phone-app_1798523922_492939.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/paws-found-lost-pet-rescue-phone-app_1798523922_91356.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/paws-found-lost-pet-rescue-phone-app_1798523922_819212.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/paws-found-lost-pet-rescue-phone-app_1798523922_319293.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/paws-found-lost-pet-rescue-phone-app_1798523922_380194.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/paws-found-lost-pet-rescue-phone-app_1798523922_404967.webp"
+      ],
+      "notes": [
+        "Paws & Found is a Luau script for VISE in GTA 6 (GTA VI) that adds a lost-pet app to your in-game phone. Pick a request, meet the owner, search the area and bring their animal home for a reward. It starts with dogs, cats and chickens and gets wilder as you level up. The mod targets the PC build 1.0.2.1 and was made and tested on Vodka Continued. Story mode only: a rescue is cancelled if a mission starts."
+      ],
+      "features": [
+        "A real phone app drawn on the phone's own screen, with three tabs: Requests, Reviews and Profile.",
+        "Animals by level : dogs, cats, hens and roosters from the start; iguanas, rabbits and raccoons at level 3; alligators, crocodiles, tigers and black panthers at level 6; black bears at level 10. Each kind behaves its own way: a dog comes when called, a cat runs off if you rush at it, a chicken or rabbit bolts up to twice, and the big animals are tame and attack nobody.",
+        "Rewards from $200 for a dog to $2000 for a bear, plus XP. The request list grows from 3 to 9 with your level and mixes every animal you have unlocked.",
+        "Choose the distance in the Profile tab: 120-300 m, 300-800 m, 0.8-1.6 km, 1.6-3.2 km, 3.2-6 km or anything from 120 m to 6 km. Past 300 m every 100 m adds $20 and every 250 m adds 1 XP (up to 20).",
+        "Reviews : every owner rates you from 1 to 5 stars and leaves a message, with their picture and the pet's. The score depends on how fast you were; the Reviews tab keeps the last 30.",
+        "Levels up to 20 , one per 100 XP; each level adds $50 to every reward. The Profile tab shows your level, average score, rescued pets and earnings.",
+        "Pets follow you on foot, run along with your motorcycle, bicycle or scooter and ride inside other vehicles; a pet that falls behind or gets stuck is brought back to you.",
+        "The money goes to BuckMe if you have a balance there, otherwise to your wallet.",
+        "13 languages that follow the game's language; you can force one with LANGUAGE in scripts/paws_and_found.luau (en, pt, es, es_mx, fr, de, it, pl, ru, ja, ko, zh_cn, zh_tw). The author notes the translations have not been checked by native speakers yet."
+      ],
+      "controls": [
+        "Take out the phone as usual and pick the Paws & Found icon on the home screen.",
+        "Arrow keys or D-pad move through the list; Q / E or LB / RB (L1 / R1) change tabs; Enter or A (Cross) selects; Backspace or B (Circle) goes back.",
+        "Talk, call or return the pet with the on-screen prompt (or E). The analog stick does nothing in the app.",
+        "Give up drops a rescue, Show on the map marks the way again. The mod uses the map waypoint and replaces one you set yourself."
+      ],
+      "installation": [
+        "You need VISE with vise-luau.asi in the plugins folder and the line enable_luau_watch = true in vise.ini.",
+        "Back up your save.",
+        "Extract the archive and copy the scripts folder into your launcher folder, the one that holds vise.ini. If Windows asks to replace world_nav.luau, npc_director.luau or prompt_helpers.luau, keep the ones you already have: they are shared VISE libraries.",
+        "Start the game, load your story save, take out the phone and open Paws & Found. If the icon is missing, look for a Paws & Found line ending in \"ready (phone app)\" in vise.log.",
+        "Updating: delete scripts/paws_found_ui, copy the new scripts folder over the old one and replace the Paws & Found files; your level and reviews are kept."
+      ],
+      "credits": [
+        "Paws & Found is a mod by CapraCoding (MIT License). It builds on VISE by letilav0 (the app's drawing and input code and the world_nav, npc_director and prompt_helpers libraries), phone-kit by dazacode (the method of drawing an app on the phone's screen), owner and pet locations from Leonida Mapa (data from Open GTA 6 Map by fbritoferreira and contributors, CC BY 4.0, and GTAVIMap by jeanropke), and the Roboto and Noto Sans CJK fonts. Version 0.9.0 added the animals by level, XP and levels, the distance setting and more than 60 new pet names."
+      ]
+    },
+    {
+      "id": "251859",
+      "url": "https://libertycity.net/files/gta-6/251859-carsutra-mod-shop.html",
+      "name": "CarSutra — Mod Shop",
+      "description": "Download CarSutra — Mod Shop for GTA 6. CarSutra: Mod Shop gives you access to parts that are normally unavailable for your chosen vehicle model. Install components from other vehicles, or even put aircraft parts on cars, with a live visual preview as you browse. You pay in-game money ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsutra-mod-shop_1798486956_418377.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsutra-mod-shop_1798486956_55865.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsutra-mod-shop_1798486956_428727.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsutra-mod-shop_1798486956_764684.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsutra-mod-shop_1798486956_492264.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsutra-mod-shop_1798486956_338639.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsutra-mod-shop_1798486956_48891.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsutra-mod-shop_1798486956_318284.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carsutra-mod-shop_1798486956_183321.webp"
+      ],
+      "notes": [
+        "CarSutra: Mod Shop gives you access to parts that are normally unavailable for your chosen vehicle model. Install components from other vehicles, or even put aircraft parts on cars, with a live visual preview as you browse. You pay in-game money for the parts you decide to keep. Supports cars, trucks, motorcycles, boats, helicopters and planes."
+      ],
+      "features": [
+        "Monster Kit: Install a suspension lift and giant tyres sized for your vehicle. Uses the Crazy shop rules; on low cars, tyres may clip through the bodywork;",
+        "Parts from Other Models: Bull bars, spoilers, roof racks, light bars and additional lights;",
+        "Wheels and Ride Height: Adjust wheel size and suspension height in centimetres. Each change is charged separately;",
+        "Armour: Bulletproof glass, run-flat tyres, body armour and reinforced bodywork;",
+        "Machine Gun: Install a machine gun on an ordinary car, operated by a second passenger;",
+        "Vehicle Registration: Register a road vehicle as your own and remove its tracker. Police vehicles and some military vehicles are also supported;",
+        "Build Presets: Keep your setup in the game's garage, save it or share it using a code;",
+        "Six Shops: Marked on the map with the game's own mod shop icons. Shops cover cars, boats, helicopters and planes;",
+        "Three Shop Rule Sets:;",
+        "Vanilla: Only parts intended for the selected model, at standard in-game prices;",
+        "Vanilla+ (default): Add-ons from other models at three times the price, lifts up to 30 cm, armour, registration and manned guns;",
+        "Crazy: Anything goes on any vehicle, including aircraft parts on cars. Some parts may float, and that's intentional;",
+        "Payment: Cash is used first, followed by BuckMe funds. You can also set prices to Free in Settings."
+      ],
+      "installation": [
+        "Back up your saves and close the game;",
+        "Extract the archive and copy carsutra.dll into your launcher's mods folder. For VODKA, rename the file to carsutra.asi;",
+        "Launch the game and drive any vehicle into one of the shops marked on the map.",
+        "Important:",
+        "Tested on VODKA. No trainer required;",
+        "Supports controller, keyboard and mouse;",
+        "Available in English, Russian, Turkish and Chinese;",
+        "Single-player only;",
+        "Registering a vehicle makes the game save automatically.",
+        "Worldsmith — worldsmithh; artwork — Cavs.",
+        "Licence: GPL-3.0-or-later with the attribution requirement described in NOTICE.md.",
+        "Build the ultimate custom ride and give every vehicle the parts it deserves!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251907",
+      "url": "https://libertycity.net/files/gta-6/251907-2024-audi-rs6-avant-gt.html",
+      "name": "2024 Audi RS6 Avant GT",
+      "description": "Download 2024 Audi RS6 Avant GT for GTA 6. The 2024 Audi RS6 Avant GT is a special edition of Audi&#039;s high-performance estate car, combining everyday practicality with a sporty design influenced by motorsport. This modification replaces the Albany V-STR with a detailed Audi RS6 Avant GT fe...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2024-audi-rs6-avant-gt_1798522022_82345.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2024-audi-rs6-avant-gt_1798522022_206464.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2024-audi-rs6-avant-gt_1798522022_197581.webp"
+      ],
+      "notes": [
+        "The 2024 Audi RS6 Avant GT is a special edition of Audi's high-performance estate car, combining everyday practicality with a sporty design influenced by motorsport. This modification replaces the Albany V-STR with a detailed Audi RS6 Avant GT featuring the distinctive styling elements of the GT edition. The vehicle comes with black GT stripes, dedicated badges and a roof spoiler. The front end features custom headlights and daytime running lights, while the rear has unique taillights with an indicator strip along the top. The doors and tailgate are functional. An optional all-wheel-drive setup is also available, distributing torque 60% to the rear and 40% to the front axle. This feature requires additional mods and is not included by default. The project is currently in its early development stage (version 0.1), and the author welcomes feedback.",
+        "This mod is only compatible with game version 1.0.2.1.",
+        "Compatible with the author's other cars.",
+        "Remove any other mods that replace the V-STR before installation.",
+        "If you see parts of two different cars when using Real Florida Overhaul, disable Car badges in that mod's installer."
+      ],
+      "features": [
+        "Replaces the Albany V-STR with the 2024 Audi RS6 Avant GT.",
+        "Full GT body design.",
+        "Black GT stripes, dedicated badges and roof spoiler.",
+        "Custom headlights and daytime running lights.",
+        "Unique taillights with an upper indicator strip.",
+        "Working doors and tailgate.",
+        "Optional all-wheel drive with a 60% rear / 40% front torque split.",
+        "Original in-game wheels and engine sound."
+      ],
+      "requirements": [
+        "GTA VI for PC, version 1.0.2.1.",
+        "Hazey Car Loader or an alternative installation method.",
+        "For the optional all-wheel-drive feature, VISE and the Engine n’ Drivetrain Swaps mod are required. They are not included."
+      ],
+      "installation": [
+        "Extract the entire archive and keep the extracted folder. It contains a backup of the original files.",
+        "Close the game and launcher.",
+        "Open the Hazey Car Loader folder, start the loader and click OFF next to the Audi RS6.",
+        "Once activated, the button will turn green and display ON.",
+        "Launch the game and spawn the vehicle using the name vstr.",
+        "If you only want to install this car, you can use the 1 Install file instead. The original files are backed up before installation, so you can disable or remove the replacement at any time.",
+        "All-wheel drive (optional):",
+        "You need VISE and the Engine n’ Drivetrain Swaps mod to use this feature. When running 1 Install, the installer will ask whether you want to enable it. If you are using Hazey Car Loader, run 4 All-wheel drive (optional). Without this additional setup, the car handles like a standard Albany V-STR.",
+        "Known issues:",
+        "The taillights and brake lights are difficult to see during the day, but look fine at night.",
+        "The indicators blink simultaneously instead of displaying a sequential animation.",
+        "The GT stripes remain black regardless of the selected body paint colour.",
+        "The windshield wipers do not move."
+      ]
+    },
+    {
+      "id": "251876",
+      "url": "https://libertycity.net/files/gta-6/251876-tattoo-studio-custom-tattoo-editor.html",
+      "name": "Tattoo Studio — Custom Tattoo Editor",
+      "description": "Download Tattoo Studio — Custom Tattoo Editor for GTA 6. Tattoo Studio — Custom Tattoo Editor for GTA 6 Tattoo Studio lets you apply your own images as real tattoos to Lucia, Jason and 602 other adult characters in the game. Import a PNG with a transparent background, click the desired spot on the body...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio_1798499451_757872.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio_1798499451_88018.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio_1798499451_195917.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio_1798499451_952238.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio_1798499451_424689.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio_1798506752_930140.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio_1798506752_837208.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio_1798499451_16738.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tattoo-studio_1798506752_198091.webp"
+      ],
+      "notes": [
+        "Tattoo Studio — Custom Tattoo Editor for GTA 6",
+        "Tattoo Studio lets you apply your own images as real tattoos to Lucia, Jason and 602 other adult characters in the game. Import a PNG with a transparent background, click the desired spot on the body, then adjust the position, size, rotation and ink strength. Designs naturally follow the skin around arms and legs, over the shoulder and across the waist. You can wrap a tattoo around a limb or apply it flat. Each custom tattoo replaces one of the game's original tattoos. You can also edit most built-in tattoos — the app identifies the few that cannot be edited — combine up to ten designs into one, copy tattoos between characters and save projects to continue working later. Reset tattoos restores the game's original tattoos without deleting your designs from the app. English and Brazilian Portuguese are supported."
+      ],
+      "features": [
+        "Custom images: Import transparent PNG files and apply them to Lucia, Jason and 602 other adult characters;",
+        "Tattoo adjustments: Change position, size, rotation and ink strength;",
+        "Body adaptation: Designs naturally follow the skin around arms, legs, shoulders and waist;",
+        "Application styles: Wrap a design around a limb or apply it flat;",
+        "Original tattoo replacement: Each custom design takes the place of one of the game's built-in tattoos;",
+        "Built-in tattoo editing: Edit most original designs, except for a few that the app identifies as unavailable;",
+        "Design merging: Combine up to ten designs into a single tattoo;",
+        "Copying: Transfer a tattoo from one character to another;",
+        "Projects: Save your work and continue editing later;",
+        "Restore originals: Reset tattoos restores the game's original tattoos without deleting your custom designs or projects from the app;",
+        "Languages: English and Brazilian Portuguese.",
+        "Important:",
+        "Requires Windows 11. Windows 10 requires Microsoft Edge WebView2, but this configuration is untested;",
+        "Approximately 2 GB of free disk space is needed for data read from the game;",
+        "Requires GTA 6 for PC, build 1.0.2.1, with mods enabled;",
+        "A ModLoader must be present in the mods folder: either vicerpf_mods.dll by vicerpf, which can be installed through Vice City Studio, or the loader included with Leonida Outfitters;",
+        "Vice City Studio is required. Tattoo Studio uses it to read and package game files;",
+        "Modmee is optional. It allows you to wear any tattoo and apply it directly from the app, but requires VISE. Without Modmee, simply purchase the tattoo you replaced at an in-game tattoo parlour;",
+        "Built on Vodka 0.9.2 and also tested with Larp More Better 0.9.1. Other launchers are untested;",
+        "Mods that directly modify the game's tattoo files will conflict with Tattoo Studio;",
+        "Confirmed compatible mods include VISE, Modmee, Leonida Outfitters version 1.1 and later, Homestead, vise-skate, Ober Driver, ViceGaragePics, Overkill, Wallpapers Expanded and VarIable Weather Everywhere. Pay special attention to the installation, update and removal instructions for Leonida Outfitters, as both mods share a file."
+      ],
+      "installation": [
+        "Download the latest version of Tattoo Studio and run the installer. Windows may display an unknown publisher warning because the installer is not digitally signed;",
+        "During installation, select your GTA 6 folder, your port's folder — the one containing the mods directory — and your Vice City Studio folder;",
+        "Launch Tattoo Studio. On the first run, it reads tattoo, body and character data from the game. This can take up to 20 minutes. Subsequent launches take only a few seconds.",
+        "A standalone ZIP containing only the program is also available. Extract it into its own folder. On startup, the app will ask you to select the three required folders.",
+        "Your First Tattoo:",
+        "Select Lucia, Jason or Other people from the menu;",
+        "Click Import a PNG and choose an image with a transparent background;",
+        "Click the desired spot on the body. Drag the design to reposition it, then adjust its size, rotation and ink strength;",
+        "Under Replaces, select the built-in game tattoo that your design will replace;",
+        "Close the game and click Put in game. If Modmee is installed, the tattoo can be applied to your character immediately;",
+        "To equip it later, press F5 in the game and go to Wardrobe, then Tattoos. Without Modmee, purchase it at an in-game tattoo parlour. It retains the name of the original tattoo it replaced.",
+        "Update: Close Tattoo Studio and run the new installer. Your tattoos, projects and saved folder paths will be preserved.",
+        "Uninstallation: If you want to restore the game's original tattoos, use Reset tattoos first. Then uninstall Tattoo Studio through Windows Settings. Your custom tattoos and projects are stored in %LOCALAPPDATA%\\Programs\\Tattoo Studio unless you selected a different folder during installation. Delete that directory manually if you want to remove those files as well.",
+        "Author Notes and Troubleshooting:",
+        "Your game folder is only read and never modified directly. The output is created as a mod named custom-tattoos inside your port's mods folder;",
+        "If Put in game is greyed out, check whether you have made any changes, whether the game is closed, whether mods are enabled and whether a ModLoader is installed;",
+        "If some tattoos disappear in the game, the character may have too many tattoos. This can happen at around 40 tattoos. Remove a few or merge several designs;",
+        "If the app asks for your folders again, one of the directories may have been moved or deleted. Select the correct folder again;",
+        "If another NPC appears wearing your tattoo, they use the same slot you replaced. Choose a different slot for your design.",
+        "Author: Not specified.",
+        "Give every character a distinctive look with your own custom tattoos!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "251904",
+      "url": "https://libertycity.net/files/gta-6/251904-vicerally-rally-stages-co-driver.html",
+      "name": "ViceRally – Rally Stages, Co-Driver & Championship",
+      "description": "Download ViceRally – Rally Stages, Co-Driver & Championship for GTA 6. Vice Rally — GTA 6 This mod adds rally stages to GTA 6 Story Mode. Wait for the lights, hit the throttle when they turn green and shift your own gears along dirt roads while your co-driver calls out upcoming corners that you cannot see yet. This ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-rally-rally-stages-co-driver_1798521131_860029.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-rally-rally-stages-co-driver_1798521131_507475.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-rally-rally-stages-co-driver_1798521131_715533.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-rally-rally-stages-co-driver_1798521131_390477.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-rally-rally-stages-co-driver_1798521131_219976.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-rally-rally-stages-co-driver_1798521131_183586.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-rally-rally-stages-co-driver_1798521131_693138.webp"
+      ],
+      "notes": [
+        "Vice Rally — GTA 6",
+        "This mod adds rally stages to GTA 6 Story Mode. Wait for the lights, hit the throttle when they turn green and shift your own gears along dirt roads while your co-driver calls out upcoming corners that you cannot see yet. This is a standalone version of the rally mode from ViceUnleashed. Manual gears, the drift camera and the in-car view are all built in, so you do not need any of the author's other mods to play."
+      ],
+      "features": [
+        "Eight rally stages based on the tracks from the game's own Animal Crackers off-road races, each available in both directions;",
+        "A co-driver with real recorded voice lines and on-screen pace notes;",
+        "An optional headset-style audio effect for the co-driver's voice;",
+        "A championship consisting of four rallies, with a points system and rivals whose speed can be adjusted;",
+        "Time Attack mode, where you compete against your own best time;",
+        "Custom stages: drive any road once to turn it into a stage with its own pace notes;",
+        "Adjustable time of day and weather;",
+        "Road surface settings ranging from dry to soaked. The wetter the road, the less grip you get, even if the surface does not always look as wet as it actually is;",
+        "Support for both cars and motorcycles;",
+        "Built-in manual transmission;",
+        "Drift camera and in-car view.",
+        "Try driving the same stage from the driver's seat at night. It can feel like a completely different route.",
+        "How to start a stage:",
+        "Open the menu by holding R1 + D-pad up for half a second, or press Delete;",
+        "Go to Rally, choose how you want to drive, select a stage and press Start;",
+        "Start the engine by moving the left stick in a half-circle. The starting lights will wait for your engine;",
+        "Do not move before the GO signal, or you will receive a 10-second penalty."
+      ],
+      "controls": [
+        "Shift up / down — Circle / Square (Page Up / Page Down);",
+        "Next camera — hold R1 and click R3;",
+        "Switch between automatic and manual — hold R1, then press L1;",
+        "Reset to the road during a stage — hold R1 + L3 for half a second. This adds a 10-second penalty.",
+        "On Xbox, Circle, Square, R1, L1, L3 and R3 correspond to B, X, RB, LB, LS and RS. You can remap the buttons in the menu under Options > Buttons.",
+        "Compatibility with other mods:",
+        "Vice Shift — provides manual gears and cameras, including during rally stages. Version 1.8.0 or newer is required;",
+        "Vice Manual — not needed, as Vice Rally already includes the same gear system. Vice Manual automatically disables itself if installed;",
+        "Vice Drift Cam — lets you use its cameras while the Vice Rally cameras are disabled;",
+        "Vice Wheelie — the starting lights wait until you have performed the bike's kickstart;",
+        "ViceDrag — compatible, but launch wheelies are disabled during rally stages;",
+        "ViceUnleashed — already includes rally mode. Vice Rally automatically disables itself if ViceUnleashed is installed.",
+        "Only one mod menu can be open at a time. Vice Drift Cam's menu does not close automatically, so close it before opening another menu.",
+        "Compatibility with Vice Shift 1.8.0 is still preliminary. This version has not been released yet at the time of publication, and most compatibility testing has taken place outside the game. If you encounter conflicts between the mods, report them to the author.",
+        "The videos were recorded using ViceUnleashed, which includes the same rally mode."
+      ],
+      "requirements": [
+        "GTA 6 for PC, build 1.0.2.1, Story Mode;",
+        "One of the ViceHook-supported runners: VODKA, larp, VIctory or darner;",
+        "ViceHook 0.24.0 or newer, with ViceLua;",
+        "A controller or keyboard;",
+        "PlayStation controller users on VODKA need SDL3. In the VODKA launcher, install SDL3 under System > Runtimes, then go to Controls > Controller > PlayStation controller input, select SDL and restart the game."
+      ],
+      "installation": [
+        "Install ViceHook and close the game;",
+        "Copy asi/ViceRally.asi into your mods folder, the one containing ViceHook.dll;",
+        "Copy the scripts/vice-rally folder into mods/scripts;",
+        "Start the game, open the menu and go to Rally.",
+        "Alternatively, use the ViceHook installer:",
+        "install.bat -Mod path/to/ViceRally-1.0.0.zip",
+        "Good to know:",
+        "Story Mode only. The cameras require game build 1.0.2.1;",
+        "The drift camera does not avoid walls;",
+        "You will still hear the game's original gear-change sounds in the engine audio;",
+        "The menu and camera shortcuts start with R1, so using them with no weapon equipped may make your character show the middle finger.",
+        "The author has already driven these stages in ViceUnleashed. This is the first standalone release of Vice Rally, and so far only the beginning of one stage has been tested in this version. Feedback about performance, full championship runs and custom stages is welcome.",
+        "Troubleshooting:",
+        "«ViceRally.asi missing» appears on screen — place the .asi file next to ViceHook.dll and restart the game;",
+        "No menu appears — ViceHook may be missing, or it may be installed in a different mods folder. Keep all files together;",
+        "For other issues, leave a comment with your vehicle, runner, controller and the Vice Rally entries from ViceHook.log in your mods folder.",
+        "Some antivirus programs may flag the .asi file. It modifies the running game's code in memory, like other mods of this type, but contains no network code.",
+        "Author: Claus.",
+        "Built on ViceHook by Ethan Aldrich.",
+        "Game camera research was assisted by FirstPersonRealism by watafoki and fp-drivecam by reqlay.",
+        "The in-car view is inspired by NeckFX for Assetto Corsa, but uses its own code.",
+        "Fan-made modification, not affiliated with Rockstar Games or Take-Two Interactive.",
+        "Enjoy clean runs, precise co-driver calls and championship-winning performances!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251906",
+      "url": "https://libertycity.net/files/gta-6/251906-mercedes-amg-gt-black-series.html",
+      "name": "Mercedes-AMG GT Black Series",
+      "description": "Download Mercedes-AMG GT Black Series for GTA 6. The Mercedes-AMG GT Black Series is a high-performance sports car developed by Mercedes-AMG, featuring an aerodynamic design inspired by motorsport. This modification replaces the original Bravado Banshee with a detailed Mercedes-AMG GT Black Ser...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mercedes-amg-gt-black-series_1798521727_466855.webp"
+      ],
+      "notes": [
+        "The Mercedes-AMG GT Black Series is a high-performance sports car developed by Mercedes-AMG, featuring an aerodynamic design inspired by motorsport. This modification replaces the original Bravado Banshee with a detailed Mercedes-AMG GT Black Series, complete with its distinctive bodywork and large rear wing. The vehicle features custom headlights, taillights and badges. The doors, hood and rear hatch can be opened, adding more detail and realism. A total of 12 custom workshop parts are available for further customization: two hoods, five spoilers and five side skirts. The wheels and engine sound are taken from the original game. This is an early work-in-progress release (version 0.1), and the author plans to continue developing the vehicle.",
+        "Remove any other mods that replace the Banshee before installing.",
+        "When used alongside the author's Porsche 911 GT3 RS, a few small light artifacts may appear near the headlights. If using your own loader, use only one of these two vehicles.",
+        "Some Banshee variants in certain spawn menus may appear without wheels. If this happens, spawn another variant.",
+        "The front indicators may disappear when using certain workshop bumpers.",
+        "The bumpers do not fall off, and the third brake light remains in place when the rear hatch is opened.",
+        "If some parts are missing when using Real Florida Overhaul, try disabling Car badges in that mod's settings."
+      ],
+      "features": [
+        "Replaces the Bravado Banshee with the Mercedes-AMG GT Black Series.",
+        "Custom headlights, taillights and badges.",
+        "Opening doors, hood and rear hatch.",
+        "Large rear wing.",
+        "12 additional customization parts.",
+        "Does not require any other vehicle mods.",
+        "Uses the original vehicle spawn name: banshee."
+      ],
+      "requirements": [
+        "GTA VI for PC, version 1.0.2.1.",
+        "VODKA or LARP.",
+        "Hazey Car Loader."
+      ],
+      "installation": [
+        "Extract the entire archive to a convenient location where the folder can remain permanently.",
+        "Close the game and launcher.",
+        "Open the Hazey Car Loader folder and run Hazey Car Loader.cmd.",
+        "Select your game installation folder.",
+        "Find the vehicle in the list and click the OFF button next to it. Once activated, the button will turn green and display ON.",
+        "Launch the game and spawn the vehicle through your vehicle menu using the name banshee.",
+        "You can also use 1 Install or the cars folder with your own mod loader. See the README for additional information. The original vehicle files are backed up before installation, so you can disable the replacement whenever needed."
+      ]
+    },
+    {
+      "id": "251854",
+      "url": "https://libertycity.net/files/gta-6/251854-better-preview-trunk-outfit-preview.html",
+      "name": "Better Preview — Trunk Outfit Preview",
+      "description": "Download Better Preview — Trunk Outfit Preview for GTA 6. Better Preview — Trunk Outfit Preview for GTA 6 Better Preview displays the appearance of saved outfits directly in the trunk menu. Instead of seeing only an outfit name, you get a mannequin preview in the middle of the wheel, so you can check th...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-preview_1798485803_715619.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-preview_1798485803_389294.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-preview_1798485803_620115.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-preview_1798485803_122884.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-preview_1798485803_245125.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-preview_1798485803_143217.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-preview_1798485803_197502.webp"
+      ],
+      "notes": [
+        "Better Preview — Trunk Outfit Preview for GTA 6",
+        "Better Preview displays the appearance of saved outfits directly in the trunk menu. Instead of seeing only an outfit name, you get a mannequin preview in the middle of the wheel, so you can check the look before putting it on. The mod only displays images and never changes your characters' clothes or save files."
+      ],
+      "features": [
+        "Outfits: Browse saved outfits and outfit packs, with the preview updating whenever you select another one;",
+        "Accessories: Hats, glasses, masks and body armor appear translucent when not worn and solid once equipped;",
+        "Jason and Lucia: Each character has a separate mannequin that reflects their clothes, hairstyle and hair colour;",
+        "Appearance variants: Tucked-in or open clothing and raised hoods, wherever a matching picture is available;",
+        "Clear tile: Displays the outfit name and a checkmark on the currently worn outfit;",
+        "Image library: More than 6,000 clothing and colour images, plus over 200 hairstyles;",
+        "Vause (Vausito) mod compatibility: Supports additional outfits from More Saved Outfits and Rename , Extended Trunk Outfits and Hair Control . These mods are optional and are not included.",
+        "Important:",
+        "Requires GTA 6 for PC, build 1.0.2.1, and VISE . Made and tested with VISE 1.1.0;",
+        "Do not put this mod in the mods folder. It runs through VISE;",
+        "Around 150 items do not have preview pictures yet because no suitable source images were available. Most are helmets, piercings and a few uniforms. The preview uses the same item in another colour when possible; otherwise, the item is left out;",
+        "Clothing added by other mods is not displayed;",
+        "Jason's Thrillbilly MX Gear does not have a mannequin picture yet;",
+        "Outfit names containing Cyrillic characters do not display correctly on the tile."
+      ],
+      "installation": [
+        "Install VISE , tested with version 1.1.0, and launch the game once to make sure it works;",
+        "Close the game;",
+        "Extract the archive into the folder containing your launcher's executable: next to vodka.exe for VODKA, or into the bin folder for LMB. You should now have a packages/better_preview folder;",
+        "Launch the game, open a trunk, go to Items and highlight an outfit.",
+        "Update: Close the game, delete packages/better_preview and install the new version using the steps above.",
+        "Uninstallation: Close the game and delete packages/better_preview.",
+        "If the mod does not work: Open vise.log in the game folder. It should contain the lines better_preview: loaded and better_preview plugin: ready, 10013 pictures. If they are missing, check your VISE version and make sure packages/better_preview/vise.mod.json exists.",
+        "Incorrect or missing clothing: Leave a comment or open an issue on GitHub , including an in-game picture of the outfit, a picture of the preview and the names of the clothing items.",
+        "Clothing image source: GTA Fits.",
+        "Enjoy choosing the perfect look before changing outfits!"
+      ]
+    },
+    {
+      "id": "251902",
+      "url": "https://libertycity.net/files/gta-6/251902-vicedrag-drag-car-wheelies.html",
+      "name": "ViceDrag – Drag Car Wheelies",
+      "description": "Download ViceDrag – Drag Car Wheelies for GTA 6. Launch a car, get the front wheels in the air and see how far you can hold them there. Let go of the brake, the front comes up, and you keep a dot in the green with the throttle, the brake and the stick. When you come down you see how many metres...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicedrag-drag-car-wheelies_1798520785_379650.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicedrag-drag-car-wheelies_1798520785_591456.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicedrag-drag-car-wheelies_1798520785_415653.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicedrag-drag-car-wheelies_1798520785_301858.webp"
+      ],
+      "notes": [
+        "Launch a car, get the front wheels in the air and see how far you can hold them there.",
+        "Let go of the brake, the front comes up, and you keep a dot in the green with the throttle, the brake and the stick. When you come down you see how many metres you got, and then you want to beat it.",
+        "How to do it",
+        "Stand still in a car. Rear-wheel drive works best.",
+        "Hold the brake and the throttle together for about half a second.",
+        "Let go of the brake and stay on the throttle. The front comes up.",
+        "Keep the dot in the green. Throttle and stick back bring the front up, brake and stick forward bring it down.",
+        "Steer with the left stick. Let go of the throttle to come down.",
+        "On the keyboard it’s W and S for the pedals, Z and T for the balance, A and D to steer.",
+        "What you can change",
+        "Open the menu with R1 + D-pad left, held for half a second (RB on Xbox), or F3.",
+        "Difficulty from 1 to 10. At 1 it nearly holds itself, so start low",
+        "Wheelie angle, how high the nose rides",
+        "Wheelie steering, how well you turn with the front up",
+        "Flip over: off at first. Turn it on and the car can go right over",
+        "The wheelie camera, low and from the side: on or off, distance, height and angle",
+        "The dial and the distance on the screen",
+        "Works with my other mods",
+        "You can run ViceDrag next to any mix of these:",
+        "Vice Shift, Vice Rally: they show the wheelie camera, with your settings from this menu. Use Vice Shift 1.8.0 or newer, with an older one there’s no wheelie camera. There are no launches during a rally stage.",
+        "Vice Manual: letting the clutch go launches the car too.",
+        "Vice Drift Cam: while its drift camera or in-car view is on, you keep that view. Switch to the game’s own camera and you get the wheelie camera.",
+        "Vice Wheelie: that one is for bikes, this one is for cars.",
+        "ViceUnleashed: already has this in it, under Cars > Drag racing. If it’s installed, ViceDrag switches itself off.",
+        "Only one of their menus can be open at a time. Vice Drift Cam’s menu doesn’t close by itself, so close it before you open another one.",
+        "If you can’t find one of them yet, it’s still waiting for LibertyCity’s check. I’ve tested the mixes mostly outside the game so far, so tell me if two of them don’t get along.",
+        "The video was recorded with ViceUnleashed, which has the same drag wheelies. The gear number in the corner comes from its manual gears. ViceDrag doesn’t add gears."
+      ],
+      "requirements": [
+        "GTA VI for PC, build 1.0.2.1, story mode",
+        "A runner that ViceHook supports: VODKA, larp, VIctory or darner",
+        "ViceHook 0.24.0 or newer, with ViceLua: ViceHook on GitHub",
+        "A controller or a keyboard",
+        "PlayStation controller on VODKA: SDL3 is required. In VODKA’s launcher, install SDL3 under System > Runtimes, set Controls > Controller > PlayStation controller input to SDL, then restart the game"
+      ],
+      "installation": [
+        "Install ViceHook, then close the game.",
+        "Copy asi/ViceDrag.asi into your mods folder, the one with ViceHook.dll in it.",
+        "Copy the scripts/vicedrag folder into mods/scripts.",
+        "Start the game, stop in a car and launch it.",
+        "Or use ViceHook’s installer: install.bat -Mod path/to/ViceDrag-1.0.3.zip",
+        "Good to know",
+        "Cars only, no bikes or quads.",
+        "Front-wheel drive cars have a hard time, because their driven wheels are in the air.",
+        "Over 20 degrees most cars should scrape the back bumper.",
+        "Nothing happens at the launch? You have to stand completely still first. The top line of the menu says what it’s waiting for.",
+        "This is the first version on its own. Tell me which cars go best and how far you get.",
+        "Something wrong?",
+        "“ViceDrag.asi missing” on the screen: put the .asi next to ViceHook.dll and restart the game.",
+        "No menu at all: ViceHook is missing, or it’s in another mods folder. Keep everything in one.",
+        "Anything else: write a comment with your vehicle, runner and controller, and the ViceDrag lines from ViceHook.log in your mods folder.",
+        "Some antivirus programs flag the .asi file. It changes the running game’s code in memory, like every mod of this kind, and it has no network code.",
+        "Made by Claus. Built on ViceHook by Ethan Aldrich. Fan-made, not affiliated with Rockstar Games or Take-Two Interactive.",
+        "The source code is on GitHub .",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251903",
+      "url": "https://libertycity.net/files/gta-6/251903-vice-manual-manual-gearbox-with-key.html",
+      "name": "Vice Manual – Manual Gearbox With Key Start",
+      "description": "Download Vice Manual – Manual Gearbox With Key Start for GTA 6. This mod adds manual gears for cars, motorcycles and quads. Start the engine by turning the key and listening to the starter, then shift through the gears yourself. The game&#039;s standard camera remains unchanged. ViceManual is designed for players ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-manual-manual-gearbox-with-key_1798520792_966850.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-manual-manual-gearbox-with-key_1798520792_41793.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-manual-manual-gearbox-with-key_1798520792_832051.webp"
+      ],
+      "notes": [
+        "This mod adds manual gears for cars, motorcycles and quads. Start the engine by turning the key and listening to the starter, then shift through the gears yourself. The game's standard camera remains unchanged. ViceManual is designed for players who only want manual gears. If you also want a drift camera, an in-car view and a drift score, check out Vice Shift, which already includes this gear system."
+      ],
+      "features": [
+        "Adjustable gear count from 2 to 10, with sliders for gear length, spread and shift time;",
+        "A realistic rev limiter in every gear, with controller feedback;",
+        "Key-based engine starting for cars: an excessively high gear bogs down the engine, while a much too high gear stalls it;",
+        "Rev-matched downshifts;",
+        "Shifts that would cause over-revving are blocked;",
+        "Launch Control for quick starts;",
+        "Optional clutch on L1 and neutral below first gear. Both are disabled by default;",
+        "Adjustable brake strength, engine braking and extra low-gear pull for drifting;",
+        "Six gear panel styles;",
+        "Speed display in km/h or mph;",
+        "Switch between automatic and manual at any time using a single shortcut."
+      ],
+      "controls": [
+        "Shift up / down — Circle / Square (Page Up / Page Down);",
+        "Start the engine — move the left stick in a half-circle;",
+        "Switch off the engine — stop the vehicle, release the pedals and move the left stick in a full circle;",
+        "Switch between automatic and manual — hold R1, then press L1;",
+        "Launch Control — engage first gear, hold the brake and throttle, then release the brake;",
+        "Menu — hold R1 + D-pad up for half a second, or press Delete.",
+        "On Xbox, Circle, Square, R1 and L1 correspond to B, X, RB and LB. You can remap the buttons in the menu under Options > Buttons.",
+        "Compatibility with other mods:",
+        "Vice Drift Cam — the recommended combination: use Vice Drift Cam's cameras with ViceManual's gears;",
+        "Vice Wheelie — shift gears yourself while the other mod handles kickstarts and wheelies;",
+        "ViceDrag — releasing the clutch launches the car into a wheelie;",
+        "Vice Shift and Vice Rally — both already include this gear system. ViceManual automatically disables itself if either mod is installed;",
+        "ViceUnleashed — combines all these features in one mod. ViceManual automatically disables itself if ViceUnleashed is installed.",
+        "Only one mod menu can be open at a time. Vice Drift Cam's menu does not close automatically, so close it before opening another menu.",
+        "Compatibility with Vice Shift 1.8.0 and Vice Rally is still preliminary. These versions have not been released yet at the time of publication, and most compatibility testing has taken place outside the game. If you encounter conflicts between the mods, report them to the author.",
+        "The video shows the car being started with the key, followed by gear changes during a drift. The camera and drift score shown in the video are not part of ViceManual. They come from ViceUnleashed and are also available in Vice Shift:",
+        "ViceUnleashed: https://libertycity.net/files/file251354.html;",
+        "Vice Shift: https://libertycity.net/files/file250846.html ."
+      ],
+      "requirements": [
+        "GTA 6 for PC, build 1.0.2.1, Story Mode;",
+        "One of the ViceHook-supported runners: VODKA, larp, VIctory or darner;",
+        "ViceHook 0.24.0 or newer, with ViceLua;",
+        "A controller or keyboard;",
+        "PlayStation controller users on VODKA need SDL3. In the VODKA launcher, install SDL3 under System > Runtimes, then go to Controls > Controller > PlayStation controller input, select SDL and restart the game."
+      ],
+      "installation": [
+        "Install ViceHook and close the game;",
+        "Copy asi/ViceManual.asi into your mods folder, the one containing ViceHook.dll;",
+        "Copy the scripts/vice-manual folder into mods/scripts;",
+        "Start the game, get into a car and turn the key.",
+        "Alternatively, use the ViceHook installer:",
+        "install.bat -Mod path/to/ViceManual-1.0.0.zip",
+        "Good to know:",
+        "Story Mode only;",
+        "You will still hear the game's original gear-change sounds in the engine audio;",
+        "If shifting stops working after standing still for 3 seconds, Circle and Square are being passed to the game so its own menus can work. Press a pedal before trying to shift again;",
+        "The shortcuts start with R1, so using them with no weapon equipped may make your character show the middle finger.",
+        "ViceManual uses the same gear system as ViceUnleashed. This is its first standalone release, and the author has not yet tested it on its own in the game. Report any issues with starting the engine or incorrect gear setups on cars or motorcycles.",
+        "Troubleshooting:",
+        "«ViceManual.asi missing» appears on screen — place the .asi file next to ViceHook.dll and restart the game;",
+        "No menu appears — ViceHook may be missing, or it may be installed in a different mods folder. Keep all files together;",
+        "For other issues, leave a comment with your vehicle, runner, controller and the Vice Manual entries from ViceHook.log in your mods folder.",
+        "Some antivirus programs may flag the .asi file. It modifies the running game's code in memory, like other mods of this type, but contains no network code.",
+        "Author: Claus.",
+        "Built on ViceHook by Ethan Aldrich.",
+        "Source code: https://github.com/Claus-GS/ViceManual",
+        "Fan-made modification, not affiliated with Rockstar Games or Take-Two Interactive.",
+        "Make every gear change count and keep every drift under control!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251880",
+      "url": "https://libertycity.net/files/gta-6/251880-flatbed-bros-vehicle-delivery-and.html",
+      "name": "Flatbed Bros – Vehicle Delivery and Management",
+      "description": "Download Flatbed Bros – Vehicle Delivery and Management for GTA 6. Flatbed Bros for GTA 6 Use more of your cars, and think about where you leave them. Flatbed Bros offers an immersive alternative to Scooter Bros: disable Scooter Bros (you can re-enable it in-game without restarting if you change your mind), and ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flatbed-bros-vehicle-delivery-and_1798504563_484161.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flatbed-bros-vehicle-delivery-and_1798502784_488045.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flatbed-bros-vehicle-delivery-and_1798502784_535405.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flatbed-bros-vehicle-delivery-and_1798502784_781939.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flatbed-bros-vehicle-delivery-and_1798504092_864008.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flatbed-bros-vehicle-delivery-and_1798504092_247603.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flatbed-bros-vehicle-delivery-and_1798504092_358932.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flatbed-bros-vehicle-delivery-and_1798504092_264453.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flatbed-bros-vehicle-delivery-and_1798504092_323016.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flatbed-bros-vehicle-delivery-and_1798504092_762172.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flatbed-bros-vehicle-delivery-and_1798504092_515842.webp"
+      ],
+      "notes": [
+        "Flatbed Bros for GTA 6",
+        "Use more of your cars, and think about where you leave them. Flatbed Bros offers an immersive alternative to Scooter Bros: disable Scooter Bros (you can re-enable it in-game without restarting if you change your mind), and the only ways to get a car somewhere are to drive it yourself or pay Flatbed Bros to deliver it. Move vehicles between garages or book a delivery to your home or one of 78 landmarks. Deliveries cost money and take in-game time based on how long the same journey would take by taxi. There is no option to skip the wait, encouraging you to steal another car or plan ahead."
+      ],
+      "features": [
+        "A new, lore-friendly Flatbed Bros app on your phone, complete with in-game media explaining its place in the world;",
+        "Move and swap vehicles between garages, or book deliveries to your home or any of 78 landmarks;",
+        "Keep up to four vehicles out at once, view them on your map, and set a route to them through the new app;",
+        "Check each vehicle's fitted upgrades and stats, trunk contents, fuel level, body condition, and engine condition;",
+        "Repair and refuel vehicles within 100 metres of your character. This takes one in-game hour, so it cannot serve as an instant replacement for Scooter Bros;",
+        "Give names to your stored vehicles;",
+        "Disable Scooter Bros once Flatbed Bros is working reliably and you want to remove the temptation to use the old delivery system.",
+        "You can also use Flatbed Bros alongside Scooter Bros to manage your cars, check their stats, keep track of their loot, and have more vehicles out at once while retaining Scooter Bros for deliveries.",
+        "Future plans:",
+        "More optional features to encourage using a wider variety of vehicles;",
+        "Extending the time it takes for heat on a vehicle to leave an area;",
+        "Integration with Persistent Cars and similar mods, making it more important to use different cars and look after them."
+      ],
+      "installation": [
+        "Close the game, back up your saves, and extract Flatbed-Bros.zip outside the game folder;",
+        "Make sure you have a working runner with ViceHook, VISE, and phone-kit ;",
+        "Updating: Keep your existing flatbed-bros.ini file;",
+        "LMB on Windows: Open %LOCALAPPDATA%\\larp-more-better and merge the extracted bin folder into it. If ViceHook.dll loads from the top-level mods folder, place scooter-bros.asi and flatbed-bros.ini there instead of in bin\\mods;",
+        "VODKA and Tequila: Copy the mods, plugins, and scripts folders from the extracted bin folder into the directory containing the game executable."
+      ],
+      "credits": [
+        "Thanks to the authors of ViceHook, VISE, phone-kit, and the projects credited in NOTICE.md;",
+        "Phone examples are taken from the project gallery.",
+        "Downloads:",
+        "Latest release ;",
+        "Source code .",
+        "May every vehicle find its own place in the city, and every journey give you a reason to drive something different!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed without additional conditions. Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251899",
       "url": "https://libertycity.net/files/gta-6/251899-openworld-radio-your-spotify-playlists.html",
       "name": "OpenWorld Radio — Your Spotify Playlists on Any Radio Station, Plus Up to 5 Stations of Your Own [VISE]",
