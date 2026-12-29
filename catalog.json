@@ -1,6 +1,138 @@
 {
   "rows": [
     {
+      "id": "251877",
+      "url": "https://libertycity.net/files/gta-6/251877-palmtree-gta-6-archive-and-modding-tool.html",
+      "name": "Palmtree — GTA 6 Archive and Modding Tool",
+      "description": "Download Palmtree — GTA 6 Archive and Modding Tool for GTA 6. Palmtree opens the game&#039;s archives and displays their contents in a familiar folder structure. The application is in early beta and under active development. Its core tools for browsing archives, extracting files, and working with textures, audio...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/palmtree-gta-vi-modding-tool-early-beta_1798499659_614365.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/palmtree-gta-vi-modding-tool-early-beta_1798499659_354023.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/palmtree-gta-vi-modding-tool-early-beta_1798499659_814169.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/palmtree-gta-vi-modding-tool-early-beta_1798499659_400035.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/palmtree-gta-vi-modding-tool-early-beta_1798499659_345716.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/palmtree-gta-vi-modding-tool-early-beta_1798499659_511031.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/palmtree-gta-vi-modding-tool-early-beta_1798499659_468124.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/palmtree-gta-vi-modding-tool-early-beta_1798499659_157851.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/palmtree-gta-vi-modding-tool-early-beta_1798499659_858377.webp"
+      ],
+      "notes": [
+        "Palmtree opens the game's archives and displays their contents in a familiar folder structure. The application is in early beta and under active development. Its core tools for browsing archives, extracting files, and working with textures, audio, text, and mods are already solid. Newer features, especially the 3D World viewer, are still experimental: expect visual glitches and low frame rates in large areas. Rough edges are to be expected, so please report bugs and suggest improvements. Updates will arrive frequently.",
+        "Important: Requires your own PC copy of GTA 6 and Windows 10/11 (64-bit). The 3D World viewer is experimental. Some file types are currently view-only. Audio replacement is a brand-new feature and radio tracks especially need testing."
+      ],
+      "features": [
+        "Archive explorer: Opens every .rpf archive with real file names, nested folders, search, bookmarks, and recently opened files;",
+        "Textures: View, export to PNG/DDS, and replace with your own;",
+        "Models: 3D viewer and glTF export for Blender;",
+        "Audio: In-app playback, WAV export, and sound replacement with your own clips;",
+        "Text: Read and edit the game's text tables;",
+        "File comparison: Compare any two files side by side;",
+        "Mod Packager: Create .ptmod packages in one click, with clean installation and uninstallation;",
+        "Non-destructive editing: Changes are not written to the game until you save, and every change can be undone;",
+        "3D World viewer (experimental): Fly around the entire map and inspect object placements."
+      ],
+      "installation": [
+        "Extract the ZIP archive;",
+        "Run Palmtree_0.2.0_x64-setup.exe;",
+        "If Windows displays a security warning, select More info — Run anyway;",
+        "Launch Palmtree from the Start menu.",
+        "How to use:",
+        "Select your game: Palmtree automatically detects GTA 6, or you can point it to the game folder manually;",
+        "Browse archives like regular folders using search, bookmarks, and recent files;",
+        "Click a file to preview its texture, 3D model, sound, or text;",
+        "Right-click a file or folder to extract it;",
+        "To replace a texture, select Texture — Replace… and choose a PNG/DDS file;",
+        "To replace a sound, select Sound — Replace… and choose a WAV file;",
+        "To edit text, modify the required line;",
+        "Save your changes to write them safely into the game;",
+        "Click Make mod (.ptmod) to create and share a mod package.",
+        "To report bugs or request new features, join the Discord community. The invite link is available on the Palmtree homepage.",
+        "Built by: CPKS.",
+        "Format research cross-checked with OpenRage. Full credits are included with the app.",
+        "Not affiliated with Rockstar Games or Take-Two Interactive.",
+        "Have fun exploring the game archives and creating your own mods!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251910",
+      "url": "https://libertycity.net/files/gta-6/251910-worldsmith-trainer-2026-12-29-4.html",
+      "name": "WorldSmith Trainer 2026.12.29.4",
+      "description": "Download WorldSmith Trainer 2026.12.29.4 for GTA 6. WorldSmith Trainer is a single-player trainer in one DLL. Press F8 (controller: RB + D-pad left) and the menu shows what fits the moment. 15 languages. What it does: Protagonist swap: play the whole story as anyone, kept through cutscenes, missio...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/worldsmith-trainer-2026-12-29-4_1798524483_219265.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/worldsmith-trainer-2026-12-29-4_1798524483_370661.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/worldsmith-trainer-2026-12-29-4_1798524483_15010.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/worldsmith-trainer-2026-12-29-4_1798524483_17170.webp"
+      ],
+      "notes": [
+        "WorldSmith Trainer is a single-player trainer in one DLL. Press F8 (controller: RB + D-pad left) and the menu shows what fits the moment. 15 languages.",
+        "What it does:",
+        "Protagonist swap: play the whole story as anyone, kept through cutscenes, missions and reloads",
+        "Character creator, body and face sliders, saved looks. Keep my look: missions stop changing your clothes, hair and tattoos",
+        "First person, on foot and in cars",
+        "Own any car: your real active car, with map marker, phone app and garages",
+        "Bodyguards that ride in your car and fight, up to 9",
+        "Clear wanted level and heat, skip missions, checkpoints, cutscenes and intro movies",
+        "Player: god mode, noclip, cash, infinite ammo, fill consumables, bigger pockets, fighting styles",
+        "Vehicles: 327 to spawn, customise like the customs shop, tyre and rim sizes, hop, nitrous, flying car, club radio",
+        "Weapons: every weapon and variant, loadouts, silent aim, no spread, fun guns",
+        "People: 2,715 to spawn or play as, animals too, carry the person near you, bring back to life, ESP",
+        "World: clock, every weather, props, unlock doors, no restricted areas, teleports, emotes",
+        "Works with:",
+        "Darner (the newest too), Larp More Better, VIctory and its forks, Larp, LarpCity, CNF Larp, GIMZZY larp, VODKA and bandaid.",
+        "Install:",
+        "Back up your saves. Single-player only.",
+        "Extract the archive and close the game.",
+        "Run Install.cmd and pick your launcher in the list.",
+        "Start the game and press F8.",
+        "Manual install: put worldsmith.dll into the mods folder of your launcher. CNF Larp, GIMZZY larp and bandaid need one more file (winmm.dll): take the second archive, all-launchers.7z."
+      ],
+      "credits": [
+        "worldsmith by worldsmithh. Banner, logo and menu art by Cavs. Squad screenshots by Bob. Club radio is built on Project Scorpion by therealencryptedstudios. Silent aim: idea by UndueEnrichment. Licence: GPL-3.0.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "250884",
+      "url": "https://libertycity.net/files/gta-6/250884-bagcapacityplus-massive-stash-bag.html",
+      "name": "BagCapacityPlus — Massive Stash Bag Capacity",
+      "description": "Download BagCapacityPlus — Massive Stash Bag Capacity for GTA 6. BagCapacityPlus — Massive Stash Bag Capacity for GTA 6 BagCapacityPlus V2 significantly increases the amount of loot you can carry in stash bags in GTA 6. The mod reduces how much bag volume each item uses and raises detected loot stack limits to...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bagcapacityplus-gta-vi_1797891436_741453.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bagcapacityplus-gta-vi_1797972289_98560.webp"
+      ],
+      "notes": [
+        "BagCapacityPlus — Massive Stash Bag Capacity for GTA 6",
+        "BagCapacityPlus V2 significantly increases the amount of loot you can carry in stash bags in GTA 6. The mod reduces how much bag volume each item uses and raises detected loot stack limits to at least 1,000,000. It is a standalone plugin that leaves the original game files untouched and requires no manual configuration."
+      ],
+      "features": [
+        "Maximum stash-bag volume efficiency;",
+        "Massive capacity for marked bills, jewellery and narcotics;",
+        "Loot values and drop rates remain unchanged;",
+        "Independent plugin with no manual configuration required;",
+        "Original game files are left untouched.",
+        "Important:",
+        "Requires GTA 6 version 1.0.2.1 (build 1794606036);",
+        "Requires VODKA with VISE ABI 1.6 or newer and hook support;",
+        "Capacity is extremely large but finite;",
+        "Full live gameplay verification is still pending. Back up your saves before testing;",
+        "Do not use alongside other mods that modify stash capacity."
+      ],
+      "installation": [
+        "Download and extract the ZIP archive;",
+        "Close GTA 6;",
+        "Copy BagCapacityPlus.asi into your VODKA plugins folder;",
+        "Replace any previous version of BagCapacityPlus, if installed;",
+        "Launch the game through VODKA.",
+        "Installation Check: Open vodka/vise.log and look for the line BagCapacityPlus: all capacity hooks active. This confirms that all capacity hooks are active.",
+        "Uninstallation: Remove BagCapacityPlus.asi from the plugins folder and restart the game.",
+        "Author: Not specified.",
+        "Carry more loot on every run and make the most of every score!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "250509",
       "url": "https://libertycity.net/files/gta-6/250509-shiftpoint-vi-1-0-11-driving-hud-and.html",
       "name": "Shiftpoint VI 1.0.11 — Driving HUD and Keyboard Controls",
