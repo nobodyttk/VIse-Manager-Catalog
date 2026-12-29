@@ -1,6 +1,207 @@
 {
   "rows": [
     {
+      "id": "252005",
+      "url": "https://libertycity.net/files/gta-6/252005-portalworks-gta-6.html",
+      "name": "PortalWorks — GTA 6",
+      "description": "Download PortalWorks — GTA 6 for GTA 6. Two portals, one gun, and an entire city to experiment with. PortalWorks gives you a fully functional portal gun that lets you create two linked portals and instantly travel between different locations in the game world. Fire a blue portal onto a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/portalworks-gta-6_1798577829_498396.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/portalworks-gta-6_1798577829_656575.webp"
+      ],
+      "notes": [
+        "Two portals, one gun, and an entire city to experiment with. PortalWorks gives you a fully functional portal gun that lets you create two linked portals and instantly travel between different locations in the game world. Fire a blue portal onto a busy street, place the orange one halfway up a skyscraper, and watch vehicles fly out at incredible speed. The portals display the other side in real time, allowing you to see traffic, pedestrians, and even your own character from a completely different perspective. Momentum is preserved when travelling through portals: the faster an object enters, the faster it comes out. Use this mechanic to launch yourself from rooftops, create endless falling loops, or redirect vehicles in unexpected directions. The mod supports cars, trucks, and motorcycles, and also allows pedestrians and various objects to pass through portals. Portals can be placed on walls, floors, and ceilings, resized from 40% to 300%, and even allow you to stand halfway through while existing in two places at once. The portal gun itself was built from scratch specifically for this mod. It features a glowing energy core, custom firing sounds and visual effects, animated recoil, and projectile effects. You can also customize the weapon's size, position, brightness, and visual effects through the settings."
+      ],
+      "features": [
+        "Fully functional portals with real-time views of the other side.",
+        "Momentum preservation when travelling through portals.",
+        "Support for cars, trucks, and motorcycles.",
+        "Ability to send pedestrians and objects through portals.",
+        "Place portals on walls, floors, and ceilings.",
+        "Resize portals from 40% to 300%.",
+        "Create endless falling loops.",
+        "Custom portal gun with unique models, sounds, animations, and effects.",
+        "Customizable weapon appearance and positioning."
+      ],
+      "controls": [
+        "Equip Portal Gun: Shift + P.",
+        "Blue Portal: Left Mouse Button / R2 / RT.",
+        "Orange Portal: Right Mouse Button / L2 / LT.",
+        "Resize Portals: Mouse Wheel.",
+        "Remove Portals: R / Reload.",
+        "Settings: F4 / Insert."
+      ],
+      "requirements": [
+        "Game version: 1.0.2.1.",
+        "VISE 1.1.0."
+      ],
+      "installation": [
+        "Download and extract the latest release.",
+        "Open your game's bin folder containing vise_core.dll.",
+        "Drag and drop the plugins and scripts folders from the archive into this directory.",
+        "Launch the game.",
+        "Press Shift + P to equip the portal gun.",
+        "Coming Soon",
+        "Smoother vehicle traversal through portals.",
+        "Improved performance.",
+        "Portals visible through other portals.",
+        "Improved lighting and visual effects.",
+        "Additional stability improvements."
+      ]
+    },
+    {
+      "id": "252001",
+      "url": "https://libertycity.net/files/gta-6/252001-auto-indicators-for-tequila-by.html",
+      "name": "Auto Indicators for Tequila (by LoronsoDev)",
+      "description": "Download Auto Indicators for Tequila (by LoronsoDev) for GTA 6. This is a fork adapted to work exclusively with the native engine of the Tequila launcher. It was not created or reviewed by LoronsoDev. Please report any issues with this version here rather than contacting the original author. What the mod does...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/auto-indicators-for-tequila-mod-ot_1798576833_18182.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/auto-indicators-for-tequila-mod-ot_1798576833_178849.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/auto-indicators-for-tequila-mod-ot_1798576833_172280.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/auto-indicators-for-tequila-mod-ot_1798576833_563063.webp"
+      ],
+      "notes": [
+        "This is a fork adapted to work exclusively with the native engine of the Tequila launcher. It was not created or reviewed by LoronsoDev. Please report any issues with this version here rather than contacting the original author.",
+        "What the mod does",
+        "Automatic turn signals: Your turn signals follow the GPS route. They activate before turns, exits and junctions, then switch off after completing the manoeuvre.",
+        "No manual input required: The indicators operate automatically. Press Ctrl + Shift + I to enable or disable the mod. A short on-screen message confirms the current state. Hold the keys briefly, as a very quick tap may not be detected.",
+        "Junction detection: Only actual junctions, exits and forks along your route trigger the indicators. Ordinary road curves are ignored.",
+        "Changes made for Tequila",
+        "Native engine compatibility: The original version could not locate the game when running through Tequila's native engine and would automatically disable itself. This fork uses VISE to locate the game correctly.",
+        "Logging: Indicator-related information is now written to vise.log, making potential issues easier to diagnose.",
+        "Status notifications: Added on-screen messages when enabling or disabling the mod.",
+        "Tested: During actual driving sessions with Tequila 0.8.1 and 0.8.3-rc2 using the native engine. Compatibility with other launchers has not been tested. If you use another launcher, please use LoronsoDev's original version."
+      ],
+      "requirements": [
+        "Tequila with GTA VI build 1.0.2.1.",
+        "VISE 0.8.0 or newer.",
+        "Single-player mode only.",
+        "Additional information",
+        "Settings are available in the VISE Menu (F4), under Extensions & Custom Menus > Auto Indicators .",
+        "The mod only reads game memory, does not simulate key presses and does not establish any network connections. The changes made specifically for Tequila were written with the assistance of an AI assistant.",
+        "This modification contains:",
+        "No files belonging to Rockstar Games.",
+        "No ported game files or files required for a port.",
+        "No bypasses of anti-piracy protections."
+      ],
+      "installation": [
+        "Install VISE in Tequila if you haven't already. VISE is not included with Tequila.",
+        "Close the game.",
+        "Copy the plugins folder from the downloaded archive into your Tequila installation folder — the one containing tequila.exe and vise_core.dll. Replace existing files if prompted. The resulting path should be plugins\\\\\\\\AutoIndicators.asi.",
+        "Launch the game, set a GPS destination and start driving.",
+        "Uninstallation: Delete plugins\\\\\\\\AutoIndicators.asi and the plugins\\\\\\\\AutoIndicators folder.",
+        "Troubleshooting If the mod does not work, open vise.log in the Tequila folder and post the lines beginning with AutoIndicators in the comments."
+      ]
+    },
+    {
+      "id": "252000",
+      "url": "https://libertycity.net/files/gta-6/252000-makeway-honk-for-room-on-highways.html",
+      "name": "MakeWay – Honk for Room on Highways",
+      "description": "Download MakeWay – Honk for Room on Highways for GTA 6. Hold the horn to ask drivers for room on the highway. MakeWay uses the regular vehicle horn in both cars and motorcycles. No extra key, menu, siren or flashing lights are required. How Traffic Reacts While the horn is sounding, drivers ahead can ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/makeway-prosba-ustupit-dorogu-na-shosse_1798576756_638934.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/makeway-prosba-ustupit-dorogu-na-shosse_1798576756_497338.webp"
+      ],
+      "notes": [
+        "Hold the horn to ask drivers for room on the highway. MakeWay uses the regular vehicle horn in both cars and motorcycles. No extra key, menu, siren or flashing lights are required.",
+        "How Traffic Reacts",
+        "While the horn is sounding, drivers ahead can move over when there is enough space. Release the horn to end the request. A driver who has already started changing lanes may finish the manoeuvre.",
+        "The mod also works in slow traffic. The game determines which roads count as highways. On some exits and ordinary city streets, the horn continues to behave normally.",
+        "Does nitrous use the same button as your horn? Boosting alone will not ask other drivers to move.",
+        "MakeWay.ini Settings",
+        "Enabled=1 — keeps the mod active. Set it to 0 to disable it.",
+        "TrafficPriority=1 — requests room on highways. Set it to 0 to restore normal horn behaviour everywhere.",
+        "Diagnostics=1 — adds details about inactive horns and skipped roads to ViceHook.log. Disabled by default."
+      ],
+      "requirements": [
+        "GTA VI Story Mode version 1.0.2.1 (Windows x64).",
+        "VODKA.",
+        "ViceHook (reference version: 0.3.4).",
+        "Single-player only."
+      ],
+      "installation": [
+        "Close the game and extract the ZIP archive.",
+        "Copy MakeWay.asi and MakeWay.ini into VODKA's mods folder, next to ViceHook.dll.",
+        "Enable Native Mods and ViceHook in VODKA, then launch Story Mode.",
+        "Hold the horn on a highway. To verify the installation, look for MakeWay 1.0: ready in mods\\\\ViceHook.log.",
+        "Updates",
+        "To update the mod, replace only MakeWay.asi to keep your settings. Restart the game after editing MakeWay.ini."
+      ]
+    },
+    {
+      "id": "252003",
+      "url": "https://libertycity.net/files/gta-6/252003-gta-6-manual-transmission-mod-for.html",
+      "name": "GTA 6 Manual Transmission Mod for Controller and Keyboard",
+      "description": "Download GTA 6 Manual Transmission Mod for Controller and Keyboard for GTA 6. GTA 6 Manual Transmission Mod lets you drive with a manual gearbox using either a controller or a keyboard. Gear changes are now in your hands: operate the clutch, select your own gears, and rev-match your downshifts. If you get a launch wrong, t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta-6-manual-transmission-mod-for_1798577415_833204.webp"
+      ],
+      "notes": [
+        "GTA 6 Manual Transmission Mod lets you drive with a manual gearbox using either a controller or a keyboard. Gear changes are now in your hands: operate the clutch, select your own gears, and rev-match your downshifts. If you get a launch wrong, the engine can stall. This makes driving more engaging and gives you much greater control over the vehicle. Dump the clutch to kick the rear end out, hold a gear through a corner to have power ready on the exit, or shift into top gear and cruise along the highway while listening to music. If you have never driven a manual car before, the mod includes a short in-game lesson, while Easy mode helps you get used to the controls. Experienced drivers can jump straight into Hardcore mode for a more demanding driving experience. The mod is designed for the PC recomp version of GTA 6 and has been tested with several popular launchers and platforms."
+      ],
+      "compatibility": [
+        "The author has tested the mod with the following:",
+        "VODKA.",
+        "Vodka Continued.",
+        "Darner.",
+        "LARP.",
+        "LarpMoreBetter.",
+        "VIctory Bogdy — Windows.",
+        "PengVIn — Linux.",
+        "Please note that these projects receive frequent updates, so compatibility issues may occasionally occur after new releases. Check the author's GitHub repository for additional information and the latest updates."
+      ],
+      "installation": [
+        "Close the game.",
+        "Place the mod file into the mods folder of your launcher.",
+        "Launch the game."
+      ]
+    },
+    {
+      "id": "251999",
+      "url": "https://libertycity.net/files/gta-6/251999-vehiclepreview-saved-vehicle-photos.html",
+      "name": "VehiclePreview – Saved Vehicle Photos & Stats",
+      "description": "Download VehiclePreview – Saved Vehicle Photos & Stats for GTA 6. See which car you are about to call in. VehiclePreview displays photos of your saved vehicles in the Scooter Bros app, showing their appearance, installed wheels and other visual details. The same images are used in the workshop&#039;s Stored Vehicles...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vehiclepreview-fotografii-i_1798576680_836534.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vehiclepreview-fotografii-i_1798576680_973871.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vehiclepreview-fotografii-i_1798576680_914684.webp"
+      ],
+      "notes": [
+        "See which car you are about to call in. VehiclePreview displays photos of your saved vehicles in the Scooter Bros app, showing their appearance, installed wheels and other visual details. The same images are used in the workshop's Stored Vehicles section, allowing you to preview your vehicles before requesting them."
+      ],
+      "features": [
+        "Vehicle photos. View pictures of your saved cars in Scooter Bros. The same images are also displayed in the workshop's Stored Vehicles section.",
+        "Vehicle comparison. Sit in another car to compare speed, acceleration, road and off-road handling, and strength. Higher values are shown in green, while lower values are shown in red.",
+        "Additional information. Press C or R3 to switch to vehicle type, era and seat count in Scooter Bros.",
+        "Preview controls. Press O or L3 to toggle the photo or cancel an active session.",
+        "Manual photos. Press Ctrl + O to take a new picture. Close the phone and frame your parked vehicle before taking the shot. A manual photo takes priority for that setup.",
+        "VehiclePreview.ini settings",
+        "PreviewCamera=0 — disables automatic photos while keeping existing pictures and manual retakes available.",
+        "GaragePhotos=0 — disables all captures and hides the frame in the native interface.",
+        "Picture=0 — disables automatic captures. You can still display saved photos on demand using O or L3, provided GaragePhotos=1.",
+        "It is recommended to change one setting at a time. To restore automatic photos and the default interface, set all three options back to 1. You can also independently enable or disable comparisons, the specifications page and workshop previews.",
+        "Privacy and additional information",
+        "Photos are saved locally using Windows Graphics Capture. Automatic captures may briefly change the in-game time and weather before restoring their previous values."
+      ],
+      "requirements": [
+        "GTA VI Story Mode, version 1.0.2.1 (build 1794606036).",
+        "Windows x64.",
+        "Single-player only.",
+        "Two loading setups are supported: VISE with its ViceHook bridge or standalone ViceHook. Install the mod using only one of these methods."
+      ],
+      "installation": [
+        "Option 1 — VISE with the ViceHook bridge",
+        "Use the plugins folder located next to your launcher's EXE file. This option also covers VODKA Continued with VISE. LarpMoreBetter usually uses the bin\\plugins folder.",
+        "Option 2 — Standalone ViceHook",
+        "Enable native mods and use the active mods folder containing ViceHook.dll. This method works with VODKA and larp.",
+        "Close the game and extract the downloaded ZIP archive.",
+        "Copy VehiclePreview.asi and VehiclePreview.ini into the selected folder. Merge the included Localization folder with the existing one, if present. When updating, keep your current INI file.",
+        "Start Story Mode. If the mod does not load, check Vise.log or ViceHook.log and remove any duplicate ASI copies.",
+        "Good to know",
+        "The overlay must be enabled. Taking new photos requires Windows Graphics Capture. To capture a vehicle, stand still, open Scooter Bros and highlight a saved car for approximately half a second. Keep the list open until the capture is complete. If a photo is missing, reopen the list to try again. The workshop uses previously saved photos."
+      ]
+    },
+    {
       "id": "251998",
       "url": "https://libertycity.net/files/gta-6/251998-maze-wheels-35-new-rims.html",
       "name": "Maze Wheels: 35 new rims",
