@@ -1,6 +1,132 @@
 {
   "rows": [
     {
+      "id": "251971",
+      "url": "https://libertycity.net/files/gta-6/251971-quickradio-d-pad-radio-switching.html",
+      "name": "QuickRadio – D-Pad Radio Switching",
+      "description": "Download QuickRadio – D-Pad Radio Switching for GTA 6. Switch radio stations while driving with a simple tap of the left or right D-pad button. QuickRadio lets you control the radio without taking your attention away from the road or slowing down the game. You can continue accelerating, braking and m...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/quickradio-perekljuchenie-radiostancijj_1798566246_784190.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/quickradio-perekljuchenie-radiostancijj_1798566246_288378.webp"
+      ],
+      "notes": [
+        "Switch radio stations while driving with a simple tap of the left or right D-pad button. QuickRadio lets you control the radio without taking your attention away from the road or slowing down the game. You can continue accelerating, braking and moving the camera while browsing stations.",
+        "Now Playing",
+        "The current station name appears at the top of the screen for six seconds. When the game provides track information, the song title and artist name are displayed underneath. Each station change resets the display timer. Press down on the D-pad to dismiss the information panel and check your vehicle details."
+      ],
+      "controls": [
+        "Tap right: Switch to the next radio station.",
+        "Tap left: Go back to the previous station. When the information display is closed, QuickRadio waits 350 ms by default to preserve the ability to double-tap left to turn the radio off.",
+        "Tap left while the display is open: Each tap switches back one station. A double tap requests two stations back, while QuickRadio tries to keep the radio on.",
+        "Hold left: Opens the original in-game radio selector.",
+        "Before You Drive",
+        "QuickRadio uses the D-pad in place of the vehicle's standard turn signal controls. Headphone and earbud controls remain unaffected. The public release features the text-only HUD shown in the screenshots. You can optionally add your own station artwork and change the font locally by following the instructions in the included README file."
+      ],
+      "requirements": [
+        "Windows x64.",
+        "GTA VI game build 1.0.2.1.",
+        "ViceHook.",
+        "VISE 1.2.x with Luau support and HUD enabled.",
+        "Offline Story Mode only.",
+        "Save your progress before installing. This is an experimental plugin that accesses game memory and may cause crashes on incompatible game builds.",
+        "Manual Installation",
+        "Close the game and launcher. Back up any existing QuickRadio files if you have already installed the mod.",
+        "Extract the ZIP archive. Open the launcher folder containing vise.ini.",
+        "Copy QuickRadio.asi and QuickRadio.ini into the plugins folder, and copy QuickRadio.luau into the scripts folder. Merge the folders while keeping your other installed mods intact.",
+        "Launch the game, enter a vehicle with the radio turned on and tap right on the D-pad."
+      ],
+      "configuration": [
+        "Configuration options are located in plugins/QuickRadio.ini:",
+        "HoldMs – the button hold duration required to open the original radio selector. Default: 250 ms.",
+        "DoubleMs – the time window used to detect a double tap. Default: 350 ms.",
+        "Both values are specified in milliseconds. VISE controls how the HUD is rendered.",
+        "If the text does not appear in recordings, you can try forcing the internal overlay. To do this, set frame_gen_compat = off under the [vise] section in vise.ini. On the tested setup, this disables frame generation. Make a backup of vise.ini before changing this setting.",
+        "Uninstallation",
+        "Close the game and launcher, remove the three QuickRadio files listed above and restore any settings you changed during installation."
+      ]
+    },
+    {
+      "id": "251967",
+      "url": "https://libertycity.net/files/gta-6/251967-better-weapon-wheel-new-weapon-item.html",
+      "name": "Better Weapon Wheel — New Weapon & Item Wheel",
+      "description": "Download Better Weapon Wheel — New Weapon & Item Wheel for GTA 6. Better Weapon Wheel is a GTA VI modification that completely redesigns the weapon and item selection wheel. Instead of separate rectangular slots, it features a single glass ring with neon highlighting around the selected section. Weapon and item...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-weapon-wheel-novoe-koleso_1798562918_205343.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-weapon-wheel-novoe-koleso_1798562918_86140.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-weapon-wheel-novoe-koleso_1798562918_536663.webp"
+      ],
+      "notes": [
+        "Better Weapon Wheel is a GTA VI modification that completely redesigns the weapon and item selection wheel. Instead of separate rectangular slots, it features a single glass ring with neon highlighting around the selected section. Weapon and item icons have also been redesigned. This is more than a visual replacement: the new wheel lets you switch weapons, use items and manage certain clothing accessories directly in the game."
+      ],
+      "features": [
+        "Weapons: displays your available weapons, magazine ammo and remaining ammunition.",
+        "Items: use cigars, cigarettes and other pocket items.",
+        "Clothing: put on or take off hats, masks, glasses and body armor.",
+        "Medicine: X and Y let you use your two assigned medicine slots from either wheel tab.",
+        "Item names: weapon and item names are taken directly from the game and displayed in your selected game language.",
+        "Both characters: supports Jason and Lucia, taking into account the weapons and items each character is carrying."
+      ],
+      "controls": [
+        "Hold LB while on foot to open the wheel.",
+        "Move the right stick to select a section.",
+        "Use the D-pad left and right to switch between items within the same section.",
+        "Release LB to equip the selected weapon.",
+        "Press RB to switch between the WEAPONS and ITEMS tabs.",
+        "Press A to use an item or put on or take off the selected clothing accessory.",
+        "Use X and Y for your two medicine slots.",
+        "Known Limitations (Beta)",
+        "The wheel currently works on foot only. The original game wheel is used in vehicles and when playing with a keyboard and mouse.",
+        "The clothing hanger only displays your current outfit. Full outfit swapping is not supported yet.",
+        "Weapon glow colors and attachment badges may not always match the original wheel.",
+        "Slice positions may differ slightly from the original interface.",
+        "Do not use this mod alongside another modification that changes the weapon wheel."
+      ],
+      "requirements": [
+        "VISE (tested on version 1.1.0).",
+        "A game controller."
+      ],
+      "installation": [
+        "Download the mod ZIP archive.",
+        "Copy the scripts folder into your VISE folder.",
+        "Start the game."
+      ]
+    },
+    {
+      "id": "251969",
+      "url": "https://libertycity.net/files/gta-6/251969-2021-ram-1500-trx.html",
+      "name": "2021 RAM 1500 TRX",
+      "description": "Download 2021 RAM 1500 TRX for GTA 6. The 2021 RAM 1500 TRX is a powerful full-size pickup truck built for demanding conditions and dynamic driving both on and off the road. It features an aggressive appearance, distinctive body styling and a supercharged V8 engine. This modification...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2021-ram-1500-trx-dlja-gta-6_1798564547_81788.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2021-ram-1500-trx-dlja-gta-6_1798564547_195985.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2021-ram-1500-trx-dlja-gta-6_1798564547_468676.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2021-ram-1500-trx-dlja-gta-6_1798564547_949659.webp"
+      ],
+      "notes": [
+        "The 2021 RAM 1500 TRX is a powerful full-size pickup truck built for demanding conditions and dynamic driving both on and off the road. It features an aggressive appearance, distinctive body styling and a supercharged V8 engine. This modification brings the RAM 1500 TRX to GTA VI, with particular attention to detail, realistic physics, functionality and integration with the game's systems. The vehicle features a high-quality exterior model and a detailed interior, along with custom supercharged V8 engine audio. The engine and exhaust sounds change depending on RPM, making the motor feel more natural and immersive. Realistic body deformation during collisions, functional doors, hood and tailgate, as well as an animated steering wheel have been implemented. The vehicle also supports customizable exterior styling and fully integrated windows. Additional attention has been given to the RAM and TRX badges. The pickup supports tuning at the vehicle workshop, with various bumpers, exhaust systems, suspension components and other accessories available. The original wheels and tyres are retained, ensuring compatibility with the game's customization options. The model's geometry has been optimized, and its LOD system helps maintain performance when the vehicle is displayed at different distances."
+      ],
+      "features": [
+        "High-quality exterior model and detailed interior.",
+        "Custom supercharged V8 engine sound.",
+        "Engine and exhaust audio that changes with RPM.",
+        "Realistic body deformation during collisions.",
+        "Functional doors, hood and tailgate.",
+        "Animated steering wheel.",
+        "Customizable exterior styling.",
+        "Integrated windows.",
+        "Detailed RAM and TRX badges.",
+        "Tuning support: bumpers, exhaust systems, suspension components and accessories.",
+        "Original wheels and tyres",
+        "Optimized geometry and LOD models.",
+        "Replaces: Bravado Bison 1800."
+      ],
+      "installation": [
+        "Follow the instructions included in the modification archive.",
+        "Note: This modification is intended for single-player mode only.",
+        "Special Thanks: Special thanks to LikesMod for helping with the creation of the RAM 1500 TRX."
+      ]
+    },
+    {
       "id": "251952",
       "url": "https://libertycity.net/files/gta-6/251952-keep-body-armor-visible.html",
       "name": "Keep Body Armor Visible",
