@@ -1,6 +1,105 @@
 {
   "rows": [
     {
+      "id": "251899",
+      "url": "https://libertycity.net/files/gta-6/251899-openworld-radio-your-spotify-playlists.html",
+      "name": "OpenWorld Radio — Your Spotify Playlists on Any Radio Station, Plus Up to 5 Stations of Your Own [VISE]",
+      "description": "Download OpenWorld Radio — Your Spotify Playlists on Any Radio Station, Plus Up to 5 Stations of Your Own [VISE] for GTA 6. OpenWorld Radio (VI OpenWorld Radio) is a mod for the GTA 6 (GTA VI) PC build that puts your Spotify playlists on any in-game radio station and adds up to 5 stations of your own. The music plays through the game&#039;s own audio, so it sounds like it ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/openworld-radio-your-spotify-playlists_1798516712_414483.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/openworld-radio-your-spotify-playlists_1798516712_397026.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/openworld-radio-your-spotify-playlists_1798516712_630527.webp"
+      ],
+      "notes": [
+        "OpenWorld Radio (VI OpenWorld Radio) is a mod for the GTA 6 (GTA VI) PC build that puts your Spotify playlists on any in-game radio station and adds up to 5 stations of your own. The music plays through the game's own audio, so it sounds like it is coming from the car radio. It loads through VISE , needs game build 1.0.2.1 and is single-player only. The mod is built on GTA VI Spotify Radio by c4k3ss."
+      ],
+      "features": [
+        "Put a playlist on any station; the other stations keep the game's own audio.",
+        "Song title and artists on the radio wheel.",
+        "A \"now playing\" card with a live visualizer, styled like the game's HUD: it appears with the game's vehicle card and leaves with it.",
+        "Three volume levels for every station, changed from the radio wheel.",
+        "Skip songs with your controller.",
+        "Stations behave like live radio: time passes while you are away.",
+        "Your own station names (up to 32 characters) and square logos.",
+        "Up to 5 stations of your own, added to the radio wheel.",
+        "A setup app, ow_radio_setup.exe, so you never have to edit a file by hand."
+      ],
+      "requirements": [
+        "Windows 11 (Windows 10 is untested), game build 1.0.2.1 and VISE installed (tested with 1.2.0).",
+        "The Spotify desktop app, signed in (the web player does not work), and Spotify Premium.",
+        "A free Spotify developer app (developer.spotify.com/dashboard) with the Redirect URI http://127.0.0.1:8888/callback and Web API; you only need its Client ID.",
+        "Playlists that are yours or collaborative: Spotify does not let the app read other people's playlists.",
+        "A controller for the song card, volume levels and skipping; the radio itself works without one. There are no keyboard keys for these features."
+      ],
+      "controls": [
+        "Tap d-pad down in a vehicle: a card with the song, artist and a visualizer.",
+        "Hold d-pad left (radio wheel): the volume level appears bottom left.",
+        "While holding d-pad left: Triangle / Y for the next volume level, Circle / B for the next song, Square / X for the previous song."
+      ],
+      "installation": [
+        "Install VISE, start the game once and close it, so the plugins folder is created.",
+        "Extract the archive and copy ow_radio.asi and ow_radio_setup.exe into the plugins folder. If you used beta 1 or 2, delete vi_radio_allstations.asi and vi_radio_setup.exe.",
+        "Create a Spotify developer app and copy its Client ID.",
+        "In Spotify, turn Normalize volume on and set the volume level to Normal.",
+        "Run ow_radio_setup.exe: paste the Client ID on the Account tab and sign in with Spotify, paste playlist links on the Stations tab, optionally set names and logos on Customize, then press Apply.",
+        "Start Spotify, then the game, get in a car and pick one of your stations. Close the game before changing settings.",
+        "Limitations",
+        "Tested on one PC (Windows 11, a DualShock 4 over Bluetooth, a 1920x1080 screen); DualSense, Xbox controllers and other screen shapes are untested with the on-screen card. The volume level is shared between your stations and the game's, and High may distort loud songs on the game's stations. Your sign-in is stored as plain text in ow_radio_spotify_token.txt, so never share that file. The mod connects only to accounts.spotify.com and api.spotify.com; the setup app also downloads playlist cover pictures and checks the newest VISE version number. It does not update itself or collect analytics. To uninstall, delete ow_radio.asi, ow_radio_setup.exe, the ow_radio* files and the ow_radio_logos folder from plugins."
+      ],
+      "credits": [
+        "OpenWorld Radio is a project by UnimpressivelyRural (MIT license), built on GTA VI Spotify Radio by c4k3ss ; the audio playback method comes from VI-Patch by ZiZc3, the loader is VISE by letilav0, and the on-screen font is Barlow Condensed (SIL Open Font License)."
+      ]
+    },
+    {
+      "id": "251898",
+      "url": "https://libertycity.net/files/gta-6/251898-2014-bmw-r1200gs-adventure-bike.html",
+      "name": "2014 BMW R1200GS Adventure Bike",
+      "description": "Download 2014 BMW R1200GS Adventure Bike for GTA 6. The 2014 BMW R1200GS Adventure is a touring motorcycle designed for long-distance journeys on paved roads as well as riding across challenging terrain. It combines the distinctive GS styling with an upright riding position and off-road capabiliti...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2014-bmw-r1200gs-adventure-bike_1798516588_213924.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2014-bmw-r1200gs-adventure-bike_1798516588_240041.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2014-bmw-r1200gs-adventure-bike_1798516588_697804.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2014-bmw-r1200gs-adventure-bike_1798516588_299689.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2014-bmw-r1200gs-adventure-bike_1798516588_336882.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2014-bmw-r1200gs-adventure-bike_1798516588_709196.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2014-bmw-r1200gs-adventure-bike_1798516588_576101.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2014-bmw-r1200gs-adventure-bike_1798516588_188810.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/2014-bmw-r1200gs-adventure-bike_1798516588_962282.webp"
+      ],
+      "notes": [
+        "The 2014 BMW R1200GS Adventure is a touring motorcycle designed for long-distance journeys on paved roads as well as riding across challenging terrain. It combines the distinctive GS styling with an upright riding position and off-road capabilities. This mod is a true Add-On, meaning the motorcycle has its own spawn name and does not replace any existing vehicle in the game. To spawn it, use the name r1200 in a mod menu that supports spawning vehicles by name."
+      ],
+      "features": [
+        "Off-road tires.",
+        "Working paint options.",
+        "Functional tire swapping.",
+        "Working window tint.",
+        "Functional lights.",
+        "Exhaust effects.",
+        "Proper character hand placement on the handlebars.",
+        "The author plans further development and more motorcycle additions."
+      ],
+      "requirements": [
+        "GTA VI for PC, version 1.0.2.1 .",
+        "larp-more-better or Vodka . Tested with larp-more-better; compatibility with Vodka is expected but remains untested.",
+        "vicerpf 0.4.0",
+        "carloader.dll 0.3.0 , included with Czft",
+        "A mod menu that supports spawning vehicles by name, such as VISE."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract r1200.zip into a regular folder, such as one on your desktop.",
+        "Copy vicerpf.exe and carloader.dll into the same folder as the installer.",
+        "Run Bike Installer.exe .",
+        "Select your GTA VI game folder — the one containing data.rpf.",
+        "Select your mods folder: the Vodka mods folder or your larp-more-better folder.",
+        "Click Install and wait for the message “r1200 is installed” .",
+        "How to spawn the motorcycle",
+        "Open your mod menu, select the option to spawn a vehicle by name, and enter:",
+        "r1200"
+      ]
+    },
+    {
       "id": "251857",
       "url": "https://libertycity.net/files/gta-6/251857-increased-stash-bag.html",
       "name": "Increased Stash Bag",
