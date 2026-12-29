@@ -1,6 +1,151 @@
 {
   "rows": [
     {
+      "id": "251952",
+      "url": "https://libertycity.net/files/gta-6/251952-keep-body-armor-visible.html",
+      "name": "Keep Body Armor Visible",
+      "description": "Download Keep Body Armor Visible for GTA 6. Keep Body Armor Visible for GTA 6 This mod keeps body armor visibly equipped on your character even after its protection drops to zero or after death and hospital respawn. You can also put on, remove, and switch between all four official body arm...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/keep-body-armor-visible_1798552750_116930.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/keep-body-armor-visible_1798553039_670387.webp"
+      ],
+      "notes": [
+        "Keep Body Armor Visible for GTA 6",
+        "This mod keeps body armor visibly equipped on your character even after its protection drops to zero or after death and hospital respawn. You can also put on, remove, and switch between all four official body armor vests available in in-game stores at any time. Jason and Lucia have separate saved vest sets. The mod only affects the player character; NPC behavior remains unchanged.",
+        "Important: Requires GTA 6 version 1.0.2.1, VODKA, VISE, and ViceHook."
+      ],
+      "features": [
+        "Body armor remains visible even when its protection is depleted;",
+        "Automatically restores your equipped vest after death and hospital respawn, character switching, or restarting the game;",
+        "Press K to put on or take off your vest;",
+        "Press J and L to cycle through all four official body armor vests;",
+        "Separate saved vest sets for Jason and Lucia;",
+        "Configurable armor mode: grant_armor_protection = true enables armor protection (default), while false makes the vest purely cosmetic;",
+        "Customize keys and settings in keep_armor_visible.toml;",
+        "Only affects the player character; NPCs behave normally."
+      ],
+      "controls": [
+        "K — put on or take off the vest;",
+        "J / L — switch between vest models.",
+        "Installation: copy keep_armor_visible.asi and keep_armor_visible.toml into your VODKA or VISE mods folder. The usual location is %LOCALAPPDATA%\\VODKA\\mods\\.",
+        "Source code: https://github.com/Yuskay0/Keep-Body-Armor-Visible-GTA-VI",
+        "May your body armor stay in place through every firefight!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251937",
+      "url": "https://libertycity.net/files/gta-6/251937-high-heels-falling-chance.html",
+      "name": "High Heels Falling Chance",
+      "description": "Download High Heels Falling Chance for GTA 6. This mod adds extra realism to Lucia&#039;s movement when wearing high heels. Depending on her speed and actions — walking, jogging, sprinting, or landing after a jump — Lucia may stumble or fall. Walking and jogging can only trigger stumbles, with a ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/how-lucia-got-her-groove-back-high_1798541674_424671.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/how-lucia-got-her-groove-back-high_1798541674_420872.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/how-lucia-got-her-groove-back-high_1798541674_917860.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/how-lucia-got-her-groove-back-high_1798541674_525270.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/how-lucia-got-her-groove-back-high_1798541674_228904.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/how-lucia-got-her-groove-back-high_1798541674_569588.webp"
+      ],
+      "notes": [
+        "This mod adds extra realism to Lucia's movement when wearing high heels. Depending on her speed and actions — walking, jogging, sprinting, or landing after a jump — Lucia may stumble or fall. Walking and jogging can only trigger stumbles, with a higher chance while jogging. Sprinting and jump landings can result in either a stumble or a full ragdoll fall. The mod also features camera shake and an experimental FLINCH system.",
+        "Requirements: GTA 6 — unofficial Vodka port, game build 1.0.2.1 (game_scarlett_master.exe), VISE Core 1.2.0 or newer, and an active ViceHook.dll. The vise-luau.asi file is included in the standard VISE package. Designed for Offline Story Mode while controlling Lucia. Ragdoll.asi does not need to be disabled or removed.",
+        "Stumbles can never kill Lucia: her health cannot drop below 1;",
+        "Full fall damage is applied 0.5 seconds after the ragdoll starts, and only if Lucia is still on the ground. If she has already recovered, no damage is applied;",
+        "The T-pose animation with hash 0xE7A8CDF1 is excluded from all random selections and ignored when selected manually;",
+        "Available ragdoll variations: 0x1D381118 — default, 0x4349E22B — relaxed, 0xDE96CE13 — alternative, and 0xDD91088F — abrupt. Setting the value to 0 selects a random valid variation;",
+        "Settings are automatically saved to vise.storage (key config) and migrated between mod versions;",
+        "If events do not trigger, make sure you are controlling Lucia, the mod is enabled, and the footwear is recognized. If the log reports «o jogo recusou o ragdoll», check whether Ragdoll.asi or the No Ragdoll option is blocking ragdoll functions;",
+        "If camera shake is not visible, increase its intensity and make sure the game is not in a menu or cutscene;",
+        "For troubleshooting, open vise.log in the VISE folder. Look for entries about stumbling, falling, applied or ignored damage, diag diagnostics, and erro messages.",
+        "Credits and License: Script created and refined in Luau for VISE and ViceHook. Uses VISE Core 1.2.0, ViceHook, and game profile 1.0.2.1. Free for personal use and community modifications, provided credits are retained. Redistribution as paid content is prohibited.",
+        "May Lucia's high-heel adventures be stylish — even when her footing isn't perfect!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ],
+      "features": [
+        "Automatic high heel detection based on footwear height, with a configurable detection range;",
+        "Option to manually mark specific footwear as high heels through the menu;",
+        "Independent chances and intervals for walking, jogging, and sprinting;",
+        "Short 500 ms stumbles with 1–3 damage that can never kill Lucia;",
+        "Full falls lasting 1000–2500 ms, with damage applied after a 0.5-second delay;",
+        "Option to allow or prevent lethal fall damage;",
+        "Configurable stumble and fall chances during sprinting and jump landings;",
+        "Separate landing settings, including minimum time spent in the air;",
+        "Random selection of available stumble, fall, and FLINCH animations;",
+        "Automatic exclusion of the T-pose animation from random selection;",
+        "Camera shake with separate intensity settings for stumbles and falls;",
+        "Experimental FLINCH reactions, which can be enabled independently or combined with falls;",
+        "Full VISE menu with real-time parameter adjustment, automatic saving, and a Restore Defaults button;",
+        "Detailed logging of detected footwear, selected animations, applied damage, and native call results in vise.log."
+      ],
+      "installation": [
+        "Make sure VISE is installed and working in the game's root folder (...\\Grand Theft Auto VI\\VODKA);",
+        "Copy lucia_salto.luau into the VODKA\\scripts folder;",
+        "Launch the game. VISE automatically monitors the scripts folder when enable_luau_watch=true;",
+        "Press F4 or Insert to open the VISE menu;",
+        "Go to Extensions & Custom Menus (or scripts/extensions) and select Salto Alto.",
+        "A notification reading «Lucia salto carregado» will appear after loading. You can also check the startup message in vise.log. The mod's internal menu uses Portuguese labels; English translations are provided in the description. Use the [+] and [-] buttons to change settings because the current VISE build does not process direct checkbox changes from the script.",
+        "Usage and settings:",
+        "Open the CALCADO (Footwear) section if your shoes are not detected automatically;",
+        "Select «Calcado atual: marcar como SALTO» to mark the current footwear as high heels. Select it again to remove the mark. Boots can be excluded from detection;",
+        "«Saltos marcados: N (limpar lista)» displays the number of marked footwear options and lets you clear the list;",
+        "«Derrubar agora (teste, em 3 s)» tests a full fall after 3 seconds;",
+        "«Testar tropeco agora (em 3 s)» tests a stumble;",
+        "«Testar FLINCH agora (em 3 s)» triggers an isolated FLINCH test."
+      ],
+      "configuration": [
+        "GERAL: Enable or disable the mod, set minimum and maximum fall duration, fall damage delay, and protection time after an event;",
+        "TREMOR DE TELA: Enable camera shake and adjust its intensity for stumbles and falls;",
+        "EXPERIMENTAL (FLINCH): Enable FLINCH, select a reaction type, trigger it during falls, and adjust its intensity;",
+        "TROPECO: Set stumble duration and animation type;",
+        "QUEDA: Select the full fall animation type;",
+        "SPRINT: Set the event chance during sprinting, the stumble/fall ratio, the first-event delay, and the repeat interval;",
+        "CAMINHADA: Set the stumble chance while walking;",
+        "TROTE: Set the stumble chance while jogging and the interval between checks;",
+        "PULO: Configure jump landing events, their chance, the stumble/fall ratio, minimum time in the air, and jump recognition duration;",
+        "CALCADO: Set minimum and maximum heel height and the number of consecutive valid footwear readings;",
+        "DANO: Set minimum and maximum damage for falls and stumbles, and whether fall damage can be lethal."
+      ]
+    },
+    {
+      "id": "251961",
+      "url": "https://libertycity.net/files/gta-6/251961-weapon-compare-compare-weapons-on-the.html",
+      "name": "Weapon Compare — Compare Weapons on the Game's Card in Gun Shops and the Weapon Wheel [VODKA, VISE]",
+      "description": "Download Weapon Compare — Compare Weapons on the Game's Card in Gun Shops and the Weapon Wheel [VODKA, VISE] for GTA 6. Weapon Compare is a GTA 6 (GTA VI) mod that tells you on the game&#039;s own weapon card whether a gun is better than the one you already have. It works in gun shops and in the weapon wheel, story mode only. It needs PC build 1.0.2.1 with VODKA and VI...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/weapon-compare-compare-weapons-on-the_1798559959_343932.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/weapon-compare-compare-weapons-on-the_1798559959_570922.webp"
+      ],
+      "notes": [
+        "Weapon Compare is a GTA 6 (GTA VI) mod that tells you on the game's own weapon card whether a gun is better than the one you already have. It works in gun shops and in the weapon wheel, story mode only. It needs PC build 1.0.2.1 with VODKA and VISE ."
+      ],
+      "features": [
+        "In gun shops , the weapon on sale is compared with any weapon you own: the ones you carry first, then the ones in the trunk. The same works on the card of your own weapons at the trunk or a locker.",
+        "In the weapon wheel , the selected weapon is compared with another one you carry.",
+        "The four ratings on the card (damage, accuracy, handling and range) are compared, only against a weapon of the same type . A line above the card says which one, for example \"Against: Duke 1922 (1/3)\".",
+        "In the game's own style: blue with an arrow up is better, red with an arrow down is worse, nothing means equal.",
+        "Parts count: compare your weapon as you built it, or both weapons as sold, or turn the comparison off.",
+        "With no other weapon of the same type, the game's card stays as it is. At the workshop, trying a part keeps the game's own green and red.",
+        "The lines are in French when the game is in French and in English in all other languages. The second page of the card (magazine) is not compared."
+      ],
+      "controls": [
+        "Gun shop and your own weapon card: LB (Tab) picks the next weapon to compare with, RB (Q) switches between with its parts, as sold, or no comparison.",
+        "Weapon wheel: L3 (G) picks the next weapon to compare with.",
+        "Unless you choose, you compare with the weapon in your hand or the first one of the same type; in the wheel, the weapon in your hand is compared with nothing."
+      ],
+      "configuration": [
+        "plugins\\WeaponCompare.ini is created when you first press RB, and its [WeaponCompare] section is read when the game starts: mode (1 with its parts, 2 as sold, 3 no comparison), button (lb swaps the two buttons), key / key_weapon / key_wheel (a letter, a digit or tab; q, tab and g by default), prompt_x / prompt_y for the on-screen position of the lines in percent."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the archive's plugins and scripts folders next to vodka.exe. The script shows the game's own button icons; without it the mod draws plain ones.",
+        "To remove the mod, delete weapon_compare.asi, weapon_compare.log and WeaponCompare.ini from plugins and weapon_compare.luau from scripts.",
+        "This is the first public version. The author tested it in game as Lucia with a controller and the game in French; the Tab, Q and G keys and a PlayStation controller have not been tried in game yet. Nothing is written to your save and the game files are not modified. On another game version VISE refuses the change and the mod stays off, which is noted in plugins\\weapon_compare.log."
+      ],
+      "credits": [
+        "Weapon Compare is a project by JGtm (MIT license). The vise.h plugin header comes from VISE by letilav0 (MIT). The author welcomes feedback on what works, what is unclear and what to add."
+      ]
+    },
+    {
       "id": "251954",
       "url": "https://libertycity.net/files/gta-6/251954-carbon-vi-spotify-and-yandex-music-in.html",
       "name": "Carbon VI — Spotify and Yandex Music in the In-Game Phone and on the Radio [VODKA, VISE]",
