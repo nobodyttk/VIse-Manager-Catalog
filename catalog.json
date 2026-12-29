@@ -1,6 +1,78 @@
 {
   "rows": [
     {
+      "id": "251857",
+      "url": "https://libertycity.net/files/gta-6/251857-increased-stash-bag.html",
+      "name": "Increased Stash Bag",
+      "description": "Download Increased Stash Bag for GTA 6. Carry more loot in your robbery stash bag. Features: Lowers the size tier of stash bag loot, so the bag fills more slowly Raises per-item stack limits for loot that goes into the bag One setting in a simple .ini file Levels (Multiplier=): 1 | Van...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/increased-stash-bag_1798486809_775660.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/increased-stash-bag_1798486809_429720.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/increased-stash-bag_1798486809_527557.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/increased-stash-bag_1798486809_338354.webp"
+      ],
+      "notes": [
+        "Carry more loot in your robbery stash bag."
+      ],
+      "features": [
+        "Lowers the size tier of stash bag loot, so the bag fills more slowly",
+        "Raises per-item stack limits for loot that goes into the bag",
+        "One setting in a simple .ini file",
+        "Levels (Multiplier=):",
+        "1 | Vanilla | unchanged (mod off)",
+        "2 | Compact | x2",
+        "3 | Spacious | x3",
+        "5 | Heavy Haul | x5",
+        "10 | Vault | x10",
+        "0 | Max | x20, at least 9999",
+        "Bag space does not scale exactly with these numbers. It is not unlimited."
+      ],
+      "requirements": [
+        "VISE"
+      ],
+      "installation": [
+        "Copy IncreasedStashBag.asi and IncreasedStashBag.ini into the plugins folder.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251886",
+      "url": "https://libertycity.net/files/gta-6/251886-story-mode-available-missions-menu-with.html",
+      "name": "Story Mode — Available Missions Menu with Teleport to Start, Call My Car and Go Home [VISE]",
+      "description": "Download Story Mode — Available Missions Menu with Teleport to Start, Call My Car and Go Home [VISE] for GTA 6. Story Mode is a Luau script for VISE in GTA 6 (GTA VI) that makes replaying the story quicker: a menu lists the missions currently available in your save and teleports you to each mission&#039;s start, plus &quot;call my car&quot; and &quot;go home to sleep&quot;. It run...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/story-mode-available-missions-menu-with_1798509610_874808.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/story-mode-available-missions-menu-with_1798509610_935796.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/story-mode-available-missions-menu-with_1798509610_605828.webp"
+      ],
+      "notes": [
+        "Story Mode is a Luau script for VISE in GTA 6 (GTA VI) that makes replaying the story quicker: a menu lists the missions currently available in your save and teleports you to each mission's start, plus \"call my car\" and \"go home to sleep\". It runs on the PC build (Xbox Series build 1.0.2.1) under Vodka Continued or Larp More Better."
+      ],
+      "features": [
+        "Available missions : the menu shows only the missions the game marks as unlocked in your save. Main missions come first in story order, then optional ones. Pick one and you are teleported to its start; missions with several start points let you choose which one.",
+        "Your progress stays untouched : the script only reads the story state and teleports you. The mission starts normally once you reach its marker.",
+        "Call my car brings your character's car to a nearby street. Jason's default is the '70 Vapid Ganado; sit in any car and pick \"Mark this car as mine\" to use that one instead. The choice is saved per character.",
+        "Call last car brings the last vehicle you used. The script never spawns a new car: it moves your existing one with all its mods, for free, without an app or money.",
+        "Go home teleports you to the current chapter's safehouse (Jason's house, the motel, the Vice City apartment, Ocean Beach or the penthouse) to sleep or save.",
+        "Menus and messages follow the game language automatically: English, Brazilian Portuguese, Spanish, French, German, Italian, Polish, Russian, Japanese, Korean, Simplified and Traditional Chinese. Other languages fall back to English; mission names stay in English."
+      ],
+      "controls": [
+        "Page Up (or hold D-pad left + Y, Triangle on PlayStation pads) opens and closes the menu.",
+        "Page Down takes you straight to the next main mission.",
+        "Arrows / Enter / Esc, or D-pad / A / B on a controller, to navigate, select and go back."
+      ],
+      "installation": [
+        "Install VISE with the vise-luau.asi plugin in the plugins folder and set enable_luau_watch = true in vise.ini, otherwise scripts won't load.",
+        "Copy the scripts folder from the archive into the launcher folder (next to vise.ini and vise_core.dll), merging it with the existing scripts folder. You should get scripts\\gta_vi_story_mode.luau and scripts\\lib\\list_menu_helpers.luau; if you already have list_menu_helpers.luau from VISE, you can keep yours.",
+        "Start the game. The script loads by itself, and vise.log should show \"GTA VI Story Mode v1.1.1: 136 missoes no catalogo\".",
+        "Notes: back up your saves first. Teleport works on foot only and is blocked during a mission. Greyed-out missions (\"no location\") start from a phone call, an ATM or automatically after the previous one, so they have no fixed start point. A car that is far away or stored is not loaded by the game and can't be called until you go to it once. Some coordinates (shops and map markers) are approximate, so you may land near the marker rather than exactly on it.",
+        "Version 1.1.1 checks the game language every time the menu opens, so switching the language no longer needs a restart. Version 1.1.0 added the 12 menu languages."
+      ],
+      "credits": [
+        "Story Mode is a mod by CapraCoding . Mission coordinates come from the VISE menu POI catalog and the LeonidaMap (gamersky) map markers; list_menu_helpers.luau is from VISE (MIT, letilav0)."
+      ]
+    },
+    {
       "id": "251863",
       "url": "https://libertycity.net/files/gta-6/251863-keep-it-professional-criminal-profile.html",
       "name": "Keep It Professional — Criminal Profile Rebalance",
