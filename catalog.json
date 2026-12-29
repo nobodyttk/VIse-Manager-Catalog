@@ -1,6 +1,69 @@
 {
   "rows": [
     {
+      "id": "251954",
+      "url": "https://libertycity.net/files/gta-6/251954-carbon-vi-spotify-and-yandex-music-in.html",
+      "name": "Carbon VI — Spotify and Yandex Music in the In-Game Phone and on the Radio [VODKA, VISE]",
+      "description": "Download Carbon VI — Spotify and Yandex Music in the In-Game Phone and on the Radio [VODKA, VISE] for GTA 6. Carbon VI brings Spotify and Yandex Music desktop controls to the in-game phone in GTA 6 (GTA VI): you see the current track and its cover art, control playback and choose where the music plays, through the Carbon VI radio station in vehicles and...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carbon-vi-spotify-and-yandex-music-in_1798553261_409176.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carbon-vi-spotify-and-yandex-music-in_1798553261_299687.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carbon-vi-spotify-and-yandex-music-in_1798553261_735697.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/carbon-vi-spotify-and-yandex-music-in_1798553261_329341.webp"
+      ],
+      "notes": [
+        "Carbon VI brings Spotify and Yandex Music desktop controls to the in-game phone in GTA 6 (GTA VI): you see the current track and its cover art, control playback and choose where the music plays, through the Carbon VI radio station in vehicles and in-game earbuds, or directly through the app's Windows output. It is an ASI mod for the PC (Xbox) build 1.0.2.1, primarily for VODKA; the full editions include their own VISE components for the phone app. There is also a Light edition, a single ASI that only adds the radio station, without the phone app or VISE.",
+        "Editions",
+        "Duo (Carbon-VI-v1.2.0-Duo-Portable): Spotify and Yandex Music in one player; select the service name above the cover to switch. Spotify is the default.",
+        "Light for Spotify (Carbon-VI-v1.2.0-Windows-x64-Light): the Carbon VI station plays whatever is already playing in Spotify Desktop; tracks, pause and skip stay in Spotify.",
+        "Light for Yandex Music (Carbon-VI-v1.2.0-Windows-x64-Light-Yandex): the same radio station for the Yandex Music desktop app.",
+        "Yandex Music support is experimental. Install only one edition."
+      ],
+      "features": [
+        "Play, pause, skip, seek where supported, shuffle and repeat, with the track title, artist and cover art on the phone.",
+        "Radio mode plays the music on the Carbon VI station in vehicles and in-game earbuds; Direct mode uses the selected app's own Windows output. Both options are at the bottom of the player, and Direct can be turned off in Settings.",
+        "Both outputs sync with the player's own volume slider through Windows accessibility and fall back to the Windows per-app mixer; the master device volume is untouched.",
+        "New in 1.2.0: Glass, AMOLED and Classic themes, up to 15 recent tracks per service, a 15 to 90 minute sleep timer and optional autoplay. Duo can follow the only playing desktop service, and switching to Direct preserves a paused track. The radio reconnects when audio packets are lost, and cover art loads in the background.",
+        "The interface is in English and Russian; optional keyboard shortcuts can be assigned in Settings."
+      ],
+      "controls": [
+        "Navigate with the VODKA directional bindings, the D-pad or the left stick of an Xbox controller or DualSense.",
+        "Select with the VODKA Select key or A / Cross, go back with the VODKA Back key or B / Circle.",
+        "On the seek and volume bars, left and right change the value; select the volume bar to mute or restore the sound.",
+        "If Press Play appears on a paused track, press Play once to start its audio session; a brief sound may come through Windows at that moment."
+      ],
+      "installation": [
+        "Close the game. In VODKA → Mods → Open mods folder , extract one edition there: for Duo you should get CarbonVI.asi and the CarbonVI folder, for Light just CarbonVI-Light.asi .",
+        "Enable native mods and the mod's ASI in VODKA, then start the game. Keep only one ASI that adds this station: disable CarbonVI.asi or vi_radio.asi before turning Light on.",
+        "Open the desktop Spotify or Yandex Music app, sign in and start any track. In the game, open Carbon VI on the phone, or select the Carbon VI station in the radio wheel.",
+        "Requirements: Windows 11 x64, GTA VI Xbox build 1.0.2.1 with a compatible native ASI loader, and the desktop app with a signed-in account; browser tabs are not supported. The full edition keeps its settings, cache and logs in mods/CarbonVI/; when updating, back up CarbonVI.toml and VISE/scripts/.data/. If another VISE is already running, the bundled phone skips startup. For Suspect, use its shared mods folder (usually %LOCALAPPDATA%\\Suspect\\mods). Compatibility with other ports is unverified, and the author notes that in-game verification of release 1.2.0 is still pending. The in-game screenshots show the previous version of the interface."
+      ],
+      "credits": [
+        "Carbon VI is a project by Kertadz (MIT License). The radio part is derived from Spotify APP MOD by LimPack and GTA VI Spotify Radio by c4k3ss (both MIT); the vehicle tuning shortcut uses station-request markers from Radio Wheel by qub3d2 (MIT). The bundled VISE components are distributed under their own licenses."
+      ]
+    },
+    {
+      "id": "251944",
+      "url": "https://libertycity.net/files/gta-6/251944-seaways-drive-on-water.html",
+      "name": "SEAWAYS (Drive on Water)",
+      "description": "Download SEAWAYS (Drive on Water) for GTA 6. SEAWAYS (Drive on Water) for GTA 6 Seaways allows you to drive cars across water, turning rivers and waterways into new routes. VISE is required. The script was created with the help of Google AI Mode, and the author welcomes suggestions and impr...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seaways_1798550011_279989.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seaways_1798550011_240599.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seaways_1798550011_19176.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seaways_1798550011_509503.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seaways_1798550011_325781.webp"
+      ],
+      "notes": [
+        "SEAWAYS (Drive on Water) for GTA 6",
+        "Seaways allows you to drive cars across water, turning rivers and waterways into new routes. VISE is required. The script was created with the help of Google AI Mode, and the author welcomes suggestions and improvements to keep the concept of driving on water alive.",
+        "Controls: F2 — activate the mod.Installation: place the script file in the scripts folder.",
+        "Configuration: To change the activation key, open the script in Notepad++ and edit the corresponding field near the beginning of the file, on line 7.",
+        "May every river and canal become a new route for your driving adventures!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251940",
       "url": "https://libertycity.net/files/gta-6/251940-dmvi-custom-license-plates-type-your.html",
       "name": "DMVI — Custom License Plates: Type Your Own Text on All 38 Plate Styles Right in the Mod Shop [VISE, Beta]",
