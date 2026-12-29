@@ -1,6 +1,286 @@
 {
   "rows": [
     {
+      "id": "251926",
+      "url": "https://libertycity.net/files/gta-6/251926-npc-road-rage-police-response-realistic.html",
+      "name": "NPC Road Rage & Police Response — Realistic Police Reactions to NPC Crimes",
+      "description": "Download NPC Road Rage & Police Response — Realistic Police Reactions to NPC Crimes for GTA 6. NPC Road Rage &amp; Police Response is a GTA VI mod designed to make the police system more consistent and fair towards NPCs. In the vanilla game, vehicle crashes and fights between NPCs often happen without any consequences, while the player can get...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/npc-road-rage-police-response_1798539164_939466.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/npc-road-rage-police-response_1798539164_576325.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/npc-road-rage-police-response_1798539164_51126.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/npc-road-rage-police-response_1798539164_97144.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/npc-road-rage-police-response_1798539164_612270.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/npc-road-rage-police-response_1798539164_741526.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/npc-road-rage-police-response_1798539164_686110.webp"
+      ],
+      "notes": [
+        "NPC Road Rage & Police Response is a GTA VI mod designed to make the police system more consistent and fair towards NPCs. In the vanilla game, vehicle crashes and fights between NPCs often happen without any consequences, while the player can get into trouble with the law for similar actions. This mod changes that: when nearby NPCs commit certain crimes, the incidents are reported and the game's own police respond using the original game systems. It does not create fake police officers or use scripted arrests, and it does not replace the game's existing pursuit mechanics. Every incident can develop differently: some NPCs may be arrested, others may run away or attempt to escape in a vehicle. Police officers, pursuits, and ambulances are all provided by the original game. The mod never reports the player for these NPC crimes and stays out of the way during missions and cutscenes.",
+        "Currently supported incidents:",
+        "Car crashes: both drivers get out of their vehicles and start fighting.",
+        "Street fights: police are called when NPCs fight each other.",
+        "Hit and run: the driver who leaves the scene becomes wanted.",
+        "NPC killings: the killer becomes wanted for murder.",
+        "Running from the police: suspects who flee from law enforcement are reported for resisting arrest."
+      ],
+      "features": [
+        "Every incident can end differently: some NPCs may be arrested, others may flee on foot or escape by car.",
+        "Uses the original GTA VI police, pursuits, and ambulances.",
+        "The mod never reports the player for the crimes covered by this modification.",
+        "Does not interfere with missions or cutscenes.",
+        "No key bindings or separate menu required.",
+        "All features are enabled by default, but each one can be disabled at the top of the script file."
+      ],
+      "requirements": [
+        "VISE. Tested with version 1.1.0."
+      ],
+      "installation": [
+        "Download and extract the ZIP archive.",
+        "Copy the scripts folder into your VISE directory.",
+        "Start the game. No additional setup is required.",
+        "Known limitations:",
+        "This is a beta release. The author welcomes feedback if police responses happen too frequently or not often enough.",
+        "The mod only works in your immediate vicinity.",
+        "Only one incident is handled at a time.",
+        "The number of responding officers and their actions are controlled by the game itself. Police may take some time to arrive, especially in rural areas.",
+        "Do not use this mod alongside other modifications that also control NPC crimes or police behaviour.",
+        "Project goal: to create a fairer and more immersive city where NPCs face consequences for their actions just like the player."
+      ]
+    },
+    {
+      "id": "251921",
+      "url": "https://libertycity.net/files/gta-6/251921-keep-engine-running-keep-your-engine.html",
+      "name": "Keep Engine Running — Keep Your Engine Running After Exiting",
+      "description": "Download Keep Engine Running — Keep Your Engine Running After Exiting for GTA 6. Keep Engine Running keeps a vehicle&#039;s engine running when you leave the driver&#039;s seat. Simply use the normal vehicle exit control: Y on Xbox, Triangle on PlayStation, or the vehicle-exit key on the keyboard. The engine will remain running after y...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/keep-engine-running-dvigatel_1798537281_19980.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/keep-engine-running-dvigatel_1798537281_828873.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/keep-engine-running-dvigatel_1798537281_514826.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/keep-engine-running-dvigatel_1798537281_246809.webp"
+      ],
+      "notes": [
+        "Keep Engine Running keeps a vehicle's engine running when you leave the driver's seat. Simply use the normal vehicle exit control: Y on Xbox, Triangle on PlayStation, or the vehicle-exit key on the keyboard. The engine will remain running after you get out. The script does not start an engine that was already switched off, and it does not override damage-related shutdowns, fuel limitations, or scripted engine shutdowns."
+      ],
+      "requirements": [
+        "VODKA.",
+        "VISE Luau support."
+      ],
+      "installation": [
+        "Close the game and VODKA.",
+        "Copy scripts\\keep_engine_running.luau into the scripts folder inside your VODKA directory.",
+        "Start VODKA and launch the game.",
+        "Uninstallation:",
+        "Close the game and delete scripts\\keep_engine_running.luau from the VODKA folder, then restart the game."
+      ]
+    },
+    {
+      "id": "251924",
+      "url": "https://libertycity.net/files/gta-6/251924-cia-services-1-0-0-vehicle-rental-for.html",
+      "name": "CIA Services 1.0.0 — Vehicle Rental for GTA 6",
+      "description": "Download CIA Services 1.0.0 — Vehicle Rental for GTA 6 for GTA 6. CIA Services is an unofficial single-player mod for GTA VI that lets you rent various land, air, and water vehicles through an in-game phone app. The service uses your in-game BuckMe balance, with the rental fee charged once when you place an ord...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cia-services-1-0-0-arenda-transporta_1798538423_515924.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cia-services-1-0-0-arenda-transporta_1798538423_208929.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cia-services-1-0-0-arenda-transporta_1798538423_694453.webp"
+      ],
+      "notes": [
+        "CIA Services is an unofficial single-player mod for GTA VI that lets you rent various land, air, and water vehicles through an in-game phone app. The service uses your in-game BuckMe balance, with the rental fee charged once when you place an order. After that, you simply need to reach the pickup location marked on the map. The vehicle is delivered when you are approximately 150–180 metres away and the surrounding area is clear. If the selected pickup spot is occupied, the system automatically finds a nearby free location and moves the map pin. If the entire area is full, the pickup point is moved to another location for free after two attempts, and a notification tells you where to go. You can also use the free Change pickup option to move the delivery point immediately. You can place another rental order after 5 minutes. Previously rented vehicles remain in the game world, but only the most recent rental is tracked. Ending a rental stops tracking without providing a refund. Rentals end when you close the game, while the remaining five-minute cooldown is preserved. The app does not interfere with your GPS, so you must set your destination using the in-game map.",
+        "Available vehicles and rental prices:",
+        "Rhino Tank — EUR 5,000.",
+        "P-996 LAZER — EUR 4,000.",
+        "Buzzard — EUR 3,000.",
+        "APC — EUR 2,000.",
+        "Shamal — EUR 2,000.",
+        "Nimbus — EUR 2,000.",
+        "Dodo — EUR 2,000.",
+        "Important warning: Do not use teleportation through a mod menu or other modifications during a rental. Teleporting can cause delivery problems because the pickup area may not have loaded when you arrive. Travel to the pickup point normally by driving, flying, or swimming. If you have already teleported, wait a few seconds approximately 150–180 metres away from the pickup location, or use the free Change pickup option."
+      ],
+      "requirements": [
+        "Windows 10 or Windows 11 (64-bit).",
+        "VODKA.",
+        "VISE",
+        "Phone Kit",
+        "VISE and Phone Kit are separate projects and are not included with this mod."
+      ],
+      "installation": [
+        "Close the game, VODKA, and Phone Kit.",
+        "Extract the entire downloaded archive.",
+        "Run INSTALL.cmd and select your VODKA folder.",
+        "Choose 1 — Install CIA Services .",
+        "The installer will first check for VODKA, VISE, and Phone Kit. If any files are missing, it will display a list and offer to open the corresponding GitHub page. Installation continues automatically once the required files are available.",
+        "Start the game and open CIA Services on your phone.",
+        "Uninstallation:",
+        "Run INSTALL.cmd and choose 3 — Uninstall . Backups remain in VODKA\\\\.cia-services. Other mods and your game saves are not affected."
+      ]
+    },
+    {
+      "id": "251922",
+      "url": "https://libertycity.net/files/gta-6/251922-hair-studio-edit-lucias-hairstyles-in.html",
+      "name": "Hair Studio — Edit Lucia's Hairstyles In-Game",
+      "description": "Download Hair Studio — Edit Lucia's Hairstyles In-Game for GTA 6. Hair Studio lets you customize Lucia&#039;s hairstyles in GTA VI using simple sliders directly in the game. Make her hair shorter or longer, add waves, change the shape of the ends, or adjust its volume. The mod works with the game&#039;s actual hair stran...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hair-studio-nastrojjka-prichjosok_1798537764_109030.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hair-studio-nastrojjka-prichjosok_1798537764_600984.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hair-studio-nastrojjka-prichjosok_1798537764_361754.webp"
+      ],
+      "notes": [
+        "Hair Studio lets you customize Lucia's hairstyles in GTA VI using simple sliders directly in the game. Make her hair shorter or longer, add waves, change the shape of the ends, or adjust its volume. The mod works with the game's actual hair strands rather than textures or replacement models. Changes become visible shortly after you release a slider. Every effect has its own slider, allowing you to control its intensity and combine different adjustments to create your preferred hairstyle.",
+        "Features and settings:",
+        "Length: Adjust hair length from 30% to 200% of the original.",
+        "Ends: Curl the ends inward or flip them outward by up to 240° in either direction. You can also choose where the curl begins.",
+        "Volume: Make the hair flatter or fuller, with adjustments ranging from -15 to +40 mm.",
+        "Waves: Set wave height from 0 to 25 mm and the distance between waves from 20 to 200 mm. The screenshots demonstrate light waves at approximately 8 mm.",
+        "Stiffness: Make the hair looser or give it more shape retention, from 0.1 to 10 times the original value.",
+        "Each hairstyle keeps its own settings. Save remembers your adjustments for the next session, while Reset restores the original hairstyle.",
+        "Supported hairstyles:",
+        "All 119 female salon hairstyles. The mod automatically detects which one Lucia is currently wearing.",
+        "More than 200 NPC and story character hairstyles. For example, you can use them on Lucia through Modmee. Select them using Pick the next loaded hairstyle ."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1. The mod automatically disables itself on any other game version.",
+        "VISE with its menu",
+        "Tested with larp-more-better version 0.8.1."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy hairstudio.asi and hairstudio.dat into your launcher's bin\\plugins folder.",
+        "Start the game, press F4, then open Extensions & Custom Menus → Hair Studio .",
+        "Uninstallation:",
+        "Delete the hairstudio.* files from the plugins folder. No original game files are modified.",
+        "Known limitations:",
+        "On some hairstyles with a bun, reducing the hair length also shrinks the bun, which can make it look incomplete.",
+        "Not every hairstyle has been tested individually. Extreme slider values may produce unusual results.",
+        "NPCs wearing the same hairstyle as Lucia will also be affected.",
+        "If you encounter an issue with a particular hairstyle, leave a comment with its salon name, your settings, and a screenshot if possible.",
+        "Credits: The mod uses VISE and its compatible menu system."
+      ]
+    },
+    {
+      "id": "251917",
+      "url": "https://libertycity.net/files/gta-6/251917-pickup-bikes-2-0-carry-bikes-and.html",
+      "name": "Pickup Bikes 2.0 — Carry Bikes and Motorcycles in Truck Beds and on Roof Racks",
+      "description": "Download Pickup Bikes 2.0 — Carry Bikes and Motorcycles in Truck Beds and on Roof Racks for GTA 6. Pickup Bikes is a script for GTA VI single-player on PC that lets you transport bicycles, motorcycles, scooters and ATVs using specially supported vehicle mounts. You can take a bike or motorcycle with you, load it into a pickup truck bed or secu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pickup-bikes-2-0-perevozka-velosipedov_1798536317_45561.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pickup-bikes-2-0-perevozka-velosipedov_1798536317_558727.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pickup-bikes-2-0-perevozka-velosipedov_1798536317_947061.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pickup-bikes-2-0-perevozka-velosipedov_1798536317_695366.webp"
+      ],
+      "notes": [
+        "Pickup Bikes is a script for GTA VI single-player on PC that lets you transport bicycles, motorcycles, scooters and ATVs using specially supported vehicle mounts. You can take a bike or motorcycle with you, load it into a pickup truck bed or secure it to a roof rack, then unload it when you reach your destination. The mod supports two independent mounting systems: a pickup bed can carry up to two bicycles or one motorcycle, scooter or ATV, while a fitted roof rack can carry up to two bicycles. Both mounts work independently, allowing you to use them together when the vehicle supports the required setup. The script checks clearance with the tailgate closed and attempts diagonal placements when dealing with shorter truck beds. Fit and compatibility vary depending on the vehicle and its accessories. Version 2.0 introduces individual selection for each bicycle, even when both bikes are the same model. The menu displays each bike's position and height, allowing you to raise or lower the selected bike in 1 cm increments, reset its position or unload it without moving the other bike. Height settings persist between sessions. It is recommended to unload all transported vehicles before saving or quitting the game. Attached bicycles do not change the game's inventory counter, so keep the truck bed clear of stored objects."
+      ],
+      "features": [
+        "Carry up to two bicycles in a pickup truck bed.",
+        "Transport one motorcycle, scooter or ATV in the bed.",
+        "Carry up to two bicycles on a fitted roof rack.",
+        "Independent operation of the truck bed and roof rack.",
+        "Clearance checks with the tailgate closed.",
+        "Diagonal bike placement in shorter truck beds.",
+        "Individual selection of each transported bicycle.",
+        "Menu displays each bike's position and height.",
+        "Height adjustment in 1 cm increments.",
+        "Reset the position or unload a selected bicycle separately.",
+        "Height settings persist between game sessions."
+      ],
+      "controls": [
+        "Park the vehicle on level ground.",
+        "Leave the bicycle near the rear bumper.",
+        "Stand behind the vehicle and hold D-pad Left or K to open the menu.",
+        "Select the truck bed with A / Cross / B , or the roof rack with Y / Triangle / R .",
+        "Use X / Square / M to add a second bicycle or switch between two bicycles.",
+        "Press B / Circle / U to unload the highlighted bicycle.",
+        "Use the controller bumpers or Page Down and Page Up to adjust the height."
+      ],
+      "requirements": [
+        "GTA VI for PC, version 1.0.2.1 .",
+        "Single-player mode.",
+        "One of the supported loaders: VISE or ViceHook.",
+        "The VISE edition requires VISE 1.1.0 and its matching Luau plugin.",
+        "The ViceHook edition requires a compatible ViceHook.dll provider."
+      ],
+      "installation": [
+        "The archive contains two alternative editions. Install only the one that matches your loader. The loaders themselves are not included.",
+        "Preparation:",
+        "Unload all transported bicycles and vehicles.",
+        "Close the game.",
+        "Extract PickupBikes-2.0.zip.",
+        "Option 1 — VISE:",
+        "Install VISE 1.1.0 with its matching Luau plugin.",
+        "Open the VISE folder from the extracted archive.",
+        "Copy PickupBikes.luau from VISE\\scripts into your loader's scripts folder. It is usually located at %LOCALAPPDATA%\\VODKA\\scripts.",
+        "When updating, keep scripts\\.data\\PickupBikes.json, as it contains your settings.",
+        "Option 2 — ViceHook:",
+        "Make sure you have a compatible ViceHook.dll provider installed.",
+        "Open the ViceHook folder from the extracted archive.",
+        "Copy PickupBikes.asi into your provider's ASI plugins folder.",
+        "When updating, keep PickupBikes.ini.",
+        "For PlayStation button icons, see ViceHook\\INSTALL.txt.",
+        "After installation, start single-player mode. To open the mod menu, stand behind a parked pickup or a vehicle equipped with a roof rack and hold D-pad Left or K .",
+        "Important: If switching between editions, remove the previous script or ASI file before launching the game. Do not install both editions at the same time."
+      ]
+    },
+    {
+      "id": "251919",
+      "url": "https://libertycity.net/files/gta-6/251919-photo-studio-free-camera-for-gta-6.html",
+      "name": "Photo Studio+ — Free Camera for GTA 6 Photo Mode",
+      "description": "Download Photo Studio+ — Free Camera for GTA 6 Photo Mode for GTA 6. Photo Studio+ is a free mod that removes the movement restrictions of GTA VI&#039;s built-in photo mode camera, allowing you to fly freely around the game world and capture screenshots from almost any angle. In the original photo mode, the camera rema...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/photo-studio-svobodnaja-kamera-dlja_1798536902_78121.webp"
+      ],
+      "notes": [
+        "Photo Studio+ is a free mod that removes the movement restrictions of GTA VI's built-in photo mode camera, allowing you to fly freely around the game world and capture screenshots from almost any angle. In the original photo mode, the camera remains close to your character, limiting your photography options. This mod sets the camera free, giving you the freedom to explore your surroundings and photograph anything from different distances and viewpoints. Photo Studio+ does not replace Rockstar's photo mode. You still use the original menu, filters, lighting options, and the usual photo-saving system. The only change is the ability to move the camera freely while keeping all the familiar tools intact."
+      ],
+      "requirements": [
+        "VISE 1.1.0 or newer."
+      ],
+      "installation": [
+        "Method 1 — Automatic installation:",
+        "Run installPS+.",
+        "Method 2 — Manual installation:",
+        "Copy the plugins folder from the downloaded archive into your VODKA folder.",
+        "Confirm the folder merge if Windows asks for permission.",
+        "Launch the game, load your story save, and open photo mode.",
+        "Uninstallation:",
+        "Close the game and delete photo_studio_plus-asi from the plugins folder. No other files are left behind."
+      ]
+    },
+    {
+      "id": "251914",
+      "url": "https://libertycity.net/files/gta-6/251914-map-m-view-v-map-on-m-camera-view-on-v.html",
+      "name": "Map M View V — Map on M, Camera View on V",
+      "description": "Download Map M View V — Map on M, Camera View on V for GTA 6. This small script for GTA VI allows you to use two functions independently, even though the game normally assigns them to the same button. After installation, pressing M will open the map immediately without going through the pause menu, while pr...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/map-m-view-v-karta-na-m-smena-vida_1798535507_519709.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/map-m-view-v-karta-na-m-smena-vida_1798535507_595626.webp"
+      ],
+      "notes": [
+        "This small script for GTA VI allows you to use two functions independently, even though the game normally assigns them to the same button. After installation, pressing M will open the map immediately without going through the pause menu, while pressing V will cycle the camera distance with each press. The camera control works both on foot and in vehicles, allowing you to access the map and change the camera view without constantly switching the same key between two actions."
+      ],
+      "features": [
+        "M — opens the map immediately, without the pause menu.",
+        "V — cycles the camera distance with each press.",
+        "Both functions work independently.",
+        "Camera switching works on foot and in vehicles."
+      ],
+      "requirements": [
+        "GTA VI for PC, version 1.0.2.1 .",
+        "Vodka or Vodka Continued .",
+        "VISE .",
+        "Tested with Vodka Continued and VISE 1.2.0."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the scripts folder from the archive into your Vodka folder.",
+        "Open the Vodka launcher settings: Settings → Controls → Key bindings .",
+        "Find Map / View and assign it to M .",
+        "Start the game, open Settings → Controller , and set View Button to Map .",
+        "Important: Both final steps are required. If pressing M still changes the camera, the View Button setting is still set to Camera .",
+        "Uninstallation",
+        "Delete scripts/map_m_view_v.luau and change Map / View back to V .",
+        "The map will then open with M, while the camera view will remain assigned to V."
+      ]
+    },
+    {
       "id": "251877",
       "url": "https://libertycity.net/files/gta-6/251877-palmtree-gta-6-archive-and-modding-tool.html",
       "name": "Palmtree — GTA 6 Archive and Modding Tool",
