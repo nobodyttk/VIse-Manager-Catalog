@@ -1,6 +1,477 @@
 {
   "rows": [
     {
+      "id": "251998",
+      "url": "https://libertycity.net/files/gta-6/251998-maze-wheels-35-new-rims.html",
+      "name": "Maze Wheels: 35 new rims",
+      "description": "Download Maze Wheels: 35 new rims for GTA 6. A bear, a koala, a dragon that bites kerbs, and plenty of other unusual designs. Maze Wheels expands the workshop with 35 original rims created from scratch. They have their own dedicated Maze Wheels page next to the game&#039;s standard rims. This mo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-wheels-35-novykh-diskov_1798575305_913012.webp"
+      ],
+      "notes": [
+        "A bear, a koala, a dragon that bites kerbs, and plenty of other unusual designs. Maze Wheels expands the workshop with 35 original rims created from scratch. They have their own dedicated Maze Wheels page next to the game's standard rims. This mod is an add-on for Maze Speedworks, but it can also work on its own. Maze Engines is not required."
+      ],
+      "features": [
+        "35 new rim designs, priced from $400 to $15,000.",
+        "Supports every wheel paint option available in the base game.",
+        "Additional chrome, gold or black accents.",
+        "Each set has its own picture, name and price in the workshop.",
+        "Rims adapt to the selected wheel size and tyres, just like the game's original rims.",
+        "Installed rims are saved with the vehicle.",
+        "Automatic update checks through GitHub.",
+        "Automatic updates: When the game starts, the mod checks GitHub for a newer release. It does not send any personal information or details about your game, although GitHub can see your IP address, just as it would when you visit any website. If an update is available, a prompt lets you choose what to do: hold A or press Enter to download it; press B or Backspace to postpone the update; or press X or Delete to skip that version. Only changed files are downloaded. Automatic update checks can be disabled in MazeWheels.ini.",
+        "Please note: Purchased rims are saved as part of the vehicle and may remain in your save after the mod is removed. Before uninstalling, equip the game's original rims on every vehicle that uses Maze Wheels. The mod was made with VODKA 0.9.2, ViceHook 0.35.0 and VISE 1.0.1. Other setups have not been tested, so the author welcomes reports of any issues. Single-player only."
+      ],
+      "installation": [
+        "Requires GTA VI build 1.0.2.1, ViceHook 0.32.0 or newer, VISE 1.0.1 or newer, and approximately 50 MB of free space.",
+        "Close the game.",
+        "Open the ZIP archive and copy everything from its mods folder into the folder containing your launcher's ViceHook.dll. This is your launcher's mods folder, not the game's root directory. Allow Windows to merge the folders if prompted.",
+        "Start the game, drive to a workshop and open the Wheels section. The new rims are available on the separate Maze Wheels page.",
+        "To uninstall the mod, follow the instructions in INSTALL.txt included in the archive."
+      ]
+    },
+    {
+      "id": "251995",
+      "url": "https://libertycity.net/files/gta-6/251995-viui-customizable-keyboard-mouse-ui-hud.html",
+      "name": "VIUI — Customizable Keyboard & Mouse UI: HUD Editor, Menus, Weapon Wheel and Radio in Luau [PengVIn, Linux]",
+      "description": "Download VIUI — Customizable Keyboard & Mouse UI: HUD Editor, Menus, Weapon Wheel and Radio in Luau [PengVIn, Linux] for GTA 6. VIUI is a standalone PC keyboard-and-mouse interface framework for GTA 6 (GTA VI) on the Linux runner PengVIn. It lets you move and resize every HUD element live in-game, replaces menus, the weapon wheel, the radio and vehicle controls with PC-na...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viui-customizable-keyboard-mouse-ui-hud_1798574535_54443.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viui-customizable-keyboard-mouse-ui-hud_1798574535_536475.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viui-customizable-keyboard-mouse-ui-hud_1798574535_426772.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viui-customizable-keyboard-mouse-ui-hud_1798574535_34027.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viui-customizable-keyboard-mouse-ui-hud_1798574535_428111.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viui-customizable-keyboard-mouse-ui-hud_1798574535_617267.webp"
+      ],
+      "notes": [
+        "VIUI is a standalone PC keyboard-and-mouse interface framework for GTA 6 (GTA VI) on the Linux runner PengVIn. It lets you move and resize every HUD element live in-game, replaces menus, the weapon wheel, the radio and vehicle controls with PC-native screens, and lets you redesign whole screens in hot-reloadable Luau. Theme packs can be switched from the Pause menu without restarting the game. No separate menu-mouse mod is needed."
+      ],
+      "features": [
+        "HUD Layout & Theme Editor (Shift+F8) : drag the minimap by its frame and resize it from the corner; move, resize or hide health, armor, focus and stamina independently, as well as wanted stars, cash/bank, weapon & ammo, the prompts bar and the radio panel. Snap grid, per-widget backgrounds and minimap frame styles (Brackets, Double Bevel, Neon Glow).",
+        "Weapon wheel : hold Tab for an eight-slot radial selector, R switches between weapons and items.",
+        "Pause Command Center with a local Game tab: Save, Load and New Game directly from Pause, plus Settings, Help, PengVIn options, alerts and Photo screens.",
+        "Settings navigable with Q/E for categories and arrow keys for rows and values.",
+        "PC radio tuner (F10) : browse 22 stations by their logos, tune a station, adjust the volume, pin favorites.",
+        "In-vehicle quick select (X) with Vehicle, Radio and On Demand tabs, and a Vehicle Control Panel (Shift+F9) to toggle the engine, lights, blinkers and hazards or open individual doors, the hood and the trunk.",
+        "PC weapon hotbar (Shift+F10) .",
+        "HUD visibility modes: Dynamic, Always On or Off.",
+        "A Stock UI toggle on every replaced screen to return to the original interface.",
+        "Included theme packs",
+        "viui-showcase v0.1.10 — combines Ink & Blade menus, the Survival Cross weapon/item/trunk selector with a segmented corner HUD, and a neon radio deck with an FM dial, equalizer, station logos, track scrubber, volume and six presets.",
+        "ink-blade — replaces Pause, Game, Settings, PengVIn options, Help, Save/Load, alerts and Photo screens, keeps the built-in wheel and radio.",
+        "survival-cross v0.2.12 — shoulder-level weapon, item and trunk cross plus a corner HUD; white silhouettes or full-color native weapon artwork.",
+        "For modders, screens can be rebuilt in Luau through hooks such as on_render_hud, on_render_wheel, on_render_pause, on_render_settings and on_render_radio; key presses are read from ctx.keys and actions are triggered through viui.actions. Saving ui.luau, theme.toml or layout.toml applies the changes in game."
+      ],
+      "controls": [
+        "Shift+F8 — HUD Layout & Theme Editor",
+        "Shift+F9 — Vehicle Control Panel",
+        "F10 — PC radio interface",
+        "Shift+F10 — PC weapon hotbar",
+        "Tab — tap to draw or holster, hold for the weapon/item wheel",
+        "R — weapons/items in the wheel",
+        "E — activate an item or take an ammo pack in trunk context",
+        "Esc — open Pause, go back or close",
+        "Q / E — switch tabs or stations; arrow keys — move focus or adjust a value; Enter — confirm or tune",
+        "Delete — delete the selected save in scripted Save/Load menus",
+        "X — in-vehicle quick select"
+      ],
+      "installation": [
+        "Requires the PC build of the game running through PengVIn on Linux (x86_64).",
+        "Extract the inner viui folder from the archive into ~/.local/share/PengVIn/mods/ so that viui/mod.toml and viui/libviui.so sit together.",
+        "The mod is enabled by default (enabled = true in mod.toml). Launch the game as usual.",
+        "Version 0.2.0 is early: the author has verified the minimap editor live at 16:9 2560×1440, while 21:9 and the in-vehicle radar have so far only been unit-tested."
+      ],
+      "credits": [
+        "VIUI — a project by mraerozz (GPL-3.0 license)."
+      ]
+    },
+    {
+      "id": "251994",
+      "url": "https://libertycity.net/files/gta-6/251994-speed-lock-top-speed-limiter.html",
+      "name": "Speed Lock — top speed limiter",
+      "description": "Download Speed Lock — top speed limiter for GTA 6. Speed Lock is a small script for GTA VI that lets you lock your vehicle&#039;s current speed and use it as a speed limit. While driving, press Y to set your current speed as the maximum. Press Y again to disable the limit. You retain full control over...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speed-lock-ogranichitel-maksimalnojj_1798574266_770506.webp"
+      ],
+      "notes": [
+        "Speed Lock is a small script for GTA VI that lets you lock your vehicle's current speed and use it as a speed limit. While driving, press Y to set your current speed as the maximum. Press Y again to disable the limit. You retain full control over the throttle, brakes and steering. This is not cruise control, and the mod does not drive the vehicle for you."
+      ],
+      "features": [
+        "Maintains the set speed limit even when using nitro.",
+        "Works with cars, trucks and motorcycles.",
+        "Available from speeds of 20 km/h.",
+        "Automatically disables itself when the police start chasing you, when you leave the vehicle or when you die.",
+        "A small lock icon displays the set limit in km/h or mph.",
+        "The key, controller button, sound and icon can all be changed.",
+        "Designed to stay disabled during missions and races, although this has not yet been tested in-game.",
+        "Requirements: GTA VI version 1.0.2.1 and VISE."
+      ],
+      "installation": [
+        "Automatic installation:",
+        "Download and extract the ZIP archive.",
+        "Close the game and run Speed_Lock-Setup.exe.",
+        "The installer automatically detects your port. If it cannot find it, click Choose and select the port's EXE file.",
+        "If VISE is missing or outdated, the installer can download it for you.",
+        "Click INSTALL and start the game.",
+        "Manual installation:",
+        "Copy the scripts folder from the archive into your port's directory, next to its EXE file.",
+        "PengVIn users: Y opens the vehicle's roof in this port. To avoid a key conflict, launch the game once and then close it. Open scripts/.data/Speed_Lock.json and change \"key\": \"auto\" to \"key\": \"L\".",
+        "The installer is unsigned, so Windows may display a security warning when you run it.",
+        "Uninstallation: open the installer and click Remove ."
+      ]
+    },
+    {
+      "id": "251997",
+      "url": "https://libertycity.net/files/gta-6/251997-driftify.html",
+      "name": "Driftify",
+      "description": "Download Driftify for GTA 6. Driftify is a GTA VI mod that allows you to set up almost any vehicle for drifting. The project is still under active development, so this release is mainly intended for players who want to test the current features, explore the mod&#039;s direction, ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driftify_1798574717_676194.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driftify_1798574717_229954.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driftify_1798574717_939568.webp"
+      ],
+      "notes": [
+        "Driftify is a GTA VI mod that allows you to set up almost any vehicle for drifting. The project is still under active development, so this release is mainly intended for players who want to test the current features, explore the mod's direction, and help identify issues. The progression system will be refined and balanced in future updates.",
+        "Available features:",
+        "Convert any car into a drift-ready vehicle.",
+        "Adjust front and rear traction.",
+        "Traction upgrades.",
+        "Custom transmission with manual and automatic shifting. The automatic mode changes gears faster to keep up with installed upgrades.",
+        "Engine upgrades — currently buggy.",
+        "Drift scoring, combos, and ranks that reward players with money. This system will become more complex in future updates.",
+        "Take-off speed upgrades.",
+        "Speedometer — a display toggle is planned for the next update.",
+        "Features that are currently not working:",
+        "Top speed upgrades.",
+        "Drivetrain type changes between RWD, FWD, and AWD.",
+        "Mod Shop menu selection displays incorrect information: some items may appear out of stock or show the wrong price, but they can still be purchased.",
+        "The main menu includes a dedicated prices tab so testers can explore the available upgrades and try different setups. The author is continuing to improve every aspect of the project and welcomes suggestions, bug reports, and contributions from the community. This is their first mod, and feedback is appreciated. AI was used during development.",
+        "Requirements and compatibility: The mod uses a custom Vice patch and has not been tested with VISE version 1.2.1 or later."
+      ],
+      "installation": [
+        "For VODKA:",
+        "Run install.cmd.",
+        "Once installation is complete, launch the game.",
+        "For other launchers or if you encounter issues:",
+        "Locate ViceHook.dll inside your launcher folder.",
+        "Open the Files folder from the mod archive.",
+        "Copy all its contents into the same folder that contains ViceHook.dll."
+      ]
+    },
+    {
+      "id": "251986",
+      "url": "https://libertycity.net/files/gta-6/251986-afk-screen-neon-idle-screen-with-your.html",
+      "name": "AFK Screen – Neon Idle Screen With Your Stats for GTA 6",
+      "description": "Download AFK Screen – Neon Idle Screen With Your Stats for GTA 6 for GTA 6. Leave your controller untouched for a while, and a neon sign will appear above your character, showing what you have been doing in Leonida. The screen displays gameplay statistics, achievements and results accumulated during your playthrough. Tou...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/afk-jekran-neonovaja-zastavka-so_1798571498_310014.webp"
+      ],
+      "notes": [
+        "Leave your controller untouched for a while, and a neon sign will appear above your character, showing what you have been doing in Leonida. The screen displays gameplay statistics, achievements and results accumulated during your playthrough. Touch any button or interact with the controls to dismiss the display."
+      ],
+      "features": [
+        "This Session: displays playtime, distance travelled, money earned, vehicles stolen, kills, longest police chase, top speed and other statistics. A maximum of six lines is shown, and statistics for events that have not happened yet are omitted.",
+        "Jason & Lucia: shows overall statistics from the entire playthrough, including the game's own statistics and the relationship between the two characters.",
+        "As Jason / As Lucia: displays information about the character you are currently playing, including their Criminal Profile and favourite vehicle.",
+        "New Milestone: a dedicated page appears when you reach a round-number milestone, such as 300 stolen vehicles or 100 hours of playtime. It remains available until you have seen it.",
+        "Random Neon Sign: a different neon sign appears above the information pages each time.",
+        "Automatic Activation: the screen appears after 45 seconds of inactivity or together with the game's built-in idle camera.",
+        "Manual Activation: the Show Now option in the VISE menu lets you display the screen whenever you want.",
+        "Settings and behaviour:",
+        "The inactivity timer can be adjusted from 15 seconds to 15 minutes. The game is not paused while the screen is displayed, so make sure your character is somewhere safe. When the game's own idle or cinematic camera is active, the HUD is hidden. Otherwise, the HUD remains visible and the neon screen moves above the minimap. Session statistics begin counting approximately 30 seconds after loading a save.",
+        "The mod only reads the game's statistics and does not modify your save file. All text added by the mod is in English."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1.",
+        "LarpMoreBetter.",
+        "VISE version 1.2 or newer."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the scripts and plugins folders from the archive into LarpMoreBetter/bin.",
+        "Launch the game.",
+        "Open the VISE menu and navigate to Extensions & Custom Menus → AFK Screen. The mod settings are available there.",
+        "To update the mod, copy the new files over the existing ones. Your settings will be preserved.",
+        "Custom Fonts:",
+        "You can use your own RAGE.TTF and Pricedown Bl.otf fonts by placing them in bin/scripts/afk_screen/own. Restart the game afterwards. These fonts are not included because their licences do not allow redistribution.",
+        "Uninstallation:",
+        "Delete the following files and folder:",
+        "plugins/AFKScreenMenu.asi",
+        "scripts/afk_screen.luau",
+        "scripts/lib/afk_screen_look.luau",
+        "scripts/afk_screen",
+        "The mod settings are stored separately in scripts/.data/afk_screen.json."
+      ]
+    },
+    {
+      "id": "251989",
+      "url": "https://libertycity.net/files/gta-6/251989-motels-hotels-gta-6.html",
+      "name": "Motels & Hotels — GTA 6",
+      "description": "Download Motels & Hotels — GTA 6 for GTA 6. Motels &amp; Hotels lets you rent a room at motels and hotels across Leonida to rest, restore your health, and save your game. Simply walk up to the reception desk of an available establishment, aim at the receptionist, and choose a room. The screen ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/motels-hotels-gta-6_1798572066_926594.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/motels-hotels-gta-6_1798572066_696881.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/motels-hotels-gta-6_1798572066_480017.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/motels-hotels-gta-6_1798572066_292264.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/motels-hotels-gta-6_1798572066_867950.webp"
+      ],
+      "notes": [
+        "Motels & Hotels lets you rent a room at motels and hotels across Leonida to rest, restore your health, and save your game. Simply walk up to the reception desk of an available establishment, aim at the receptionist, and choose a room. The screen will fade out as time passes, and your character will wake up fully healed with the game saved. Accommodation prices depend on the type of establishment: a motel costs $40, a hotel costs $95, and a luxury hotel costs $240. Before going to sleep, you can choose when to wake up: morning (8:00), afternoon (14:00), or night (21:00), using the game's own time selection list. All available locations are marked on the map with their names. Six establishments use the game's original reception desks: Starlet Motel, Plaza Island Motel, Rico Huxley Hotels, Tequesta Tides Hotel & Spa, The Sumerian Hotel, and Ozius Hotel. Five additional locations have also been placed in previously empty areas of the map, each with an owner standing outside who can arrange a room rental. The mod is a work in progress, but it is already playable. Some of the additional locations have not yet been fully checked in-game, so an owner may occasionally appear in an unusual position.",
+        "Accommodation Prices",
+        "Motel: $40.",
+        "Hotel: $95.",
+        "Luxury hotel: $240."
+      ],
+      "features": [
+        "Rent a room directly at the reception desk.",
+        "Restore your health by sleeping.",
+        "Automatically save your game.",
+        "Choose your wake-up time: 8:00, 14:00, or 21:00.",
+        "Available establishments are marked on the in-game map.",
+        "Six locations use the game's original reception desks.",
+        "Five additional locations with owners offering room rentals."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 . Other game versions are not supported.",
+        "VISE — the mod was developed using a lightly modified version 0.9.5. Compatibility with the standard version has not yet been tested.",
+        "PengVIn is required on Linux. Windows support is experimental.",
+        "Installation on Linux (PengVIn)",
+        "Open the Linux (PengVIn) folder in the archive.",
+        "Extract the motels_hotels folder into PengVIn's mods directory, usually located at ~/.local/share/PengVIn/mods.",
+        "Enable VISE and Motels & Hotels in PengVIn.",
+        "Restart the game.",
+        "Installation on Windows (Experimental)",
+        "Windows compatibility has not yet been tested. Since the mod consists entirely of VISE scripts, the author expects it to work.",
+        "Open the Windows (experimental) folder in the archive.",
+        "Extract its contents into the directory that already contains VISE's scripts folder.",
+        "Allow the folders to merge."
+      ]
+    },
+    {
+      "id": "251990",
+      "url": "https://libertycity.net/files/gta-6/251990-maze-speedworks-1-3-9-extended-tuning.html",
+      "name": "Maze Speedworks 1.3.9 — Extended Tuning and Armour for GTA 6",
+      "description": "Download Maze Speedworks 1.3.9 — Extended Tuning and Armour for GTA 6 for GTA 6. Maze Speedworks greatly expands the customization options available at vehicle workshops in GTA VI, adding 22 new pages with 114 upgrades to the Performance tab. All parts are organized into separate categories and menus, making it easier to find...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-speedworks-1-3-9-rasshirennyjj_1798572730_399727.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-speedworks-1-3-9-rasshirennyjj_1798572730_967887.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-speedworks-1-3-9-rasshirennyjj_1798572730_821130.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-speedworks-1-3-9-rasshirennyjj_1798572730_509740.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-speedworks-1-3-9-rasshirennyjj_1798572730_75115.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-speedworks-1-3-9-rasshirennyjj_1798572730_335674.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-speedworks-1-3-9-rasshirennyjj_1798572730_93899.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-speedworks-1-3-9-rasshirennyjj_1798572730_667773.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-speedworks-1-3-9-rasshirennyjj_1798572730_908501.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-speedworks-1-3-9-rasshirennyjj_1798572730_755636.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-speedworks-1-3-9-rasshirennyjj_1798572730_358761.webp"
+      ],
+      "notes": [
+        "Maze Speedworks greatly expands the customization options available at vehicle workshops in GTA VI, adding 22 new pages with 114 upgrades to the Performance tab. All parts are organized into separate categories and menus, making it easier to find the upgrades you need. The camera focuses on the part you are changing, allowing you to inspect it before making a purchase. Simply drive into a workshop, choose your upgrades, pay with in-game money and drive away in your newly customized vehicle.",
+        "Maze Engines Add-on",
+        "The free Maze Engines add-on expands the engine swap system. Each of the 23 available engines now has its own 3D model, visible under the vehicle's bonnet. The engine's appearance changes depending on its upgrade level, ranging from a worn condition (Level 1) to a racing configuration (Level 4). Maze Speedworks and VISE are required. Maze Engines is a separate download available on this site and GitHub.",
+        "Maze Wheels Add-on",
+        "The free Maze Wheels add-on introduces 35 new rim designs to the workshop. The selection ranges from simple steel wheels to more unusual designs, including a dragon-themed rim. All models are created from scratch, have their own page next to the game's original rims and support every wheel paint option. VISE is required. The add-on is available separately on this site and GitHub.",
+        "Updates",
+        "Version 1.3.9:",
+        "Added support for Maze Wheels, the new add-on featuring 35 additional rims.",
+        "If Maze Wheels is installed and working, its status appears in the startup banner, alongside Maze Engines if that add-on is also installed.",
+        "Maze Wheels is a separate, optional download. Maze Speedworks continues to work without it.",
+        "Parts, prices and settings remain unchanged.",
+        "Starting with version 1.3.5, the mod supports automatic updates. If you are using version 1.3.4 or older, update manually this one time: close the game and replace MazeSpeedworks.asi in the folder containing ViceHook.dll. If you are using version 1.2.0 or older, replace MazeSpeedworks.png as well.",
+        "Version 1.3.8:",
+        "Added preparation for Maze Engines, the add-on that displays the installed engine under the bonnet.",
+        "Supports 23 engine models, each with four visual variations.",
+        "The startup banner confirms when Maze Engines has loaded successfully.",
+        "The add-on is installed separately and is optional.",
+        "Parts, prices and settings remain unchanged.",
+        "Version 1.3.7:",
+        "Fixed Engine Swap and Drive Type when the mod starts after the game has already loaded its workshop items.",
+        "You no longer need to change any launcher or loader settings.",
+        "Parts, prices and settings remain unchanged.",
+        "Version 1.3.6:",
+        "Fixed missing menus and parts that could not be purchased when the mod started after the workshop items had loaded.",
+        "Added retry attempts if the game is not ready initially. This should fix the \"This game build isn't supported\" error on version 1.0.2.1 and the \"Couldn't hook the part catalogue function\" error.",
+        "Parts are now also enabled for vehicle models loaded later by the game.",
+        "MazeSpeedworks.log now provides more detailed information about errors.",
+        "Prices and settings remain unchanged.",
+        "Version 1.3.5:",
+        "Fixed the mod's automatic updater. In versions 1.3.0 and 1.3.4, the new version was downloaded but could not be installed automatically.",
+        "Parts, prices and settings remain unchanged.",
+        "Version 1.3.4:",
+        "Engine Swap: choose from 23 engines taken from other vehicles. Each engine has its own power, gearbox and sound characteristics. The installed engine can also be upgraded through Full Engine.",
+        "Drive Type: choose between front-wheel drive, rear-wheel drive, 4×4 or all-wheel drive.",
+        "Both features are based on Engine n’ Drivetrain Swaps by Tokochev23 (MIT License) and are now integrated into Maze Speedworks. Their prices can be configured in MazeSpeedworks.ini.",
+        "Ride Height and Suspension Stiffness have been moved into a dedicated Suspension menu.",
+        "Steering Lock now has its own Steering menu.",
+        "All menus added by the mod use English names, regardless of the game's language.",
+        "If you previously used Engine n’ Drivetrain Swaps, remove EngineDrivetrainSwaps.asi, as its functionality is now included in Maze Speedworks. Installed engines and drive types are preserved, and any prices you changed in EngineDrivetrainSwaps.ini are carried over. If you leave the old mod installed, its pages will be used instead of the new ones."
+      ],
+      "requirements": [
+        "GTA VI for PC, game version 1.0.2.1.",
+        "ViceHook version 0.31.0 or newer.",
+        "An additional Luau script may be required to display part names when using VISE."
+      ],
+      "installation": [
+        "Back up your save and close the game.",
+        "Open the mod's ZIP archive.",
+        "Copy MazeSpeedworks.asi and MazeSpeedworks.png from the archive's mods folder into your launcher folder containing ViceHook.dll. This is the launcher's mods folder, not the game's root directory.",
+        "If you have the older Engine n’ Drivetrain Swaps mod installed, delete EngineDrivetrainSwaps.asi.",
+        "Start the game, drive into a vehicle workshop and open the Performance tab. The new pages will be available in their respective menus.",
+        "If part names are not displayed while using VISE, copy scripts/maze_speedworks_names.luau into VISE's scripts folder and restart the game."
+      ],
+      "configuration": [
+        "You can change prices, hide individual parts, disable the startup banner or turn off update checks in MazeSpeedworks.ini. The file is created automatically on the first launch.",
+        "Updating and Uninstallation:",
+        "For detailed update and removal instructions, refer to INSTALL.txt included in the archive."
+      ]
+    },
+    {
+      "id": "251988",
+      "url": "https://libertycity.net/files/gta-6/251988-popsbangs-1-0-exhaust-pops-and-flames.html",
+      "name": "PopsBangs 1.0 — Exhaust Pops and Flames for GTA 6",
+      "description": "Download PopsBangs 1.0 — Exhaust Pops and Flames for GTA 6 for GTA 6. PopsBangs brings more life to the exhaust systems of cars and motorcycles in GTA VI. When driving fast, simply release the throttle to hear characteristic exhaust pops and see flames shooting from the tailpipes. The effects occur unpredictably: s...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/popsbangs-khlopki-i-ogon-iz-vykhlopnojj_1798571950_129541.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/popsbangs-khlopki-i-ogon-iz-vykhlopnojj_1798571950_987987.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/popsbangs-khlopki-i-ogon-iz-vykhlopnojj_1798571950_16567.webp"
+      ],
+      "notes": [
+        "PopsBangs brings more life to the exhaust systems of cars and motorcycles in GTA VI. When driving fast, simply release the throttle to hear characteristic exhaust pops and see flames shooting from the tailpipes. The effects occur unpredictably: sometimes you get a single pop, sometimes a series of bursts, and occasionally a particularly loud bang. This creates a more varied exhaust experience without relying on a repetitive sequence. The mod works with cars and motorcycles equipped with an engine. It does not modify the original vehicle model, and the flames and sound effects do not damage vehicles or cause them to catch fire."
+      ],
+      "requirements": [
+        "GTA VI for PC.",
+        "Offline single-player mode.",
+        "Game version 930.048.020.",
+        "Tequila (Native Build)."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy PopsBangs.asi and PopsBangs.ini into Tequila's mods folder.",
+        "Start the game. The mod will be ready approximately 15 seconds after the game window appears."
+      ],
+      "configuration": [
+        "Press F6 to open the settings, or access them through the pause menu: Settings → Pops & Bangs. The mod uses its own page in the game's standard settings menu, so you can navigate it just like any other tab. All changes take effect immediately and are saved automatically. If another mod already uses F6, you can assign a different key at the bottom of the settings page. You can also edit PopsBangs.ini using Notepad, even while the game is running. Comments in the configuration file are written in French and English.",
+        "Uninstallation:",
+        "Close the game and delete the PopsBangs files from the mods folder.",
+        "Troubleshooting:",
+        "If the Pops & Bangs tab does not appear in Settings, another mod may be using the same menu slot. The exhaust effects will still work, and you can change the settings through PopsBangs.ini. F6 will not open the settings without the tab.",
+        "If F6 does not respond, close another mod's settings page if one is open. Also check whether another mod is using the same key.",
+        "If the pops stop working after changing the settings, use Restore defaults in the mod's settings tab.",
+        "If you are running a different game version, the mod intentionally does nothing.",
+        "If the mod does not work, open PopsBangs_journal.txt in the same folder. The reason for the problem is recorded there in French."
+      ]
+    },
+    {
+      "id": "251981",
+      "url": "https://libertycity.net/files/gta-6/251981-good-boy-by-ekiy-version-1-13-1.html",
+      "name": "GOOD BOY by ekiy — version 1.13.1",
+      "description": "Download GOOD BOY by ekiy — version 1.13.1 for GTA 6. GOOD BOY is a GTA VI mod that lets you have your own canine companion who will accompany your character while exploring the game world. You can call your dog at any time, send it away, tell it to stay, or ask it to follow you. If you get too far ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/khoroshijj-malchik-sobaka-kompanon_1798569065_144413.webp"
+      ],
+      "notes": [
+        "GOOD BOY is a GTA VI mod that lets you have your own canine companion who will accompany your character while exploring the game world. You can call your dog at any time, send it away, tell it to stay, or ask it to follow you. If you get too far away, your companion will automatically catch up. The dog can also travel with you in vehicles: when you get in, it opens a door, finds an available passenger seat, and sits inside. When you leave the vehicle, the dog gets out as well. If there are no free seats, it will wait for you outside. Your companion can protect you from attackers and fight anyone who attacks you, but it will never attack the police. The dog also cannot die. There are 18 breeds to choose from, including German Shepherd, Labrador, Rottweiler, Doberman, Belgian Malinois, Pit Bull, Boxer, Poodle, Dachshund, Chihuahua, and more. Different breeds have access to various collars, harnesses, and other outfits available in the game. You can also use a leash that attaches to the dog's collar or harness and your character's left wrist. It hangs, stretches, and rests on the ground depending on the dog's position. Another feature lets you play fetch: place a ball in front of you, pick it up, and throw it. Your dog will run after it and bring it back. The selected breed and outfit are saved between game sessions."
+      ],
+      "features": [
+        "Call your dog or send it away.",
+        "Give the commands Stay and Follow Me.",
+        "Automatic companion following.",
+        "Gets into vehicles and takes an available passenger seat.",
+        "Protects the player from attackers.",
+        "18 available dog breeds.",
+        "Various collars, harnesses, and outfit options.",
+        "Functional leash.Play fetch: the dog retrieves the thrown ball.",
+        "Saves the selected breed and outfit between game sessions.",
+        "Customize the dog's name and defensive behaviour."
+      ],
+      "controls": [
+        "K — Call the dog / send it away.",
+        "J — Stay here / follow me.",
+        "U — Next breed.",
+        "Shift + U — Previous breed.",
+        "L — Next outfit.",
+        "Shift + L — Previous outfit.",
+        "N — Attach / remove the leash.",
+        "B — Place the ball in front of the player.",
+        "Controller controls: Open the Contacts app on your phone. The contacts named Rex perform the same actions as the corresponding keyboard keys.",
+        "Customizing the Name and Behaviour",
+        "To change your dog's name, open good_boy.luau with Notepad and find this line:",
+        "local NAME = \"Rex\"",
+        "Replace Rex with your preferred name.",
+        "To prevent the dog from attacking anyone, change true to false in this line:",
+        "local DEFEND = true"
+      ],
+      "requirements": [
+        "LarpMoreBetter (tested with version 0.9.1).",
+        "VISE with Luau script support (tested with version 1.2.0).",
+        "Important: VISE is not included with GOOD BOY and must be installed separately."
+      ],
+      "installation": [
+        "Open the LarpMoreBetter folder containing larp.exe.",
+        "Open the scripts folder. With VISE installed, it is located next to larp.exe.",
+        "Place good_boy.luau inside this folder.",
+        "Launch the game, load your save, and press K .",
+        "To uninstall the mod, simply delete good_boy.luau from the scripts folder.",
+        "Known Issues",
+        "When running, the dog may fall behind. In this case, the leash becomes dotted and then disappears until the dog catches up.",
+        "The leash was adjusted for a Rottweiler wearing a harness. With a collar or another breed, the attachment point may be slightly misaligned.",
+        "The dog gets into vehicles without a proper jumping animation.",
+        "Not all breeds and outfits have been tested.",
+        "Co-op has not been tested.",
+        "Troubleshooting",
+        "Nothing happens when pressing K: make sure VISE is installed and the file is in the scripts folder, then restart the game.",
+        "The dog does not appear: get out of your vehicle and try calling it again somewhere else.",
+        "No leash appears: the dog needs to wear a collar or harness first.",
+        "Reporting a problem: the mod records its latest actions in scripts\\.data\\good_boy.json. Send this file to the author when reporting an issue."
+      ]
+    },
+    {
+      "id": "251979",
+      "url": "https://libertycity.net/files/gta-6/251979-frameless-speedometer-with-tcs-abs-gta-6.html",
+      "name": "Frameless Speedometer with TCS & ABS — GTA 6",
+      "description": "Download Frameless Speedometer with TCS & ABS — GTA 6 for GTA 6. Frameless Speedometer with TCS &amp; ABS is a GTA VI mod that adds a minimalist frameless speedometer and vehicle information HUD. The interface features a crisp vector-style design, smooth animations, and automatically adapts to different vehicle ty...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bezramochnyjj-spidometr-s-tcs-i-abs_1798568526_611801.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bezramochnyjj-spidometr-s-tcs-i-abs_1798568526_791319.webp"
+      ],
+      "notes": [
+        "Frameless Speedometer with TCS & ABS is a GTA VI mod that adds a minimalist frameless speedometer and vehicle information HUD. The interface features a crisp vector-style design, smooth animations, and automatically adapts to different vehicle types. The tachometer displays a dynamic RPM scale and redline adjusted to the vehicle's class, available gears, and estimated top speed. It reads actual engine RPM from the game and uses smooth fallback simulation when necessary. The digital speedometer displays speed in large, high-contrast KM/H digits. An analog fuel gauge shows the current fuel level with E and F markings, a fuel pump icon, and low-fuel warnings. A yellow warning appears when the fuel level drops to 30%, while a pulsing red alert activates at 15%. Separate indicators show whether the headlights are off, on low beam, or on high beam. The windshield wiper indicator automatically activates and animates in response to the game's rain level. In addition to displaying vehicle information, the mod includes two functional driving assistance systems: ABS and TCS/ESP. The Anti-lock Braking System is enabled by default and helps prevent wheel lockup and skidding during regular braking. Traction and Stability Control is disabled by default. Once enabled, it helps reduce excessive wheelspin during acceleration, limits excessive engine RPM, and dampens sideways oversteer and skidding. Both systems flash an amber indicator when actively intervening. The HUD also supports custom vehicle brand logos in PNG format and integration with compatible mods such as Wheelie Mod, which can display an additional matching gauge above the tachometer. The speedometer automatically appears when entering a car, motorcycle, or quadbike and hides when on foot, in pause menus, cutscenes, or during character switches. It also stays hidden in boats, planes, helicopters, trains, and bicycles. When the script is disabled or unloaded, it automatically restores the modified braking, tire friction, and speed parameters."
+      ],
+      "features": [
+        "Frameless tachometer with a dynamic RPM scale and adaptive redline.",
+        "Digital speedometer displaying speed in KM/H.",
+        "Support for custom fonts and built-in vector-style digits.",
+        "Analog fuel gauge with low-fuel warnings.",
+        "Low-beam and high-beam headlight indicators.",
+        "Rain-reactive animated windshield wiper indicator.",
+        "Functional ABS — enabled by default.",
+        "TCS/ESP traction and stability control — disabled by default.",
+        "Support for custom vehicle brand logos.",
+        "Integration with compatible mods, including Wheelie Mod.",
+        "Automatic HUD visibility depending on the vehicle and game state.",
+        "Restores modified vehicle parameters when the script is disabled or unloaded.",
+        "Note: Turn signal indicators are currently disabled and planned for a future update."
+      ],
+      "controls": [
+        "J — Toggle TCS/ESP.",
+        "K — Toggle ABS."
+      ],
+      "requirements": [
+        "GTA VI.",
+        "VISE with Luau script support."
+      ],
+      "installation": [
+        "Download and extract the mod archive.",
+        "Copy orange_speedometer.luau into your VISE launcher's scripts folder.",
+        "Optional — recommended font: Copy the vo-tacho-assets folder containing BarlowSemiCondensed-SemiBold.ttf into the scripts directory. If omitted, the script automatically falls back to system fonts or its built-in vector display.",
+        "Optional — vehicle logos: Place PNG logo files into scripts/vehicle_logos. You can map custom filenames to vehicle names or hashes using the CFG.logo_map setting.",
+        "Launch the game and enter any car, motorcycle, or quadbike. The speedometer will appear automatically in the bottom-right corner.",
+        "Uninstallation",
+        "Delete orange_speedometer.luau from the scripts folder.",
+        "Optionally delete the vo-tacho-assets and vehicle_logos folders if they are not used by other scripts."
+      ]
+    },
+    {
       "id": "251971",
       "url": "https://libertycity.net/files/gta-6/251971-quickradio-d-pad-radio-switching.html",
       "name": "QuickRadio – D-Pad Radio Switching",
