@@ -1,6 +1,185 @@
 {
   "rows": [
     {
+      "id": "251940",
+      "url": "https://libertycity.net/files/gta-6/251940-dmvi-custom-license-plates-type-your.html",
+      "name": "DMVI — Custom License Plates: Type Your Own Text on All 38 Plate Styles Right in the Mod Shop [VISE, Beta]",
+      "description": "Download DMVI — Custom License Plates: Type Your Own Text on All 38 Plate Styles Right in the Mod Shop [VISE, Beta] for GTA 6. DMVI (Department of Modified Vehicles) is a GTA 6 (GTA VI) mod that lets you type your own license plate text right in the mod shop, on any of the game&#039;s plate styles. It runs on the PC build of the game, version 1.0.2.1, as a plugin and script f...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dmvi-custom-license-plates-type-your_1798545518_104852.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dmvi-custom-license-plates-type-your_1798545518_131067.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dmvi-custom-license-plates-type-your_1798545518_203275.webp"
+      ],
+      "notes": [
+        "DMVI (Department of Modified Vehicles) is a GTA 6 (GTA VI) mod that lets you type your own license plate text right in the mod shop, on any of the game's plate styles. It runs on the PC build of the game, version 1.0.2.1, as a plugin and script for VISE . This is the first public beta: the author tested it on one PC and asks for reports from other controllers and screens. Single-player, offline play only."
+      ],
+      "features": [
+        "Type anything : up to 8 letters, numbers and spaces, always centred.",
+        "All 38 of the game's plate styles on one screen, by category, with a big preview and your text on them before you pay.",
+        "Properly centred : the game puts 5 and 7 letter plates half a letter off, and DMVI fixes that.",
+        "Part of the mod shop : open the plates page and press one button, with no separate menu and no hotkey to remember.",
+        "Honest prices : a new plate style costs what the shop charges, and changing only the text is free.",
+        "Controller and keyboard, with PlayStation or Xbox buttons to match what you are holding.",
+        "Works alongside the VI-Stance mod: tested together, but DMVI does not need it."
+      ],
+      "controls": [
+        "Open, on the plates page: Triangle / Y / T.",
+        "Type: D-pad and Cross / D-pad and A / just type on the keyboard.",
+        "Delete: Square / X / Backspace.",
+        "Plate styles: up from the top row (arrow keys on the keyboard).",
+        "Next category: L1 / R1 or LB / RB.",
+        "Save or buy: Triangle / Y / Enter; back or cancel: Circle / B / Esc."
+      ],
+      "installation": [
+        "You need Windows 11 (Windows 10 is untested), game build 1.0.2.1 and VISE installed (tested with 1.2.1). Start the game with VISE once and close it, so the plugins and scripts folders appear.",
+        "Close the game, copy dmvi.asi into the plugins folder and dmvi.luau into the scripts folder.",
+        "Drive a car you own into a mod shop, open Cosmetics > Plates and press Triangle, Y or T.",
+        "Type your text, pick a style and press Save (you already own the style, so only the text changes, for free) or Buy (a new style, which DMVI buys from the shop at the shop's price).",
+        "To update, close the game and replace both files. To remove, delete dmvi.asi, dmvi.luau and anything in plugins that starts with dmvi-.",
+        "Limitations and troubleshooting",
+        "Tested on one PC: Windows 11, a DualShock 4 over Bluetooth and a 1920x1080 screen; DualSense, Xbox controllers and other screen shapes are untested.",
+        "Letters, numbers and spaces only: the game's plate lettering has no symbols.",
+        "Plates can only be changed in a mod shop, and stolen vehicles are left alone.",
+        "Do not run it together with another mod that changes plates, such as VanIty.",
+        "No button on the plates page: check that both files are in the right folders and that dmvi-log.txt appeared next to the plugin. An \"older version\" message means the two files come from different downloads, so replace both. Off-centre letters: remove other plate mods and check the game build."
+      ],
+      "credits": [
+        "DMVI is a project by UnimpressivelyRural (idea, design, in-game testing), with the code and artwork written with the help of Claude; MIT license. It builds on work from VISE, bcpack-rs and Kerosene and uses the Saira Extra Condensed font (SIL Open Font License 1.1); the author also credits the VanIty mod for showing where the game stores a plate's look."
+      ]
+    },
+    {
+      "id": "251928",
+      "url": "https://libertycity.net/files/gta-6/251928-drift-hud-drift-scoring-telemetry-hub.html",
+      "name": "Drift HUD — Drift Scoring & Telemetry Hub",
+      "description": "Download Drift HUD — Drift Scoring & Telemetry Hub for GTA 6. Drift scoring HUD mod for GTA VI (build 1.0.2.1 · VODKA / VISE / ViceHook) with 35+ drift and street tricks, animated chain-burn fire effects, and an interactive F2 menu. What it does: - Counts points and multipliers in real time from vehicle spe...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/horizon-drift-drift-scoring-hud_1798539754_992284.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/horizon-drift-drift-scoring-hud_1798539754_295273.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/horizon-drift-drift-scoring-hud_1798539754_497982.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/drift-hud-drift-scoring-telemetry-hub_1798542136_805703.webp"
+      ],
+      "notes": [
+        "Drift scoring HUD mod for GTA VI (build 1.0.2.1 · VODKA / VISE / ViceHook) with 35+ drift and street tricks, animated chain-burn fire effects, and an interactive F2 menu.",
+        "What it does:",
+        "- Counts points and multipliers in real time from vehicle speed, slip angle, distance, and traffic proximity without touching car handling — works with stock cars, Drift Setup kits, and any handling mods.",
+        "- Supports 35+ drift techniques and street stunts (entries, transitions, wall grazes, close passes, slicing between two cars, spins, donuts, etc.) with soft procedural UI chimes.",
+        "- Heavy crashes burn your unbanked chain in animated flames, while clean chains bank with a grade and personal best tracking.",
+        "- Press F2 to open the interactive menu: career stats, 12 ranks, full tricks list with counters, and live settings (theme, scale, sound volume, crash sensitivity, HUD demo). Mouse movement and clicks are blocked for the game while the menu is open.",
+        "- Rendering and saving run on background threads so it doesn't stutter the game."
+      ],
+      "installation": [
+        "1. Drop drift_hud.asi and drift_hud.toml into your VODKA mods folder (usually %LOCALAPPDATA%\\VODKA\\mods\\).",
+        "2. Launch GTA VI — works right away. Press F2 in-game for stats and settings.",
+        "Source code & releases: https://github.com/Yuskay0/Drift-HUD-GTA-VI",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251923",
+      "url": "https://libertycity.net/files/gta-6/251923-superhuman-realistic-flight-telekinesis.html",
+      "name": "Superhuman: Realistic Flight, Telekinesis & Laser Eyes",
+      "description": "Download Superhuman: Realistic Flight, Telekinesis & Laser Eyes for GTA 6. Superhuman: Realistic Flight, Telekinesis &amp; Laser Eyes for GTA 6 The mod gives Jason and Lucia real superpowers: flight at speeds of up to 1,000 mph, telekinesis, laser vision and super speed. Every ability is controlled with a button, without me...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/superhuman-realistic-flight-telekinesis_1798538229_172164.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/superhuman-realistic-flight-telekinesis_1798538229_706546.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/superhuman-realistic-flight-telekinesis_1798538229_193912.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/superhuman-realistic-flight-telekinesis_1798538229_142119.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/superhuman-realistic-flight-telekinesis_1798538229_669907.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/superhuman-realistic-flight-telekinesis_1798538229_307181.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/superhuman-realistic-flight-telekinesis_1798538229_331435.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/superhuman-realistic-flight-telekinesis_1798538229_463742.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/superhuman-realistic-flight-telekinesis_1798538229_743228.webp"
+      ],
+      "notes": [
+        "Superhuman: Realistic Flight, Telekinesis & Laser Eyes for GTA 6",
+        "The mod gives Jason and Lucia real superpowers: flight at speeds of up to 1,000 mph, telekinesis, laser vision and super speed. Every ability is controlled with a button, without menus or spawn lists, and actions flow naturally into one another. More than 1,300 custom animations, with separate sets for Jason and Lucia, help make movement feel physical: characters lean into turns, build momentum and brace themselves when braking. The world reacts too: drivers hit the brakes, pedestrians duck, and windows shatter when you fly past too fast.",
+        "Important: Single-player only. Contains some blood. Remove other flight or superpower mods before installation. This is an early release, so some transitions may look unusual. The mod was made and tested on Vodka Continued with VISE 0.9.10. Its calls were checked against the VISE 1.2.1 source code and are still present, but the mod has not yet been tested in-game with that version or other ports."
+      ],
+      "features": [
+        "Flight: Tap the jump button twice, holding it on the second press;",
+        "Flight speed: Six speed levels, increased one step at a time;",
+        "Landing: Hold the landing button until the character touches the ground;",
+        "Telekinesis: Grab and move objects;",
+        "Throw: Hurl objects you are holding;",
+        "Crush: Destroy an object while holding it;",
+        "Laser vision: Fire laser beams from your eyes;",
+        "Punch: Deliver a powerful blow that sends opponents flying;",
+        "Neck grab: Grab another character by the neck with one hand;",
+        "Carry: Pick up another character in both arms;",
+        "Bullet shield: Deflect bullets while hovering with empty hands;",
+        "Thunderclap: Create a powerful shockwave with empty hands;",
+        "Mid-air vehicle entry: Board a vehicle while airborne;",
+        "Super-speed running: Reach extreme speeds on foot;",
+        "Weapon restriction: Telekinesis, throwing, laser vision and the shield are disabled while holding a weapon;",
+        "Animations and physics: Over 1,300 animations, separate sets for both protagonists, physical momentum and reactive surroundings."
+      ],
+      "controls": [
+        "Flight: Tap A twice on a gamepad or Space twice on a keyboard, holding the button on the second press. Alternatively, press K;",
+        "Flight speed: Press L3 or Left Shift;",
+        "Landing: Hold B or Left Ctrl;",
+        "Telekinesis: Hold LT or the right mouse button;",
+        "Throw: RT or the left mouse button;",
+        "Crush an object: Press and hold the right stick button or C;",
+        "Laser vision: Hold RB or Q;",
+        "Punch: X or F;",
+        "Neck grab: Tap LB or G;",
+        "Carry: Hold LB or G;",
+        "Bullet shield: While hovering with empty hands, press and hold the right stick button or C;",
+        "Thunderclap: With empty hands, press RT or the left mouse button;",
+        "Mid-air vehicle entry: Y or Z;",
+        "Super-speed running: Tap L3 twice, holding it on the second press; on keyboard, tap Left Ctrl twice, hold it on the second press, then hold W."
+      ],
+      "installation": [
+        "Close the game and back up your saves;",
+        "Install VISE 0.9.10 , a free script loader;",
+        "Extract the archive contents into the folder containing the game's executable and merge the folders;",
+        "Launch the game, go outside, tap jump twice and hold it on the second press.",
+        "Installation guide and answers to common questions: GitHub .",
+        "Trailer:",
+        "VISE by letilav0.",
+        "Ground marks and dust effects are based on work by Riptide and Kerosene (MIT).",
+        "Most animations start from motions created with NVIDIA Kimodo and are rebuilt using the authors' own tools.",
+        "Made with the help of AI, with gameplay tested and evaluated by a human.",
+        "Please do not reupload the mod or use parts of it. Not affiliated with Rockstar Games or Take-Two.",
+        "May Jason and Lucia master every ability and turn the streets of Leonida into their own superhero playground!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251915",
+      "url": "https://libertycity.net/files/gta-6/251915-visf-vise-port-1-2-6-darner-native-patch.html",
+      "name": "VISF-VISE-Port 1.2.6 - Darner Native Patch",
+      "description": "Download VISF-VISE-Port 1.2.6 - Darner Native Patch for GTA 6. VISF — Darner Native Compatibility Patch for GTA 6 (18+) VISF contains explicit sexual scenes. This unofficial beta patch adapts Frou Dump&#039;s VISF-VISE-Port 1.2.6 for Darner Native on Windows x64. The original VISF 1.2.6 data files are required. T...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/c45db055b34ecbd4fcd1292dddcf0724.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/8e2d5c4964a2420648ac3d8638614ad8.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/a6737175ebf6aed89099f763ce734238.webp"
+      ],
+      "notes": [
+        "VISF — Darner Native Compatibility Patch for GTA 6 (18+)",
+        "VISF contains explicit sexual scenes. This unofficial beta patch adapts Frou Dump's VISF-VISE-Port 1.2.6 for Darner Native on Windows x64. The original VISF 1.2.6 data files are required. The game, Darner, VISE, portrait packs and animations are not included.",
+        "Important: Adults only. Requires the adult VISF mod and its version 1.2.6 data files. Tested setup: GTA 6 build 1.0.2.1, Darner Native v2026.12.28.01 and VISE 1.2.0. Other versions are unverified. One crash occurred during clothing restoration after a scene; its cause remains unresolved. Use a separate test save. Stranger contact images are disabled when the image storage provider is not recognized.",
+        "Changes:",
+        "Startup checks: Verifies the Darner module and TLS, guards against duplicate loaders and resolves data paths relative to the game directory;",
+        "Phone images: Adapts image lookup for Darner. Fappages photos have been confirmed in-game;",
+        "Send Home: Focus on a stationary companion and hold Shift for one second. Alternatively, press E when prompted, open Options and select Send Home;",
+        "Keyboard prompts: Corrects prompts for the default E, C and R actions, including the action at the vehicle hood."
+      ],
+      "installation": [
+        "Close the game. Back up your saves, mods folder, mods.ini and any existing visf.dll;",
+        "Set up a working installation of Darner Native and VISE. Use Frou Dump's VISF-VISE-Port and make sure its data version is 1.2.6. Place the intimacy data in mods/intimacy, alongside the location of mods/visf.dll. For the upstream source distribution, use release/intimacy. Merge the upstream mods.ini entries and set intimacy.enabled = 1;",
+        "Copy only mods/visf.dll from this patch into the mods folder next to darner.exe. Keep only one VISF DLL. Retain your VISE xinput1_4.dll and do not load bbc_mods.dll or a legacy VISF loader alongside this patch;",
+        "Launch Darner Native. Check logs/visf.log for the message VISF: initialized cleanly in the latest session;",
+        "To roll back, close the game, remove the patch DLL and restore your backups.",
+        "Original VISF created by fxceless .",
+        "VISF-VISE-Port 1.2.6 developed by Frou Dump . The settings screenshots supplied by Frou Dump illustrate the base interface and predate this patch.",
+        "Thanks to QQxiaoming, kob-apps, letilav0 and the VISE contributors .",
+        "Independent Darner build adaptation and testing by DarkOxyGen, with Codex assistance.",
+        "Full credits, license notices and corresponding source code are included.",
+        "May this patch make VISF run smoothly on Darner Native and keep compatibility issues to a minimum!"
+      ]
+    },
+    {
       "id": "251926",
       "url": "https://libertycity.net/files/gta-6/251926-npc-road-rage-police-response-realistic.html",
       "name": "NPC Road Rage & Police Response — Realistic Police Reactions to NPC Crimes",
