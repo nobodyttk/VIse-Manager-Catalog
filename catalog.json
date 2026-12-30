@@ -1,6 +1,102 @@
 {
   "rows": [
     {
+      "id": "252159",
+      "url": "https://libertycity.net/files/gta-6/252159-vitube-youtube-music-radio-station-in.html",
+      "name": "VITube — YouTube Music Radio Station, In-Game Phone App and Control From Your Phone [ViceHook]",
+      "description": "Download VITube — YouTube Music Radio Station, In-Game Phone App and Control From Your Phone [ViceHook] for GTA 6. VITube is a radio station for the PC version of GTA 6 (GTA VI) that plays your YouTube Music in the car, on headphones and on the radios placed around the world. You pick the music on the in-game phone, with a controller or from your real phone. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vitube-youtube-music-radio-station-in_1798668884_945521.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vitube-youtube-music-radio-station-in_1798668884_713552.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vitube-youtube-music-radio-station-in_1798668884_452114.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vitube-youtube-music-radio-station-in_1798668884_912231.webp"
+      ],
+      "notes": [
+        "VITube is a radio station for the PC version of GTA 6 (GTA VI) that plays your YouTube Music in the car, on headphones and on the radios placed around the world. You pick the music on the in-game phone, with a controller or from your real phone. The mod runs on ViceHook .",
+        "The audio comes from the official YouTube Music website, opened in the background on your PC. The mod does not download music and does not touch ads: it works with or without Premium, and without Premium ads play as usual."
+      ],
+      "features": [
+        "A VITube station on the radio wheel : in the car, on headphones and on world radios such as the one at home. Tuning in resumes the music where it stopped; switching station or turning the radio off pauses it.",
+        "An app on the in-game phone with home, search, library, queue and player screens, plus an on-screen keyboard for controller players.",
+        "Control from your own phone : scan the QR code and open the same screen in a browser, nothing to install.",
+        "Driving shortcuts for volume and track changes without taking your eyes off the road.",
+        "Ambient sound : on a world radio the music sounds like it comes out of it, changing with distance, side and the radio's volume, and fading out at about 20 m.",
+        "The track name briefly appears above the minimap."
+      ],
+      "controls": [
+        "Volume while driving: hold Circle (B) + up/down, or Page Up / Page Down.",
+        "Next/previous track while driving: hold Circle (B) + right/left, or the F4 menu.",
+        "In the phone app: D-pad/arrows to navigate, X (A)/Enter to select, Circle (B)/Backspace to go back, L1/R1 (LB/RB) for volume, L2/R2 (LT/RT) on foot to change track; holding X (A) opens volume, pause, search, QR code and more.",
+        "With Kerosene : F4 > Addons > VITube lets you pick music, skip tracks, show the QR code, change volume, tune the car to VITube without the wheel and hand the car its own station back.",
+        "The shortcuts only work while the VITube station is on. A short press of Circle still belongs to the game."
+      ],
+      "requirements": [
+        "Windows 10 or 11, 64-bit, and a modded PC version of the game.",
+        "ViceHook 0.27.0 or newer (tested on 0.38.0).",
+        "Kerosene is recommended: it provides the F4 menu and keeps PlayStation controller buttons working over Bluetooth (tested on 0.15.5-alpha).",
+        "Microsoft Edge WebView2 Runtime (already present on Windows 11 and most Windows 10 PCs).",
+        "Internet and a Google account; the account is optional, but without it there is no library. To use your phone, the PC and phone must be on the same network.",
+        "Measured by the author outside the game: about 600 MB of memory, 7.5% of one CPU core with music only and 22% with the app screen open."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the whole archive into the game's mods folder, the one with ViceHook.dll. If a vicerpf_mods.dll (it loads the station icon) is already there, keep the newer of the two.",
+        "Run mods\\VITube\\VITube.exe, sign in to YouTube Music and close the window. This is needed only once; the password is typed on Google's own page.",
+        "Start the game, get in a car and choose VITube on the radio wheel.",
+        "You do not need to keep VITube.exe open: the mod starts and closes it together with the game. To update, extract the new version over the old one (if you used a version called Radio YouTube, first delete RadioYouTube.asi, the RadioYouTube folder and loose\\RadioYouTube). To remove it, delete VITube.asi, the VITube folder and loose\\VITube; your login data lives in %LOCALAPPDATA%\\RadioYouTube.",
+        "Privacy",
+        "According to the author, the mod has no server of its own and collects nothing: it talks only to YouTube and Google, like a browser, and to your phone on your home network if you ask for it. Phone control stays off until you request the QR code for the first time; it then listens on a port from 47810 to 47814, only for local network addresses and only with the key from the QR code. The connection is not encrypted, so do not use it on public Wi-Fi.",
+        "Limitations",
+        "The mod and app interface is in Brazilian Portuguese.",
+        "Walls do not muffle the sound of world radios yet.",
+        "Tested on a single PC with a PlayStation 4 controller.",
+        "If YouTube changes its website, part of the app may break until the mod is updated.",
+        "The program is not digitally signed, so Windows may warn that it is unknown."
+      ],
+      "credits": [
+        "VITube is a project by WamanaDev (MIT license). It uses the ViceHook SDK and vicerpf by Ethan Aldrich (MIT), the Kerosene addon interface (MIT, ACDevkit and the Kerosene contributors) and the Microsoft WebView2 SDK."
+      ]
+    },
+    {
+      "id": "252156",
+      "url": "https://libertycity.net/files/gta-6/252156-qualyexhaustboost-more-aggressive.html",
+      "name": "QualyExhaustBoost — More Aggressive Native Exhaust Sound, Pops and Flames for Aftermarket Exhausts [VISE]",
+      "description": "Download QualyExhaustBoost — More Aggressive Native Exhaust Sound, Pops and Flames for Aftermarket Exhausts [VISE] for GTA 6. QualyExhaustBoost is an exhaust sound and effects mod for the PC build of GTA 6 (GTA VI) that runs as a VISE plugin. It does not swap in outside recordings: it boosts the original exhaust sound, so cars and motorcycles with a sport exhaust upgrad...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/qualyexhaustboost-more-aggressive_1798668128_695433.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/qualyexhaustboost-more-aggressive_1798668128_1063.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/qualyexhaustboost-more-aggressive_1798668128_269095.webp"
+      ],
+      "notes": [
+        "QualyExhaustBoost is an exhaust sound and effects mod for the PC build of GTA 6 (GTA VI) that runs as a VISE plugin. It does not swap in outside recordings: it boosts the original exhaust sound, so cars and motorcycles with a sport exhaust upgrade sound more aggressive while keeping their own character and the game's native spatial audio.",
+        "The effect only applies to non-stock (aftermarket) exhausts. Stock exhausts are left completely untouched."
+      ],
+      "features": [
+        "Enhanced native exhaust audio for sport exhaust upgrades.",
+        "Independent processing for every vehicle , with better continuity when you switch vehicles and when you pick up a fallen motorcycle.",
+        "Cleaner exhaust sound, pops, backfires and dynamic flames .",
+        "Three boost profiles and an OFF mode : CUTE, SPORT and FULL POWER, switchable in game without a restart.",
+        "An in-game VISE notification when you switch profiles.",
+        "A compact bilingual installer that picks English or Brazilian Portuguese from your Windows language and handles installation, updates and removal."
+      ],
+      "controls": [
+        "Ctrl+B cycles CUTE → SPORT → FULL POWER → OFF."
+      ],
+      "installation": [
+        "You need a working VISE installation.",
+        "Extract the whole archive and close the game and the launcher.",
+        "Run Instalar.bat and follow the prompts. The menu offers install/update, uninstall and changing the VISE folder; during installation you choose a profile (SPORT is recommended). The installer backs up files before changing anything, and uninstalling restores them.",
+        "The archive already includes a Windows x64 Python runtime and prebuilt plugins, so there is no need to install Python or Visual Studio Build Tools. The installer builds its data from your own local game audio files; no game audio ships in the archive. If audio.rpf is compressed, you may need to extract an original file from it by hand (for example with OpenRage); the installer tells you which one. If another exhaust boost or flames plugin is already active, the installer leaves everything as it is."
+      ],
+      "compatibility": [
+        "Tested in game on build 1.0.2.1 with Darner and VISE.",
+        "Linux through a compatibility layer, other runners and custom vehicle packs have not been fully validated."
+      ],
+      "credits": [
+        "QualyExhaustBoost is a project by oQualy (GPL-3.0). The pops and flames are built on the ShiftPopBang plugin by charliik ( Shift Pops & Flames , MIT). Screenshots are frames from the author's video."
+      ]
+    },
+    {
       "id": "252146",
       "url": "https://libertycity.net/files/gta-6/252146-whispers-text-message-leads-to.html",
       "name": "Whispers — Text Message Leads to Collectibles on the In-Game Phone, 2,474 Riddles from Ten Contacts [VISE, phone-kit]",
