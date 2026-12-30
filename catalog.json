@@ -1,6 +1,86 @@
 {
   "rows": [
     {
+      "id": "252020",
+      "url": "https://libertycity.net/files/gta-6/252020-viewpoint-first-person-camera-on-foot.html",
+      "name": "VIewpoint — First-Person Camera on Foot and in Vehicles with Per-Weapon Settings [ViceHook]",
+      "description": "Download VIewpoint — First-Person Camera on Foot and in Vehicles with Per-Weapon Settings [ViceHook] for GTA 6. VIewpoint is a first-person camera mod for GTA 6 (GTA VI) on PC, game build 1.0.2.1: a view from the hero&#039;s eyes on foot, in cars and on boats, with separate camera settings for each weapon and an animated in-game menu. It runs as an ASI plugin t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viewpoint-first-person-camera-on-foot_1798588766_196549.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viewpoint-first-person-camera-on-foot_1798588766_557139.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viewpoint-first-person-camera-on-foot_1798588766_120355.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viewpoint-first-person-camera-on-foot_1798588766_395279.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viewpoint-first-person-camera-on-foot_1798588766_194887.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viewpoint-first-person-camera-on-foot_1798588766_436297.webp"
+      ],
+      "notes": [
+        "VIewpoint is a first-person camera mod for GTA 6 (GTA VI) on PC, game build 1.0.2.1: a view from the hero's eyes on foot, in cars and on boats, with separate camera settings for each weapon and an animated in-game menu. It runs as an ASI plugin through ViceHook . Offline use only."
+      ],
+      "features": [
+        "First person on foot, in cars and on boats.",
+        "A cockpit view that follows your vehicle, with free look by mouse or right stick.",
+        "Separate camera settings for each weapon, with tuned defaults for several of them (turned on with \"Own camera per weapon\" on the Camera page).",
+        "Three aiming modes: game view, first person and down the sights.",
+        "An animated in-game menu with three camera profiles.",
+        "9 menu languages: English, German, French, Spanish, Italian, Portuguese, Polish, Turkish and Russian."
+      ],
+      "controls": [
+        "F5 : first person on and off.",
+        "F6 : settings menu, with arrows, Enter, Page Up and Page Down; F6 again saves and closes it.",
+        "Numpad 0 : mark the moment a problem happens in the log.",
+        "Don't use F7 : the game's own first-person view can crash the game."
+      ],
+      "installation": [
+        "Install ViceHook .",
+        "Copy Viewpoint.asi and Viewpoint.png from the archive into your runner's mods folder.",
+        "Start the game and press F5; settings are on F6.",
+        "Delete Viewpoint.ini to get the defaults back.",
+        "Known issues",
+        "Long guns can be partly cut off while aiming in first person: lower Head cut while aiming for that weapon on the Camera page. If your head shows while aiming, raise the same setting.",
+        "If something goes wrong, press Numpad 0 when it happens and, before you start the game again, take Viewpoint.log (and ViceHook-crash.txt after a crash) from the mods folder: the log is overwritten on every start. The author needs to know whether you were on foot or in a vehicle, which weapon you had and whether you were aiming."
+      ],
+      "credits": [
+        "VIewpoint is a project by zWorksVI (GPL-3.0 license, the source code is included in the archive). The camera and head technique is ported from gta6-vr by vilaherba-design (GPL-3.0); MinHook by Tsuda Kageyu (BSD); ViceHook SDK headers are MIT."
+      ]
+    },
+    {
+      "id": "252019",
+      "url": "https://libertycity.net/files/gta-6/252019-minimalist-speedometer-speed-ring-on.html",
+      "name": "Minimalist Speedometer — Speed Ring on the Minimap with an Optional Speed Limit Sign",
+      "description": "Download Minimalist Speedometer — Speed Ring on the Minimap with an Optional Speed Limit Sign for GTA 6. Minimalist Speedometer is a small speedometer for GTA 6 (GTA VI) on the Xbox Series X PC build (version 1.0.2.1): while you drive, a speed ring in miles per hour appears in the bottom right corner of the minimap. When you go faster than the road ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/minimalist-speedometer-speed-ring-on_1798588745_82849.webp"
+      ],
+      "notes": [
+        "Minimalist Speedometer is a small speedometer for GTA 6 (GTA VI) on the Xbox Series X PC build (version 1.0.2.1): while you drive, a speed ring in miles per hour appears in the bottom right corner of the minimap. When you go faster than the road allows, the ring's bar turns pink. The mod is a single ASI plugin for Darner, Vodka Continued and Larp More Better."
+      ],
+      "features": [
+        "A speed ring in mph next to the minimap; the ring is full at 120 mph.",
+        "Two versions to pick from: SpeedometerLimit , the ring plus a speed limit sign that slides out when you are within 5 mph of the limit or over it; Speedometer , the ring only.",
+        "The limit is the one the game stores for the road you are on, rounded to 5 mph. Junctions have no limit of their own, so the last one is kept for 3 seconds. Off the road there is no limit: no sign, and the bar stays teal.",
+        "The mod adds three widgets of the game's own kinds to the minimap frame: a shape it paints itself and two texts that copy the font of the minimap altimeter. The game's own widgets are not changed.",
+        "If the ring cannot be added, the mod writes the speed (\"57 mph\") into the idle altimeter text instead. It refuses to start if a game function it uses does not hold the code it expects.",
+        "Planes and helicopters keep the game's own altimeter, so the speed is not shown there.",
+        "The position is set in Speedometer\\Speedometer.ini (MarginRight and MarginBottom, -1 is the default spot); saving the file moves the speedometer while you play."
+      ],
+      "compatibility": [
+        "Darner: works, version 0.3.0 was tested in game by the author.",
+        "Vodka Continued 1.1.4 (Native and Legacy) and Larp More Better 0.9.1: support added in 0.3.2, checked against their source code but not tested in game yet.",
+        "The original VODKA should work the same way as Vodka Continued's Legacy mode, not tested.",
+        "PengVIn is not supported: this is a Windows mod.",
+        "On any game build other than 1.0.2.1 the mod does nothing."
+      ],
+      "installation": [
+        "Close the game.",
+        "Pick one of the two archives and copy the .asi from it into your runner's mods folder: Darner, %LOCALAPPDATA%\\darner\\mods; Vodka Continued, in the launcher Mods > Folders > Open folder; Larp More Better, the mods folder next to larp-launcher.exe (create it if it is missing).",
+        "Start the game and get in a car.",
+        "Use only one of the two versions at a time. To remove the mod, delete the .asi; your saves are never touched. If nothing shows up, the reason is written to Speedometer\\Speedometer.log in the mods folder."
+      ],
+      "credits": [
+        "Minimalist Speedometer is a project by UriFuentes (MIT license). The idea of using the idle altimeter text, the player-vehicle pointer and the velocity offsets come from Native Minimap Speedometer by nvianin (MIT)."
+      ]
+    },
+    {
       "id": "252005",
       "url": "https://libertycity.net/files/gta-6/252005-portalworks-gta-6.html",
       "name": "PortalWorks — GTA 6",
