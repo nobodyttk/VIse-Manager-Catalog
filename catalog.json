@@ -1,6 +1,422 @@
 {
   "rows": [
     {
+      "id": "252048",
+      "url": "https://libertycity.net/files/gta-6/252048-fishing-leonida-expanded-fishing-fish.html",
+      "name": "Fishing Leonida — expanded fishing, fish market, boat fleet, and commercial netting",
+      "description": "Download Fishing Leonida — expanded fishing, fish market, boat fleet, and commercial netting for GTA 6. A comprehensive single-player fishing mod for GTA VI. Start with a rod and a $50 cooler, fish the Keys, fill restaurant orders, buy and manage boats, and work your way up to running a commercial fishing vessel. Key Features — Fishing and Catch Ma...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fishing-leonida-rasshirennaja-rybalka_1798611078_481804.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fishing-leonida-rasshirennaja-rybalka_1798611078_238724.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fishing-leonida-rasshirennaja-rybalka_1798611078_816060.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fishing-leonida-rasshirennaja-rybalka_1798611078_744727.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fishing-leonida-rasshirennaja-rybalka_1798611078_612030.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fishing-leonida-rasshirennaja-rybalka_1798611078_95719.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fishing-leonida-rasshirennaja-rybalka_1798611078_825954.webp"
+      ],
+      "notes": [
+        "A comprehensive single-player fishing mod for GTA VI. Start with a rod and a $50 cooler, fish the Keys, fill restaurant orders, buy and manage boats, and work your way up to running a commercial fishing vessel.",
+        "Key Features — Fishing and Catch Management:",
+        "Catch 49 species across four rarity levels, where weight, species, and trophy size affect market value.",
+        "Take your photo for Cal before deciding whether to keep the fish (manual keep is default, with optional timed auto-keep for the session).",
+        "Buy and upgrade physical coolers at a tackle display: Basic (10 fish), Sportsman (25), Professional (50), and Commercial (100).",
+        "Carry the cooler, set it down, stow it in an open trunk or pickup bed, and retrieve it at the buyer; your catch carries over with your story save.",
+        "Browse illustrated catches on your phone sorted by species, quantity, market value, or total weight, review individual fish, or release several at once.",
+        "Grill one fish or a batch: cooked fish restore health while eating raw fish can make you sick (three built-in grill locations plus custom grilling and selling spots).",
+        "Market and Special Orders:",
+        "Visit 25 fish buyers across Leonida with map icons and phone directions.",
+        "Restaurants, cafés, sushi bars, grocers, and fish markets feature different menus, prices, daily buying limits, and rotating specials.",
+        "Daily demand resets at 5 AM; large hauls can go straight to wholesalers Palmer Fisheries or Paul Fisher & Sons at 85% of base value with no daily purchase cap.",
+        "Market Report lets you check Hot commodities, compare prices by species, or use Where to Sell My Catch for the best single payout (fish needed for active orders are automatically reserved).",
+        "A rotating catalog of 180 requests from businesses and individual customers refreshes at 5 AM, noon, and 6 PM in game.",
+        "Accept up to three orders at once with species, quantity, minimum weight, payout, deadline, and specific delivery hours for some customers.",
+        "Take rush jobs, trophy hunts, or multi-day mixed orders with progress tracking, GPS routing, and phone cancellation.",
+        "Meet individual customers at designated spots including Chuck’s Tackle & Shot (if a customer cannot appear safely, the counter handles delivery).",
+        "Fleet and Marinas:",
+        "Daily used-boat marketplace with changing prices, seller stories, and bargains across ten supported motorboat models from the L20S to three commercial Ruggers.",
+        "Buy a $300 kayak collected from the outdoor rack at Ray’s Watersports with an on-demand map marker.",
+        "Register eligible found boats by taking the helm at a marina for 20% of the model’s standard value.",
+        "Manage multiple vessels in My boats: locate, route, drop or weigh anchor, remember a dock position, send to storage, recover missing or sunk boats, and arrange another launch.",
+        "Cancel eligible pending orders for a full refund; purchased boats resell for 90% of the amount paid, while found-boat resale depends on condition and ownership length.",
+        "Eight marina and launch areas including Brian’s Marina in Key Lento and the Gellhorn seawall (three locations marked for testing, plus a custom Port Gellhorn launch point).",
+        "Monitor fuel at the helm, refuel at a marina, request emergency fuel delivery, and use heading-hold autopilot on commercial vessels in open water.",
+        "Basshole Model 69 Fish Finder and Livewells:",
+        "Reads fish the game has actually spawned so repeated strong returns help you decide where to cast or set a net.",
+        "Sonar is built into the Hemming, Fortune, and Cretacean; a one-time $250 portable finder unlocks it on other eligible boats, including borrowed boats.",
+        "Choose Classic, Offshore Performance, Night Charter, Vice Marine, or Hybrid under Commercial fishing with phone previews for the four new designs.",
+        "Depth readings in feet or meters with optional Auto range for the upper 3, 5, 10, or 15 meters (dashes mean bottom reading is unavailable).",
+        "Boat livewells extend the same catch list while aboard and stack with your cooler: Lure Predator L20S and Airgator 09 (+8 each), Bombora S23 (+12), Lure Predator L35P (+20), Hulls Sea Enchantress (+24), Rugger Rhode (+30), Rugger Hemming (+36), Rugger Fortune (+54), and Rugger Cretacean (+72).",
+        "Commercial Netting:",
+        "Operate the aft winch aboard the Hemming, Fortune, or Cretacean with a calibrated position adjustable from your phone.",
+        "Circular winch minigame with increasing resistance and controller vibration to deploy or retrieve the net.",
+        "One buoy-marked net holds up to 12 fish per set and samples eligible fish within a 15-meter radius and the upper 15 meters of water.",
+        "Stay within 120 meters to keep the net fishing; locate the buoy from your phone, haul what fits, return for the rest, or release remaining fish and pack up if the hold is full.",
+        "Review the haul by species, weight, and market value, and recover a distant net through the app if you are willing to release what remains inside.",
+        "This is a single-player test release — back up your save before playing.",
+        "Use only one fishing script at a time (disable the original Fish Basket script) and avoid using multiple marina mods to manage the same boat.",
+        "To deploy a net, bring a fish cooler, travel at least 200 meters from a marina, stop in clear water, and stow your rod.",
+        "Boat recovery can change paint or cargo.",
+        "The Fortune, Rhode, and Sea Enchantress currently have text-only marketplace listings."
+      ],
+      "controls": [
+        "L1/LB + D-pad Down or keyboard B — keep a fish (Circle/B on controller lets the game throw it back).",
+        "L1/LB + D-pad Down or F8 (no active catch) — open the cooler management menu or set it down while carrying.",
+        "D-pad Right or F7 beside an open trunk or tailgate — stow or retrieve the cooler (carry it to the vehicle first when stowing).",
+        "L1/LB + D-pad Left — eat a fish (also available in the cooler menu).",
+        "Hold L1/LB + D-pad Up (2 seconds) or Shift + F8 — add a personal buyer or grill spot (repeat at your spot to remove it).",
+        "Circle/B — return to the previous phone menu (closes the app at the top level).",
+        "Hold D-pad Right or J at the aft winch, then tap Cross/A or G — deploy or haul a net (Circle/B or C cancels).",
+        "Hold R2/RT + double-tap D-pad Right in open water on a commercial boat — enable heading-hold autopilot (release throttle when prompted; you remain responsible for steering around hazards)."
+      ],
+      "requirements": [
+        "A working PC runner with VISE, its Luau script loader, and the standard scripts/lib modules (developed on game build 1.0.2.1 and VISE 1.2.0; other combinations are unverified).",
+        "VISE releases and setup instructions: https://github.com/letilav0/VISE/releases .",
+        "The game, runner, VISE, and optional companion mods are separate downloads.",
+        "Installation and Updating:",
+        "Make a separate manual story save, exit the game completely, and back up existing mod files and settings outside the game folder.",
+        "Find the runner folder containing vise_core.dll, vise.ini, scripts, and plugins (vodka-win64 on a standard VODKA setup); install and verify VISE first if missing.",
+        "If Fish Basket was previously installed, move its main script (Patasnijak_FishBasket.luau or fish_basket.luau) and any duplicate or renamed copies of Fishing Leonida outside the scripts folder while keeping your save data and scripts/.data intact.",
+        "Extract Fishing-Leonida-v0.9.2.zip to a temporary folder and copy the scripts folder into the runner folder, merging folders and replacing only matching Fishing Leonida files.",
+        "Verify these paths relative to the runner folder (not scripts/scripts/): scripts/fishing_leonida.luau, scripts/lib/fishing_leonida/core.luau, scripts/lib/fishing_leonida/fleet.luau, scripts/lib/fishing_leonida/net.luau, scripts/lib/fishing_leonida/handset.luau, scripts/fishing_leonida/app_icon.png, scripts/fishing_leonida/model69/.",
+        "Start the game, load a single-player save, and open the phone in free roam to find Fishing Leonida and its sunglasses-wearing fish icon (you can also search vise.log for «Fishing Leonida 0.9.2 ready»).",
+        "First Trip:",
+        "Visit Chuck’s Tackle & Shot in Key Lento and buy the $50 Basic cooler at the tackle display.",
+        "Catch a fish normally, take a photo if desired, then press L1/LB + D-pad Down or B after the prompt clears to keep it.",
+        "Open Fish cooler on the phone to review your catch, or Market Report > Where to Sell My Catch to pick a buyer and set GPS.",
+        "Optional Add-Ons:",
+        "Off the Grid adds campsite cooking with your catch, kayak carrying and vehicle racks, and Crazy Al’s boat trailer for compatible small boats (installed separately; either mod works on its own).",
+        "Patasnijak_FishScale.asi adds native rod-catch weights (1.2.0+ supports line snapping; 1.3.0+ supports the glowing lure; install in plugins with the original Fish Basket script disabled)."
+      ]
+    },
+    {
+      "id": "252046",
+      "url": "https://libertycity.net/files/gta-6/252046-unlocked-menu-framerate-smooth-pause.html",
+      "name": "Unlocked Menu Framerate — smooth pause menu and map up to your screen's refresh rate",
+      "description": "Download Unlocked Menu Framerate — smooth pause menu and map up to your screen's refresh rate for GTA 6. If you cap your framerate to keep the game steady, the pause menu and the map are stuck at that cap too. This mod lifts the limit while you are in the pause menu or the map so it rises up to your screen’s refresh rate, and restores your own limit...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unlocked-menu-framerate-razblokirovka_1798610511_995580.webp"
+      ],
+      "notes": [
+        "If you cap your framerate to keep the game steady, the pause menu and the map are stuck at that cap too. This mod lifts the limit while you are in the pause menu or the map so it rises up to your screen’s refresh rate, and restores your own limit automatically when you return to gameplay.",
+        "Key Features:",
+        "Smooth pause menu and map, up to your screen’s refresh rate.",
+        "Your framerate limit returns automatically when you go back to playing.",
+        "The map moves at its normal speed.",
+        "Nothing to set up: no menu, no keys, and no settings — install it and it works.",
+        "Automatic Updates:",
+        "From version 1.1 onward, the mod checks the author’s GitHub page for a newer version at startup and installs it automatically for the next launch with nothing extra to install.",
+        "Nothing about you or your game is sent (GitHub only sees your IP address, like any website).",
+        "To disable auto-updates, open FLIBZY updates.ini in your plugins folder and change automatic=1 to automatic=0.",
+        "Works with a framerate limit chosen in VODKA’s F10 menu.",
+        "V-Sync or a limit set in your graphics card’s own settings still applies.",
+        "How smooth the menus get depends on what your PC can reach.",
+        "Do not use together with another mod that changes the menu’s framerate.",
+        "With an unrecognized game or VODKA version, the mod changes nothing and tells you so on screen."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1, offline story mode.",
+        "VODKA Continued with the bundled ViceHook / VISE (both Native and Legacy renderers work)."
+      ],
+      "installation": [
+        "Close the game.",
+        "Press Windows + R, paste %LOCALAPPDATA%\\VODKA\\plugins, and press Enter.",
+        "Copy menuframerate.asi from the zip into that folder.",
+        "Start the game.",
+        "Uninstallation:",
+        "Close the game and delete menuframerate.asi."
+      ]
+    },
+    {
+      "id": "252045",
+      "url": "https://libertycity.net/files/gta-6/252045-total-traffic-controller-customize.html",
+      "name": "Total Traffic Controller — customize traffic density, vehicle types, and 39 extra vehicles",
+      "description": "Download Total Traffic Controller — customize traffic density, vehicle types, and 39 extra vehicles for GTA 6. Total Traffic Controller lets you decide what drives around in GTA VI story mode: how busy the roads are, how much of each vehicle category spawns, and how often 39 extra vehicles that the game never puts in traffic by itself appear. Key Features...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/total-traffic-controller-nastrojjka_1798611250_637472.webp"
+      ],
+      "notes": [
+        "Total Traffic Controller lets you decide what drives around in GTA VI story mode: how busy the roads are, how much of each vehicle category spawns, and how often 39 extra vehicles that the game never puts in traffic by itself appear.",
+        "Key Features:",
+        "A slider for everything on the road: traffic density, vanilla vehicles, pickups and off-road, sports and muscle, supercars, classics, work and business, motorcycles, and parked cars (from off through normal up to a flood).",
+        "Mix traffic however you want: nothing but motorcycles, empty roads, or supercars everywhere.",
+        "39 extra vehicles in traffic with their own slider: classics like the ’50 Hermes and ’64 Mamba GT, supercars, pickups, work vehicles, and motorcycles.",
+        "Context-aware spawning: expensive cars appear mostly in wealthy areas, old and rough ones in the country, and rare vehicles stay rare.",
+        "Civilian ’92 Patriot: comes in many colors without a military tracker, can be taken to the mod shop, and includes engine upgrades there.",
+        "Nothin’ but Patriots mode: all Patriots, all the time.",
+        "Missions keep the game’s own vehicle picks, while your traffic density and parked car settings still apply (up to twice the normal amount).",
+        "In the Test tab, you can park the extra vehicles in front of you, view only the added ones, or enable Nothin’ but Patriots.",
+        "Automatic Updates:",
+        "From version 1.0.1 onward, the mod checks the author’s GitHub page for a newer version at startup and installs it automatically for the next launch while keeping your settings intact.",
+        "Nothing about you or your game is sent (GitHub only sees your IP address, like any website).",
+        "To disable auto-updates, open FLIBZY updates.ini in your plugins folder and change automatic=1 to automatic=0.",
+        "A change takes a minute or two of driving to show everywhere; parked cars update on streets you have not visited yet.",
+        "With a category set to Max, you will see the same models more often because there are only so many in each group.",
+        "If you use another mod that changes traffic, keep only one of the two.",
+        "A ’92 Patriot you drive gets more power with higher engine upgrades, four gears with the level 3 transmission, and its own grip with a lift kit (keep this in mind if you use a handling mod).",
+        "With an unrecognized game version, the mod changes nothing."
+      ],
+      "controls": [
+        "Pause menu > VISE Plugins > FLIBZY’s Total Traffic Controller — open the menu.",
+        "Keyboard: Home opens or closes the menu; Arrow keys, Enter, and Esc navigate.",
+        "PlayStation: hold R3 + D-pad Right to open or close; D-pad, Cross, and Circle navigate.",
+        "Xbox: hold RS + D-pad Right to open or close; D-pad, A, and B navigate.",
+        "You can rebind keys and buttons in the Controls tab."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1, story mode, offline.",
+        "VODKA Continued, which includes ViceHook and VISE (the pause menu row requires VISE 0.9.8 or newer; the shortcut works without it).",
+        "Kerosene is optional (if installed, the settings also appear in its menu)."
+      ],
+      "installation": [
+        "Close the game, then unzip the download.",
+        "Press Windows + R, paste %LOCALAPPDATA%\\VODKA\\plugins, and press Enter.",
+        "Copy totaltrafficcontroller.asi and totaltrafficcontrollermenu.asi into that folder.",
+        "Start the game.",
+        "Uninstallation:",
+        "Close the game and delete those two files."
+      ]
+    },
+    {
+      "id": "252047",
+      "url": "https://libertycity.net/files/gta-6/252047-digital-speedometer.html",
+      "name": "Digital Speedometer",
+      "description": "Download Digital Speedometer for GTA 6. The digital speedometer appears in the bottom-right corner of the screen whenever you get into a car or onto a motorcycle. It displays your current speed in km/h, the selected gear and engine RPM. When the engine approaches the rev limiter, the i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/digital-speedometer-cifrovojj-spidometr_1798610635_186929.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/digital-speedometer-cifrovojj-spidometr_1798610635_134841.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/digital-speedometer-cifrovojj-spidometr_1798610635_263524.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/digital-speedometer-cifrovojj-spidometr_1798610635_658475.webp"
+      ],
+      "notes": [
+        "The digital speedometer appears in the bottom-right corner of the screen whenever you get into a car or onto a motorcycle. It displays your current speed in km/h, the selected gear and engine RPM. When the engine approaches the rev limiter, the indicator flashes red to warn you that it is time to shift.",
+        "The MAX indicator stores your highest recorded speed, even after you come to a complete stop. The record is automatically reset when you leave the vehicle or switch to another one.",
+        "Appearance settings",
+        "You can adjust the speedometer's size, position and transparency directly in drive_speed_hud.luau. Additional configuration and uninstallation instructions are provided in README.txt."
+      ],
+      "requirements": [
+        "GTA VI game build 1.0.2.1.",
+        "Windows.",
+        "Offline Story Mode.",
+        "VISE with Luau support.",
+        "HUD display enabled.",
+        "The file scripts/lib/vehicle_helpers.luau must be present."
+      ],
+      "installation": [
+        "Close the game and launcher.",
+        "Open the folder containing your launcher's executable file.",
+        "If you already have another speedometer installed, back up these files and folders:",
+        "scripts/drive_speed_hud.luau",
+        "scripts/compteur_route",
+        "plugins/LeonidaDrive.asi",
+        "Copy the plugins and scripts folders from the archive into your launcher folder, next to its executable file. The mods folder is not used for this speedometer.",
+        "Launch the game and get into any car or onto a motorcycle. The speedometer will appear automatically.",
+        "For configuration and uninstallation instructions, refer to README.txt.",
+        "Additional information: workshop locations and adaptations are based on the VISE catalogue by letilav0. The MIT License is included in the script."
+      ]
+    },
+    {
+      "id": "252041",
+      "url": "https://libertycity.net/files/gta-6/252041-dronelock-freecam-follow-drone-camera.html",
+      "name": "DroneLock – Freecam, Follow Drone, Camera Lock",
+      "description": "Download DroneLock – Freecam, Follow Drone, Camera Lock for GTA 6. A mod for GTA VI that lets you fly a free camera, have it follow you like a drone, and lock the shot while continuing to play. Key Features: Follow Drone: the camera travels with you while you frame the shot. Camera Lock: locks the shot and retur...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dronelock-freecam-follow-drone-camera_1798611166_140514.webp"
+      ],
+      "notes": [
+        "A mod for GTA VI that lets you fly a free camera, have it follow you like a drone, and lock the shot while continuing to play.",
+        "Key Features:",
+        "Follow Drone: the camera travels with you while you frame the shot.",
+        "Camera Lock: locks the shot and returns normal controls (on foot and in cars it follows your heading; in helicopters and planes it is fixed to the aircraft and banks with it).",
+        "Leave the camera standing: with the camera locked, toggle follow off so the camera stays exactly where it is while you walk, drive, or fly (including toward it); press again to resume following from that view without a jump.",
+        "Auto Drive keeps running with the camera locked (LT and RT change its speed); moving manually disables Auto Drive and returns manual control.",
+        "Aiming a gun or binoculars shows the game’s own view, then returns to the locked shot.",
+        "Freecam: mouse, numpad, and controller support with roll and zoom.",
+        "What’s New Since 1.0.0:",
+        "Added stationary camera mode by toggling follow off (D-pad Down + B).",
+        "D-pad Down + R3 now starts and exits Follow Drone (previously X, which hid the game’s own camera choices on D-pad Down); B no longer exits Follow Drone.",
+        "StartButton in plugins/DroneLock.ini lets you change the start button to X or Y.",
+        "On-screen prompts on the right show lock, follow, and exit.",
+        "Under a parachute, the sticks and triggers only move the camera while you frame the shot.",
+        "Existing settings are preserved."
+      ],
+      "controls": [
+        "F3 — toggle Freecam on or off.",
+        "F2 — pause or resume time.",
+        "D-pad Down + R3 (or X/Y via StartButton) — start / exit Follow Drone.",
+        "D-pad Down + A — lock the camera (Camera Lock) and regain normal controls.",
+        "D-pad Down + B — toggle follow off/on while locked (or exit at any time).",
+        "LT / RT — adjust Auto Drive speed while the camera is locked.",
+        "All keys and speeds are configured in plugins/DroneLock.ini."
+      ],
+      "requirements": [
+        "Single-player GTA VI, Xbox Series build 1.0.2.1.",
+        "VODKA on Windows x64.",
+        "VISE (tested with 1.2.1 and 1.2.2).",
+        "ViceHook is not required."
+      ],
+      "installation": [
+        "Close the game and remove any other always-on freecam plugins.",
+        "Extract DroneLock-1.0.0.zip beside vodka.exe.",
+        "Restart the game after changing settings; avoid hot reload.",
+        "Known Limitations:",
+        "Works only with game build 1.0.2.1 (on any other build it changes nothing and logs why in plugins/DroneLock.log).",
+        "The camera passes through walls.",
+        "Auto Drive with Follow Drone needs a destination, Auto Drive enabled in Gameplay settings, and a car that is already moving.",
+        "Aircraft have no autopilot, so lock the camera to fly."
+      ]
+    },
+    {
+      "id": "252040",
+      "url": "https://libertycity.net/files/gta-6/252040-rsc-rework-improved-crashes-deformation.html",
+      "name": "RSC Rework: Improved Crashes & Deformation (Relative Speed Crumple)",
+      "description": "Download RSC Rework: Improved Crashes & Deformation (Relative Speed Crumple) for GTA 6. RSC Rework is a reworked version of the RelativeSpeedCrumple plugin for GTA VI. It changes the vehicle damage system by introducing a new method of calculating crash severity. Damage is now based on EBS (Equivalent Barrier Speed) — the speed at w...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rsc-rework-uluchshennye-stolknovenija-i_1798609944_937242.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rsc-rework-uluchshennye-stolknovenija-i_1798609944_42662.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rsc-rework-uluchshennye-stolknovenija-i_1798609944_254640.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rsc-rework-uluchshennye-stolknovenija-i_1798609944_902817.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rsc-rework-uluchshennye-stolknovenija-i_1798609944_554518.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rsc-rework-uluchshennye-stolknovenija-i_1798609944_690494.webp"
+      ],
+      "notes": [
+        "RSC Rework is a reworked version of the RelativeSpeedCrumple plugin for GTA VI. It changes the vehicle damage system by introducing a new method of calculating crash severity. Damage is now based on EBS (Equivalent Barrier Speed) — the speed at which a vehicle would need to hit a stationary wall to receive equivalent damage.",
+        "For example, when two vehicles of equal mass collide head-on at 50 km/h each, the EBS for each vehicle is 50 km/h, not 100 km/h. Although their closing speed is 100 km/h, the impact is shared between both vehicles. Each one absorbs its own portion of the crash. This is why the new system considers not only relative speed but also the direction of the impact.",
+        "What has changed compared to RelativeSpeedCrumple",
+        "Two vehicles now share the impact, with each receiving approximately half of the force. The original version applied the full relative speed to both vehicles.",
+        "When two cars collide, only the speed towards the contact point is considered. Scraping along another vehicle no longer causes excessive damage.",
+        "Cones, bins and other lightweight objects weighing 150 kg or less barely damage vehicles.",
+        "Passenger deaths and engine failures now also use EBS.",
+        "Head-on collisions with a stationary wall cause the same damage as before.",
+        "Settings and features",
+        "All options are stored in RelativeSpeedCrumpleRework.ini. The file is automatically created next to the plugin on its first launch. Set a value to 1 to enable an option or 0 to disable it. Restart the game after changing the settings.",
+        "Crashes and damage:",
+        "IncludeMissionVehicles — allows the mod to affect mission vehicles, including during races. Disabled by default.",
+        "PartsBreakOff — allows bumpers, doors and the bonnet to detach during impacts. Disabled by default. When turned off, parts can still come off, but much less often.",
+        "WheelsCanBreak — allows wheels to bend and break off during severe impacts. Enabled by default.",
+        "Passengers and characters:",
+        "KillOtherCarPassengers — passengers in other vehicles die when the EBS exceeds 60 km/h. Enabled by default.",
+        "KillYourPassengers — allows passengers in the player's vehicle to die. Disabled by default.",
+        "SpareStoryCharacters — protects Jason, Lucia and mission characters from being killed. Enabled by default. Turn it off for a more hardcore experience.",
+        "Engine damage:",
+        "EngineWearOn — when engine health drops below 75%, the engine continues to wear down until it fails completely. Enabled by default.",
+        "CrashKillsEngine — an impact with an EBS above 100 km/h causes engine failure. Disabled by default.",
+        "CrashKillsMissionEngine — applies the same rule to mission vehicles. Requires CrashKillsEngine=1. Disabled by default.",
+        "Experimental features",
+        "These options are still being tested and affect only the player's vehicle:",
+        "PlayerAdvantage — halves the damage multiplier applied to the player's vehicle. Disabled by default.",
+        "StuckWheelBurst — if a front wheel remains stuck for 2 seconds during the last minute while accelerating, the tyre bursts. Disabled by default.",
+        "StuckWheelEject — makes the stuck wheel detach and roll away instead of bursting the tyre. Requires StuckWheelBurst=1. Disabled by default.",
+        "Crash testing mode",
+        "The CrashTestMode option enables an experimental mode for repeatable crash tests. It is disabled by default. Controls use the numeric keypad with NumLock enabled:",
+        "Num 1, Num 2, Num 3 — spawn a vehicle 100 metres ahead: facing the same direction, positioned side-on, or facing the player. The spawned vehicle uses the same model as the player's car. If the player is on foot, a Vapid Stanier is used.",
+        "Num 0 — toggles the speed limiter, initially set to 100 km/h.",
+        "Num 6 / Num 4 — increases or decreases the speed limit by 10 km/h.",
+        "Future plans",
+        "In upcoming updates, the developer plans to calculate how crash forces are distributed using the mass of each vehicle instead of splitting the relative speed equally. This means a small car hit by a truck will sustain more damage than the heavier vehicle.",
+        "Known issues and limitations",
+        "Many options have not yet been fully tested in-game.",
+        "A vehicle the player jumps out of while it is moving may not deform as expected.",
+        "Excessive damage can still occur in some situations.",
+        "Compatibility: GTA VI, game build 1.0.2.1. RSC Rework is a VISE plugin."
+      ]
+    },
+    {
+      "id": "252039",
+      "url": "https://libertycity.net/files/gta-6/252039-porsche-911-gt3-r-992.html",
+      "name": "Porsche 911 GT3 R (992)",
+      "description": "Download Porsche 911 GT3 R (992) for GTA 6. The Porsche 911 GT3 R (992) is a racing car developed for endurance competitions and circuit racing. Based on the 992 generation, it features aggressive aerodynamics, a wide body and a large rear wing that emphasize its track-focused design. This...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/porsche-911-gt3-r-992_1798609394_824890.webp"
+      ],
+      "notes": [
+        "The Porsche 911 GT3 R (992) is a racing car developed for endurance competitions and circuit racing. Based on the 992 generation, it features aggressive aerodynamics, a wide body and a large rear wing that emphasize its track-focused design. This add-on allows you to expand your garage with a dedicated Porsche race car without replacing any of the game's original vehicles.",
+        "The car follows the distinctive GT3 R design and comes with its own engine sound. Special attention has been given to the wheels, which feature black-finished rims and tyres with yellow sidewall lettering. The vehicle is installed as a separate add-on and loaded through the S21 Car Loader. You can spawn it using the Leonida Modular menu, so there is no need to replace an existing vehicle or look for it in regular traffic."
+      ],
+      "features": [
+        "Porsche 911 GT3 R from the 992 generation.",
+        "Add-on installation without replacing original vehicles.",
+        "Custom engine sound.",
+        "Black-finished wheel rims.",
+        "Tyres with yellow sidewall lettering.",
+        "S21 Car Loader support.",
+        "Vehicle spawning through the Leonida Modular menu.",
+        "How to spawn the vehicle:",
+        "Open Leonida Modular by pressing F1 .",
+        "Go to Vehicles .",
+        "Select Add-on Cars .",
+        "Find and select Porsche 911 GT3 R .",
+        "The vehicle will spawn in front of your character.",
+        "Installation — Vodka Launcher 0.9.2:"
+      ],
+      "requirements": [
+        "GTA VI — game version 1.0.2.1.",
+        "Vodka Launcher 0.9.2.",
+        "Leonida Modular 1.3.2.",
+        "Leonida S21 Car Loader. This is installed separately and is required for the vehicle to work.",
+        "Installation steps:",
+        "Completely close GTA VI and Vodka Launcher.",
+        "Make sure Leonida Modular 1.3.2 and S21 Car Loader are already installed and working.",
+        "Open the vehicle archive and locate the mods folder.",
+        "Copy its contents into the main Vodka folder containing vodka.exe. If Windows asks to merge folders, confirm.",
+        "Launch the game through Vodka Launcher. Open Leonida Modular with F1 , go to Vehicles → Add-on Cars , and select Porsche 911 GT3 R.",
+        "File locations:",
+        "mods/992gt3.dll",
+        "mods/992gt3/ — the folder containing the vehicle files.",
+        "Keep both the DLL file and the 992gt3 folder, as they are required to load the car.",
+        "Audio files: The vehicle folder also contains audio files that may be shared by multiple add-on vehicles. Do not remove shared audio components while other vehicles that depend on them are still installed.",
+        "Alternative supported environment: LARP More Better 0.9.1. The same vehicle files are used, but the installation instructions above are specifically for Vodka Launcher 0.9.2.",
+        "Uninstallation:",
+        "If you already own this Porsche in your save, sell it in-game and save your progress before removing the mod. This helps prevent the game from getting stuck on a black screen.",
+        "Close the game.",
+        "Delete mods/992gt3.dll and the mods/992gt3/ folder.",
+        "Alternatively, open the Mods page in Leonida Modular Launcher and click Remove . Do not delete shared vehicle-loader files required by other add-on cars."
+      ]
+    },
+    {
+      "id": "252044",
+      "url": "https://libertycity.net/files/gta-6/252044-obsidian-story-mode-mod-menu-vehicles.html",
+      "name": "Obsidian — Story Mode Mod Menu: Vehicles, Weapons, Player, World and Free Camera [ViceHook]",
+      "description": "Download Obsidian — Story Mode Mod Menu: Vehicles, Weapons, Player, World and Free Camera [ViceHook] for GTA 6. Obsidian is a story mode mod menu for GTA 6 (GTA VI) on PC that runs on ViceHook . It puts vehicles, weapons, player settings, world controls and the camera into one menu. The menu is available in English, French and Russian. This is the first ve...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/obsidian-story-mode-mod-menu-vehicles_1798610358_98137.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/obsidian-story-mode-mod-menu-vehicles_1798610358_342485.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/obsidian-story-mode-mod-menu-vehicles_1798610358_113039.webp"
+      ],
+      "notes": [
+        "Obsidian is a story mode mod menu for GTA 6 (GTA VI) on PC that runs on ViceHook . It puts vehicles, weapons, player settings, world controls and the camera into one menu. The menu is available in English, French and Russian. This is the first version (1.0.0), and the author says more are on the way.",
+        "The mod is for story mode only: it has no online features, and the author declines requests for them."
+      ],
+      "features": [
+        "Vehicles : spawn, repair and clean, save your cars, edit handling, and customise paint, liveries, bodywork, wheels, performance and interior.",
+        "Weapons : weapon picker, saved loadouts, ammo, recoil and spread settings, shooting options and \"fun\" guns.",
+        "Player : health, movement, flight, wanted level, animations and bodyguards.",
+        "World : time, weather, gravity, traffic, teleports, object and character spawning.",
+        "Display : free camera, image filters, speedometer, and a menu you can move and resize.",
+        "Language : the first time, it follows the Windows language; change it in the last tab, \"Language\". Names of cars, parts, places and animations stay as they are in the game."
+      ],
+      "controls": [
+        "F3 opens the menu.",
+        "Arrow keys or the numpad move through the items.",
+        "Enter confirms, Backspace goes back."
+      ],
+      "requirements": [
+        "Your own copy of the game.",
+        "ViceHook , installed and working."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the contents of the archive (Obsidian.asi and Obsidian_banniere.png) into the folder that contains ViceHook.dll.",
+        "Start story mode and press F3.",
+        "Back up your saves first. To uninstall, delete Obsidian.asi and the files whose names start with Obsidian.asi.",
+        "Updating from ViceGarage",
+        "Obsidian replaces the ViceGarage.asi mod: remove ViceGarage.asi, but leave its ViceGarage.asi.garage.txt files in place. The first time it starts, Obsidian copies your cars, positions, weapons and settings from them.",
+        "If you find a bug, the author asks you to report your ViceHook version, the launcher you use and your ViceHook.log file."
+      ],
+      "credits": [
+        "Obsidian is a project by PiToOTer (MIT licence). Part of the SDK files come from ViceHook by Ethan Aldrich (0x000NULL, MIT licence); the natives file is adapted by ViceHook from the GTA VI NativeDB (CC BY 4.0)."
+      ]
+    },
+    {
       "id": "252032",
       "url": "https://libertycity.net/files/gta-6/252032-refuel-mod-fill-up-at-gas-pumps-with-a.html",
       "name": "Refuel Mod — Fill Up at Gas Pumps with a Real Hose, Nozzle and Opening Fuel Flaps on 94 Cars [VISE]",
