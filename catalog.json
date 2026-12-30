@@ -1,6 +1,258 @@
 {
   "rows": [
     {
+      "id": "251978",
+      "url": "https://libertycity.net/files/gta-6/251978-persistent-buffs.html",
+      "name": "Persistent Buffs",
+      "description": "Download Persistent Buffs for GTA 6. This mod keeps your three buffs—health, stamina, and focus—between game launches. When the game saves, the mod notes which buffs Jason and Lucia have. When you load that same save, it turns exactly those buffs back on. Features: Health, stamina, ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/persistent-buffs_1798568271_659633.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/persistent-buffs_1798568271_272375.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/persistent-buffs_1798568271_503169.webp"
+      ],
+      "notes": [
+        "This mod keeps your three buffs—health, stamina, and focus—between game launches. When the game saves, the mod notes which buffs Jason and Lucia have. When you load that same save, it turns exactly those buffs back on."
+      ],
+      "features": [
+        "Health, stamina, and focus buffs come back when you load your save",
+        "Works separately for each save: a save without buffs gets none",
+        "Made to keep Jason's and Lucia's buffs separate",
+        "Nothing to set up and no keys to learn",
+        "Does not change the game's own files or your saves"
+      ],
+      "requirements": [
+        "Game build 1.0.2.1, offline",
+        "Darner (native mode)",
+        "VISE 1.1.0"
+      ],
+      "installation": [
+        "Close the game.",
+        "Install VISE first, if you do not have it yet.",
+        "Copy persistent-buffs.asi into the plugins folder in the game's folder.",
+        "Start the game, get your buffs, and save once. From then on, they come back with that save.",
+        "To uninstall, close the game and delete everything that starts with persistent-buffs from the plugins folder. A readme with these steps is in the archive.",
+        "Good to know:",
+        "What matters is the save. If you get a buff and quit without saving afterward, the buff is gone.",
+        "Saves made before you installed the mod do not get anything back.",
+        "Do not use it together with Load Where Saved. Both use the same places in the game, and that mod has its own option for buffs.",
+        "Tested in the game with Lucia's buffs over nine restarts. Jason's buffs, switching characters, and buffs ending after they were given back have not been tested in the game yet.",
+        "On another game build, the mod turns itself off and writes the reason to persistent-buffs.log.",
+        "The screenshots were taken seconds after loading a save: Lucia has her health, stamina, and focus buffs back.",
+        "Changelog:",
+        "1.0.0 First release",
+        "Thanks:",
+        "utachiwana for Load Where Saved, which figured out how the game treats buffs. letilav0 for VISE and its plugin interface."
+      ]
+    },
+    {
+      "id": "251973",
+      "url": "https://libertycity.net/files/gta-6/251973-driver-neck-first-person-head-movement.html",
+      "name": "Driver Neck: First Person Head Movement",
+      "description": "Download Driver Neck: First Person Head Movement for GTA 6. This mod adds natural driver head movement when driving in first person. Instead of a fixed camera locked to the car, the view reacts to corners, braking, acceleration, road bumps, nitrous, and crashes. The idea is inspired by NeckFX from Assetto...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driver-neck-first-person-head-movement_1798569071_954903.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driver-neck-first-person-head-movement_1798567060_484513.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driver-neck-first-person-head-movement_1798567060_874766.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driver-neck-first-person-head-movement_1798567060_35416.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driver-neck-first-person-head-movement_1798567060_570077.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driver-neck-first-person-head-movement_1798567060_889966.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/driver-neck-first-person-head-movement_1798567060_354014.webp"
+      ],
+      "notes": [
+        "This mod adds natural driver head movement when driving in first person. Instead of a fixed camera locked to the car, the view reacts to corners, braking, acceleration, road bumps, nitrous, and crashes. The idea is inspired by NeckFX from Assetto Corsa, while the crash daze effect takes inspiration from Need for Speed Shift."
+      ],
+      "features": [
+        "The camera looks into corners and follows the actual direction of travel during a drift;",
+        "The driver's head moves forward when braking, backward when accelerating, and outward when cornering;",
+        "Head movement reacts to bumps, kerbs, jumps, and landings;",
+        "Hard crashes daze the driver: the screen turns black and white, sound becomes muffled, and heartbeat sounds and occasional ear ringing can be heard. The effect continues even if the driver is thrown out of the car;",
+        "Includes a nitrous kick, subtle shaking at high speed, and speed blur. Speed blur is disabled by default and can be enabled in the menu;",
+        "After looking around, the camera smoothly glides back to the front instead of snapping into position;",
+        "Seat position and field of view can be adjusted while driving;",
+        "An in-game menu provides all settings, ready-made styles, and import/export options;",
+        "Optional crash effects are also available in third person."
+      ],
+      "requirements": [
+        "GTA 6, game build 1.0.2.1, offline mode;",
+        "Darner in Native mode;",
+        "VISE 1.1.0."
+      ],
+      "installation": [
+        "Close the game;",
+        "Make sure VISE is installed first, then copy driver-neck.asi into the plugins folder in the game's directory;",
+        "Start the game, get into a car, and switch to first person (F7 in Darner)."
+      ],
+      "controls": [
+        "End — open or close the menu;",
+        "Ctrl + Alt + N — toggle head movement on or off.",
+        "Uninstallation: Delete all files starting with driver-neck from the plugins folder. The mod does not modify the original game files or your saves.",
+        "Good to Know:",
+        "Motorcycles are disabled by default and have not been tested;",
+        "If launched on a different game build, the mod automatically disables itself and records the reason in driver-neck.log.",
+        "Changelog:",
+        "0.10.1 — Bump and jump movements are gentler by default;",
+        "0.10.0 — Added head and camera reactions to bumps, kerbs, jumps, and landings;",
+        "0.9.0 — Added smooth camera return after looking around. The daze effect now continues if the driver is thrown out of the car;",
+        "0.8.0 — Added third-person crash effects.",
+        "Note: The cover image is AI-generated promotional artwork. All other images are genuine in-game screenshots.",
+        "The concept was inspired by NeckFX (Custom Shaders Patch); none of its code was used. Thanks to Darner and VISF for helping investigate the game's camera system, and to letilav0 for VISE and its plugin interface.",
+        "Feel every corner, landing, and impact from behind the wheel!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252016",
+      "url": "https://libertycity.net/files/gta-6/252016-anything-goes-v1-1-0-keep-police.html",
+      "name": "Anything Goes v1.1.0 — Keep Police Vehicles and Taxis",
+      "description": "Download Anything Goes v1.1.0 — Keep Police Vehicles and Taxis for GTA 6. Anything Goes v1.1.0 — Keep Police Vehicles and Taxis for GTA 6 No restrictions — almost any vehicle is yours to keep! Steal a police vehicle or taxi, register it at Moses&#039; garage, and make it your own. Scooter Bros will deliver it while preservi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/anything-goes-keep-police-cars-and-taxis_1798586186_445923.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/anything-goes-keep-police-cars-and-taxis_1798586186_415863.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/anything-goes-keep-police-cars-and-taxis_1798586186_534218.webp"
+      ],
+      "notes": [
+        "Anything Goes v1.1.0 — Keep Police Vehicles and Taxis for GTA 6",
+        "No restrictions — almost any vehicle is yours to keep! Steal a police vehicle or taxi, register it at Moses' garage, and make it your own. Scooter Bros will deliver it while preserving its original police or taxi appearance. Once registered, the vehicle can be sold just like any regular car.",
+        "New in version 1.1.0: taxi support has been added. The Stanier G2 taxi has been successfully registered, delivered, and sold in-game. The Sojourn taxi has been registered, but delivery and sale have not yet been tested. The same method is used for Allander, Vivanite, and Granger taxis, although these have not been tested yet.",
+        "How to use:",
+        "Steal a police vehicle or taxi and stay behind the wheel;",
+        "Press Page Down. A message will tell you whether the vehicle can be kept;",
+        "Drive to Moses and register the vehicle. You need an available garage slot.",
+        "Important: Requires GTA 6 game build 1.0.2.1. The mod automatically stays disabled on any other build. VISE is also required."
+      ],
+      "installation": [
+        "Install VISE in your runner's folder, which contains the plugins and scripts directories. For Tequila, this is the folder containing tequila-launcher.exe;",
+        "Back up your game save;",
+        "Close the game and extract AnythingGoes-1.1.0.zip into that folder, overwriting older files if you previously installed version 1.0.0;",
+        "Launch the game.",
+        "Uninstallation: It is recommended to sell all registered police vehicles and taxis before removing the mod. Their behavior without the mod has not been tested. Then delete plugins/anything_goes.asi and scripts/anything_goes.luau.",
+        "Compatibility and testing:",
+        "Tested in-game:",
+        "Invetero Coquette D10;",
+        "Vapid Lowline;",
+        "Vapid Montagne;",
+        "Vapid Stanier G2 — police and taxi versions;",
+        "Bravado Sojourn — taxi, registration only.",
+        "Should work, but not tested yet:",
+        "'07 and '19 Bravado Buffalo;",
+        "'95 Bravado Bison 900;",
+        "'98 Declasse Burrito;",
+        "Bravado Bison 1800;",
+        "Bravado Gauntlet Hellfire;",
+        "Declasse Granger;",
+        "Dinka Verus;",
+        "Dundreary Landstalker XL;",
+        "Mer-Can Blast;",
+        "Pegassi Tempesta;",
+        "Vapid Aleutian;",
+        "Western Sovereign 107;",
+        "Declasse Granger, Karin Allander, and Karin Vivanite taxis.",
+        "Cannot be kept:",
+        "'92 Mammoth Patriot;",
+        "'99 Interstate Stockade;",
+        "Airgator Airboat 09;",
+        "Brute Police Riot;",
+        "Buckingham Police Maverick;",
+        "Decker Crake;",
+        "Dingus Como;",
+        "Dingus Garda;",
+        "Hauners Brigade;",
+        "L35P;",
+        "Rugger Rhode;",
+        "Trucks, including the '80 Interstate Yankee tow truck.",
+        "Known limitations:",
+        "Police vehicles can enter vehicle mod shops, but only a limited number of customization options are available, and engine upgrades are not offered. Taxi compatibility with mod shops has not been tested;",
+        "Other mods that change vehicle registration behavior may conflict with Anything Goes.",
+        "License: MIT.",
+        "Source code: https://github.com/0KZ00MER/Anything-Goes",
+        "Note: This modification is not affiliated with Rockstar Games or Take-Two Interactive.",
+        "Turn even a police cruiser or taxi into a permanent part of your collection!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251970",
+      "url": "https://libertycity.net/files/gta-6/251970-tdb-bike-life.html",
+      "name": "TDB Bike Life",
+      "description": "Download TDB Bike Life for GTA 6. A comprehensive mod by TheDonBro that adds custom bikes, tricks, riding adjustments, and extra vehicle management features to GTA 6 Story Mode on PC. Spawn custom bikes, assign engine sounds, perform wheelies and aerial tricks, fine-tune your rid...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tdb-bike-life_1798566126_204673.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tdb-bike-life_1798566126_456105.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tdb-bike-life_1798566126_343407.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tdb-bike-life_1798566126_48414.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tdb-bike-life_1798566126_26905.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tdb-bike-life_1798566126_64144.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tdb-bike-life_1798566126_558846.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tdb-bike-life_1798566126_394938.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tdb-bike-life_1798566126_298993.webp"
+      ],
+      "notes": [
+        "A comprehensive mod by TheDonBro that adds custom bikes, tricks, riding adjustments, and extra vehicle management features to GTA 6 Story Mode on PC. Spawn custom bikes, assign engine sounds, perform wheelies and aerial tricks, fine-tune your ride, and save vehicles in your own garage.",
+        "Important:",
+        "Requires GTA 6 for PC, game build 1.0.2.1. Story Mode only; offline use;",
+        "Before uninstalling the mod, put away all custom bikes spawned with it. They are not personal vehicles;",
+        "Custom bikes are added when the game starts. The mod does not modify the original game files on your disk."
+      ],
+      "features": [
+        "Includes custom bikes: Yamaha YZ450F Supermoto, Suzuki RMZ 250, two Ducati V4s, two 450 quads, and the NRG moped;",
+        "Open Vehicle Spawner > Custom Bikes, select a bike, and ride;",
+        "To remove a bike, delete its folder from TDBBikeLife\\Bikes and restart the game;",
+        "Under Vehicle Spawner > Engine Sounds, assign a recording to each custom bike or use the game's original engine sound;",
+        "To add your own sounds, place their folder in TDBBikeLife\\Sounds and press Look For New Sounds. Each sound folder must contain 16-bit WAV files and an engine.txt file listing them. Check the included examples for the required format;",
+        "On the first ride of each bike with each character, ride straight on a flat surface for a few seconds with the left stick released. The mod learns the rider's seating position and notifies you when it is ready. This is saved permanently;",
+        "While performing a wheelie, tap B to switch tricks or hold B to stop. Each direction on the D-pad also has its own trick;",
+        "While airborne, tap B to perform motocross tricks or hold it to stop;",
+        "God Mode and Fix & Wash Vehicle are available at the top of the TDB Bike Life menu;",
+        "Superbikes retain the game's original riding position but can perform tricks;",
+        "Bike Life Wheelie applies the author's custom wheelie tune to your current bike. Bike Life Hooligan provides a faster, twitchier setup that can still wheelie. Select the active mode again to restore the bike's original settings. Only one mode can be active at a time; neither is compatible with quads;",
+        "The YZ450F and RMZ 250 come with the Wheelie tune already applied;",
+        "The 2-Stroke Engine sound works with the Sanchez, Manchez, Cliffhanger, Street Blazer, and RMZ 250;",
+        "Weather & Time includes every weather type and allows you to freeze both the weather and the clock;",
+        "Vehicles spawned through the mod belong to the player, so the police will not report them as stolen;",
+        "My Garage lets you store vehicles, enable or disable trackers, and use the garage for personal vehicles. It also saves vehicle modifications."
+      ],
+      "configuration": [
+        "The Settings section lets you change the menu key, theme, title style, sounds, and notifications.",
+        "TDBBikeLife folder contents:",
+        "TDBBikeLife\\Bikes — custom bike folders;",
+        "TDBBikeLife\\Sounds — engine recordings;",
+        "TDBBikeLife\\Sounds\\bikes.txt — specifies which sound is assigned to each bike;",
+        "TDBBikeLife\\Banners — menu title images for each theme;",
+        "TDBBikeLife\\Seat Saves — saved rider seating positions for each bike. Delete these files to make the mod learn the positions again;",
+        "TDBBikeLife\\Cache — cache generated by the mod every time the game starts. Leave this folder in place;",
+        "TDBBikeLife\\garage.txt — your saved vehicles.",
+        "Video: https://www.instagram.com/thedonbroo/reel/DhdIDLOq077/",
+        "Author: TheDonBro.",
+        "Take every ride to the next level with tricks, custom bikes, and your own garage!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251962",
+      "url": "https://libertycity.net/files/gta-6/251962-vehicle-settings-and-profile-saving.html",
+      "name": "Vehicle Settings and Profile Saving",
+      "description": "Download Vehicle Settings and Profile Saving for GTA 6. Vehicle Settings and Profile Saving for GTA 6 The program allows you to replace original vehicles while retaining the ability to use the original models. It also lets you adjust the physics of any vehicle, whether original or added through mods. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/redaktor-fiziki-avto-i-zamena_1798560292_343742.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/redaktor-fiziki-avto-i-zamena_1798560292_972592.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/redaktor-fiziki-avto-i-zamena_1798560292_797478.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/redaktor-fiziki-avto-i-zamena_1798560292_488180.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/redaktor-fiziki-avto-i-zamena_1798560292_124052.webp"
+      ],
+      "notes": [
+        "Vehicle Settings and Profile Saving for GTA 6",
+        "The program allows you to replace original vehicles while retaining the ability to use the original models. It also lets you adjust the physics of any vehicle, whether original or added through mods. You can modify the top speed, vehicle weight, suspension height, and many other characteristics.",
+        "How to save settings:",
+        "Open the «Настроить транспорт» (Customize Vehicle) section;",
+        "Select the vehicle you want to configure;",
+        "Adjust its speed, drivetrain, brakes, suspension, and other parameters;",
+        "Click «Сохранить профиль» (Save Profile);",
+        "Wait for the «Профиль сохранён» (Profile Saved) confirmation message.",
+        "All 26 parameters are saved separately for each vehicle. The corresponding settings are automatically loaded the next time you launch the program.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "252020",
       "url": "https://libertycity.net/files/gta-6/252020-viewpoint-first-person-camera-on-foot.html",
       "name": "VIewpoint — First-Person Camera on Foot and in Vehicles with Per-Weapon Settings [ViceHook]",
