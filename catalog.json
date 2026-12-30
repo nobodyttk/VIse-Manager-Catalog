@@ -1,6 +1,220 @@
 {
   "rows": [
     {
+      "id": "252032",
+      "url": "https://libertycity.net/files/gta-6/252032-refuel-mod-fill-up-at-gas-pumps-with-a.html",
+      "name": "Refuel Mod — Fill Up at Gas Pumps with a Real Hose, Nozzle and Opening Fuel Flaps on 94 Cars [VISE]",
+      "description": "Download Refuel Mod — Fill Up at Gas Pumps with a Real Hose, Nozzle and Opening Fuel Flaps on 94 Cars [VISE] for GTA 6. Refuel Mod is a refuelling mod for the PC version of GTA 6 (GTA VI): take the nozzle at a gas pump, pull the hose, open the fuel flap and fill up your car. It is a plugin for the VISE mod loader and runs on game version 1.0.2.1. Features Works at...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/refuel-mod-fill-up-at-gas-pumps-with-a_1798603398_827278.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/refuel-mod-fill-up-at-gas-pumps-with-a_1798603398_558400.webp"
+      ],
+      "notes": [
+        "Refuel Mod is a refuelling mod for the PC version of GTA 6 (GTA VI): take the nozzle at a gas pump, pull the hose, open the fuel flap and fill up your car. It is a plugin for the VISE mod loader and runs on game version 1.0.2.1."
+      ],
+      "features": [
+        "Works at the game's own gas pumps: walk up and take the nozzle (\"Take the nozzle\"), then walk to the car's fuel cap (\"Fill up\").",
+        "A real rope hose between the pump and the nozzle, held with the game's own refuelling grip and gestures.",
+        "A small gauge in litres while you fill up; the car's real fuel level goes up.",
+        "Opening fuel flaps on 94 vehicles (optional part). Other vehicles can be filled up too, without a moving flap.",
+        "Nozzle in hand, aim and fire to spray the game's own flammable fuel: the spray and the puddle land where you aim, up to about 4 m.",
+        "Drive away with the nozzle still in the car and the hose tears off: you drag it along and the pump leaks for 20 seconds.",
+        "Mouse, Xbox pad and PlayStation pad (USB or Bluetooth).",
+        "Prompts in English, or in French on a French Windows.",
+        "Settings in plugins\\plein_essence.ini are read again in game one second after you save: language, volume, filling time, hose length and colour, spray strength, gauge, leak duration and more."
+      ],
+      "installation": [
+        "You need game version 1.0.2.1 and a launcher with the VISE mod loader (vise_core.dll). The author played with VIctory Suspect (VISE 1.2.1); LMB, Tequila, Hustler, BEER and other launchers with VISE have not been tested.",
+        "Close the game and its launcher and unzip the whole folder.",
+        "Run Install.bat and drop your launcher folder into the window. If plein_essence.ini already exists, your settings are kept and the new default file is saved as plein_essence.new.ini.",
+        "Optional, for the opening flaps: run Install-flaps.bat , give the game folder (the one with game_scarlett_master.exe), then your launcher's mods folder.",
+        "To remove: Uninstall.bat, and Uninstall-flaps.bat if you added the flaps.",
+        "About the opening flaps",
+        "They are built on your PC from your own game files: the package holds only the differences, no game models, and your game files are never written.",
+        "They need a launcher that loads the .dll files of its mods folder. Offline only: the loader turns the archive signature check off in memory.",
+        "With Real Car Logos 2.3, do not run Install-flaps.bat: both mods change the same cars, so the installer stops and changes nothing. For that case the author provides a separate Refuel-Mod-Flaps-for-Real-Car-Logos-2.3.zip with the same flaps plus the logos.",
+        "The flaps cannot be combined with another mod that replaces the same cars; the refuel mod itself works with it.",
+        "If your launcher keeps a dstorage cache, close the game and empty that folder after installing.",
+        "If something goes wrong, include plugins\\plein_essence.log, your launcher and its version in your report to the author."
+      ],
+      "credits": [
+        "Refuel Mod is a free mod by robin00795 , the author of Real Car Logos. Sounds made with ElevenLabs. Uses the VISE SDK (letilav0, MIT) and a modified vicerpf (Ethan Aldrich, MIT)."
+      ]
+    },
+    {
+      "id": "252021",
+      "url": "https://libertycity.net/files/gta-6/252021-leonida-modular-v1-3-2.html",
+      "name": "Leonida Modular v1.3.2",
+      "description": "Download Leonida Modular v1.3.2 for GTA 6. Leonida Modular is the central control menu for the entire Leonida mod ecosystem. It loads scripts and plugins from other mods and brings their features together in a single interface accessible directly in-game. Features: Player — manage charact...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-modular-1-3-2-vodka_1798591498_642553.webp"
+      ],
+      "notes": [
+        "Leonida Modular is the central control menu for the entire Leonida mod ecosystem. It loads scripts and plugins from other mods and brings their features together in a single interface accessible directly in-game."
+      ],
+      "features": [
+        "Player — manage character-related features;",
+        "Weapons — access weapon-related functions;",
+        "Vehicles — manage vehicle features;",
+        "Teleportation — quickly move around the game world;",
+        "Weather — control weather conditions;",
+        "Objects — manage in-game objects;",
+        "Photo — access photography features."
+      ],
+      "controls": [
+        "F1 — open Leonida Modular. The key can be changed in the launcher settings;",
+        "Arrow keys — navigate through menus;",
+        "Enter — select an option or confirm an action;",
+        "Backspace — return to the previous menu.",
+        "Installation and Compatibility:",
+        "Leonida Modular must be installed first. Other mods in the Leonida ecosystem depend on it;",
+        "This version is exclusively compatible with Vodka 0.9.2;",
+        "The menu key can be changed on the Keyboard page in the launcher settings;",
+        "The menu will not start with other launchers. The execution log will indicate the problem;",
+        "A separate version compatible with LARP More Better 0.9.1 is also available.",
+        "Protection and Security:",
+        "Supports reading encrypted scripts from Leonida mods;",
+        "Its own Modular files are protected with encryption;",
+        "File integrity is checked at startup;",
+        "Modified or tampered files are automatically rejected.",
+        "Not Included:",
+        "Leonida Editor — available separately as the third mod on the author's profile;",
+        "Vehicle Loader — available separately as the second mod on the author's profile.",
+        "Keep all your Leonida ecosystem tools within easy reach through one convenient menu!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252030",
+      "url": "https://libertycity.net/files/gta-6/252030-live-leonida-weather-real-world-weather.html",
+      "name": "Live Leonida Weather — Real-World Weather of a Real City in the Game [VISE, Kerosene]",
+      "description": "Download Live Leonida Weather — Real-World Weather of a Real City in the Game [VISE, Kerosene] for GTA 6. Live Leonida Weather is a GTA 6 (GTA VI) plugin that brings the real weather of a real city (Miami by default) into the game: sun, clouds, fog, rain or a thunderstorm, with a smooth change from one to the next. The data comes from the free Open-M...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/live-leonida-weather-real-world-weather_1798603364_648284.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/live-leonida-weather-real-world-weather_1798603364_335853.webp"
+      ],
+      "notes": [
+        "Live Leonida Weather is a GTA 6 (GTA VI) plugin that brings the real weather of a real city (Miami by default) into the game: sun, clouds, fog, rain or a thunderstorm, with a smooth change from one to the next. The data comes from the free Open-Meteo service. It is an ASI plugin for VISE (VI Script Extender), written in Rust; with Kerosene installed, the mod gets its own settings page in Kerosene's menu. Offline story mode only.",
+        "This is the first version, 0.1.0. The author made and tested it on one setup: the Xbox build of the game 1.0.2.1 under VODKA Continued, with ViceHook 0.33.0 as the VISE host and Kerosene 0.15.0. There the weather follows the city, rain comes and goes, and the menu page works. It has not been run under VISE itself or under other ports yet."
+      ],
+      "features": [
+        "Fetches the current weather every 15 minutes on its own thread, so the game never waits for the network.",
+        "Changes the game's weather only when the real one changes, over 45 seconds; until the next change the game's own weather cycle waits.",
+        "Nine kinds of weather from WMO codes: sunny, clear, partly cloudy, overcast, fog, drizzle, rain, heavy rain and thunderstorm; snow becomes overcast. Any kind can be mapped to another game weather type in the [weather_names] section of the settings file.",
+        "Follows the real wind speed (wind direction is not applied).",
+        "Leaves the weather alone during story missions and puts it back when the mission ends.",
+        "A short on-screen message when the weather changes.",
+        "Optionally sets the game clock to the city's local time.",
+        "Offline, or when Open-Meteo does not answer, nothing happens: the last weather stays and one line goes to the log.",
+        "Menu page and messages in English and French."
+      ],
+      "configuration": [
+        "In the Kerosene menu (F4), Addons > Live Leonida Weather : on/off, the city (typed by name), update interval and change time, wind, clock, pause during missions, notifications, plus Update Now and Apply Again. Changes take effect at once.",
+        "In live_leonida_weather.toml next to the plugin: the same options plus exact coordinates. To follow another city, set city (for example Key West) and delete the latitude and longitude lines.",
+        "The mod sends Open-Meteo only the coordinates or the city name; no API key is needed and no requests are made while the mod is off."
+      ],
+      "installation": [
+        "You need a VISE host that loads .asi plugins: ViceHook 0.13.0 or newer (the mod was made with 0.33.0) or VISE (not tried with it yet).",
+        "For the in-game settings page, Kerosene 0.10.0 or newer; without it the mod works the same and is set in its file.",
+        "Unpack the archive and copy LiveLeonidaWeather.asi into the mods folder, beside the host's files (and beside Kerosene.asi).",
+        "Start the game: on first load the mod writes live_leonida_weather.toml and live_leonida_weather.log beside itself.",
+        "To update, replace the .asi; your settings stay. Before removing the mod, switch it off in the menu (or set enabled = false) so the game gets its own weather back, then delete the files."
+      ],
+      "credits": [
+        "Live Leonida Weather is a project by vv7r (MIT licence). Weather data by Open-Meteo (CC BY 4.0). The plugin uses the VISE plugin interface (letilav0) and the Kerosene addon interface (ACDevkit); native names come from the ViceHook SDK."
+      ]
+    },
+    {
+      "id": "252031",
+      "url": "https://libertycity.net/files/gta-6/252031-minimap-blips-police-enemy-armed.html",
+      "name": "Minimap Blips — Police, Enemy, Armed Civilian and Pedestrian Blips on the Radar and Map [VISE]",
+      "description": "Download Minimap Blips — Police, Enemy, Armed Civilian and Pedestrian Blips on the Radar and Map [VISE] for GTA 6. Minimap Blips is a GTA 6 (GTA VI) mod that brings back coloured blips for the people around you on the radar and the Pause Map: police, enemies, armed civilians, story characters and ordinary pedestrians. The dots are drawn only on the minimap an...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/minimap-blips-police-enemy-armed_1798603379_994159.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/minimap-blips-police-enemy-armed_1798603379_933535.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/minimap-blips-police-enemy-armed_1798603379_295310.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/minimap-blips-police-enemy-armed_1798603379_170279.webp"
+      ],
+      "notes": [
+        "Minimap Blips is a GTA 6 (GTA VI) mod that brings back coloured blips for the people around you on the radar and the Pause Map: police, enemies, armed civilians, story characters and ordinary pedestrians. The dots are drawn only on the minimap and the big map, with no floating 3D markers or chevrons over people in the world. It runs on VISE v1.2.0 or newer (ABI 1.11) and is set up in game from the pause menu."
+      ],
+      "features": [
+        "Police and patrols : flashing blips alternating cobalt blue and crimson red; EMS, paramedics and firefighters are excluded automatically.",
+        "Hostile enemies (crimson red): NPCs fighting you, hostile to you or firing weapons.",
+        "Armed civilians (amber gold): civilians carrying concealed or drawn firearms, toggled with F6 .",
+        "Story NPCs (neon pink): the main story characters across the city.",
+        "Normal pedestrians (pure white): small neutral dots for people on foot, hidden whenever the minimap hides.",
+        "Every-frame tracking with gentle fade-in and fade-out, native up/down height chevrons and exact radar scale.",
+        "Its own Minimap Blips filter group in the Pause Map legend, so each category can be filtered there.",
+        "Skips NPCs that already have a story, police or vcOS ZeroDay Contract blip.",
+        "Controls and settings",
+        "Pause → VISE PLUGINS → Minimap Blips : category toggles, 10 colour presets (red, cobalt blue, cyan, gold, pink, pure white and more), dot size (Compact by default), radii for enemies, cops, armed and normal peds, blip style and height chevrons. Settings are saved to mods\\minimap_blips.cfg.",
+        "F6 quick-toggles armed civilians.",
+        "With FruitBowl you can also control the categories via Pause → FruitBowl & Companion."
+      ],
+      "installation": [
+        "You need VISE v1.2.0 or newer.",
+        "Extract the archive and run the installer: powershell -ExecutionPolicy Bypass -File .\\install-minimap-blips.ps1. It places plugins\\minimap-blips.asi, scripts\\minimap_blips.luau and scripts\\minimap_blips_icons\\icon.png in your runner folder. Supported: larp-more-better, VODKA, VIctory-Bogdy and PengVIn; another path can be passed with -VodkaDir or -TargetDirs.",
+        "To remove it, run uninstall-minimap-blips.ps1."
+      ],
+      "credits": [
+        "Minimap Blips is a project by lethaltoast , the author of vcOS and FruitBowl."
+      ]
+    },
+    {
+      "id": "252004",
+      "url": "https://libertycity.net/files/gta-6/252004-cavalo-redemption-vi-v0-8-3.html",
+      "name": "Cavalo Redemption VI v0.8.3",
+      "description": "Download Cavalo Redemption VI v0.8.3 for GTA 6. Cavalo Redemption VI v0.8.3 for GTA 6 This mod adds a horse-riding system inspired by Red Dead Redemption 2 to GTA 6. Call your horse, mount up, gallop across the map, or have it follow you on foot. The rider&#039;s movements respond to the horse&#039;s an...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cavalo-redemption-vi_1798577573_747449.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cavalo-redemption-vi_1798577573_36510.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cavalo-redemption-vi_1798577573_20017.webp"
+      ],
+      "notes": [
+        "Cavalo Redemption VI v0.8.3 for GTA 6",
+        "This mod adds a horse-riding system inspired by Red Dead Redemption 2 to GTA 6. Call your horse, mount up, gallop across the map, or have it follow you on foot. The rider's movements respond to the horse's animations, and you can choose from four camera modes, including first person."
+      ],
+      "features": [
+        "The rider naturally follows the horse's movements;",
+        "Reins are held in both hands;",
+        "Four camera modes, including first person;",
+        "Infinite stamina and a horse health bar;",
+        "The horse gets dirty, reacts to rain, and its coat becomes wet."
+      ],
+      "requirements": [
+        "GTA 6 for PC, game build 1.0.2.1. Other builds have not been tested;",
+        "VISE 1.2.0 or newer, including vise-luau and vise-vfs: https://github.com/letilav0/VISE/releases/latest ."
+      ],
+      "installation": [
+        "Close the game;",
+        "Install VISE if you haven't already;",
+        "Extract the mod archive;",
+        "Copy everything inside the \"copiar-para-o-jogo\" folder into the game directory where VISE is installed;",
+        "If Windows asks to merge folders, confirm;",
+        "Launch the game, go to an open area, and press H."
+      ],
+      "controls": [
+        "Call horse — H (keyboard) / LB + Up (gamepad);",
+        "Follow / Wait — J / LB + Down;",
+        "Mount / Dismount — F / Y (Xbox) or Triangle (PlayStation);",
+        "Move and turn — WASD + mouse / analog sticks;",
+        "Increase speed — tap Shift / tap A (Xbox) or X (PlayStation);",
+        "Gallop faster — hold Shift / hold A (Xbox) or X (PlayStation);",
+        "Brake — hold Ctrl / hold RB (Xbox) or R1 (PlayStation);",
+        "Change mounted camera — O / Back or Select.",
+        "Important:",
+        "Single-player only;",
+        "There is no mounted shooting animation;",
+        "Only one character can use the horse;",
+        "Do not use this mod together with the Ofhorse script (scripts\\horseride.luau);",
+        "If another mod uses H, J, or O, rebind the keys in scripts\\lib\\cavalo_vi\\HorseConfiguration.luau.",
+        "Based on Ofhorse 1.0.0 by keiranross: https://github.com/keiranross/Ofhorse . Licensed under GPL-3.0. This is a fan-made project and is not affiliated with Rockstar Games.",
+        "Saddle up and explore the world of GTA 6 on horseback!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "251978",
       "url": "https://libertycity.net/files/gta-6/251978-persistent-buffs.html",
       "name": "Persistent Buffs",
