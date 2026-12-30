@@ -1,6 +1,612 @@
 {
   "rows": [
     {
+      "id": "252146",
+      "url": "https://libertycity.net/files/gta-6/252146-whispers-text-message-leads-to.html",
+      "name": "Whispers — Text Message Leads to Collectibles on the In-Game Phone, 2,474 Riddles from Ten Contacts [VISE, phone-kit]",
+      "description": "Download Whispers — Text Message Leads to Collectibles on the In-Game Phone, 2,474 Riddles from Ten Contacts [VISE, phone-kit] for GTA 6. Whispers is a GTA 6 (GTA VI) mod where people in the know text Jason and Lucia on the in-game phone about things hidden around Leonida. Each lead is a riddle, not a waypoint: you get a few lines and a search area on the map, then you go look. If ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/whispers-text-message-leads-to_1798661340_935989.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/whispers-text-message-leads-to_1798661340_252132.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/whispers-text-message-leads-to_1798661340_992892.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/whispers-text-message-leads-to_1798661340_963894.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/whispers-text-message-leads-to_1798661340_528048.webp"
+      ],
+      "notes": [
+        "Whispers is a GTA 6 (GTA VI) mod where people in the know text Jason and Lucia on the in-game phone about things hidden around Leonida. Each lead is a riddle, not a waypoint: you get a few lines and a search area on the map, then you go look. If you're stuck, text back. PC build 1.0.2.1, story mode; it needs VISE 1.2.1 and phone-kit 0.3.0."
+      ],
+      "features": [
+        "Ten contacts, 2,474 leads , each with a specialty: flamingos and street art, loot boxes and hidden packages, stunt jumps and parachutes, safes and SCOOP containers, unique weapons, trading cards and watches, meteorites and quiet places to meditate, hunting, fishing, gold doubloons and sunken treasure, clothes, tattoos and hairstyles, magazines, comics and books.",
+        "A search area, not the answer. The spot is somewhere in the circle, never at its center. Each hint shrinks it; keep asking and you get the exact place, or close to it.",
+        "A real group chat. Jason is calm and helpful, Lucia teases and swears a little. Switch characters and the conversation continues on the other phone. Your whole history stays.",
+        "Seven themes, light or dark, and four color sets for the bubbles.",
+        "A notebook in the app: your open areas, how far they are, and your finds with each contact.",
+        "Most finds are recognized by the game; for the others, tell the contact you found it. They won't always believe you.",
+        "Rumors. Rita, Wendell, Dex and Odette text you once in a while about something close by: odd people, strange signals, easy money, shipwrecks.",
+        "Leads stay in the part of the map you've explored, or just past its edge; you can open them up to the whole map.",
+        "Contacts can write often, now and then, or only when you ask. No text arrives during a mission.",
+        "English and French, same as your game by default. In Spanish, the app, Jason, Lucia and the rumors are translated, but the ten contacts write in English."
+      ],
+      "controls": [
+        "Take out the phone and open Whispers; a red dot on the icon means an unread message. Select a lead's search area to set it on your GPS, and pick one of the two replies to get a hint or swap the lead for another one. In the app everything works with the D-pad or the arrow keys; hold up to scroll back through a conversation. The settings are at the top right."
+      ],
+      "installation": [
+        "Close the game and make a copy of your saves.",
+        "Copy the archive's scripts folder next to the game's program, where VISE already has its own scripts folder.",
+        "For Jason's and Lucia's photos, open scripts/phone_kit/apps/pistes/photos, right-click get-photos.ps1 and choose Run with PowerShell: it reads the two photos from your own copy of the game. If you skip this, the app shows the letters J and L.",
+        "With phone-kit 0.3.0, copy the scripts folder from phone-kit-fix to the same place and replace the file: it keeps the phone from getting stuck after you put it away.",
+        "Start the game: The Host texts you within a minute or so, once things are calm.",
+        "Saves and known limits",
+        "By default the mod adds a small note (4 KB at most) to each story save so your finds match the save you load; it never edits the game's own data. Turn it off by answering \"Turn tracking off\" or with Follow my game in the settings.",
+        "Version 0.31.0 was tested outside the game and not played yet; earlier versions were played with a controller and a keyboard. Recognition of some kinds of finds is still being tested.",
+        "The contacts cover a selection, not every collectible in the game."
+      ],
+      "credits": [
+        "Whispers is a project by JGtm (MIT license; data taken from other projects keeps its own license). The leads, texts and portraits were made for this mod with AI help. data: Side Mission Markers (Peron4TheWin), the VISE place catalog, Open GTA 6 Map (fbritoferreira and contributors, CC BY 4.0) through LootGoblinTracker, CompletionistVI (bigFloofster), Leonida-Map-Tracker, Save Garage, gta6-weapons-data, gtavimap-native (sizzlins), gta6-hash-database (NotHGM). The phone-kit fix follows ideas by korpsicle and Swoy; phone-kit is by dazacode."
+      ]
+    },
+    {
+      "id": "252140",
+      "url": "https://libertycity.net/files/gta-6/252140-shorter-skirts-adjustable-shorter.html",
+      "name": "Shorter Skirts — Adjustable Shorter, Closer-Fitting Pleated Mini Skirt for Lucia [ViceHook]",
+      "description": "Download Shorter Skirts — Adjustable Shorter, Closer-Fitting Pleated Mini Skirt for Lucia [ViceHook] for GTA 6. Shorter Skirts is a free mod for GTA 6 (GTA VI) Story Mode on PC that makes Lucia&#039;s Pleated Mini Skirt shorter and closer at the hem. You choose how much, in all nine of its colours. It works with Outfit and Body Manager by the same author, the i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1e91a7975c8905bf58151a36103612ed.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/46304ab1377771bf202696b6134f313b.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cbd3f8230dd088ad0db372ac3650268a.webp"
+      ],
+      "notes": [
+        "Shorter Skirts is a free mod for GTA 6 (GTA VI) Story Mode on PC that makes Lucia's Pleated Mini Skirt shorter and closer at the hem. You choose how much, in all nine of its colours. It works with Outfit and Body Manager by the same author, the in-game menu you use to put the skirt on."
+      ],
+      "features": [
+        "Shorter : 3.5 cm as it comes, and anything from 0 to 10 cm in steps of 0.5 cm if you change it.",
+        "Closer fit : the pleats stay and the hem flares out less.",
+        "All nine colours: Black, Black Pinstripe, Blue Plaid, Gray Olive Plaid, Midnight Blue Pinstripe, Muted Brown Plaid, Steel Gray Plaid, White and Yellow Plaid.",
+        "Still the game's skirt: no new model and no replaced files. At game start the mod reads the skirt from your own game files, moves its points in memory and ViceHook hands the result to the game; delete the mod and everything is as it was.",
+        "It changes this one skirt and nothing else; a message at game start says how short the skirt is set."
+      ],
+      "configuration": [
+        "With the game closed, open Shorter Skirts\\Pleated Mini\\settings.ini and change two numbers: shorter , 0 to 10 (centimetres shorter than the game's own), and hug , 0 to 130 (0 is the game's own flare, 100 is the author's, 130 is closest).",
+        "Examples: 0/0 the game's own skirt, 0/100 same length with less flare, 3.5/100 the author's look, 7/100 shorter still, 10/100 as short as it goes.",
+        "10 cm is very short: up to about 5 cm the skirt covers everything while she stands, from about 9 cm it doesn't from every side, and walking and sitting show more than standing."
+      ],
+      "installation": [
+        "Install Outfit and Body Manager 1.4.3 or newer: run its Setup.exe with the game closed; it asks for your mods folder and installs ViceHook if needed (0.25.0 or newer is required).",
+        "Copy ShorterSkirts.asi and the Shorter Skirts folder from the archive into the same mods folder, beside OutfitBodyManager.asi.",
+        "Start the game as Lucia, hold R3 and press D-pad Left or press F3, then go to Wardrobe > Clothing > Search All Clothing, type pleated mini and pick a colour.",
+        "Made for GTA VI 1.0.2.1 and tried on Lucia standing at 3.5, 7 and 10 cm; on fuller bodies, while walking or sitting, the body or legs may poke through in some poses. Story mode only. To remove it, delete ShorterSkirts.asi and the Shorter Skirts folder."
+      ],
+      "credits": [
+        "Shorter Skirts is a mod by relevant3131 (MIT licence). ViceHook is by Ethan Aldrich (MIT); the layout of the game's models follows the vicerpf documentation (MIT)."
+      ]
+    },
+    {
+      "id": "252144",
+      "url": "https://libertycity.net/files/gta-6/252144-derestricted-faster-e-bikes-and.html",
+      "name": "Derestricted — Faster E-Bikes and Electric Scooter with the Speed Limiter Removed [VISE]",
+      "description": "Download Derestricted — Faster E-Bikes and Electric Scooter with the Speed Limiter Removed [VISE] for GTA 6. Derestricted is a GTA 6 (GTA VI) script that takes the speed limiter off the electric scooter and the e-bikes. Get on and ride: there is no menu, no key and nothing on the screen. It runs on PC build 1.0.2.1 in story mode and needs a launcher wit...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/derestricted-faster-e-bikes-and_1798661280_572650.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/derestricted-faster-e-bikes-and_1798661280_979947.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/derestricted-faster-e-bikes-and_1798661280_297134.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/derestricted-faster-e-bikes-and_1798661280_973405.webp"
+      ],
+      "notes": [
+        "Derestricted is a GTA 6 (GTA VI) script that takes the speed limiter off the electric scooter and the e-bikes. Get on and ride: there is no menu, no key and nothing on the screen. It runs on PC build 1.0.2.1 in story mode and needs a launcher with VISE and its Luau scripts."
+      ],
+      "features": [
+        "Shift-E Fan-E (scooter): about 59 km/h stock (the game's own estimate), 98 km/h with the mod.",
+        "Del Perro Erode (e-bike): 61 km/h stock, 122 km/h with the mod.",
+        "Walter LomBike (rental e-bike): limited to 85 km/h, since it is a city rental after all.",
+        "Everything else on the road stays as it is. The top speeds with the mod and the Erode's stock speed were measured in the game by the author; the LomBike's 85 is the limit set in the file.",
+        "The scooter only needs two of the game's own settings: +100% top speed and a torque bonus. The bikes still stop at 61 km/h with those, so they also get a gentle push along the way they are already going, frame by frame, up to their limit.",
+        "The limits are at the top of the file in km/h (erode = 122 / 3.6, lombike = 85 / 3.6) and can be changed.",
+        "Get off, or remove the file, and the vehicle is stock again. Nothing is written to your save."
+      ],
+      "controls": [
+        "Pedal with the trigger: the bike keeps gaining speed on the flat.",
+        "Tap A to speed up twice as fast.",
+        "Steer and the push lets go, so you slow down a little in corners and the bike turns.",
+        "Braking, jumping or crashing lets go of the push too."
+      ],
+      "installation": [
+        "You need GTA 6 1.0.2.1 offline with a launcher that runs VISE and its Luau scripts.",
+        "Copy scripts/derestricted.luau from the archive into the scripts folder of your launcher.",
+        "With enable_luau_watch = true in vise.ini, it loads without restarting the game.",
+        "To remove the mod, delete the file.",
+        "Limitations",
+        "Tried on one PC only: Windows 11, Tequila 1.0.0, VISE 1.2.1, GTA 6 1.0.2.1, with a controller. The keyboard should work but has not been tried.",
+        "Downhill, a bike can go past its limit: the mod stops pushing, it does not brake.",
+        "Do not combine it with another top speed setting, such as Handling & Stance in the VISE menu: they change the same values.",
+        "Story mode only."
+      ],
+      "credits": [
+        "Derestricted is a project by Dr1mS (Apache-2.0 license)."
+      ]
+    },
+    {
+      "id": "252145",
+      "url": "https://libertycity.net/files/gta-6/252145-skindicate-your-own-tattoos-for-lucia.html",
+      "name": "Skindicate — Your Own Tattoos for Lucia and Jason: Drop a Picture in a Folder and Drag It onto the Body [VISE]",
+      "description": "Download Skindicate — Your Own Tattoos for Lucia and Jason: Drop a Picture in a Folder and Drag It onto the Body [VISE] for GTA 6. Skindicate is a GTA 6 (GTA VI) mod that puts your own tattoos on Lucia and Jason. PC build 1.0.2.1, single player, running on the VISE mod loader. Drop a picture into a folder, press T in the game and drag it onto the body. Features Any picture o...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/skindicate-your-own-tattoos-for-lucia_1798661306_751223.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/skindicate-your-own-tattoos-for-lucia_1798661306_333181.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/skindicate-your-own-tattoos-for-lucia_1798661306_823055.webp"
+      ],
+      "notes": [
+        "Skindicate is a GTA 6 (GTA VI) mod that puts your own tattoos on Lucia and Jason. PC build 1.0.2.1, single player, running on the VISE mod loader. Drop a picture into a folder, press T in the game and drag it onto the body."
+      ],
+      "features": [
+        "Any picture on a white or transparent background works: png, jpg, webp, bmp. The background is removed by itself.",
+        "Drag, resize, tilt, use layers and several tattoos at once: back, chest, arms, legs, face.",
+        "One picture for the whole body, drawn on a ready sheet from the Templates folder.",
+        "Tattoos wrap around the body and are still there after a restart.",
+        "The same menu runs in a window without the game (Skindicate.exe), so you can prepare everything beforehand.",
+        "130 tattoos inside: public domain drawings and the author's own. English and Russian interface.",
+        "The plugin wears the game's own tattoo items but shows your picture in their place, so light and skin work as they do in the game. The converter removes the background, makes the ink look like ink and writes the picture in the game's texture format.",
+        "No nudity: the figure in the menu is a smooth mannequin without details. Single player only."
+      ],
+      "controls": [
+        "T : open the menu in the game.",
+        "LMB : drag a tattoo, or turn the body beside it.",
+        "RMB : take a tattoo off, or move the view.",
+        "Wheel : tattoo size, or zoom.",
+        "F : fly and look around with the game's camera (W S A D, Q E).",
+        "Layers: what lies over what, hide, delete.",
+        "Put your pictures into Skindicate\\Any place, or drop them onto the Skindicate.exe window: the menu notices them while the game runs. For a tattoo that must land exactly where it was drawn, use the sheets from Templates and put the result into the folder of that body part."
+      ],
+      "installation": [
+        "Close the game. Install VISE 1.2.2 or newer.",
+        "Unpack the archive into your launcher's folder, where vise_core.dll is: plugins goes into the existing plugins folder, Skindicate stays next to it.",
+        "Run Skindicate\\Add to game.cmd and wait for \"Done\" (preparing the tattoos takes 1 to 4 minutes). If it asks for the game, drag its folder into the window.",
+        "Start the game and press T.",
+        "To remove: delete plugins\\my_tattoo.asi, the Skindicate folder and the mods\\textures\\my-tattoos folder.",
+        "Known limits",
+        "The author played it only on Tequila Native; other launchers with VISE should work but have not been tried.",
+        "Game build 1.0.2.1 only: on another build the plugin does not load and says so in vise.log.",
+        "Up to 40 new pictures per game session; the rest come after a restart.",
+        "A tattoo right at the seam of an arm or leg may be cut there; move it a little.",
+        "Windows may warn about an unknown publisher because the files are not signed."
+      ],
+      "credits": [
+        "Skindicate is a project by reyjendiz (MIT license). VISE parts by letilav0 (MIT); tattoo pictures are CC0 from freesvg.org and openclipart.org plus the author's own drawings."
+      ]
+    },
+    {
+      "id": "252136",
+      "url": "https://libertycity.net/files/gta-6/252136-routeguide-in-world-gps-turn-arrows-and.html",
+      "name": "RouteGuide — In-World GPS Turn Arrows and a Waypoint Beacon [ViceHook, VISE]",
+      "description": "Download RouteGuide — In-World GPS Turn Arrows and a Waypoint Beacon [ViceHook, VISE] for GTA 6. RouteGuide is a GPS mod for GTA 6 (GTA VI) Story Mode on PC: set a waypoint on the map and the game&#039;s own race chevrons appear along the outside of the next turn, while a translucent column marks your destination and narrows as you approach. The ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/routeguide-in-world-gps-turn-arrows-and_1798658761_776668.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/routeguide-in-world-gps-turn-arrows-and_1798658761_137193.webp"
+      ],
+      "notes": [
+        "RouteGuide is a GPS mod for GTA 6 (GTA VI) Story Mode on PC: set a waypoint on the map and the game's own race chevrons appear along the outside of the next turn, while a translucent column marks your destination and narrows as you approach. The game still chooses the route, and there is no extra menu or hotkey: you set, move and remove the waypoint as usual."
+      ],
+      "features": [
+        "Driving a car or riding a motorcycle, bicycle or quad: arrows for up to two turns on a visible road route plus the destination beacon; the next turn appears more clearly than the one after it. U-turns get a single rising arc.",
+        "On foot, by boat, jet ski, plane, helicopter or train: the beacon only, even with no road route to a personal pin. Passengers get no guidance.",
+        "Preview distance grows with speed: 180 m at a stop, about 402 m at 100 km/h, capped at 700 m. Individual arrows fade between 20 m and 5 m away.",
+        "The arrows and beacon follow your in-game GPS colour by default; UseMapColor=0 switches to your own colours.",
+        "With ShowDestination=1 and ClearWaypointOnArrival=1 the mod asks the game to clear your waypoint within 7 m horizontally and 3 m vertically (aircraft must land first).",
+        "In missions, visible GPS routes to fixed coordinates get guidance; people, vehicle targets, hidden routes and race courses are excluded. 13 settings in RouteGuide.ini (for example ArrowSizePercent=75, BeaconWidthPercent=60, ShowSecondTurn=0)."
+      ],
+      "installation": [
+        "You need GTA VI Story Mode 1.0.2.1 on Windows x64 (build 1794606036) and one ViceHook provider. Make a separate manual save first and close the game.",
+        "Copy RouteGuide.asi and RouteGuide.ini together into one folder. For VISE with its ViceHook bridge (including VODKA Continued with VISE), use plugins beside the runner EXE; LarpMoreBetter usually uses bin\\plugins. For standalone ViceHook on VODKA, larp or another compatible runner, enable native mods and use the active mods folder containing ViceHook.dll.",
+        "Keep your existing INI when updating. Start the game and load Story Mode.",
+        "Load error 1114 or 126? Check that the selected loader provides ViceHook and that there is only one copy of the ASI; details are in Vise.log or ViceHook.log. If arrows appear twice, disable \"Route in world\" in DriveHUD or set arrows=0 in x3gps.ini."
+      ],
+      "credits": [
+        "RouteGuide is an independent mod by banane-dev . The native interface is the ViceHook SDK with ScriptHook VI NativeDB identifiers (CC BY 4.0); the author thanks Kerosene, SixM, DriveHUD, x3GPS, Route Arrows and GPS HUD for marker, GPS layout and turn-direction research."
+      ]
+    },
+    {
+      "id": "252139",
+      "url": "https://libertycity.net/files/gta-6/252139-no-rubberbanding-fair-races-without.html",
+      "name": "NO RUBBERBANDING — Fair Races Without Rubberband Boosts for Rivals, Set Up from the Pause Menu [VISE]",
+      "description": "Download NO RUBBERBANDING — Fair Races Without Rubberband Boosts for Rivals, Set Up from the Pause Menu [VISE] for GTA 6. NO RUBBERBANDING is an ASI plugin for VISE that makes races in GTA 6 (GTA VI) on PC fair. When you lead, the game gives the cars behind you extra engine power and grip until they catch up; when you fall behind, the leaders slow down and wait. The...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-rubberbanding-fair-races-without_1798658871_774440.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-rubberbanding-fair-races-without_1798658871_296695.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-rubberbanding-fair-races-without_1798658871_403806.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-rubberbanding-fair-races-without_1798658871_223232.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/no-rubberbanding-fair-races-without_1798658871_48087.webp"
+      ],
+      "notes": [
+        "NO RUBBERBANDING is an ASI plugin for VISE that makes races in GTA 6 (GTA VI) on PC fair. When you lead, the game gives the cars behind you extra engine power and grip until they catch up; when you fall behind, the leaders slow down and wait. The mod turns that off, or down to the level you like, from its own page in the pause menu."
+      ],
+      "features": [
+        "No extra power for rivals : no more cars gaining speed from nowhere (0% by default).",
+        "The leaders really race and barely slow down to wait for you (10% by default).",
+        "A speed limit for each rival at the estimated top speed of its own car, never under 144 km/h (89 mph), on by default.",
+        "Your car is never changed, nothing happens outside races and no game file is touched.",
+        "The settings page speaks the game's 13 languages and follows the game language automatically.",
+        "With Fair Races installed, the mod leaves the speed limit to it; if another race mod changes the same function, the page tells you which setting has no effect."
+      ],
+      "controls": [
+        "Settings are in the pause menu under Start > MODS: Up/Down to choose, Left/Right to change, X to restore the default, B or Esc to go back. Changes are saved at once and count from the moment you leave the pause menu.",
+        "More options are in NoRubberbanding.ini: speed_cap, extra_power, wait_for_you, min_cap, cap_margin, the page language and menu label, plus race_log=1 to write car positions to a CSV file."
+      ],
+      "installation": [
+        "You need GTA VI for PC build 1.0.2.1 and VISE (tested with 0.9.8). Install VISE and start the game once to be sure it works.",
+        "Copy NoRubberbanding.asi and NoRubberbanding.ini to the plugins folder next to the program you use to run the game.",
+        "Start the game and open Start > MODS.",
+        "Known limits: in roughly 1 race out of 5 one rival can still pull far ahead, much faster through the corners, and the author does not know why yet. Confirmed in circuit races with 16 cars; street races have not been tested. On any other game build the plugin leaves races alone. Offline single player only."
+      ],
+      "credits": [
+        "NO RUBBERBANDING is a mod by Hotline (MIT licence). The idea and behaviour of the speed limit and of holding the script boosts come from Fair Races by Glenn McClelland (the code was written from its public documentation); VISE and its SDK are by letilav0 and contributors. Screenshots are frames from the author's video."
+      ]
+    },
+    {
+      "id": "252137",
+      "url": "https://libertycity.net/files/gta-6/252137-maze-exhausts-22-new-exhausts-in-the.html",
+      "name": "Maze Exhausts — 22 New Exhausts in the Workshop, Fitted to 147 Cars [ViceHook, VISE]",
+      "description": "Download Maze Exhausts — 22 New Exhausts in the Workshop, Fitted to 147 Cars [ViceHook, VISE] for GTA 6. Maze Exhausts is an add-on for GTA 6 (GTA VI) on PC that adds 22 new exhausts , made from scratch, to the workshop right next to the game&#039;s own. Most of them are proper pipes for proper cars: slash cuts, twins, quads, carbon and burnt titanium; a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-exhausts-22-new-exhausts-in-the_1798658800_479764.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-exhausts-22-new-exhausts-in-the_1798658800_570859.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-exhausts-22-new-exhausts-in-the_1798658800_554649.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-exhausts-22-new-exhausts-in-the_1798658800_978215.webp"
+      ],
+      "notes": [
+        "Maze Exhausts is an add-on for GTA 6 (GTA VI) on PC that adds 22 new exhausts , made from scratch, to the workshop right next to the game's own. Most of them are proper pipes for proper cars: slash cuts, twins, quads, carbon and burnt titanium; a few are a tin of beans. It belongs to the Maze Speedworks family but also works on its own, without Maze Speedworks, Maze Engines or Maze Wheels ; together they work too."
+      ],
+      "features": [
+        "22 exhausts, from Has Beans ($50) to Conflict of Interest ($75,000), on the Style page next to the game's own, each with a picture, a name and a price.",
+        "The game's exhaust materials work on them, from satin black to copper; the gold and the diamond one keep their own look.",
+        "Fitted to 147 cars one by one, side exits included.",
+        "Each one uses one of the game's three exhaust sounds and is saved with the car, like the game's own exhausts.",
+        "Prices can be changed in MazeExhausts.ini, which the mod creates on first start.",
+        "Updates: at game start the mod asks GitHub for the newest release and downloads only the changed files, each checked against its SHA-256, and only after your yes (hold A/Enter to download, B/Backspace for not now, X/Delete to skip the version). CheckAtStart=0 under [Updates] turns the check off and the mod never goes online."
+      ],
+      "installation": [
+        "You need game build 1.0.2.1 (on other builds the mod turns itself off), ViceHook 0.32.0 or newer, VISE 1.0.1 or newer (it loads the models and textures) and about 360 MB of free space. Maze Speedworks 1.4.0+ is recommended.",
+        "Close the game and copy everything from the archive's mods folder (MazeExhausts.asi, stream and textures) into the folder that contains ViceHook.dll (your launcher's mods folder, not the game folder), letting the folders merge.",
+        "Start the game, drive into a workshop and open Exhaust, then Style.",
+        "Exhausts you buy are part of the car in your save: fit the game's exhausts to those cars before removing the mod. A few cars have no exhaust page in the workshop, and Neon, Raiden, Vivanite and Stanier have no material page. Single-player only. Made with VODKA 0.9.2, ViceHook 0.35.0 and VISE 1.0.1; other setups are untested."
+      ],
+      "credits": [
+        "Maze Exhausts is a project by maze179 (MIT licence). The way to add shop items comes from Engine n' Drivetrain Swaps by Tokochev23, the way to make textures from VISE by letilav0, and ViceHook and its SDK are by Ethan Aldrich. The code, models and images were made with AI by the author."
+      ]
+    },
+    {
+      "id": "252138",
+      "url": "https://libertycity.net/files/gta-6/252138-vice-mobile-smartphone-store-with-an.html",
+      "name": "Vice Mobile — Smartphone Store with an iPhone 7 Plus, Galaxy S23 Ultra and Pixel 8 Pro and Custom Phone UIs [VISE]",
+      "description": "Download Vice Mobile — Smartphone Store with an iPhone 7 Plus, Galaxy S23 Ultra and Pixel 8 Pro and Custom Phone UIs [VISE] for GTA 6. Vice Mobile is a mod for GTA 6 (GTA VI) on PC under VISE that replaces the single stock phone with a multi-smartphone system and an isolated first-person storefront. Walk into any electronics or pawn shop in Vice City, hold R next to the headphon...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-mobile-smartphone-store-with-an_1798658838_629081.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-mobile-smartphone-store-with-an_1798658838_125732.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-mobile-smartphone-store-with-an_1798658838_109117.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-mobile-smartphone-store-with-an_1798658838_845295.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-mobile-smartphone-store-with-an_1798658838_214108.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-mobile-smartphone-store-with-an_1798658838_659246.webp"
+      ],
+      "notes": [
+        "Vice Mobile is a mod for GTA 6 (GTA VI) on PC under VISE that replaces the single stock phone with a multi-smartphone system and an isolated first-person storefront. Walk into any electronics or pawn shop in Vice City, hold R next to the headphones display, inspect phones from every angle in 3D, buy them with in-game money and switch between them instantly, with no restart."
+      ],
+      "features": [
+        "Three smartphones with their own 3D geometry and 2K PBR textures: the Apple iPhone 7 Plus (Silver, free, default) with iOS-style app labels, the Samsung Galaxy S23 Ultra (Burgundy, $1,199) with a One UI 7 dock (live weather, bank and cash balance, health, armor and pulse ring) and 87 themed textures, and the Google Pixel 8 Pro (Obsidian, $999) with Material You widgets.",
+        "iPhone 18 Pro and Galaxy Z Flip slots are already listed in the store as SOON.",
+        "The storefront opens only by holding its own R prompt and does not interfere with the vanilla F headphones menu; the player is isolated while browsing and position, visibility and collision are restored on exit.",
+        "A side panel with colour swatches, ACTIVE / OWNED / SOON badges, device specs and your wallet and bank balance.",
+        "Pink store icons on the minimap and pause map at all 6 shops: Electric Boulevard, Cell Phone Zone, Easy Electronics, Gadget Jim's Electronics, Vice City Pawn and Pawn Stash; Shift + I pins an extra storefront spot.",
+        "The interface follows the game language automatically: English, French, German, Italian, Spanish, Portuguese, Polish, Russian, Ukrainian, Korean, Japanese and Chinese. Purchases and the equipped phone persist via vise.storage."
+      ],
+      "controls": [
+        "Open the store: hold R inside a shop; switch model: W / S or the D-pad; rotate: mouse or LB / RB ; auto-spin: T .",
+        "Buy or equip: Enter or A ; exit: Esc or B ."
+      ],
+      "installation": [
+        "You need game build 1.0.2.1 and VISE 1.2.1 or newer with Luau scripting enabled and vise-textures.asi installed.",
+        "Close the game and copy the scripts and mods folders from the archive into your GTA VI / VISE root folder (for example D:\\vodka-continued-win64\\), merging folders.",
+        "Start the game and visit any electronics or pawn shop, marked with the pink smartphone icon on the map.",
+        "Known issue: after the very first installation the game may fail to load the phone textures and the phones look plain white; restart the game once and they load properly.",
+        "New in 1.0.1",
+        "A hotfix for a double or glitched phone in the hand: 1.0.0 was missing two stripped, screen-only models of the stock phone and its case (mods\\stream\\vice_mobile\\prop_am_smartphone_01a.zft and prop_am_smartphone_01a_case_01a.zft), so the game's bulky stock phone body stayed visible and clipped through the custom phone in your hand. With 1.0.1 this is fixed; if you have another phone chassis mod installed, make sure it does not overwrite those two files. The shop script also recognises the phone in the player's hand more reliably. To update, copy the scripts and mods folders over the old ones."
+      ],
+      "credits": [
+        "Vice Mobile is a mod by Ziggra4 (ziggra4-ops): storefront, textures, UI docks and localization. The bundled glyph atlas helper is ober_glyphs.luau. Brand names and logos belong to their respective owners."
+      ]
+    },
+    {
+      "id": "252135",
+      "url": "https://libertycity.net/files/gta-6/252135-saddlegear-motorcycle-stash-bags-outfit.html",
+      "name": "SaddleGear — Motorcycle Stash Bags, Outfit Changes at Your Bike and Stash Value on the Map [ViceHook, VISE]",
+      "description": "Download SaddleGear — Motorcycle Stash Bags, Outfit Changes at Your Bike and Stash Value on the Map [ViceHook, VISE] for GTA 6. SaddleGear is an ASI plugin for GTA 6 (GTA VI) Story Mode on PC that lets you stash cash and loot bags on your motorcycle. A bike starts with two bag slots, and StashSize can raise that to 4, 6, 8 or 10. Walk up to the tail of a parked bike to lo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/saddlegear-motorcycle-stash-bags-outfit_1798658741_728126.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/saddlegear-motorcycle-stash-bags-outfit_1798658741_159789.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/saddlegear-motorcycle-stash-bags-outfit_1798658741_933401.webp"
+      ],
+      "notes": [
+        "SaddleGear is an ASI plugin for GTA 6 (GTA VI) Story Mode on PC that lets you stash cash and loot bags on your motorcycle. A bike starts with two bag slots, and StashSize can raise that to 4, 6, 8 or 10. Walk up to the tail of a parked bike to load or collect a bag. On a bike registered to Jason or Lucia you can also change outfits with the original loadout wheel and check the value of your haul on the pause map."
+      ],
+      "features": [
+        "Up to two filled bags appear beside the rear seat, even with ten slots, and shift back for a passenger.",
+        "Automatic packing moves whole items from lighter bags into fuller ones on the same bike and checks each result twice; a verified empty bag frees its slot.",
+        "On the map and in the Scooter Bros app a bag icon replaces the rider's initial on a registered bike's marker; the pause map shows a Max stash value row with the best listed cash offer for everything on the bike.",
+        "An Items page in the LB wheel at a registered bike: cycle saved outfits, with separate slots for hats, masks and glasses.",
+        "Unregistered bikes keep bags only in the current world; up to four loaded bikes are held for the session.",
+        "19 model fit profiles plus a generic position for other motorcycles; bicycles, stand-up scooters and wheelchairs are excluded. 18 languages."
+      ],
+      "controls": [
+        "Store a bag: carry it to the tail and press X at the stash prompt.",
+        "Inspect or take a bag: open the list with X , select a bag, A to take it, B to go back.",
+        "Outfits: at a registered bike hold LB and press RB for Items, select the hanger and cycle with LT / RT ."
+      ],
+      "installation": [
+        "You need GTA VI Story Mode 1.0.2.1 on Windows x64 (build 1794606036) and one ViceHook provider. Make a separate manual save first and close the game.",
+        "Copy SaddleGear.asi, SaddleGear.ini and the Localization\\SaddleGear folder together into one folder. For VISE with its ViceHook bridge (including VODKA Continued with VISE), use plugins beside the runner EXE; LarpMoreBetter usually uses bin\\plugins. For standalone ViceHook on VODKA, larp or another compatible runner, enable native mods and use the active mods folder containing ViceHook.dll.",
+        "Keep your existing INI when updating. Start the game and load Story Mode.",
+        "Load error 1114 or 126? Check that the selected loader provides ViceHook and that there is only one copy of the ASI; details are in Vise.log or ViceHook.log. Empty and disable other motorcycle storage mods first, including BikeStash . Back up SaddleGear.bags with your saves and empty your bikes before reducing slots or uninstalling."
+      ],
+      "credits": [
+        "SaddleGear is an independent mod by banane-dev , adapted from BikeStash 0.14.0 by matstar862. It uses the ViceHook interface, MinHook and the shared AutoStash packing logic; licences are in NOTICES.txt and BIKESTASH-LICENSES.txt."
+      ]
+    },
+    {
+      "id": "252133",
+      "url": "https://libertycity.net/files/gta-6/252133-pickpocket-sneak-up-behind-pedestrians.html",
+      "name": "Pickpocket — Sneak Up Behind Pedestrians and Steal Their Cash [VISE, PengVIn]",
+      "description": "Download Pickpocket — Sneak Up Behind Pedestrians and Steal Their Cash [VISE, PengVIn] for GTA 6. Pickpocket is a single-player mod for GTA 6 (GTA VI) on PC that adds pickpocketing: get within arm&#039;s reach behind someone and hold the PICKPOCKET prompt, and your hand really goes for the pocket. From the front or the side there is no prompt. The...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pickpocket-sneak-up-behind-pedestrians_1798658691_284618.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pickpocket-sneak-up-behind-pedestrians_1798658691_649680.webp"
+      ],
+      "notes": [
+        "Pickpocket is a single-player mod for GTA 6 (GTA VI) on PC that adds pickpocketing: get within arm's reach behind someone and hold the PICKPOCKET prompt, and your hand really goes for the pocket. From the front or the side there is no prompt. The mod runs on VISE scripts; the main version is for Linux with PengVIn, and there is an experimental scripts-only version for Windows."
+      ],
+      "features": [
+        "It works about seven times out of ten. If it fails, the victim turns around, then runs or fights.",
+        "People who see you react even if you succeed, and an officer who sees you means a wanted star.",
+        "A victim may notice later that the money is gone.",
+        "Each person can only be robbed once.",
+        "In the Windows version the stolen cash drops at your feet as the game's own banknotes for you to pick up; in the PengVIn version it is added by the native module. The script no longer adds cash directly when the native module does not answer.",
+        "Settings are at the top of pickpocket.luau: CHANCE is the success rate, DOS is how far behind the victim you must be."
+      ],
+      "installation": [
+        "You need game version 1.0.2.1 (other versions are not supported) and VISE. The author developed the mod with a lightly modified VISE 0.9.5; it has not been tested with the standard version yet.",
+        "Windows: extract the \"Windows (VISE scripts)\" archive into the folder that already holds VISE's scripts folder and let the folders merge. The author has not tested this version yet.",
+        "Linux: extract the pickpocket folder from the \"Linux (PengVIn)\" archive into PengVIn's mods folder (usually ~/.local/share/PengVIn/mods), turn on VISE and Pickpocket in PengVIn and restart the game.",
+        "Names and comments in the code are in French."
+      ],
+      "credits": [
+        "Pickpocket is a project by CluckinDev (GPL-3.0-or-later). How to call the game's cash transaction comes from ViceHook (MIT), the mod interface from PengVIn and the script engine is VISE by letilav0."
+      ]
+    },
+    {
+      "id": "252132",
+      "url": "https://libertycity.net/files/gta-6/252132-animations-sit-lie-down-dance-or-work.html",
+      "name": "Animations — Sit, Lie Down, Dance or Work Out Anywhere from a Pose List [VISE, PengVIn]",
+      "description": "Download Animations — Sit, Lie Down, Dance or Work Out Anywhere from a Pose List [VISE, PengVIn] for GTA 6. Animations is a single-player mod for GTA 6 (GTA VI) on PC: your character can sit, lie down, dance or work out anywhere by picking a pose from the game&#039;s own list menu. Each pose plays with the game&#039;s own way in and out. The mod is made of VISE ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/animations-sit-lie-down-dance-or-work_1798658674_138302.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/animations-sit-lie-down-dance-or-work_1798658674_354248.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/animations-sit-lie-down-dance-or-work_1798658674_49902.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/animations-sit-lie-down-dance-or-work_1798658674_408876.webp"
+      ],
+      "notes": [
+        "Animations is a single-player mod for GTA 6 (GTA VI) on PC: your character can sit, lie down, dance or work out anywhere by picking a pose from the game's own list menu. Each pose plays with the game's own way in and out. The mod is made of VISE scripts; the main version is for Linux with PengVIn, and the Windows version is experimental."
+      ],
+      "features": [
+        "Sit , Lie down , Dance , Workout and Activities categories, plus Together for poses with someone else and Nearby spot to use a place close to you.",
+        "Some poses only exist for one of the two characters: the list shows only those your character can do.",
+        "The list no longer opens over the phone, a shop, the pause menu or a ladder.",
+        "Keyboard keys are set in the small animations_keys.luau file; the pose list is the CATEGORIES table at the top of animations.luau."
+      ],
+      "controls": [
+        "Open the list: on a PlayStation controller hold Circle and press D-pad left , on Xbox hold B and press D-pad left , on keyboard hold Ctrl and press Left arrow .",
+        "Pick a category, then a pose; move to stand up.",
+        "The back button goes back one level, then closes the list."
+      ],
+      "installation": [
+        "You need game version 1.0.2.1 (other versions are not supported) and VISE. The author developed the mod with a lightly modified VISE 0.9.5; it has not been tested with the standard version yet.",
+        "Windows: extract the \"Windows (VISE scripts)\" archive into the folder that already holds VISE's scripts folder and let the folders merge. The author has not tested this version in the game yet.",
+        "Linux: extract the animations folder from the \"Linux (PengVIn)\" archive into PengVIn's mods folder (usually ~/.local/share/PengVIn/mods), turn on VISE and Animations in PengVIn and restart the game.",
+        "Keep a copy of animations_keys.luau when you update if you changed the keys. Names and comments in the code are in French."
+      ],
+      "credits": [
+        "Animations is a project by CluckinDev (GPL-3.0-or-later). Scenario codes and names come from Kerosene (MIT), the names of the two-person clips from ViceHook (MIT), the mod interface from PengVIn and the script engine is VISE by letilav0."
+      ]
+    },
+    {
+      "id": "252134",
+      "url": "https://libertycity.net/files/gta-6/252134-tradein-sell-your-weapons-at-gun-shops.html",
+      "name": "TradeIn — Sell Your Weapons at Gun Shops with Daily Shop Bonuses and Limits [ViceHook, VISE]",
+      "description": "Download TradeIn — Sell Your Weapons at Gun Shops with Daily Shop Bonuses and Limits [ViceHook, VISE] for GTA 6. TradeIn is an ASI plugin for GTA 6 (GTA VI) Story Mode on PC that lets you sell the weapons you carry at gun shops and at the weapon counters of supported pawn shops. You see the value right in the weapon wheel and the shop bonuses on the map, an...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tradein-sell-your-weapons-at-gun-shops_1798658713_897653.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tradein-sell-your-weapons-at-gun-shops_1798658713_157005.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/tradein-sell-your-weapons-at-gun-shops_1798658713_936024.webp"
+      ],
+      "notes": [
+        "TradeIn is an ASI plugin for GTA 6 (GTA VI) Story Mode on PC that lets you sell the weapons you carry at gun shops and at the weapon counters of supported pawn shops. You see the value right in the weapon wheel and the shop bonuses on the map, and the clerk's usual buying and customization options stay available."
+      ],
+      "features": [
+        "Offers start at 35% of the model's price basis; fitted parts and the active finish add separate premiums, amounts round to the nearest $5 and the offer is capped at 85% of the basis. Default examples: Survival Knife $110, Klose K17 $340.",
+        "Shop bonuses rotate daily: each branch picks one of 12 categories and pays an extra 15–50%.",
+        "Shop limits : each branch buys two weapons per rolling 24 in-game hours, shared by Jason and Lucia; a clock on the map and a remaining-time hint show when a shop is full.",
+        "Only carried, droppable weapons of the current character can be sold; mission items, ammunition and stacks of explosives are excluded. Legendary variants are protected by default (enable SellLegendaryWeapons=1, 3× multiplier).",
+        "The whole payout must fit within the $20,000 cash limit.",
+        "18 languages and 18 settings in TradeIn.ini (for example, SalesPerShop=4 and WindowHours=12 for four sales per 12 hours)."
+      ],
+      "controls": [
+        "Close the weapon wheel and any purchase menu, focus on the clerk and choose Sell weapons : on a controller hold LT and press X , on keyboard press X or V .",
+        "Select an offer with the D-pad or left stick up/down (↑ ↓ keys), sell with a single A or Enter , go back with B , Esc or Backspace."
+      ],
+      "installation": [
+        "You need GTA VI Story Mode 1.0.2.1 on Windows x64 (build 1794606036) and one ViceHook provider. Make a separate manual save first and close the game.",
+        "Copy TradeIn.asi, TradeIn.ini and the Localization\\TradeIn folder together into one folder. For VISE with its ViceHook bridge (including VODKA Continued with VISE), use plugins beside the runner EXE; LarpMoreBetter usually uses bin\\plugins. For standalone ViceHook on VODKA, larp or another compatible runner, enable native mods and use the active mods folder containing ViceHook.dll.",
+        "Keep your existing INI when updating. Start the game and load Story Mode.",
+        "Load error 1114 or 126? Check that the selected loader provides ViceHook and that there is only one copy of the ASI; details are in Vise.log or ViceHook.log. A single press confirms a sale, and removing the mod leaves completed sales in your save. Keep the %LOCALAPPDATA%\\TradeIn folder with the sales history."
+      ],
+      "credits": [
+        "TradeIn is an independent mod by banane-dev . Thanks to ViceHook, Kerosene and ScriptHook VI; third-party notices are in NOTICES.txt."
+      ]
+    },
+    {
+      "id": "252128",
+      "url": "https://libertycity.net/files/gta-6/252128-airpods-pro-apple-earbuds-in-place-of.html",
+      "name": "AirPods Pro — Apple Earbuds in Place of Jason and Lucia's In-Game Earbuds [VODKA, VISE]",
+      "description": "Download AirPods Pro — Apple Earbuds in Place of Jason and Lucia's In-Game Earbuds [VODKA, VISE] for GTA 6. AirPods Pro is a clothing mod for the PC build of GTA 6 (GTA VI) that replaces the game&#039;s in-ear earbuds with Apple AirPods Pro for both Jason and Lucia. Nothing new is added to the stores: you buy or put on the same earbuds as before, and the ch...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/airpods-pro-apple-earbuds-in-place-of_1798658140_856239.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/airpods-pro-apple-earbuds-in-place-of_1798658140_858464.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/airpods-pro-apple-earbuds-in-place-of_1798658140_170811.webp"
+      ],
+      "notes": [
+        "AirPods Pro is a clothing mod for the PC build of GTA 6 (GTA VI) that replaces the game's in-ear earbuds with Apple AirPods Pro for both Jason and Lucia. Nothing new is added to the stores: you buy or put on the same earbuds as before, and the characters wear the AirPods Pro model in their place. It loads through the mods\\stream folder of VODKA Continued with VISE. It is the companion to the author's AirPods Max , which replaces the over-ear headphones."
+      ],
+      "features": [
+        "Replaces the in-game in-ear earbuds for Jason and for Lucia.",
+        "Separate fitted versions for the male and the female character, each with high and low detail levels, so the earbuds keep their shape up close and far away.",
+        "A model of its own, not a retexture: the author simplified, recoloured and reshaped it to fit the characters' ears and converted it to the game's format."
+      ],
+      "requirements": [
+        "The PC build of the game running through VODKA Continued.",
+        "VISE . The author tested the mod with VISE 0.9.7 on game build 1.0.2.1."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the mods folder from the archive into your VODKA Continued folder (the files end up in mods\\stream\\airpods-pro).",
+        "Start the game and put the earbuds on.",
+        "To uninstall, delete the mods\\stream\\airpods-pro folder.",
+        "The screenshots show Jason with the original earbuds and with AirPods Pro, and Jason and Lucia wearing AirPods Pro on the beach."
+      ],
+      "credits": [
+        "AirPods Pro is a mod by VERSACHIinc . It is based on the 3D model \"Airpods Pro\" by My Engineering Ltd., licensed under CC BY 4.0; changes: simplified, recoloured, reshaped to fit the characters' ears and converted to the game's format. AirPods Pro is a trademark of Apple Inc."
+      ]
+    },
+    {
+      "id": "252130",
+      "url": "https://libertycity.net/files/gta-6/252130-slopcast-your-own-radio-stations-from.html",
+      "name": "Slopcast — Your Own Radio Stations from Your Music in the In-Car Radio Menu (Row or Wheel) [VODKA]",
+      "description": "Download Slopcast — Your Own Radio Stations from Your Music in the In-Car Radio Menu (Row or Wheel) [VODKA] for GTA 6. Slopcast is a GTA 6 (GTA VI) mod that adds your own radio stations to the in-car station menu. Songs play through the game&#039;s own audio engine, and the menu shows each station&#039;s logo and name plus the title and artist of the current song. It runs ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/slopcast-your-own-radio-stations-from_1798658215_160164.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/slopcast-your-own-radio-stations-from_1798658215_856103.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/slopcast-your-own-radio-stations-from_1798658215_891575.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/slopcast-your-own-radio-stations-from_1798658215_555088.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/slopcast-your-own-radio-stations-from_1798658215_612992.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/slopcast-your-own-radio-stations-from_1798658215_48918.webp"
+      ],
+      "notes": [
+        "Slopcast is a GTA 6 (GTA VI) mod that adds your own radio stations to the in-car station menu. Songs play through the game's own audio engine, and the menu shows each station's logo and name plus the title and artist of the current song. It runs on the PC build through VODKA (a LARP folder works too): one DLL in the mods folder, plus Slopcast Studio, an app that installs the mod and builds stations from your own music."
+      ],
+      "features": [
+        "Your stations sit in the same menu as the game's: logo, station name, and the title and artist of the song that is playing.",
+        "Two menu styles: the game's own row of stations, or a wheel with every station in a ring. Shift+F11 switches between them; on the wheel, point with the right stick or the mouse, step with LB and RB, and scroll to change pages.",
+        "A station acts like the game's own: it is heard from the car that plays it, it is on air all the time (tune away and come back, and the song has moved on), its loudness matches the game's stations and follows the Media volume slider, and it pauses when the game pauses.",
+        "During a phone call the music dips under it and comes back; step out of the car and it sounds muffled, like a car radio from outside. It also plays on a radio at home, muffled behind a closed door.",
+        "Since 1.5.0 the game makes a new station for each of yours instead of taking over its hidden stations: far fewer dips in the music, and the game's hidden stations are left alone.",
+        "The mod finds every address it needs in the game exe by signature, so it is not tied to one exact build. The game exe is only read, and no VODKA file is changed.",
+        "Works with ViceHook and VISE (since 1.3.0, whichever loads first). One exception since 1.5.0: a VISE script cannot add a radio station of its own while Slopcast has stations in the game.",
+        "Slopcast Studio: a station is a name, a picture (PNG, JPG or WebP of any size, cropped to a 256 x 256 square) and your songs in MP3, M4A, OGG, FLAC or WAV. Studio reads title and artist from the tags, levels the loudness and saves the station into mods\\slopcast\\radio\\. You can turn a station off without deleting it."
+      ],
+      "controls": [
+        "Hold Left arrow in a car for the station menu.",
+        "F11 hides your stations and brings them back.",
+        "Shift+F11 opens a small window to pick the row or the wheel.",
+        "A message at the top left says when your stations are on, or why they cannot be shown."
+      ],
+      "installation": [
+        "You need Windows 10 or 11 and the PC game running through VODKA.",
+        "Run Slopcast-Studio-Setup-1.5.2.exe from the archive. No admin rights are needed. The setup is not signed yet, so Windows may say \"Windows protected your PC\": choose More info, then Run anyway.",
+        "Open Slopcast Studio. The first time it opens on the Game mod page, finds VODKA's mods folder and your game exe and checks that the mod can run on it. With the game closed, click Install.",
+        "Make a station: a name, a picture and some of your songs. Start the game, get in a car and hold Left arrow. The game reads stations when it starts, so restart it after saving a station.",
+        "Without Studio, install from slopcast-setup-v1.5.2.zip: keep slopcast.dll beside slopcast-setup.exe and run slopcast-setup install from the command line (check, verify and remove are there too). Station packs then go in mods\\slopcast\\radio\\, one folder per station. Remove on the Game mod page takes the mod out and keeps your stations. Studio checks for updates when it opens and verifies the new setup's signature before running it. Report a problem in Studio sends a report to the author (the log, versions, names of your mods and stations, no music or pictures) or saves it as a file, as you choose, and you can read it before sending. No music ships with the mod: use only recordings you have the rights to."
+      ],
+      "credits": [
+        "Slopcast is a project by isidrosantiago , licensed under GPL-3.0-or-later."
+      ]
+    },
+    {
+      "id": "252131",
+      "url": "https://libertycity.net/files/gta-6/252131-steadyscope-smooth-mouse-aiming-through.html",
+      "name": "Steadyscope — Smooth Mouse Aiming Through Sniper Scopes and Optics [VODKA]",
+      "description": "Download Steadyscope — Smooth Mouse Aiming Through Sniper Scopes and Optics [VODKA] for GTA 6. Steadyscope gives you smooth mouse aiming through sniper scopes and optics in GTA 6 (GTA VI) on the PC build with VODKA. On VODKA the mouse turns the view just as fast in a scope as without one, so in a strong scope every small move of the mouse ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/steadyscope-smooth-mouse-aiming-through_1798658238_218641.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/steadyscope-smooth-mouse-aiming-through_1798658238_858842.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/steadyscope-smooth-mouse-aiming-through_1798658238_647769.webp"
+      ],
+      "notes": [
+        "Steadyscope gives you smooth mouse aiming through sniper scopes and optics in GTA 6 (GTA VI) on the PC build with VODKA. On VODKA the mouse turns the view just as fast in a scope as without one, so in a strong scope every small move of the mouse makes the picture jump. Steadyscope slows the mouse to match the scope's zoom and smooths it."
+      ],
+      "features": [
+        "The picture moves about as fast in a scope as it does unzoomed.",
+        "Each step of the mouse is spread over a few frames, so no movement is lost.",
+        "Works with frame generation on or off: the smoothing follows the real frame rate.",
+        "Normal aiming and controllers are not changed (the author has not tested it in game with a controller).",
+        "F12 turns it on and off while you play, with a short message on screen, so you can compare.",
+        "Settings live in mods\\steadyscope\\steadyscope.ini (created on first start); saved changes apply within a second, even while you play."
+      ],
+      "configuration": [
+        "enabled = 1: 0 starts with the mod off.",
+        "toggle_key = F12: the on/off key, F1 to F24 or none (VODKA uses F5 to F11).",
+        "scope_speed = 1.0: mouse speed in scopes; 0.7 is slower, 1.5 faster, and from about 2 it gets choppier.",
+        "smoothing_ms = 25: the least smoothing; higher is smoother but a little later, 0 is none.",
+        "normal_fov = 0: the unzoomed field of view in degrees; 0 measures it.",
+        "The author tested at 400 DPI on VODKA's default sensitivity, but recommends keeping your own DPI and sensitivity: the mod matches your scopes to how your normal aiming feels. If only scopes feel off, change scope_speed and smoothing_ms; if normal aiming feels off too, change VODKA's sensitivity first.",
+        "Requirements and limits",
+        "GTA VI 1.0.2.1. On any other version the mod stays off.",
+        "VODKA with NativeAim = 1 in bindings.ini (the default). Tested on VODKA 0.9.0.",
+        "Frame Warp off in VODKA (the default); the mod was not tested with it.",
+        "Hold the right mouse button to aim. With toggle aim or another aim key, strong scopes work but low-zoom optics are not slowed.",
+        "Single player only."
+      ],
+      "installation": [
+        "Unzip the archive and close the game.",
+        "Copy steadyscope.dll into VODKA's mods folder, usually %LOCALAPPDATA%\\VODKA\\mods.",
+        "Start the game and aim through a scope.",
+        "To update, close the game and replace the DLL; your settings stay. To remove it, delete steadyscope.dll and the steadyscope folder from mods. If something is wrong, check mods\\steadyscope\\steadyscope.log: \"on: scoped mouse look is scaled\" means it works; \"no game of version 1.0.2.1 found\" means another game version; \"VODKA's mouse aiming is off\" means you need NativeAim = 1 and a game restart. The DLL is not signed and changes the running game's mouse code, so an antivirus may warn about it; in 1.0.1 the author added publisher and version details to the DLL after Microsoft Defender flagged 1.0.0 as a false positive."
+      ],
+      "credits": [
+        "Steadyscope is a project by isidrosantiago , licensed under GPL-3.0-or-later."
+      ]
+    },
+    {
+      "id": "252129",
+      "url": "https://libertycity.net/files/gta-6/252129-autostash-automatically-packs-trunk.html",
+      "name": "AutoStash — Automatically Packs Trunk Loot into Fewer Stash Bags [ViceHook, VISE]",
+      "description": "Download AutoStash — Automatically Packs Trunk Loot into Fewer Stash Bags [ViceHook, VISE] for GTA 6. AutoStash is a plugin for GTA 6 (GTA VI) on PC that automatically packs compatible loot in a trunk into fewer stash bags. Two half-full bags of marked bills can become one full bag. It checks the quantity of each item type after every move, loot ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/autostash-automatically-packs-trunk_1798658176_804507.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/autostash-automatically-packs-trunk_1798658176_604944.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/autostash-automatically-packs-trunk_1798658176_721699.webp"
+      ],
+      "notes": [
+        "AutoStash is a plugin for GTA 6 (GTA VI) on PC that automatically packs compatible loot in a trunk into fewer stash bags. Two half-full bags of marked bills can become one full bag. It checks the quantity of each item type after every move, loot stays in its original vehicle, and carried bags, weapons, clothing and your wallet stay untouched. It runs on ViceHook (standalone or through VISE), Story Mode only."
+      ],
+      "features": [
+        "Within one trunk : every registered vehicle is checked on its own, including those already in storage. It can also check a vehicle's separate inventory while you are in the driver's seat if the game exposes a trunk. Unidentified compartments are skipped.",
+        "Bills and other goods : exact fits come first, then items move from lighter bags into fuller ones. Different goods can share a bag, and each type of marked bill keeps its own identity. The mod never sells loot, credits cash or edits save files directly.",
+        "Capacity is set by the game: vehicle capacity, item sizes and stack limits. There is no fixed bag count per trunk, mixed sizes can leave gaps, and the game decides whether empty bags disappear.",
+        "Pauses : loading, character switches, cutscenes, death and separate mission inventories suspend packing. AutoStash rechecks both bags before a move and waits for two matching inventory readings afterwards.",
+        "The stop warning comes in 18 languages. There is no hotkey or menu: packing is automatic.",
+        "How to use it",
+        "Stow at least two partly filled bags with compatible loot in one trunk (the game's Stow Stash Bag prompt), give it a few seconds after the last change, then reopen the trunk and compare the totals for each item. Large loads take longer because the game processes one transfer at a time. Packing may start as soon as a save loads."
+      ],
+      "installation": [
+        "Make a separate manual save, close the game and extract the archive.",
+        "Copy AutoStash.asi, AutoStash.ini and the Localization\\AutoStash folder together into one folder.",
+        "VISE with its ViceHook bridge (including VODKA Continued with VISE): the plugins folder beside the runner EXE; LarpMoreBetter usually uses bin\\plugins. Standalone ViceHook : enable native mods and use the active mods folder containing ViceHook.dll.",
+        "Start the game and load Story Mode.",
+        "You need GTA 6 1.0.2.1 for Windows x64 (build 1794606036) and only one ViceHook provider. Load error 1114 or 126? Check that the loader provides ViceHook and that there is only one copy of the ASI, then look at Vise.log or ViceHook.log. If packing stops with a warning, check your bags and the log before saving: there is no automatic rollback. Language= in AutoStash.ini sets the warning language (Auto by default). To uninstall, remove only AutoStash.asi, AutoStash.ini and Localization\\AutoStash; saved changes remain.",
+        "What's new in 1.0.1",
+        "Fixes a startup path that could trigger Windows error 1114 when the loader opened AutoStash before ViceHook.",
+        "Trunk packing now finds your INI and translations next to the installed ASI.",
+        "The ASI declares its ViceHook dependency so loaders can identify it before startup."
+      ],
+      "credits": [
+        "AutoStash is an independent mod by banane-dev . The author thanks ViceHook, Merge Da Bags, Smart Trunk, Stash Bag and Kerosene; their MIT licenses are included in NOTICES.txt."
+      ]
+    },
+    {
       "id": "252124",
       "url": "https://libertycity.net/files/gta-6/252124-vice-coast-living-real-estate-with-your.html",
       "name": "Vice Coast Living — Real Estate with Your Own Apartments, Garages, a Floor Plan Editor and Tenants",
