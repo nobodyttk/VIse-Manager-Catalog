@@ -1,6 +1,339 @@
 {
   "rows": [
     {
+      "id": "252124",
+      "url": "https://libertycity.net/files/gta-6/252124-vice-coast-living-real-estate-with-your.html",
+      "name": "Vice Coast Living — Real Estate with Your Own Apartments, Garages, a Floor Plan Editor and Tenants",
+      "description": "Download Vice Coast Living — Real Estate with Your Own Apartments, Garages, a Floor Plan Editor and Tenants for GTA 6. Vice Coast Living (VCL) is a free, open-source real estate mod for the story mode of GTA 6 (GTA VI) on PC. Draw an apartment on your PC without starting the game, walk through it in 3D, then open its door in Vice City: buy it, park your car under...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-coast-living-real-estate-with-your_1798654161_82267.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-coast-living-real-estate-with-your_1798654161_591707.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-coast-living-real-estate-with-your_1798654161_858765.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-coast-living-real-estate-with-your_1798654161_267368.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-coast-living-real-estate-with-your_1798654161_296170.webp"
+      ],
+      "notes": [
+        "Vice Coast Living (VCL) is a free, open-source real estate mod for the story mode of GTA 6 (GTA VI) on PC. Draw an apartment on your PC without starting the game, walk through it in 3D, then open its door in Vice City: buy it, park your car under it, furnish it, rent it out, and pick up the wrench when the tap starts to drip. It runs on VISE 0.9.7 or later (1.0 or later for the garages), was made on game build 1.0.2.1 and was played with VISE 1.2.0."
+      ],
+      "features": [
+        "Homes. 12 homes sold with their furniture, from $95,000 to $1,900,000, plus Capri Villa and Leaf Links Coastal Villa, an open-air house with several floors, a garden and a garage. Create your own at a supported doorway in the city or on open ground, from 3 x 3 m to 25 x 25 m, up to 24 homes at doors.",
+        "Garages. A parking or a private garage for each furnished home, lifts and lobbies, about 145 cars at most in one story. Cars keep their plate, paint, rims, parts, dirt, fuel and damage, and you can repair, paint, change rims and wash them by hand.",
+        "Money. Purchases, rents and works go through BuckMe, the game's own bank app. A sale returns about 80% of the price, and a home above $2,000,000 is paid in parts.",
+        "Furniture. 6,975 of the game's own objects by name and size: place, turn, copy, undo, ready-made sets and saved layouts.",
+        "Daily life. Sit, lie down, watch TV, use the lamps, light switches, blinds and fridge.",
+        "Rentals. 11 kinds of tenant with a job, an income and a reputation, requests, negotiation, late payments, conflicts and the end of a lease, with four difficulty levels.",
+        "Upkeep. 39 kinds of trouble: repaint a wall with a roller, tighten a tap, unblock a sink, change a bulb, yourself or through a pricier contractor.",
+        "VCL Studio. A browser-based apartment editor: plan, 3D and walk-through (WASD), 18 ready-made plans, Auto Design by size, style and budget (local rules, no online service or AI), a check for blocked ways, and homes shared as .vcl files."
+      ],
+      "controls": [
+        "M opens the app on the tablet, O the side menu and furniture.",
+        "E to go in or out and use things; G for the second choice (channel, colour, inner door lock).",
+        "Backspace to go back or stop a job, Ctrl+Z to undo in Edit mode and in the Studio.",
+        "The mod is made for keyboard and mouse; a gamepad is not supported yet."
+      ],
+      "installation": [
+        "Copy your story saves somewhere safe, as VCL writes to them. Install VISE and close the game.",
+        "Extract the archive and drop your game folder (the one that holds VISE's scripts folder) onto install\\Install-VCL.cmd .",
+        "Start the game, load a save, wait for your character and press M.",
+        "Open the Studio with studio\\Start-VCL-Studio.cmd; the link between the Studio and the game and the trial mode with a pretend $5,000,000 balance need Python 3.8 or later. Roll back with install\\Restore-VCL.cmd, check with Check-VCL.cmd, remove with Uninstall-VCL.cmd. Sell your homes before uninstalling: a save made without VCL can lose them.",
+        "Known issues",
+        "An endless black screen at loading was reported with VISE 1.2.1: go back to VISE 1.2.0.",
+        "Only one home at a door stands in the world at a time, and all homes share the room in your save (about 900 to 1,500 pieces of furniture).",
+        "Most of the 240 street addresses were found by computation and never visited, so a door can be missing.",
+        "Villa pools are ornamental, apartments have one level and the interface is English only. Everything was tested by one person on Windows 11."
+      ],
+      "credits": [
+        "Vice Coast Living is a project by is2baad (GPL-3.0-or-later). It uses VISE (letilav0, MIT) and three.js (MIT); object data comes from RAGE Tools and place names from GTADB."
+      ]
+    },
+    {
+      "id": "252120",
+      "url": "https://libertycity.net/files/gta-6/252120-game-device-a-playable-game-boy-color.html",
+      "name": "Game DeVIce — a Playable Game Boy Color in Your Character's Hands with a Link Cable [PengVIn, Linux]",
+      "description": "Download Game DeVIce — a Playable Game Boy Color in Your Character's Hands with a Link Cable [PengVIn, Linux] for GTA 6. Game DeVIce is a native GTA 6 (GTA VI) mod for PengVIn on Linux: your character takes out a Game Boy Color and you play your own cartridges on it right in the game. It is based on the Digamma emulator, with the Game Boy Color 3D model by Wikiti. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/game-device-a-playable-game-boy-color_1798654043_858173.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/game-device-a-playable-game-boy-color_1798654043_787413.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/game-device-a-playable-game-boy-color_1798654043_166890.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/game-device-a-playable-game-boy-color_1798654043_243336.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/game-device-a-playable-game-boy-color_1798654043_232845.webp"
+      ],
+      "notes": [
+        "Game DeVIce is a native GTA 6 (GTA VI) mod for PengVIn on Linux: your character takes out a Game Boy Color and you play your own cartridges on it right in the game. It is based on the Digamma emulator, with the Game Boy Color 3D model by Wikiti. It is not for LarpCity or VODKA; there, use the original Digamma."
+      ],
+      "features": [
+        "A real Game Boy Color in your character's hands , with your game running live on its screen. Put it away and your place is kept.",
+        "Both hands hold it and the fingers move to the buttons as you press them. Works for both characters, on foot, in cars and on motorbikes.",
+        "The buttons follow the cartridge: X and Y for Super Nintendo, the six Genesis buttons, and L and R on the back for Super Nintendo and Game Boy Advance. With Game Boy, Game Boy Color or NES cartridges it is a plain Game Boy Color.",
+        "Six systems : Game Boy, Game Boy Color, Game Boy Advance, NES, Super Nintendo and Genesis. You bring your own cartridge files; none are included.",
+        "Link cable : trade and battle with a friend over the internet, each in your own game. Rooms work with a code, Hide my IP address is on by default (everything goes through iroh's public relays), the traffic is encrypted and there is no account. The cable program only runs while you have a room open.",
+        "Zoom in 5 steps or smoothly with the right stick; screen brightness follows the light around you, day and night.",
+        "20 shell colours and 10 display filters in the pause menu with no restart, plus separate settings per console.",
+        "Cartridge clocks run in real time (day and night in Pokémon Gold, Silver and Crystal); Set RTC sets the exact time.",
+        "Save states, Quick Resume and fast forward; with VISE the console is also available in the pause menu.",
+        "Optional extras for Pokémon Polished Crystal 3.2.3 (off by default): a Bill's PC save editor on the phone and a Pokémon Center at each of the 246 ATMs for healing, a trade board and Wonder Trade."
+      ],
+      "controls": [
+        "Take it out and put it away: the Game Boy Color tile on the phone or F6; on a controller, hold L2 + R2 to put it away.",
+        "D-pad: D-pad or left stick (keyboard: arrows); Start and Select: Menu and View (Enter and Backspace).",
+        "Next zoom step: click the left stick (G); smooth zoom: right stick (Page Up / Page Down).",
+        "Handheld menu (save states, cartridges, restart, link cable): click the right stick (M or Esc); fast forward: R2 (Tab)."
+      ],
+      "installation": [
+        "You need PengVIn stable 0.3.2 or newer (or unstable 66d550a or newer), game version 1.0.2.1 and Linux x86_64 with glibc 2.35 or newer (Ubuntu 22.04, Debian 12 and later). VISE 0.9.1 or newer is optional, for the pause menu row.",
+        "Close the game and extract the archive into ~/.local/share/PengVIn/mods/.",
+        "Switch Game DeVIce on in the PengVIn Launcher under Mods.",
+        "Start the game once so the mod creates its folders, then copy your cartridge files (not zipped) into ~/.local/share/PengVIn/mods/.pengvin/data/game-device/roms/.",
+        "Press F6, or open the phone and choose Game Boy Color.",
+        "While the Game Boy is out, the phone model is reshaped in memory and restored afterwards, so another phone of the same model nearby changes too for that time. Holding View and Menu for two seconds quits the game; that is PengVIn's own shortcut. To update, extract the new archive over the old folder: your cartridges, saves and settings stay."
+      ],
+      "credits": [
+        "Game DeVIce is a project by StrawberryEggRoll (GPL-3.0). It is based on Digamma by Bentley734 (GPL-3.0) with the binjgb, mGBA, FCEUmm, LakeSnes and ClownMDEmu cores; the Game Boy Color model is by Wikiti (CC BY 4.0), reduced and repainted by the mod author; the link cable runs on iroh by n0. Thanks to KLVS (Villain Wear) and Z-ROX (Modmee) for the character skeleton layout, and to Rangi and the Polished Crystal contributors."
+      ]
+    },
+    {
+      "id": "252121",
+      "url": "https://libertycity.net/files/gta-6/252121-off-the-grid-campers-from-crazy-als.html",
+      "name": "Off the Grid — Campers from Crazy Al's, Tents, Cookouts and Kayaks",
+      "description": "Download Off the Grid — Campers from Crazy Al's, Tents, Cookouts and Kayaks for GTA 6. Off the Grid is a single-player outdoors mod for GTA 6 (GTA VI) on PC: buy a camper from Crazy Al, pitch a tent by the river or load a kayak onto a pickup and find a beach of your own. Stop for a quick cookout, or leave camp standing while you he...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/off-the-grid-campers-from-crazy-als_1798654114_693971.webp"
+      ],
+      "notes": [
+        "Off the Grid is a single-player outdoors mod for GTA 6 (GTA VI) on PC: buy a camper from Crazy Al, pitch a tent by the river or load a kayak onto a pickup and find a beach of your own. Stop for a quick cookout, or leave camp standing while you head into town for supplies. It runs on VISE (with its Luau loader and standard libraries) and was developed with game build 1.0.2.1 and VISE 1.2.0."
+      ],
+      "features": [
+        "Take the RV. Order a Journey, Moocher, Trotter or Voyager camper through the Crazy Al's RV's phone app. Track pickup, request delivery, store a camper or sell it back. Interiors and available facilities vary by model.",
+        "Pack light. Buy the $250 Camp Kit at a supported tent display near the fishing gear. Open it via Crazy Al's → Backcountry → Open Camp Kit or the equipment wheel: a tent for a quick overnight stop or a tent with a campsite, fire and chair, gear storage and a morning alarm.",
+        "Stay for lunch. Brew coffee, roast hot dogs or time both sides of a burger on the grill. Set out a chair, a stocked cooler or a grill individually, and a stopped boat with enough deck space can carry the food cooler.",
+        "Get on the water. Carry an empty kayak, fit it on a roof or in a pickup bed and launch from shore.",
+        "Optional integration with Fishing Leonida lets you cook your catch at camp. Kayak fishing is not part of this release."
+      ],
+      "controls": [
+        "Tent: Triangle to sleep, tap Square for storage, hold Square to pack up.",
+        "Kayak: hold Square or press K beside an empty kayak to pick it up. At a parked vehicle use D-pad Right for the roof or D-pad Left at a compatible tailgate for the truck bed. Hold Square at open water to launch.",
+        "Equipment wheel: hold L1 and cycle the lower-right slot with L2/R2. If the entry is missing, pick Add Camp Kit to wheel once on the phone."
+      ],
+      "installation": [
+        "Make a separate story save, close the game and back up your current scripts and plugins folders.",
+        "Extract the archive to a temporary folder and merge its scripts and plugins folders into the runner folder that contains vise_core.dll, keeping the subfolders intact. The three .asi files belong directly in plugins.",
+        "If you used the older Rolling Home mod, move its scripts and plugins out of the loading folders first.",
+        "Start the game, enter free roam and open Crazy Al's RV's on the phone. If the app is missing, check the folder layout and vise.log.",
+        "To uninstall, close the game and remove only the files listed in Off-the-Grid-v1.1.1-Full-manifest.txt. Keep scripts/lib/shared/phone_handset.luau if Fishing Leonida or another mod still uses it.",
+        "What's new in 1.1.1",
+        "Kayak prompts now take priority over Freshen Up in shallow water: step clear of the kayak to wash. When upgrading from 1.1.0, replace both off_the_grid_kayak.luau and off_the_grid_rear.luau."
+      ],
+      "credits": [
+        "Off the Grid is a project by ShammerIt (MIT license). Area centers and search areas are adapted from the GTA VI Landmarks data by gtadb.org (CC BY 4.0). The author thanks dazacode/phone-kit, vise-trailer and Palmshift for documenting the VISE phone screen format, and the VISE project."
+      ]
+    },
+    {
+      "id": "252123",
+      "url": "https://libertycity.net/files/gta-6/252123-special-weapons-buyable-22-special.html",
+      "name": "Special Weapons Buyable — 22 Special Weapons and Non-Lethal Ammo in the Gun Shops",
+      "description": "Download Special Weapons Buyable — 22 Special Weapons and Non-Lethal Ammo in the Gun Shops for GTA 6. Special Weapons Buyable is a story mode mod for GTA 6 (GTA VI) on PC that lets you buy the game&#039;s special weapons natively in the gun shop menu, like any other weapon, with no trainer and no extra mod menu. These weapons are already in the game, ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/special-weapons-buyable-22-special_1798654131_453217.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/special-weapons-buyable-22-special_1798654131_656845.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/special-weapons-buyable-22-special_1798654131_420453.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/special-weapons-buyable-22-special_1798654131_405815.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/special-weapons-buyable-22-special_1798654131_888033.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/special-weapons-buyable-22-special_1798654131_56289.webp"
+      ],
+      "notes": [
+        "Special Weapons Buyable is a story mode mod for GTA 6 (GTA VI) on PC that lets you buy the game's special weapons natively in the gun shop menu, like any other weapon, with no trainer and no extra mod menu. These weapons are already in the game, but the shops do not offer them. Since 1.3.0 it also sells four kinds of non-lethal ammo. The game itself handles the purchase, the money and the inventory. It needs game build 1.0.2.1 (offline) and VISE . It is the successor of Coil Shocker Shop by the same author and replaces it.",
+        "Weapons in the shop",
+        "Coil Shocker stun gun: $450, 4 rounds for $20, carry up to 36 (the game allows 12).",
+        "Arras Flare Gun: $375, 1 flare for $50, carry 18 (the game allows 6).",
+        "Homing Launcher: $22,000, a homing rocket for $400, up to 5.",
+        "Arras Speargun: $150, a spear for $3, up to 10.",
+        "Molotov at $75 each and Flash Grenade at $30 each, up to 5.",
+        "Baseball Bat, Aluminum Bat, Machete, Pool Cue, Golf Driver, Iron, Wedge and Putter, Mini Golf Putter and Tennis Racket.",
+        "Gas Can (sold full, refilled in the shop), Wheee Disc, Basketball, Football, Mini Football and Volleyball.",
+        "Non-lethal ammo",
+        "Rubber Pistol Ammo for the Scorpio Nipper .38, Girardi ES9, Klose K17 and K17 MCD: 50 rounds for $36.",
+        "Rubber Assault Rifle Ammo for the Duke 556: 30 rounds for $32.",
+        "Non-Lethal Shotgun Ammo for the Fortune & Son Moreland 850 and Gorse 425: 10 shells for $22.",
+        "Sniper Rifle Non-Lethal Ammo for the Fortune & Son Laird 350: 20 rounds for $45.",
+        "You switch with the game's own function: select the weapon in the weapon wheel, hold X (PlayStation), A (Xbox) or Shift (keyboard) to open its modify menu, and press the same button. A blue ammo counter means non-lethal, white means lethal. Enemies are knocked out instead of killed, and when the non-lethal ammo runs out the weapon goes back to normal ammo on its own."
+      ],
+      "features": [
+        "Every weapon sits on its own shop page: pistols, launchers, grenades, melee or gear, with its picture, stats and price.",
+        "Names added by the mod follow the game's language.",
+        "A new Coil Shocker or Flare Gun comes with some ammo, and the higher carry limits survive a full restart.",
+        "All weapons except the gas can, the disc and the balls go into the weapon locker.",
+        "Melee weapons, the gas can, the disc and the balls are no longer dropped when you put them away, and you can carry several melee weapons at once.",
+        "Each weapon can be switched off on its own; prices, pack sizes and limits are set in special-weapons-buyable.ini."
+      ],
+      "installation": [
+        "Install VISE if your runner does not include it and start the game once: a vise.log appears next to the runner's exe.",
+        "Close the game. If you have Coil Shocker Shop, delete coil-shocker.asi and coil-shocker.ini: with the old plugin present this mod switches itself off and shows the path of the file.",
+        "Copy special-weapons-buyable.asi and special-weapons-buyable.ini into VISE's plugins folder next to the runner's exe (bin\\plugins for Larp More Better and Anachronic), not into mods.",
+        "Start the game and visit a gun shop.",
+        "Known limits",
+        "The mod's weapons cannot be customized in the shop, and only the Coil Shocker has a 3D model there.",
+        "The Homing Launcher may be shown with the normal RPG's name; refill its rockets at the launcher itself.",
+        "The game treats the Speargun as diving gear and can take it away.",
+        "A golf ball can be placed and hit only once.",
+        "Not every gun shop has been tested, and a short stutter can occur while loading. Without the mod the game's own limits apply again.",
+        "The author tested it with VISE 0.9.10 on Anachronic 1.0.3, and a user confirmed it with VISE 1.2.1 on Tequila 0.8.2."
+      ],
+      "credits": [
+        "Special Weapons Buyable is a project by Solilord (MIT license). The screenshots show the German version of the game."
+      ]
+    },
+    {
+      "id": "252118",
+      "url": "https://libertycity.net/files/gta-6/252118-sticky-situation-sticky-bomb-power-from.html",
+      "name": "Sticky Situation — Sticky Bomb Power from Harmless to a Hydrogen Bomb with a Mushroom Cloud and Shock Wave [VISE]",
+      "description": "Download Sticky Situation — Sticky Bomb Power from Harmless to a Hydrogen Bomb with a Mushroom Cloud and Shock Wave [VISE] for GTA 6. Sticky Situation is a VISE script that adds a menu to GTA 6 (GTA VI) deciding how hard your sticky bombs hit: from a harmless charge for doors and safes to a hydrogen bomb with a white flash, a boiling fireball, a mushroom cloud 5 kilometres high...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sticky-situation-sticky-bomb-power-from_1798653800_679228.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sticky-situation-sticky-bomb-power-from_1798653800_499412.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sticky-situation-sticky-bomb-power-from_1798653800_526890.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sticky-situation-sticky-bomb-power-from_1798653800_429527.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sticky-situation-sticky-bomb-power-from_1798653800_671901.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/sticky-situation-sticky-bomb-power-from_1798653800_567877.webp"
+      ],
+      "notes": [
+        "Sticky Situation is a VISE script that adds a menu to GTA 6 (GTA VI) deciding how hard your sticky bombs hit: from a harmless charge for doors and safes to a hydrogen bomb with a white flash, a boiling fireball, a mushroom cloud 5 kilometres high and a shock wave. Story mode on PC only, game build 1.0.2.1, VISE 1.2.1 or newer.",
+        "Warning: bright flashes. On the Nuke level the whole screen turns white, up to six times in a row with several bombs. Do not use that level if flashing light can harm you or somebody watching."
+      ],
+      "features": [
+        "Six levels : Harmless, made for doors and safes, keeps its full force against them but takes 1 of 200 health at most, and people farther than 30 m do not notice it; Small, less than half the usual damage; Normal, the game's own bomb; Big, a real fireball reaching 9 m instead of 3; Huge, a fireball as high as a house with black smoke, reaching 24 m; Nuke.",
+        "The nuke : a flash within 7 km, a fireball that cools from white to dark red and turns into a mushroom cloud, a darkened sky, five seconds of fire, and a shock wave (1 km in 0.7 s, 5 km in 8 s) that kills within 3 km and throws people and cars off the road within 7 km. Lamp posts, signs, bins and most fences fall. Afterwards come dust, a storm, high waves, a red-brown sky and a power cut; the cloud stays for five minutes, the smoke for ten.",
+        "Remote detonation from anywhere : the bomb stays where you planted it even if you fly to the other end of the map. The timer runs from 1 second to 10 minutes (4 s by default) and shows at the top of the screen.",
+        "Up to six at once : one tap sets off every planted bomb one second after the other, the farthest first. Bombs less than 400 m apart add up to one larger nuke: with 10 bombs the fire kills up to 18 km away and the wave up to 7.5 km. The menu shows how far it kills.",
+        "Level colors : a planted bomb flashes in its level's color (blue, green, yellow, orange, red), and its lamp gets brighter and reaches farther on higher levels, from 2 to 16 m. Bombs already planted change with the level.",
+        "Offline only: once a second the script asks the game whether multiplayer is available, and on a yes or an unclear answer it puts everything back. It never connects to anything and changes no game files, only numbers in the running game's memory, which it restores when it stops."
+      ],
+      "controls": [
+        "Menu: T, or LB + D-pad Up on a controller. Pick a level under \"Sticky Bombs\"; the script remembers it.",
+        "Detonate with the game's own sticky bomb button; on Nuke the countdown starts.",
+        "To stop a countdown, choose another level; the bombs stay where they are. Keys are set in the local KEY_MENU line of sticky_situation.luau."
+      ],
+      "installation": [
+        "Install VISE 1.2.1 or newer.",
+        "Copy the scripts folder from the archive into the folder where VISE has its own scripts folder and allow Windows to replace files.",
+        "Load your story, press T and choose a level.",
+        "To remove the mod, delete sticky_situation.luau, sticky_situation.png and the StickySituationAudio folder from scripts. Keep a copy of your save: the nuke kills people you may need for a mission. Loading a save clears everything. The nuke costs frame rate near the bomb (on the author's PC a city street dropped from 25 to 15 FPS for about six seconds). Not yet tested: the colors on a moving car, a controller, Harmless on a real safe or story door, and throwing a bomb out of a car. Do not use it with multiplayer mods."
+      ],
+      "credits": [
+        "Sticky Situation is a project by BlackPaw21 (MIT License). The author made the mod's sounds himself."
+      ]
+    },
+    {
+      "id": "252119",
+      "url": "https://libertycity.net/files/gta-6/252119-indonesia-localization-anwindonesia.html",
+      "name": "Indonesia Localization (ANWindonesia) — Indonesian Translation of Menus, Hints and Dialogue",
+      "description": "Download Indonesia Localization (ANWindonesia) — Indonesian Translation of Menus, Hints and Dialogue for GTA 6. Indonesia Localization (ANWindonesia) translates GTA 6 (GTA VI) into Indonesian on the PC build 1.0.2.1: menus, buttons, on-screen hints and character dialogue. Since version 1.2.1 the mod is a small open-source Rust loader (about 270 KB) plus an...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/indonesia-localization-anwindonesia_1798654012_365257.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/indonesia-localization-anwindonesia_1798654012_918720.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/indonesia-localization-anwindonesia_1798654012_832199.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/indonesia-localization-anwindonesia_1798654012_416614.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/indonesia-localization-anwindonesia_1798654012_139330.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/indonesia-localization-anwindonesia_1798654012_423369.webp"
+      ],
+      "notes": [
+        "Indonesia Localization (ANWindonesia) translates GTA 6 (GTA VI) into Indonesian on the PC build 1.0.2.1: menus, buttons, on-screen hints and character dialogue. Since version 1.2.1 the mod is a small open-source Rust loader (about 270 KB) plus an external dictionary in the ANWindonesia folder; the old 37 MB container DLL from version 1.2.0 is no longer needed."
+      ],
+      "features": [
+        "Menus and interface in Indonesian: the pause menu, settings, store, map, help, phone, photo mode, gang and wildlife progress.",
+        "Character dialogue is translated with a matching register: Jakarta street slang on the streets, formal language for police and military. Humor and sarcasm are kept instead of being translated word for word.",
+        "The game's text tags (such as ~sl: and ~1b~) stay intact, so the game's formatting and functions do not break.",
+        "It covers all 575,000 text slots: 569,221 are translated (98.99%) and 5,779 are intentionally kept as they are (social media handles, emoji, numbers and symbols, official names). No English text is left.",
+        "The translation is AI-assisted and is being proofread by the author: as of December 25, 16,293 lines have manual corrections (chapters 1 to 5, world interactions, WhatUp, interface, social media and more); the remaining lines are machine translation with automated QA.",
+        "Saves and game files are not modified: the loader only replaces the text returned by the game's text lookup function, in memory.",
+        "The loader uses only core Windows APIs (no WinHTTP, User32, GDI+ or external VC++ runtime) and has no network code."
+      ],
+      "installation": [
+        "Before installing, remove the old ANWindonesia_v1.2.0.dll from your mods folder. The loader needs two things: the loader file itself and the ANWindonesia folder (ANWindonesia.tsv and ANWindonesia.ini) next to it; without the folder the translation will not work. The three loader files in the archive are identical and differ only by name.",
+        "VODKA / vodka-rdna : copy ANWindonesia_v1.2.1.dll and the ANWindonesia folder into the VODKA mods folder (%LOCALAPPDATA%\\vodka\\mods for v0.9.0 and newer), refresh the list and enable the mod.",
+        "Larp More Better : copy ANWindonesia_v1.2.1.asi and the ANWindonesia folder into the mods folder.",
+        "LarpCity, CNF-Larp, VIctory and other builds that load winmm.dll from the exe folder: copy winmm.dll and the ANWindonesia folder next to larp.exe or victory.exe (the bin folder for LarpCity). Do not overwrite another winmm.dll that is already there (for example MFG Unlocker).",
+        "Start the game: if the pause menu is in Indonesian, the mod is working.",
+        "In ANWindonesia.ini, enabled=0 restores the original text and log=1 writes ANWindonesia\\ANWindonesia.log (look for \"hook installed\" and \"first Indonesian translation served\"). The mod targets PC build 1.0.2.1 (game_scarlett_master.exe); on other builds the loader patches nothing and says so in the log. Antivirus software may occasionally flag the proxy DLL as a false positive."
+      ],
+      "credits": [
+        "Indonesia Localization is a free project by Attala (ANW) under the MIT license: translation, proofreading, QA and releases. The universal launcher compatibility idea came from erezeth; the loader and hook architecture is adapted from gta6-tr-yama (emretascii, MIT)."
+      ]
+    },
+    {
+      "id": "252117",
+      "url": "https://libertycity.net/files/gta-6/252117-pops-bangs-exhaust-crackles-bangs-and.html",
+      "name": "Pops & Bangs — Exhaust Crackles, Bangs and Flames, Rev Limiter and Launch Control [PengVIn, Linux]",
+      "description": "Download Pops & Bangs — Exhaust Crackles, Bangs and Flames, Rev Limiter and Launch Control [PengVIn, Linux] for GTA 6. Pops &amp; Bangs is an exhaust sound and effects mod for GTA 6 (GTA VI): crackles, bangs, a DSG brap and flames from the exhaust on lift-off, gear changes, the rev limiter and launch control. It uses the exhaust sounds the game already has and ships ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pops-bangs-exhaust-crackles-bangs-and_1798653771_566226.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pops-bangs-exhaust-crackles-bangs-and_1798653771_833603.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pops-bangs-exhaust-crackles-bangs-and_1798653771_144284.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pops-bangs-exhaust-crackles-bangs-and_1798653771_934663.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pops-bangs-exhaust-crackles-bangs-and_1798653771_797193.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/pops-bangs-exhaust-crackles-bangs-and_1798653771_806541.webp"
+      ],
+      "notes": [
+        "Pops & Bangs is an exhaust sound and effects mod for GTA 6 (GTA VI): crackles, bangs, a DSG brap and flames from the exhaust on lift-off, gear changes, the rev limiter and launch control. It uses the exhaust sounds the game already has and ships no sound files of its own. It runs on Linux as a PengVIn mod (the libpops_and_bangs.so library) and is made for game build 1.0.2.1; on any other build it stays off. Kerosene is not needed, and both mods can be on together."
+      ],
+      "features": [
+        "Pops and flames on lift-off, gear changes, the rev limiter and launch control.",
+        "Presets : pick a preset in the menu; change any sound setting and the preset becomes Custom, your own setup.",
+        "Per-car settings : every car (model and plate) gets its own settings from the first change you make in it. Each car keeps its Custom setup while you try other presets; pick Custom to get it back.",
+        "Launch control : hold handbrake and accelerator, let go of the handbrake to launch. Hold the brake as well and the engine revs to its limiter instead.",
+        "Hard cut makes the revs bounce on the limiter, with a pop on every bounce, as fast as you set it (from a fast rattle to slow, deep pops).",
+        "Fast shifts . Launch control, the hard cut and fast shifts stay as they are with every preset.",
+        "The menu explains every setting at the bottom, and you can keep driving while it is open.",
+        "With Kerosene: Kerosene's own pops stay quiet where this mod pops (the last menu setting turns that off); if Kerosene's launch control or gearbox is on for a car, Kerosene's is used there."
+      ],
+      "controls": [
+        "Open and close the menu: F7 or RB + D-Pad Left.",
+        "Move: Up / Down (D-Pad), change a value: Left / Right, select: Enter (A), back: Backspace (B).",
+        "Both shortcuts can be changed in the game: Settings > PengVIn > Mods."
+      ],
+      "installation": [
+        "Close the game.",
+        "Unpack the archive into ~/.local/share/PengVIn/mods/ (a pops-and-bangs folder appears there).",
+        "Turn on Pops & Bangs on the Mods page of the PengVIn launcher.",
+        "Start the game, get in a car, open the menu and pick a preset; the mod does nothing until you pick one.",
+        "The mod is for PengVIn on Linux and build 1.0.2.1 only; this build does not work with Windows runners."
+      ],
+      "credits": [
+        "Pops & Bangs is a project by M45k3L (GPL-3.0-or-later). The author thanks ACDevkit and the Kerosene contributors for the way to the exhaust sound and fast shifts; Daniel210191 for Kerosene's Drivetrain & Sound, which the exhaust sound follows; viper-community for research into the game's gearbox, engine and exhaust; and the PengVIn contributors for the mod SDK."
+      ]
+    },
+    {
+      "id": "251048",
+      "url": "https://libertycity.net/files/gta-6/251048-vicepeds-1-0-6-autosave-patch.html",
+      "name": "VicePeds 1.0.6 – Autosave Patch",
+      "description": "Download VicePeds 1.0.6 – Autosave Patch for GTA 6. VicePeds 1.0.6 – Autosave Patch (Unofficial). Stops the autosave from switching you back to your original character while you play as a model. Requirements: GTA VI running on VODKA ViceHook 0.9.1 or newer VicePeds 1.0.6 installed Installation ste...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicepeds-1-0-6-autosave-patch_1797992306_982314.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicepeds-1-0-6-autosave-patch_1798013190_821143.webp"
+      ],
+      "notes": [
+        "VicePeds 1.0.6 – Autosave Patch (Unofficial). Stops the autosave from switching you back to your original character while you play as a model."
+      ],
+      "requirements": [
+        "GTA VI running on VODKA",
+        "ViceHook 0.9.1 or newer",
+        "VicePeds 1.0.6 installed",
+        "Installation steps:",
+        "Close the game.",
+        "Back up your save files and your original VicePeds.asi.",
+        "Copy the patched VicePeds.asi over the original one.",
+        "Start the game.",
+        "Press F3 and choose your model.",
+        "Recommendations:",
+        "Switch back to your original character when you want your progress to autosave.",
+        "Don't save from the pause menu while playing as a model, as the save may load incorrectly.",
+        "Mission saves will still switch you back to your original character.",
+        "Updating VicePeds will overwrite this patch.",
+        "Don't report issues with this patched version to the original author.",
+        "Uninstall: Close the game and restore your original VicePeds.asi.",
+        "Credits: Original mod by FrosttysBots , released under the MIT License."
+      ]
+    },
+    {
       "id": "252088",
       "url": "https://libertycity.net/files/gta-6/252088-radio-haptics.html",
       "name": "Radio Haptics",
