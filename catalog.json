@@ -1,6 +1,88 @@
 {
   "rows": [
     {
+      "id": "252088",
+      "url": "https://libertycity.net/files/gta-6/252088-radio-haptics.html",
+      "name": "Radio Haptics",
+      "description": "Download Radio Haptics for GTA 6. Feel the music coming from your car radio! The bass from whatever is playing is now transmitted through your DualSense controller&#039;s haptic feedback, letting you physically feel the rhythm while driving. Requirements GTA VI version 1.0.2.1 with La...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/radio-haptics-taktilnaja-otdacha-radio_1798632712_353244.webp"
+      ],
+      "notes": [
+        "Feel the music coming from your car radio! The bass from whatever is playing is now transmitted through your DualSense controller's haptic feedback, letting you physically feel the rhythm while driving."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 with LarpMoreBetter installed.",
+        "VISE 1.2 or newer.",
+        "A DualSense controller connected via USB or Bluetooth."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the plugins folder into LarpMoreBetter/bin.",
+        "Start the game, get into a car and turn on the radio."
+      ],
+      "configuration": [
+        "The mod's settings are available in the VISE menu under Extensions & Custom Menus → Radio Haptics .",
+        "Strength — controls how strong the haptic feedback feels while music is playing.",
+        "Punch — adjusts the character of the vibration: 0 distributes all bass evenly, while 200 responds only to the strongest hits.",
+        "Step Back For The Game — controls how much the music feedback is reduced when the game itself triggers controller vibration.",
+        "The same settings, along with the frequency band, can be configured in bin/plugins/RadioHaptics.ini. The file is created automatically on the first launch, and changes are read while the game is running, so no restart is required.",
+        "Good to Know",
+        "Works with all in-game radio stations and GTA VI Spotify Radio . Spotify Radio is not required for this mod to work.",
+        "The effects are active only on game build 1.0.2.1 . On any other build, the mod leaves the game untouched.",
+        "If Spotify Radio is installed, do not use Reload Eligible Plugins in VISE. Doing so makes song titles disappear until the next game restart. This issue is not caused by Radio Haptics.",
+        "Uninstallation",
+        "Delete RadioHaptics.asi and RadioHaptics.ini from the bin/plugins folder."
+      ]
+    },
+    {
+      "id": "252086",
+      "url": "https://libertycity.net/files/gta-6/252086-rivals.html",
+      "name": "Rivals",
+      "description": "Download Rivals for GTA 6. Gang members who survive a fight with you, or manage to defeat you, remember it and come back for another encounter. A single-player mod for GTA VI on PC. Work in progress. The mod is playable, but some aspects still need to be fixed. See the “St...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rivals_1798628175_278039.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rivals_1798628175_855962.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rivals_1798628175_67152.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rivals_1798628175_338213.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rivals_1798628175_996092.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rivals_1798628175_646066.webp"
+      ],
+      "notes": [
+        "Gang members who survive a fight with you, or manage to defeat you, remember it and come back for another encounter.",
+        "A single-player mod for GTA VI on PC.",
+        "Work in progress. The mod is playable, but some aspects still need to be fixed. See the “Still to Fix” section below.",
+        "Leave a gang member alive after a real fight, or let them take you down, and they become more than just another nameless enemy. They get their own name, appearance, personality and reputation. Eventually, these rivals will come looking for you on their own.",
+        "The rules, names and nicknames are adapted from Perpetuity by wShimp and contributors. This is a lighter take on the original concept, without adding a separate HUD."
+      ],
+      "features": [
+        "Rivals can approach on foot or by car, alone or with up to three companions. If you are driving, they will chase you.",
+        "A rival’s reputation determines their weapons, ranging from fists to heavier firearms. If you pick up a dead rival’s weapon, it retains their name.",
+        "Every rival has a strength and a weakness. You discover them through combat.",
+        "The map acts as a dossier for your rivals: hover over an icon to see what you have learned about that character.",
+        "A defeated rival may surrender with their hands raised. You can use the game’s own actions to spare or humiliate them, and your choice is reflected in your Criminal Profile.",
+        "Each rival retains the same face, hairstyle and clothes when you encounter them again.",
+        "Every game save has its own set of rivals. The mod does not activate during missions.",
+        "To identify the currently loaded save, the mod reads the filenames in the game’s save folder and PengVIn’s own log. It never writes to either and does not send any information anywhere."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 . Other versions are not supported.",
+        "VISE . Developed using a lightly modified version of 0.9.5. Compatibility with the standard version has not yet been tested.",
+        "Linux with PengVIn .",
+        "Still to Fix",
+        "Rival map icons and the map filter have only been tested with a modified version of VISE.",
+        "If you manage to fix any of these issues, pull requests are very welcome.",
+        "Known Limits",
+        "A maximum of five hostile rivals per save."
+      ],
+      "credits": [
+        "Perpetuity (MIT) — rules, gangs, names and nicknames, by wShimp and Perpetuity contributors.",
+        "The Contractor, Leonida Patrol and ofhorse — methods for reading a character’s clothing and putting it back.",
+        "PengVIn (GPL-3.0) — pengvin_mod.h and the mod interface.",
+        "VISE by letilav0 (MIT) — the scripting engine this mod runs on."
+      ]
+    },
+    {
       "id": "252083",
       "url": "https://libertycity.net/files/gta-6/252083-the-flash-mod-beta.html",
       "name": "The Flash Mod [BETA]",
