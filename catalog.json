@@ -1,6 +1,661 @@
 {
   "rows": [
     {
+      "id": "252083",
+      "url": "https://libertycity.net/files/gta-6/252083-the-flash-mod-beta.html",
+      "name": "The Flash Mod [BETA]",
+      "description": "Download The Flash Mod [BETA] for GTA 6. Become the fastest man alive in Vice City! The Flash lets you harness the Speedforce, accelerate to incredible speeds, leave detailed 3D lightning trails and use a wide range of superhero abilities. The project is still in development and is buil...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-flash-mod-beta_1798623743_283558.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-flash-mod-beta_1798623743_654101.webp"
+      ],
+      "notes": [
+        "Become the fastest man alive in Vice City! The Flash lets you harness the Speedforce, accelerate to incredible speeds, leave detailed 3D lightning trails and use a wide range of superhero abilities. The project is still in development and is built natively for ViceHook using Lua. It features real-time 3D fractal lightning, dynamic street lighting, custom sound effects and full control through the ViceMenu interface."
+      ],
+      "features": [
+        "Speedforce Super Speed (T): progressive acceleration across five speed tiers, ranging from 160 to 755 km/h. Includes stamina lock, fall and ragdoll protection, improved traction on hills, a super jump and a shockwave that affects nearby traffic. Sonic booms also occur at high speeds.",
+        "3D Lightning and Five Speedster Themes: electrical arcs surrounding the character, multi-strand fractal lightning trails, sparks around the boots and Tesla-like arcs reaching nearby vehicles and NPCs. Dynamic street lights flicker in response to the effects.",
+        "Speedster Themes: switch between five visual styles — Barry Allen (Yellow/Gold), Reverse-Flash (Crimson Red), Zoom (Electric Blue), Savitar (Ice White) and Vice Neon (Magenta/Purple).",
+        "Flashtime Slow Motion (Z): slows down the entire game world while allowing you to maintain incredible movement speed. The time scale can be adjusted from 0.10x to 0.50x.",
+        "Water Running and Wall Running: sprint across water without sinking, run vertically up building walls and vault onto rooftops.",
+        "Lightning Throw (B): build Speedforce charge while running, aim in any direction and throw a branching 3D lightning bolt with an explosive impact.",
+        "Supersonic Dash (Y): unleash an explosive forward burst that can send nearby vehicles and pedestrians flying.",
+        "Speedforce Tornado Vortex (U): summon a crackling whirlwind lasting 3.5 seconds, lifting and spinning nearby vehicles and NPCs.",
+        "Molecular Phasing (P): pass through vehicles, characters, props and thin barriers without falling through the game world.",
+        "Custom SFX and Speedforce HUD: includes eight custom .wav sound effects and a HUD displaying speed and Speedforce charge."
+      ],
+      "controls": [
+        "T — toggle Speedforce Mode ON/OFF.",
+        "W/A/S/D + Shift — super-speed running. With Auto Super Speed enabled, use W alone.",
+        "Space — Speedforce Super Jump while running fast.",
+        "Z — toggle Flashtime.",
+        "B — throw a lightning bolt (requires 25% charge).",
+        "Y — Supersonic Dash or Punch (requires 25% charge).",
+        "U — spawn the Tornado Vortex (requires 40% charge).",
+        "P — toggle Molecular Phasing.",
+        "PageDown / F4 — open The Flash menu. Menu path: F4 > Lua mods > The Flash.",
+        "Gamepad support:",
+        "Left Stick + A — super-sprint.",
+        "X — super-jump."
+      ],
+      "requirements": [
+        "GTA VI.",
+        "ViceHook version 0.31.0 or newer. Version 0.36.0 or later is recommended.",
+        "ViceHook.dll, ViceMenu.asi and ViceLua.asi must be installed."
+      ],
+      "installation": [
+        "Automatic method:",
+        "Make sure ViceHook is installed in your launcher's mods folder.",
+        "Drag and drop the-flash-1.0.0.zip onto ViceHook's install.bat.",
+        "Wait for the installation to finish and launch the game.",
+        "Manual method:",
+        "Extract the downloaded ZIP archive.",
+        "Copy the scripts folder from the archive into your launcher's mods folder.",
+        "Make sure the files are located at mods/scripts/the-flash/.",
+        "Launch the game. Press T to activate the Speedforce or PageDown / F4 to open the mod menu.",
+        "Planned Updates",
+        "Further improvements to 3D lightning effects and animations.",
+        "Custom Flash suit and character model integration.",
+        "Additional Speedforce abilities, including Speed Mirage and Lightning Ground Slam.",
+        "Customizable keybind presets directly in the menu."
+      ]
+    },
+    {
+      "id": "251987",
+      "url": "https://libertycity.net/files/gta-6/251987-iamdoom-doctor-doom-power-set.html",
+      "name": "IAMDOOM — Doctor Doom Power Set",
+      "description": "Download IAMDOOM — Doctor Doom Power Set for GTA 6. IAMDOOM — Doctor Doom power set for GTA 6 Become Doctor Doom and unleash his magical power across the city! Fly above the streets, destroy enemies with a green energy beam, stop time, crush everything around you with a giant hand, and visit a thr...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/i-am-doom-dr-doom-mod_1798571782_914339.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/i-am-doom-dr-doom-mod_1798571782_184674.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/i-am-doom-dr-doom-mod_1798571782_69464.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/i-am-doom-dr-doom-mod_1798571782_897211.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/i-am-doom-dr-doom-mod_1798571782_119315.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/i-am-doom-dr-doom-mod_1798571782_326775.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/i-am-doom-dr-doom-mod_1798571782_816294.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/i-am-doom-dr-doom-mod_1798571782_667180.webp"
+      ],
+      "notes": [
+        "IAMDOOM — Doctor Doom power set for GTA 6",
+        "Become Doctor Doom and unleash his magical power across the city! Fly above the streets, destroy enemies with a green energy beam, stop time, crush everything around you with a giant hand, and visit a throne floating high above the sea. IAMDOOM adds flight, an energy beam, nine powers on a selection wheel, Doom's suit, Doombots, four allied witches, and a floating island with a throne room. Your own powers have no energy cost or cooldowns. One key activates all abilities, and pressing it again restores normal gameplay."
+      ],
+      "features": [
+        "Energy Beam: Hold left mouse button to fire a green beam on foot or in the air. It tears people apart, destroys vehicles, and ignites barrels and gas pumps;",
+        "Flight: Take off, hover, steer by looking, boost, land softly, or dive into the ground with a spectacular impact;",
+        "Shield: Complete immunity to bullets, explosions, fire, falls, and crashes. A green sphere appears around the character when the shield is hit;",
+        "Power Strikes: Punches and kicks send people, vehicles, and objects flying;",
+        "Doom Vision: Night vision and the ability to see people through walls. Enemies appear red, other characters green, and allies in a pale shade;",
+        "Telekinesis: Lift up to 24 people, vehicles, and objects at once, then launch them in the direction you aim;",
+        "Tangled: Bind people and vehicles with green lightning, then blow them up or release them unharmed;",
+        "Capture: A magic circle swallows people and vehicles. Targets can be banished permanently, returned to their original locations, brought to your position, or sent to cages on the island;",
+        "Chronosphere: Stop time inside a green dome whose size can be adjusted. Blow up everyone inside or release them;",
+        "Doom Hand: A green orb pulls in nearby objects before a giant hand rises from the ground and crushes them;",
+        "Recruits: Recruit people or raise the dead to build a crew of up to 15. Order them to attack, guard a location, or follow you;",
+        "Doombots: Summon robots wearing Doom's armor and equipped with their own beams. They can follow you, attack a target, or guard a location. Up to 6 can be active at once, or 10 if the limit is increased in the menu;",
+        "Summon Witches: Call one or all four witches to accompany you on foot or in the air and fight with their own magic;",
+        "Teleport: Set a waypoint on the map and instantly travel there in green flames;",
+        "Doom's Suit: Put on or remove the full suit at any time.",
+        "The Four Witches:",
+        "Mandy (violet): Telekinesis. She lifts vehicles and objects and throws them at enemies;",
+        "Lucia (red): Fire beam. She destroys people and blows up vehicles;",
+        "Vicki (gold): Charm. She turns enemies against one another;",
+        "Valentina (blue): Absorption. Her magic circle swallows targets whole and can even pull helicopters out of the sky.",
+        "You can command all witches together or give orders to each one individually. Their clothes, hoods, and other appearance options can be changed in the menu.",
+        "The Sky Throne:",
+        "Press O to travel to a floating island high above the sea, beneath a star-filled midnight sky;",
+        "Sit on Doom's throne and look out over the prison island where captured characters wait in cages;",
+        "Execute or release prisoners individually or all at once;",
+        "Press O again to return to your previous location.",
+        "Visual and Audio Effects:",
+        "Green flames, smoke, and lightning illuminate the surrounding world;",
+        "Glowing magic circles appear on your hands and beneath your feet, with luminous bracelets around your arms;",
+        "Arm positioning follows your aim;",
+        "Dedicated animations for casting powers, flying, and landing;",
+        "Sound effects mixed from real audio recordings;",
+        "A green crosshair indicates where your power will land;",
+        "On-screen key hints show the controls for your current power;",
+        "NPCs react to your abilities: some stare, while others quietly walk away."
+      ],
+      "configuration": [
+        "Powers: Beam size, lift height, launch speed, limits, ranges, and more;",
+        "Flight: Speed, boost, and landing camera;",
+        "Visuals: Flames, smoke, lightning, magic circles, and night lighting;",
+        "Sky Throne: Throne, floor, pillars, sky, and island height;",
+        "Witches: Clothes, colours, and following distance;",
+        "Sound: Volume;",
+        "Recording Mode: Hides mod text for clean video recordings;",
+        "Cinematics: Acting, close-ups, and dialogue for custom scenes. This feature is in an early stage and is disabled by default."
+      ],
+      "controls": [
+        "General:",
+        "P — Toggle powers on or off;",
+        "Left click (hold) — Energy beam;",
+        "Hold 1 — Power wheel;",
+        "Right click — Use the selected power;",
+        "R — Power strike;",
+        "L — Doom Vision;",
+        "O — Travel to and from the Sky Throne;",
+        "L at the throne — Sit down or stand up.",
+        "Flying:",
+        "Double-tap Space or press N — Take off;",
+        "W, A, S, D and mouse — Steer;",
+        "Space — Ascend;",
+        "Ctrl — Descend and land softly;",
+        "Shift while flying forward — Boost;",
+        "Double-tap Space or press N in the air — Dive and punch the ground;",
+        "Hold Z — Free-look.",
+        "Telekinesis:",
+        "Right click — Lift objects;",
+        "2 — Launch;",
+        "3 — Set down.",
+        "Tangled:",
+        "Right click — Bind targets;",
+        "2 — Blow up;",
+        "3 — Release.",
+        "Capture:",
+        "Hold right click — Open the magic circle;",
+        "2 — Banish permanently;",
+        "3 — Return to original location;",
+        "4 — Bring to your position;",
+        "5 — Send to prison.",
+        "Chronosphere:",
+        "2 and 3 before activation — Decrease or increase the dome size;",
+        "Right click — Stop time;",
+        "2 — Blow up everyone inside;",
+        "3 — Release.",
+        "Doom Hand:",
+        "2 and 3 before activation — Decrease or increase the area of effect;",
+        "Right click — Crush targets.",
+        "Recruits:",
+        "Right click — Recruit a character or raise the dead;",
+        "2 — Attack;",
+        "3 — Guard a location;",
+        "4 — Blow up;",
+        "5 — Set free;",
+        "6 — Follow you.",
+        "Doombots:",
+        "Right click — Summon a robot;",
+        "2 — Attack;",
+        "3 — Return to you;",
+        "4 — Send away;",
+        "5 — Guard a location.",
+        "Witches:",
+        "Right click — Summon witches;",
+        "Tab — Select which witch receives orders;",
+        "2 — Attack;",
+        "3 — Return to you;",
+        "4 — Switch between walking and flying;",
+        "0 — Send away.",
+        "Prison (aim at a cage):",
+        "2 — Execute this prisoner;",
+        "3 — Execute all;",
+        "4 — Release this prisoner;",
+        "5 — Release all.",
+        "Select No Power on the power wheel to restore normal mouse button functions."
+      ],
+      "requirements": [
+        "GTA 6 Story Mode, offline;",
+        "VISE 0.9.8 or newer;",
+        "ViceHook 0.33.0 or newer with ViceMenu;",
+        "Keyboard and mouse;",
+        "Recommended: GoreVI, with Dismemberment enabled in the game's settings.",
+        "Installation: Full instructions are provided in INSTALL.txt. Back up your saves and mods folder before installing.",
+        "Important:",
+        "This is an early version, so bugs may occur. When reporting an issue, describe what happened and what you did immediately beforehand;",
+        "Powers and the suit are disabled by default when the game starts. Press P to activate them;",
+        "The suit is designed for Jason. Wearing it as Lucia temporarily turns her into Jason. The game will not save while the suit is on;",
+        "Superman Ability also uses P. If you have it installed, change its key in its own menu;",
+        "If performance drops, use fewer Doombots, witches, and recruits at the same time.",
+        "Author: StormGuy."
+      ],
+      "credits": [
+        "Doom's suit and animations: Pirate_Clark and JulioNIB, from «Superheroes — Doctor Doom for Jason» by Pirate_Clark;",
+        "Doombot armor and witch hoods are based on Pirate_Clark's Doom suit;",
+        "Bracelets, arm rings, and green electricity effects were created by the IAMDOOM team, inspired by Pirate_Clark's mod;",
+        "Suit framework: The Plug;",
+        "Flying animations: DannyMZ (Superman Ability) — https://libertycity.net/files/250930-superman-ability.html;",
+        "Arm movement method: VI Emotes;",
+        "ViceHook and ViceMenu: 0x000NULL — https://libertycity.net/files/gta-6/249868-vicehook-script-hook-asi-loader-and.html;",
+        "VISE: letilav0;",
+        "Sounds: recordings from freesound.org (CC0).",
+        "The complete credits list is available in CREDITS.txt.",
+        "Rule the skies of Leonida and let the whole city know the name of Doctor Doom!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "252036",
+      "url": "https://libertycity.net/files/gta-6/252036-vicepeds-continued-play-as-anyone-or.html",
+      "name": "VicePeds Continued: Play As Anyone or Bring Your Own Character (ViceHook)",
+      "description": "Download VicePeds Continued: Play As Anyone or Bring Your Own Character (ViceHook) for GTA 6. Play GTA VI as anyone. Press F3 and turn into any of about 1,400 of the game&#039;s own characters, or bring in a 3D model of your own. You see a live preview before you pick.VicePeds Continued carries on VicePeds by FrosttysBots, starting from versio...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicepeds-continued-play-as-anyone-or_1798606937_782473.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicepeds-continued-play-as-anyone-or_1798606937_272989.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicepeds-continued-play-as-anyone-or_1798606937_381243.webp"
+      ],
+      "notes": [
+        "Play GTA VI as anyone. Press F3 and turn into any of about 1,400 of the game's own characters, or bring in a 3D model of your own. You see a live preview before you pick.VicePeds Continued carries on VicePeds by FrosttysBots, starting from version 1.0.6, with many of its bugs fixed."
+      ],
+      "features": [
+        "About 1,400 characters: leads, story characters, gangs, service workers and people from the street.",
+        "Quick to find: type a name to search, even with typos. Save favorites to My list, or let Surprise me choose.",
+        "Your own characters: play as them, or have them stand in front of you. You can add up to 500 without replacing anyone.",
+        "Replace Jason or Lucia: give each of them a character of your own, also in cutscenes and as your partner on missions.",
+        "Make it yours: two menu styles, 13 colors, your own keys, walking speed, jump height, and a camera for very tall or small characters.",
+        "The importer",
+        "The importer is a separate Windows app that turns a 3D model into a game character. You don't need modelling skills.",
+        "Opens .fbx, .glb, .gltf, .vrm, .blend, .obj, .dae, .usdz, .3ds, .ply and .stl files.",
+        "Matches the model's bones to the game's by itself. If the model has no skeleton, it makes one.",
+        "Plays the game's own walks, fights and dances on your character before you install it.",
+        "Comes with two dummy characters to try out and build on.",
+        "New in this version",
+        "A character in Jason's or Lucia's place now stays in every outfit. The real one no longer comes back asleep, in the shower or in sportswear.",
+        "Clothes shops and wardrobes work again. What you buy doesn't show on the character.",
+        "Missions and random events no longer get stuck because of missing clothes.",
+        "After an autosave, you change back to the character you were playing.",
+        "Sharper characters: up to 44,000 triangles instead of 24,000, with full 2048 x 2048 textures.",
+        "Wide or heavy characters no longer get stuck in doors, cars and on steps."
+      ],
+      "controls": [
+        "F3: open or close the menu",
+        "Up / Down or d-pad: move",
+        "Enter or A: pick",
+        "Backspace or B: go back",
+        "Left / Right or d-pad: turn the character in the preview",
+        "The mouse works too.",
+        "Install the mod",
+        "You need game version 1.0.2.1 and ViceHook 0.9.0 or newer.",
+        "Close the game and install ViceHook .",
+        "Unzip the download and copy everything inside its mods folder into the mods folder your game uses. That is the one with ViceHook.dll in it. If Windows asks about vicerpf_mods.dll, replace it.",
+        "Start the game and press F3.",
+        "Install the importer (optional)",
+        "Install Python 3.10 or newer from its official website and tick \"Add python.exe to PATH\".",
+        "Open Command Prompt and run: python -m pip install pillow",
+        "Download VicePeds-Importer-1.1.0.zip , unzip the whole folder and open VicePeds Continued Importer.exe. It isn't signed, so Windows may show a warning.",
+        "Drop in your model, click Install…, then Save as new character. It is in the F3 menu the next time you start the game.",
+        "Replacing Jason or Lucia needs about 7 GB of free space.",
+        "Moving tails, ears and hair (optional)",
+        "Add ViceDynamics (take the newest pre-release) to make them move on a character in Jason's or Lucia's place. Without it they stay stiff.",
+        "Good to know",
+        "Story mode only.",
+        "Save before you change character. Before saving from the pause menu, choose Back to my own character.",
+        "Faces don't move yet. Hair and glass can't be see-through, and shiny or glowing materials look plain.",
+        "The game refuses some of its own story characters. The preview warns you before you pick one.",
+        "A character in Jason's or Lucia's place can't be combined with other mods that change packs.rpf or ttdb_peds_3_3.ttpf. Install it again after a game update.",
+        "Uninstall",
+        "If you replaced Jason or Lucia, open the importer and choose Install…, then Back to normal, for each of them.",
+        "Take your files out of the Custom Characters folder, start the game once, then close it.",
+        "Delete VicePeds.asi, VicePeds.ini, CustomCharacters.dll, and the VicePeds and Custom Characters folders from the mods folder. If you added ViceDynamics, delete ViceDynamics.asi too. Keep vicerpf_mods.dll if another mod uses it."
+      ],
+      "credits": [
+        "Original mod, importer and idea: FrosttysBots . ViceHook and vicerpf: Ethan Aldrich. Also uses three.js, Electron, MinHook, bcpack-rs, forge9, ViceViewerVI, ScriptHook VI's NativeDB and Kerosene's addon header. Inspired by the Addon Peds mods for GTA V. MIT licence.Source code, full guide and bug reports: VicePeds Continued on GitHub"
+      ]
+    },
+    {
+      "id": "252082",
+      "url": "https://libertycity.net/files/gta-6/252082-minimap-in-vehicles-only-hide-the.html",
+      "name": "Minimap in Vehicles Only — hide the minimap on foot",
+      "description": "Download Minimap in Vehicles Only — hide the minimap on foot for GTA 6. This single-player mod for GTA VI on PC automatically hides the minimap while you are on foot and brings it back the moment you step into any vehicle. It lets you focus on the city and surroundings instead of staring at the corner of your screen....",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/minimap-in-vehicles-only-otobrazhenie_1798623249_429986.webp"
+      ],
+      "notes": [
+        "This single-player mod for GTA VI on PC automatically hides the minimap while you are on foot and brings it back the moment you step into any vehicle. It lets you focus on the city and surroundings instead of staring at the corner of your screen. The mod uses the game's native way of disabling the minimap, meaning nothing is drawn over the display and your personal settings remain unchanged.",
+        "Key Features:",
+        "Hidden while on foot; restores your usual minimap setting inside any vehicle.",
+        "Single toggle directly in the PengVIn menu: Hide Minimap on Foot.",
+        "Does not require VISE."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1 (other versions are not supported).",
+        "Linux with the PengVIn launcher (Windows is not supported for now).",
+        "Installation (Linux, PengVIn):",
+        "Extract the minimap_voiture folder into PengVIn's mods directory (usually ~/.local/share/PengVIn/mods).",
+        "Enable Minimap in Vehicles Only in PengVIn, then restart the game."
+      ]
+    },
+    {
+      "id": "252079",
+      "url": "https://libertycity.net/files/gta-6/252079-dealers-buy-products-from-gang-members.html",
+      "name": "Dealers — buy products from gang members on the street",
+      "description": "Download Dealers — buy products from gang members on the street for GTA 6. A single-player mod for GTA VI on PC that lets you buy from gang members on the street, with one product per gang. Aim at a gang member (L2 / LT) and a BUY line joins the game’s own interaction list. Each gang sells what it is known for. Key Feat...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dealers-pokupka-tovarov-u-chlenov_1798622759_695051.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dealers-pokupka-tovarov-u-chlenov_1798622759_30962.webp"
+      ],
+      "notes": [
+        "A single-player mod for GTA VI on PC that lets you buy from gang members on the street, with one product per gang. Aim at a gang member (L2 / LT) and a BUY line joins the game’s own interaction list. Each gang sells what it is known for.",
+        "Key Features:",
+        "Cash only, and you pay only once the item is in your inventory.",
+        "No sale while you are wanted or when the gang is hostile; after a fight, the whole gang refuses to deal for a minute.",
+        "Gangs, Products, and Prices:",
+        "Kolt & Associates — Zombix ($10).",
+        "M7 — Joint ($20).",
+        "San4San — Coke Baggie ($120).",
+        "La Polilla Negra — Coke Baggie ($120).",
+        "Guardia Brothers — Adrenaline ($200)."
+      ],
+      "controls": [
+        "L2 / LT — aim at a gang member to show the BUY option in the interaction list."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 (other versions are not supported).",
+        "VISE (developed with a lightly modified 0.9.5; not yet tested with the standard version).",
+        "Linux with PengVIn (Windows is not supported for now).",
+        "Installation (Linux, PengVIn):",
+        "Extract the dealers folder into PengVIn’s mods folder, usually ~/.local/share/PengVIn/mods.",
+        "Turn on VISE and Dealers in PengVIn, then restart the game."
+      ]
+    },
+    {
+      "id": "252080",
+      "url": "https://libertycity.net/files/gta-6/252080-hunger-light-hunger-and-survival.html",
+      "name": "Hunger — light hunger and survival mechanic for GTA VI",
+      "description": "Download Hunger — light hunger and survival mechanic for GTA VI for GTA 6. A single-player mod for GTA VI on PC that adds a light survival layer using the food, shops, and eating gestures already in the game. Your character gets hungry over time (expect about one meal every hour and a half of play); eat a meal, or recov...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hunger-legkaja-mekhanika-goloda-dlja_1798623022_350344.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/hunger-legkaja-mekhanika-goloda-dlja_1798623022_515130.webp"
+      ],
+      "notes": [
+        "A single-player mod for GTA VI on PC that adds a light survival layer using the food, shops, and eating gestures already in the game. Your character gets hungry over time (expect about one meal every hour and a half of play); eat a meal, or recover more slowly. This is a work in progress: it is playable, though some things are still being solved.",
+        "Key Features:",
+        "A hunger bar sits under the game’s own bars, visible only while the wheel is open.",
+        "When you are hungry, health stops recovering and stamina comes back more slowly (hunger never kills you).",
+        "Each character has their own hunger level, kept between sessions.",
+        "Because the mod consists only of VISE scripts, it should work on Windows as well.",
+        "Still to fix: the hunger bar can overlap the stamina bar while someone is grabbing you."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 (other versions are not supported).",
+        "VISE (developed with a lightly modified 0.9.5; not yet tested with the standard version).",
+        "Linux with PengVIn (Windows is experimental).",
+        "Installation (Linux, PengVIn):",
+        "Open the «Linux (PengVIn)» folder of the archive.",
+        "Extract the faim folder into PengVIn’s mods folder, usually ~/.local/share/PengVIn/mods.",
+        "Turn on VISE and Hunger in PengVIn, then restart the game.",
+        "Installation (Windows, experimental, not tested yet):",
+        "Open the «Windows (experimental)» folder of the archive.",
+        "Extract it into the folder that already holds VISE’s scripts folder, and let the folders merge."
+      ]
+    },
+    {
+      "id": "252078",
+      "url": "https://libertycity.net/files/gta-6/252078-card-shop-buy-trading-cards-from-pawn.html",
+      "name": "Card Shop — buy trading cards from pawn shop clerks",
+      "description": "Download Card Shop — buy trading cards from pawn shop clerks for GTA 6. A single-player mod for GTA VI on PC that lets pawn shop clerks sell the game’s own trading cards, one at a time. This is a work in progress: it is playable, though some things are still being solved. Aim at a pawn shop clerk (L2 / LT) to add a c...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/card-shop-pokupka-kollekcionnykh_1798622456_942218.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/card-shop-pokupka-kollekcionnykh_1798622456_893073.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/card-shop-pokupka-kollekcionnykh_1798622456_779107.webp"
+      ],
+      "notes": [
+        "A single-player mod for GTA VI on PC that lets pawn shop clerks sell the game’s own trading cards, one at a time. This is a work in progress: it is playable, though some things are still being solved. Aim at a pawn shop clerk (L2 / LT) to add a card option to the game’s interaction list, pay $30, and your character picks up a random card and inspects it using the game’s own animation.",
+        "Key Features:",
+        "Uses the 480 trading cards already in the game, with no new cards, images, or packs.",
+        "Each shop has its own collection and sells one card per game day.",
+        "The higher a card’s in-game resale value, the rarer it is.",
+        "If the card cannot be handed over, you get your money back.",
+        "Still to fix: handing over the card was recently reworked and needs more testing."
+      ],
+      "controls": [
+        "L2 / LT — aim at a pawn shop clerk to show the card purchase option in the interaction list."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 (other versions are not supported).",
+        "VISE (developed with a lightly modified 0.9.5; not yet tested with the standard version).",
+        "Linux with PengVIn (Windows is not supported for now).",
+        "Installation (Linux, PengVIn):",
+        "Extract the cards folder into PengVIn’s mods folder, usually ~/.local/share/PengVIn/mods.",
+        "Turn on VISE and Card Shop in PengVIn, then restart the game."
+      ]
+    },
+    {
+      "id": "252077",
+      "url": "https://libertycity.net/files/gta-6/252077-grapple-throw-weighted-shoves-and.html",
+      "name": "Grapple Throw — weighted shoves and directional throws from a grab",
+      "description": "Download Grapple Throw — weighted shoves and directional throws from a grab for GTA 6. A single-player mod for GTA VI on PC that gives weight to shoving someone you have grabbed. Grab someone, then shove: a tap sends them stumbling backwards, while a longer press throws them. Key Features: Tap the shove button: the target loses the...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grapple-throw-broski-i-tolchki_1798622520_317022.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grapple-throw-broski-i-tolchki_1798622520_657807.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/grapple-throw-broski-i-tolchki_1798622520_433364.webp"
+      ],
+      "notes": [
+        "A single-player mod for GTA VI on PC that gives weight to shoving someone you have grabbed. Grab someone, then shove: a tap sends them stumbling backwards, while a longer press throws them.",
+        "Key Features:",
+        "Tap the shove button: the target loses their balance and tries to catch themselves.",
+        "Hold the shove button: your character throws them with one of the game’s own moves (push the left stick to choose the direction, even behind you).",
+        "Only plain shoves are changed; moves against walls, cars, and other scenery stay the game’s own.",
+        "Because the mod consists only of VISE scripts, it should work on Windows as well.",
+        "Known limit: during a throw, the other person can look stiff for an instant as the move starts."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 (other versions are not supported).",
+        "VISE (developed with a lightly modified 0.9.5; not yet tested with the standard version).",
+        "Linux with PengVIn (Windows is experimental).",
+        "Installation (Linux, PengVIn):",
+        "Open the «Linux (PengVIn)» folder of the archive.",
+        "Extract the grapple_throw folder into PengVIn’s mods folder (usually ~/.local/share/PengVIn/mods).",
+        "Enable VISE and Grapple Throw in PengVIn, then restart the game.",
+        "Installation (Windows, experimental, not tested yet):",
+        "Open the «Windows (experimental)» folder of the archive.",
+        "Extract it into the folder that already holds VISE’s scripts folder, and let the folders merge."
+      ]
+    },
+    {
+      "id": "252029",
+      "url": "https://libertycity.net/files/gta-6/252029-seamlessfpv.html",
+      "name": "SeamlessFPV",
+      "description": "Download SeamlessFPV for GTA 6. SeamlessFPV for GTA 6 SeamlessFPV adds GTA 6&#039;s built-in first-person view to the standard camera-switch cycle, just like in GTA 5. You can smoothly switch between third-person camera distances and first-person view using the regular camera button...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seamless-first-person-view-gta5-style_1798602117_832580.webp"
+      ],
+      "notes": [
+        "SeamlessFPV for GTA 6",
+        "SeamlessFPV adds GTA 6's built-in first-person view to the standard camera-switch cycle, just like in GTA 5. You can smoothly switch between third-person camera distances and first-person view using the regular camera button, without having to enable a separate first-person mode through a trainer."
+      ],
+      "features": [
+        "Adds first-person view to the standard camera-switch cycle;",
+        "Camera sequence: Close → Medium → Far → First Person → Close;",
+        "No need to activate first-person view through a trainer."
+      ],
+      "requirements": [
+        "GTA 6 Story Mode (offline / single-player only). Do not use online;",
+        "ViceHook. Version 0.29.2 or newer is recommended. Older versions fall back to the game's native functionality;",
+        "Supported game build: Xbox Series 1.0.2.1 with larp, VIctory, Darner, Vodka or any other runtime using ViceHook.",
+        "Important:",
+        "Disable Kerosene's First Person option and any launcher built-in first-person toggle (such as larp/Vodka F7) before using SeamlessFPV;",
+        "Running two first-person hooks simultaneously may lock the camera or prevent ViceHook's camera hook from activating."
+      ],
+      "installation": [
+        "Copy SeamlessFPV.asi into the ViceHook mods folder, alongside ViceHook.dll;",
+        "Launch the game. SeamlessFPV.ini will be generated automatically on first launch.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252074",
+      "url": "https://libertycity.net/files/gta-6/252074-andreas-relove-story-friendly-swap.html",
+      "name": "Andrea's ReLove — story-friendly swap replacing Lucia with Andrea",
+      "description": "Download Andrea's ReLove — story-friendly swap replacing Lucia with Andrea for GTA 6. A story-friendly GTA VI mod (build 1.0.2.1) where Andrea takes Lucia&#039;s place, dressed for each scene. Version 1.2.0 is built from Mandy&#039;s ReLove 1.4.1. It has been played in the game by one person for a few hours, not through the whole story. Key...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_129957.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_215440.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_331365.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_622072.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_770956.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_925729.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_612363.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_278027.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_271655.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_664849.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_72190.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/andreas-relove-zamena-lucia-na-andrea-s_1798620729_710412.webp"
+      ],
+      "notes": [
+        "A story-friendly GTA VI mod (build 1.0.2.1) where Andrea takes Lucia's place, dressed for each scene. Version 1.2.0 is built from Mandy's ReLove 1.4.1. It has been played in the game by one person for a few hours, not through the whole story.",
+        "Key Features:",
+        "Andrea's own face, body, and facial animation from the game's own model of her.",
+        "She talks to people, fights, and dodges as Lucia does (the voice remains Lucia's, as the mod does not change any audio).",
+        "Hairstyles, hair colors, and make-up from the salon, mirror, and story show on Andrea, and six more of her own hairstyles can be chosen there.",
+        "Andrea and Lucia swap places in the story, in their names, in the phone, and on the map.",
+        "Outfits match what each moment of the story calls for: work, formal, sleep, disguises, and everyday clothes.",
+        "Access to her 35 in-game outfits by number.",
+        "Training Shows: muscle relief on her skin at the current level of Lucia's training.",
+        "Mod Menu (VISE menu via F4 or Insert → Extensions & Custom Menus → Andrea's RL):",
+        "Reset Hair — restores Andrea's own hair and brows without make-up.",
+        "Reset Outfit — restores Andrea's own outfit defined by lucia_look.",
+        "Swap Names — swaps Andrea's and Lucia's names in game texts (on by default).",
+        "Andrea's Letter on the Map — puts her letter in place of Lucia's L (on by default).",
+        "Training Shows — shows muscle relief on Andrea at Lucia's current training level; when off, no relief is added (on by default, fitness setting).",
+        "Affection — enables the heart interaction (hug, kiss) between Jason and Andrea as with Lucia (tried by one person; on by default, affection setting).",
+        "Feminine Walks — uses the game's generic feminine walks; when off, she moves as Lucia (on by default).",
+        "The mod uses no key of its own; everything else is configured in andrea-relove.ini, created beside the mod on first run.",
+        "Outfits and Hairstyles:",
+        "lucia_look in andrea-relove.ini accepts 0 to 34: change the number, save, wait 5 seconds, press Reset Hair, and then Reset Outfit (without Reset Hair, she keeps the hair and make-up from the previous outfit).",
+        "After restarting the game, Lucia's everyday wardrobe returns: press Reset Outfit again, or set lucia_clothes = off to keep the outfit all the time.",
+        "A few outfits have blood, wounds, or dirt (9, 28, and 33), which go away with the outfit.",
+        "Andrea has no make-up of her own (including eyeliner) in any outfit; Andrea Default means no make-up, and Reset Hair and Reset Outfit remove it.",
+        "In the salon or mirror, Andrea's hairstyles (free while Lucia is Andrea) map to existing pieces: Andrea Default (8f9032d6) uses the hair of lucia_look (ec0721bf with 0), Messy Ponytail & Bangs (f2dd4d8d) maps to 062c9306, Long High-Volume Center Part (c803c0b1) maps to 274607d2, Wavy High Ponytail & Braids (0532d9d4) maps to 759da82d, High Loose Bun & Wavy Framing (75e3010b) maps to bfd7d489, Curly Bun & Framing (f95f2035) maps to e7f752cb, and High Top Knot & Bangs (e2fdc745) maps to 3331fb97.",
+        "Recent Changes:",
+        "1.2.0 — added the Affection toggle for the heart interaction between Jason and Andrea.",
+        "1.1.1 — training level follows Lucia's training statistics, not just what the game puts on her.",
+        "1.1.0 — Training Shows is back for Andrea.",
+        "1.0.1 — removed Andrea's own make-up and eyeliner completely."
+      ],
+      "requirements": [
+        "Xbox version of GTA VI build 1.0.2.1 with VISE only (on any other version, the mod detects the mismatch and stays off).",
+        "Story mode only.",
+        "Only one of Andrea's ReLove and Mandy's ReLove can run at a time."
+      ],
+      "installation": [
+        "Back up your saves.",
+        "If you have Mandy's ReLove: with the game closed, move mandy-love.asi from plugins into plugins\\.disabled and move mandys-relove-reset.luau out of scripts (keep both).",
+        "Copy dist/plugins/andrea-relove.asi into VODKA's plugins folder and dist/scripts/andreas-relove-reset.luau into scripts (the script is for the Andrea's RL menu page; the rest works without it).",
+        "Load your save, check her appearance, and save in a new slot.",
+        "A save made with Mandy's ReLove can be loaded (Mandy's body and hair are omitted from each outfit when worn); to switch back to Mandy, reverse the steps with the old save.",
+        "Known Limits and Notes:",
+        "The voice, gestures, and spoken subtitles remain Lucia's, and walks are generic game walks rather than Andrea's own.",
+        "Where Andrea appears in the story, she is shown as Lucia in Lucia's default outfit (even in scenes calling for combat gear, a dress, or wounds) and keeps Lucia's voice, health, and fighting style; if a mission gets stuck, set lucia = lucia, reload, and switch back afterward.",
+        "Level 5 muscle relief requires muscle 100 and weight 40 (higher weight yields a lower level); Training Shows has only been verified at the strongest level, and the grown shape, weight pieces, and hip width from Mandy's ReLove are not included.",
+        "Story wigs or hats may show her hair clipping through.",
+        "Eyeliner and nail polish bought in Leonida Outfitters may not show; buying one or two garments of outfit 0 individually can make them disappear, while three or more can restore Lucia's everyday clothes (press Reset Outfit once before buying).",
+        "If anything goes wrong with Andrea's model, lucia_body = own reverts to Lucia's model in Andrea's look on the next load.",
+        "The PowerShell scripts in tools are optional helpers from the original authors and are not required to run the mod."
+      ]
+    },
+    {
+      "id": "252075",
+      "url": "https://libertycity.net/files/gta-6/252075-maze-engines-23-custom-3d-engine-models.html",
+      "name": "Maze Engines — 23 custom 3D engine models under the hood for Maze Speedworks",
+      "description": "Download Maze Engines — 23 custom 3D engine models under the hood for Maze Speedworks for GTA 6. This is an add-on that requires Maze Speedworks, which sells the engine swaps and gives the car its new performance and sound. Install that first — if it is missing, Maze Engines tells you on screen when the game starts. Swap an engine in the wor...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-engines-23-3d-modeli-dvigatelejj_1798621191_32395.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-engines-23-3d-modeli-dvigatelejj_1798621191_208237.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-engines-23-3d-modeli-dvigatelejj_1798621191_895125.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-engines-23-3d-modeli-dvigatelejj_1798621191_425193.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-engines-23-3d-modeli-dvigatelejj_1798621191_757271.webp"
+      ],
+      "notes": [
+        "This is an add-on that requires Maze Speedworks, which sells the engine swaps and gives the car its new performance and sound. Install that first — if it is missing, Maze Engines tells you on screen when the game starts. Swap an engine in the workshop and the whole car changes: how it drives, how it sounds, and now also how it looks under the hood, with 23 engine models made from scratch (one for every engine in Maze Speedworks).",
+        "Key Features:",
+        "23 engine models, from an '80s I4 to a 2010s V12.",
+        "4 visual looks for each engine, following the engine upgrade you buy.",
+        "From petrol to electric: fit the dual motor and the bay gets electric motors, an inverter, and orange cables.",
+        "150 cars with a measured place for every engine.",
+        "Works with cars you have already swapped, with nothing to set up.",
+        "Updates itself when you approve, downloading only what changed.",
+        "Engine Appearance Levels:",
+        "Level 1 — As bought: rust, dust, and worn metal.",
+        "Level 2 — Clean: fresh metal, silicone hoses, and a sport filter.",
+        "Level 3 — Sport: polished covers, anodized pulleys, and braided lines.",
+        "Level 4 — Race: carbon, heat-tinted headers, and exhaust wrap.",
+        "Made with VODKA 0.9.2, ViceHook 0.35.0, and VISE 1.0.1; other setups are untested.",
+        "If a workshop keeps repairing a car that looks fine instead of opening its menu, damage the car slightly and have it repaired once (this happened a few times during testing and the cause is still being investigated).",
+        "The model appears in the car you drive and in your other cars close by (visible through a glass cover or grille); cars further away show their own engine until you come closer.",
+        "Cars without a swap keep the game's own engine.",
+        "Some cars do not have a measured place yet: the swap works, but they keep their own engine model.",
+        "In a few tight engine bays, parts of a big engine can touch or clip the bodywork.",
+        "Changes nothing in the game's files or in your save."
+      ],
+      "requirements": [
+        "Maze Speedworks 1.3.4 or newer (from 1.3.8 its start banner also shows «+ Maze Engines»).",
+        "Game build 1.0.2.1 (on any other build, the mod turns itself off).",
+        "ViceHook 0.32.0 or newer.",
+        "VISE 1.0.1 or newer, which loads the models and textures.",
+        "About 600 MB of free space.",
+        "Single-player only."
+      ],
+      "installation": [
+        "Install Maze Speedworks and check that it works.",
+        "Close the game and download the mod.",
+        "Copy everything from the mods folder of the ZIP into the folder that contains ViceHook.dll: MazeEngines.asi, stream, and textures, letting Windows merge the folders (this is your launcher's mods folder, not the game folder).",
+        "Start the game, drive into a workshop, and open Performance, then Engine Swap."
+      ]
+    },
+    {
+      "id": "252076",
+      "url": "https://libertycity.net/files/gta-6/252076-maze-dyno-an-in-game-phone-dyno-and.html",
+      "name": "Maze Dyno — an in-game phone dyno and performance timer",
+      "description": "Download Maze Dyno — an in-game phone dyno and performance timer for GTA 6. Did that engine swap really make the car faster? Open Maze Dyno on your in-game phone, floor it on a long road, and see the car&#039;s power and torque on a graph. Fit new parts, run it again, and compare results. Key Features: Power graph: power and ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-dyno-dinostend-i-zamer-razgona-vo_1798621466_680267.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-dyno-dinostend-i-zamer-razgona-vo_1798621466_311552.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-dyno-dinostend-i-zamer-razgona-vo_1798621466_797239.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-dyno-dinostend-i-zamer-razgona-vo_1798621466_759282.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-dyno-dinostend-i-zamer-razgona-vo_1798621466_178724.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-dyno-dinostend-i-zamer-razgona-vo_1798621466_564648.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-dyno-dinostend-i-zamer-razgona-vo_1798621466_578511.webp"
+      ],
+      "notes": [
+        "Did that engine swap really make the car faster? Open Maze Dyno on your in-game phone, floor it on a long road, and see the car's power and torque on a graph. Fit new parts, run it again, and compare results.",
+        "Key Features:",
+        "Power graph: power and torque plotted over the revs.",
+        "Start lights: with reaction time measurement and false starts.",
+        "Times: 0 to 50, 0 to 100, and 100 to 200 km/h, plus the quarter mile.",
+        "Braking: distance and time from 100 km/h to a stop.",
+        "Comparison: each run is shown next to your baseline or the previous run in the same car model, along with the difference.",
+        "Records and ranking: best results for every car model and all your cars sorted by your chosen metric.",
+        "Saved results: the last two runs, the baseline, and the records of every car model persist after closing the game.",
+        "Units: km/h or mph, hp or kW, Nm or lb-ft.",
+        "Customizable HUD: revs and gear, speed, live power, live torque, and your last result, placed in one of six positions on screen.",
+        "App Pages and Controls:",
+        "Live — rev counter, gear, speed, and redline (select starts or cancels a run).",
+        "Graph — power and torque over the revs (select starts a run or keeps the last one as the baseline).",
+        "Times — acceleration, quarter mile, braking, and highest speed (select starts a run or keeps the last one as the baseline).",
+        "Cars — best result of every car you tested (select changes the sorting).",
+        "Setup — HUD, start lights, corner marks, sounds, and units (select changes the chosen line).",
+        "Left / Right — change the page.",
+        "Up / Down — change what select does, scroll the Cars page, or choose the line on the Setup page.",
+        "Your First Run:",
+        "Get in a car, open the phone, and choose Maze Dyno.",
+        "Press select on START RUN, then put the phone away.",
+        "Stop the car and wait for the green lights, then hold full throttle on a long, flat road through at least two or three gears.",
+        "Brake hard to a stop: your power shows on the screen, and everything else is in the app.",
+        "You can end the braking part early by getting out or opening the app and pressing select; the rest of the run is kept.",
+        "Made with VODKA 0.9.2, ViceHook 0.35.0, and VISE 1.0.1; the icon without VISE, other launchers, and older ViceHook versions have not been tested in game.",
+        "Power is calculated from the car's weight, speed, and road slope with air drag added back — use the numbers to compare runs, as they can differ from in-game or real-world spec sheets.",
+        "Compare runs on the same stretch of road: traffic, bends, and wheelspin lower the result (very powerful cars spin their wheels in low gears, so those revs are missing from the graph).",
+        "A plus after the power (like 420+ hp) means the run ended too early; change up once more next time.",
+        "Results are stored per car model, so two cars of the same model share them.",
+        "Your reaction time never changes the measured times; the clock starts when the car moves.",
+        "To record 100 to 200 km/h you must reach 200, and for braking distance you must brake from over 100 km/h to a stop.",
+        "Nothing in your car or your save is changed.",
+        "When the game starts, the mod checks GitHub for the newest version without sending anything about you or your game; to disable this, set CheckAtStart=0 under [Updates] in MazeDyno.ini."
+      ],
+      "requirements": [
+        "Game build 1.0.2.1.",
+        "ViceHook 0.33.0 or newer.",
+        "VISE 1.0.1 is optional (if you have it, the icon needs the two files from the scripts folder).",
+        "Single-player only."
+      ],
+      "installation": [
+        "Close the game and download the mod.",
+        "Copy MazeDyno.asi and MazeDyno.png from the mods folder into the folder that contains ViceHook.dll (this is your launcher's mods folder, not the game folder).",
+        "If you use VISE, copy maze_dyno.luau and maze_dyno.png from the scripts folder into VISE's scripts folder.",
+        "Start the game and open the phone; the icon is a brake disc and may be on the second page."
+      ]
+    },
+    {
       "id": "252065",
       "url": "https://libertycity.net/files/gta-6/252065-kziox-real-3-0.html",
       "name": "KZIOX Real 3.0",
