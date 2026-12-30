@@ -1,6 +1,879 @@
 {
   "rows": [
     {
+      "id": "252065",
+      "url": "https://libertycity.net/files/gta-6/252065-kziox-real-3-0.html",
+      "name": "KZIOX Real 3.0",
+      "description": "Download KZIOX Real 3.0 for GTA 6. A realistic visual overhaul for GTA VI. It makes the game look like real life: natural lighting all day, a small AI that works on the image while you play, new roads, grass and sand, and a chest camera that feels like bodycam footage. New in 3.0:...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_191337.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_887341.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_614109.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_656317.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_890516.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_327898.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_492707.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_106343.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_531706.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_647767.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_107162.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_725980.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_649739.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_403054.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_609128.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_449105.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/kziox-real-3-0_1798616486_595763.webp"
+      ],
+      "notes": [
+        "A realistic visual overhaul for GTA VI.",
+        "It makes the game look like real life: natural lighting all day, a small AI that works on the image while you play, new roads, grass and sand, and a chest camera that feels like bodycam footage.",
+        "New in 3.0: KZIOX Neural",
+        "My own small AI, made for this game. It runs on your graphics card and works on every frame before you see it.",
+        "Real contrast and depth: skin, cars and buildings look less flat",
+        "Less grain in the sky, on walls and in dark places",
+        "Trees, grass and roads stay clear while you drive",
+        "Tiny white dots on wet cars are cleaned away",
+        "Works with frame generation: it restores lost detail in between frames",
+        "Text, minimap and menus stay readable",
+        "On, off and strength in the phone app, or Shift+P while you play",
+        "It costs about 1 FPS on my PC.",
+        "Real light, all day",
+        "The game works out about 1,400 light values for every frame. This mod takes those numbers for the hour and the weather and turns them into what a camera would see.",
+        "Clear mornings, hard midday sun, warm sunsets",
+        "Nights with a dark blue sky and natural street lamps, no more yellow-green",
+        "Rain and fog that look grey, not green",
+        "A clear sea: you can see the sand and the light moving on it",
+        "Press Shift+O any time to compare with the normal game",
+        "9 looks",
+        "Real life, Bodycam, Movie, Vice 80s, Cold steel, Drive, Noir, Raw and Phone. Switch them in the phone app, then adjust brightness, night, warmth, contrast, colour and glow yourself.",
+        "Chest camera",
+        "See Leonida from your own chest.",
+        "It moves with every step and breathes when you stand still",
+        "In a car, you see your hands on the wheel, the working dials and the road",
+        "Aim, and it moves up to your eyes: you look over your gun",
+        "It steps aside when you open the phone",
+        "Turn it on in the phone app: More, Chest camera. Use it with the Bodycam look.",
+        "Real ground",
+        "Roads, lawns, sand and dirt made from real scanned surfaces.",
+        "Optional: city textures (second file, 712 MB)",
+        "390 more: tree bark, rocks, pavers, curbs, concrete, brick, tiles, walls, roofs, wood decks, shutters and people, with finer detail up close. If you don't see the second file here yet, it is coming soon. The mod works without it.",
+        "FPS",
+        "My PC: RTX 4060 Ti 8 GB, Ryzen 7 5800X, 1440p, DLSS Balanced, frame generation 2x, and many other mods on. Driving through the city runs at 28 to 30 real FPS, so close to 60 on the screen. Standing in the city it is 30 to 36 real FPS."
+      ],
+      "requirements": [
+        "PC only",
+        "GTA VI build 1.0.2.1",
+        "VISE 0.9.x with Luau scripts working and its texture plugin. Made and tested on 0.9.1. I have not tested newer versions",
+        "Vodka Continued 1.1.1 (that is what I play on)",
+        "For the AI: Windows 11 and a DirectX 12 card, HDR off. Tested on an RTX 4060 Ti",
+        "About 150 MB of disk space, plus about 900 MB for the city textures",
+        "Install",
+        "Close the game.",
+        "Copy the scripts , mods and plugins folders into the folder that contains VISE's own scripts and plugins folders. Confirm the merge.",
+        "Put Link textures.cmd in the same folder and run it once. It will ask where your game is.",
+        "Optional: copy the mods folder from the city textures too.",
+        "Start the game and open the KZIOX REAL phone app.",
+        "The README has the best settings for sharp trees and more FPS while driving.",
+        "Known issues",
+        "Trees far away can look a little rough for a moment while the game swaps them for a better one.",
+        "Street lamps barely shine on wet roads at night. That comes from the game.",
+        "If you swap the same textures with another mod, only one of the two will show."
+      ],
+      "credits": [
+        "Ground textures from ambientCG scans (CC0). KZIOX Neural runs on Windows' own DirectML and uses Microsoft's DirectMLX (MIT). Phone page code follows Storm Chaser (MIT), phone-kit (MIT / Apache-2.0), vise-trailer and Palmshift.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252070",
+      "url": "https://libertycity.net/files/gta-6/252070-turkish-dispatch-turkish-voiceover-for.html",
+      "name": "Turkish Dispatch — Turkish voiceover for police radio",
+      "description": "Download Turkish Dispatch — Turkish voiceover for police radio for GTA 6. Translates the English police radio in GTA VI into Turkish. When you are wanted, you hear the dispatch center, units in the field, and the police helicopter in Turkish. Announcements are chosen based on what is happening in the game: if the polic...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/turkish-dispatch-tureckaja-ozvuchka_1798617596_795279.webp"
+      ],
+      "notes": [
+        "Translates the English police radio in GTA VI into Turkish. When you are wanted, you hear the dispatch center, units in the field, and the police helicopter in Turkish. Announcements are chosen based on what is happening in the game: if the police are on the way, they report being en route; when they see you, they say they have spotted you; when they lose track of you, they say they are searching. It also takes into account your weapon, vehicle, speed, and whether you have entered a building.",
+        "Key Features:",
+        "1,137 different lines and 5 separate voices.",
+        "American-style call signs such as Adam 12, Lincoln 7, and Air 1.",
+        "Dispatch, units, and helicopter talking to each other.",
+        "Radio effect.",
+        "Does not change the wanted level or police behavior.",
+        "Kelvaroq / Coroq: first add VISE for Kelvaroq from the program’s Mods page.",
+        "Because the program is not digitally signed, Windows may show a warning; you can open it via «More info» > «Run anyway»."
+      ],
+      "controls": [
+        "Delete — toggle between Turkish and the original radio."
+      ],
+      "requirements": [
+        "VISE (required; the automatic installer can download and install it for you).",
+        "Developed on Vodka; it can also be installed on other VISE-supported ports, though it has not been tested on them yet.",
+        "Automatic Installation:",
+        "Close the game and extract the zip file to a folder.",
+        "Open Joune_Turkish_Dispatch-Kurulum.exe — it finds the port you are using automatically (if it cannot, point it to the .exe file).",
+        "Select your port and press INSTALL; if VISE is missing, the program offers to install it — confirm.",
+        "Launch the game.",
+        "Manual Installation:",
+        "Install VISE.",
+        "Copy the scripts folder next to your port’s .exe file.",
+        "Launch the game.",
+        "Uninstallation:",
+        "Open the installer and press Uninstall."
+      ]
+    },
+    {
+      "id": "252068",
+      "url": "https://libertycity.net/files/gta-6/252068-nitro-button-split-nitro-and-horn-keys.html",
+      "name": "Nitro Button — split nitro and horn keys on keyboard",
+      "description": "Download Nitro Button — split nitro and horn keys on keyboard for GTA 6. In GTA VI, nitro and the horn share one key, so you cannot honk at full throttle in a car with nitro. Nitro Button splits them: Left Shift activates nitro, while your horn key only sounds the horn. Key Features: Uses the game’s own nitro, keeping...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nitro-button-razdelenie-knopok-nitro-i_1798617207_74747.webp"
+      ],
+      "notes": [
+        "In GTA VI, nitro and the horn share one key, so you cannot honk at full throttle in a car with nitro. Nitro Button splits them: Left Shift activates nitro, while your horn key only sounds the horn.",
+        "Key Features:",
+        "Uses the game’s own nitro, keeping the same charge and power.",
+        "Automatically learns your horn key.",
+        "Allows you to change the nitro key in the settings file.",
+        "Keyboard only; motorcycles and controllers remain unchanged.",
+        "First use: honk once without touching the throttle so the mod learns your horn key.",
+        "The installer is not signed, so Windows may show a warning."
+      ],
+      "controls": [
+        "Left Shift — nitro.",
+        "Horn key — only the horn."
+      ],
+      "configuration": [
+        "scripts/.data/Nitro_Button.json (created on first start)."
+      ],
+      "requirements": [
+        "VISE (tested on VODKA with VISE 1.2.0).",
+        "Installation (With Installer):",
+        "Extract the zip and close the game.",
+        "Open Nitro_Button-Setup.exe — it finds your port and offers to install VISE if missing.",
+        "Click INSTALL.",
+        "Manual Installation:",
+        "Install VISE.",
+        "Copy the scripts folder from the zip next to your port’s .exe file (do not put it in the mods folder).",
+        "Uninstallation:",
+        "Click Remove in the installer, or delete scripts/Nitro_Button.luau."
+      ]
+    },
+    {
+      "id": "252069",
+      "url": "https://libertycity.net/files/gta-6/252069-turkish-gps-guide-turkish-voice.html",
+      "name": "Turkish GPS Guide — Turkish voice navigation for GTA VI",
+      "description": "Download Turkish GPS Guide — Turkish voice navigation for GTA VI for GTA 6. Mark a destination and Joune_GPS guides you there with Turkish voice directions. It only reads your current route and never changes it. Key Features: 19 Turkish voice lines: turns, forks, roundabout exits, U-turns, rerouting, and arrival. Speaks ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/turkish-gps-guide-tureckaja-golosovaja_1798617473_292448.webp"
+      ],
+      "notes": [
+        "Mark a destination and Joune_GPS guides you there with Turkish voice directions. It only reads your current route and never changes it.",
+        "Key Features:",
+        "19 Turkish voice lines: turns, forks, roundabout exits, U-turns, rerouting, and arrival.",
+        "Speaks earlier when you drive faster.",
+        "Stays silent in boats, jet skis, planes, and helicopters.",
+        "In-game on/off and volume keys.",
+        "New in 1.2.0:",
+        "Roundabouts, back-to-back turns, and 100-meter warnings.",
+        "New keys and a new installer.",
+        "Fixed late, unnecessary, and false directions.",
+        "The installer does not require administrator permissions; it connects to the internet only to check VISE’s official GitHub page and, if approved, download VISE, verifying the publisher’s signature and SHA-256 hash before running VISE’s own installer.",
+        "The installer itself is not digitally signed, so Windows may display a warning; manual installation is available if preferred.",
+        "Directions may be wrong or missing at complex junctions."
+      ],
+      "controls": [
+        "F9 — voice on / off.",
+        ". (period) — volume up (in a vehicle).",
+        ", (comma) — volume down (in a vehicle)."
+      ],
+      "requirements": [
+        "VISE (the automatic installer can install it for you, except on Kelvaroq / Coroq).",
+        "Supported ports: VODKA, Vodka Continued, VODKA-RDNA, Tequila, Larp More Better, LarpCity / CNF-Larp, Larp-AMD, GIMZZY, LarpSandwich, VIctory, VIctory-Bogdy, ReVIctory, Darner, FoxHound, MiniXS, Kelvaroq / Coroq, and many lesser-known ports listed as «Diğer» (Other).",
+        "Automatic Installation:",
+        "Close the game, extract the ZIP file to a folder, and open Joune_GPS-Kurulum.exe (the installer is in Turkish).",
+        "The installer finds your port automatically; if you have more than one, pick it from the list at the top, or if it is not found, click «Seç» (Select) and choose its .exe file.",
+        "If VISE is missing or outdated, the installer asks to download and install the latest version (on Kelvaroq / Coroq, add VISE from Mods > Add a script hook first, as the installer cannot install or update VISE there).",
+        "Click «KUR» (Install); if the mod is already installed, the button says «YENİDEN KUR» (Reinstall) and updates it.",
+        "Manual Installation:",
+        "Close the game and install VISE if you do not have it.",
+        "Extract the ZIP file.",
+        "Copy the scripts folder into the folder where VISE is installed (replace existing files when updating) so that you have scripts/Joune_GPS.luau and scripts/Joune_GPS/ (19 audio files).",
+        "After Installation:",
+        "Remove any other voice GPS mod.",
+        "In the game, go to Settings > Audio and set the GPS voice to «Tones».",
+        "Uninstallation:",
+        "Click «Kaldır» (Uninstall) in the installer."
+      ]
+    },
+    {
+      "id": "252067",
+      "url": "https://libertycity.net/files/gta-6/252067-steady-time-run-the-games-clock-at-a.html",
+      "name": "Steady Time — run the game's clock at a steady customizable pace",
+      "description": "Download Steady Time — run the game's clock at a steady customizable pace for GTA 6. A ViceHook plugin for GTA VI (build 1.0.2.1) that runs the game&#039;s clock at a steady pace of your choosing: how many real seconds one game minute lasts by day and by night. The game&#039;s own pace speeds up and slows down throughout the day, while Ste...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/steady-time-nastrojjka-postojannojj_1798616866_462255.webp"
+      ],
+      "notes": [
+        "A ViceHook plugin for GTA VI (build 1.0.2.1) that runs the game's clock at a steady pace of your choosing: how many real seconds one game minute lasts by day and by night. The game's own pace speeds up and slows down throughout the day, while Steady Time keeps it even (default: 4 real seconds per game minute). During missions and cutscenes it steps aside and lets the game set the pace.",
+        "Key Features:",
+        "Configurable length of a game minute separately for day (06:00 to 20:00) and night (20:00 to 06:00), from 0.1 to 3600 seconds (using a point for decimals, e.g., 2.5).",
+        "In-game menu at ViceMenu > Plugins > Steady Time: changes apply immediately and are saved in SteadyTime.ini (the menu offers a list from 0.5 to 60 s plus the value from the ini).",
+        "Optional debug readout (Debug=1) in the upper right corner with three sections: values read from the game (in-game time with seconds, measured length of 1 minute over the last second or «Time frozen», game phase Freeroam / Mission / Cutscene), pace status («Set by the user», «Set by the game», «Set by another mod», or «Can't be changed») with a live chart over the last 120 game minutes and a gray line for the set pace, and real-time lengths for Day, Night, and Full day at your settings (when the mod is not setting the pace, only Full day is shown at the measured pace, updated once a second).",
+        "Only the clock changes: the game itself, traffic, and people run at normal speed.",
+        "Anything that follows the game's clock adjusts automatically: opening hours, waiting for a time of day, and weather.",
+        "Real-Time Duration Examples:",
+        "1 s/min: Day (14 h) — 14 min, Night (10 h) — 10 min, Full day — 24 min.",
+        "4 s/min: Day (14 h) — 56 min, Night (10 h) — 40 min, Full day — 1 h 36 min.",
+        "10 s/min: Day (14 h) — 2 h 20 min, Night (10 h) — 1 h 40 min, Full day — 4 h.",
+        "60 s/min: Day (14 h) — 14 h, Night (10 h) — 10 h, Full day — 24 h (real time).",
+        "Settings (SteadyTime.ini and ViceMenu > Plugins > Steady Time):",
+        "Enabled — 1 (on, default) or 0 (the game's own pace).",
+        "DaySecondsPerMinute — real seconds per game minute from 06:00 to 20:00 (default 4; 60 = real time).",
+        "NightSecondsPerMinute — real seconds per game minute from 20:00 to 06:00 (default 4; 60 = real time).",
+        "Debug — 1 to show the readout in the upper right corner (default 0).",
+        "With Dynamic Weather & Seasons, leave its own day and night length at 100%, as both mods set the same value (when Steady Time detects another mod's value there, it reports it and leaves it alone).",
+        "On another game version, the mod does nothing and says so.",
+        "ViceHook.log includes lines starting with «Steady Time:»; if the game's clock does not run exactly as expected, Steady Time measures the difference and corrects it («correction now x...»)."
+      ],
+      "controls": [
+        "ViceMenu > Plugins > Steady Time — adjust settings in game.",
+        "Insert — reload plugins after editing SteadyTime.ini while the game runs."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1.",
+        "ViceHook 0.12.0 or newer."
+      ],
+      "installation": [
+        "Copy SteadyTime.asi and SteadyTime.ini into your mods folder beside ViceHook.dll.",
+        "Uninstallation:",
+        "Delete both SteadyTime.asi and SteadyTime.ini (nothing is written to your saves)."
+      ]
+    },
+    {
+      "id": "251975",
+      "url": "https://libertycity.net/files/gta-6/251975-iphone-18-pro-max-burgundy.html",
+      "name": "iPhone 18 Pro Max (Burgundy)",
+      "description": "Download iPhone 18 Pro Max (Burgundy) for GTA 6. iPhone 18 Pro Max (Burgundy) for GTA 6 Replaces the in-game phone with a burgundy iPhone 18 Pro Max. All apps, messages and calls continue to work as usual. Features: Detailed 3D model with a triple camera, burgundy metal frame and camera bar; Th...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/iphone-18-pro-max-burgundy-for-gta-6_1798567663_825403.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/iphone-18-pro-max-burgundy-for-gta-6_1798591379_430192.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/iphone-18-pro-max-burgundy-for-gta-6_1798567902_259814.webp"
+      ],
+      "notes": [
+        "iPhone 18 Pro Max (Burgundy) for GTA 6",
+        "Replaces the in-game phone with a burgundy iPhone 18 Pro Max. All apps, messages and calls continue to work as usual."
+      ],
+      "features": [
+        "Detailed 3D model with a triple camera, burgundy metal frame and camera bar;",
+        "The in-game phone screen fits neatly inside the iPhone with rounded corners;",
+        "Replaces both the regular phone and the story-mode version;",
+        "Optional burgundy wallpaper;",
+        "Easy-to-use installer and uninstaller;",
+        "If another phone mod is installed, the installer disables its phone files, while the uninstaller restores them."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1 running through VODKA with VISE."
+      ],
+      "installation": [
+        "Close the game;",
+        "Extract the ZIP archive;",
+        "Run Install.bat;",
+        "Start the game and open your phone.",
+        "Uninstallation:",
+        "Close the game;",
+        "Run Uninstall.bat.",
+        "Permissions:",
+        "Free to use in videos and streams. Please do not re-upload, sell or include this mod in a mod pack without the author's permission.",
+        "Author: Marni.",
+        "Note: Fan-made modification. Not made or approved by Apple or Rockstar Games.",
+        "Enjoy a premium-looking phone in Leonida!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "252064",
+      "url": "https://libertycity.net/files/gta-6/252064-rydeme-escort-drive-for-rydeme-around.html",
+      "name": "RydeMe Escort — drive for RydeMe around Vice City",
+      "description": "Download RydeMe Escort — drive for RydeMe around Vice City for GTA 6. A ViceHook plugin for GTA VI (build 1.0.2.1) that lets you drive for RydeMe. Log on in your own car, pick up Ryders around Vice City, get them there in one piece, and live with the reviews. Right now, pickup and drop-off locations focus on Vice C...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_51040.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_785090.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_372899.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_640874.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_922743.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_799401.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_903963.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_45669.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_357452.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_239405.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-escort-rabota-voditelem-servisa_1798616254_115117.webp"
+      ],
+      "notes": [
+        "A ViceHook plugin for GTA VI (build 1.0.2.1) that lets you drive for RydeMe. Log on in your own car, pick up Ryders around Vice City, get them there in one piece, and live with the reviews. Right now, pickup and drop-off locations focus on Vice City, with future updates expanding to other parts of Leonida.",
+        "Key Features:",
+        "2,270 pickup and drop-off places focused on Vice City for now, with Ryders who fit the place and the hour: flights, beaches, bars, offices, and homes.",
+        "Surge pricing by neighborhood, day, hour, and rain.",
+        "Fares, fees, and tips paid as real game money, into BuckMe or in cash.",
+        "Premium Escort: expensive cars in good condition earn more.",
+        "A phone app of its own: hot zones, promotions, earnings, ratings, ryde history with receipts, settings, and an inbox full of emails from RydeMe HQ.",
+        "A rating that counts: good drivers get better Ryders, while bad ones get suspended.",
+        "Separate records for Jason and Lucia."
+      ],
+      "controls": [
+        "M — log on, accept a request, or log off.",
+        "P — decline a request.",
+        "E — honk to hurry passengers along.",
+        "Insert — reload plugins while the game runs.",
+        "You can also log on and off in the RydeMe Escort app on your phone, and keys can be changed in the settings.",
+        "How to Play:",
+        "The game’s own RydeMe app has to be on your phone first (it comes with the story).",
+        "Sit at the wheel alone in a car with rear doors and at least 3 passenger seats.",
+        "Stop at the marker to pick up and drop off passengers.",
+        "Drive smoothly, do not crash, and do not be late: the ryde score decides your stars, your tip, and what they write about you."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1.",
+        "ViceHook 0.33.0 or newer (older versions are missing some features)."
+      ],
+      "installation": [
+        "Install ViceHook (use 0.33.0 or newer for all features).",
+        "Download RydeMeEscort.asi and copy it into your mods folder beside ViceHook.dll.",
+        "Start the game, or press Insert to reload plugins while it runs.",
+        "Uninstallation:",
+        "Delete RydeMeEscort.asi, RydeMeEscort.ini (settings), and RydeMeEscort.json (your record)."
+      ]
+    },
+    {
+      "id": "252066",
+      "url": "https://libertycity.net/files/gta-6/252066-wait-your-turn-drivers-behind-you-wait.html",
+      "name": "Wait Your Turn — drivers behind you wait in line and keep quiet",
+      "description": "Download Wait Your Turn — drivers behind you wait in line and keep quiet for GTA 6. A small ViceHook plugin for GTA VI (build 1.0.2.1). When you stop at a red light, a stop sign, a closed railroad crossing, a closed drawbridge, or behind another car, the drivers behind you wait in line and keep quiet instead of honking and tryin...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wait-your-turn-voditeli-pozadi-zhdut-v_1798616518_308599.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wait-your-turn-voditeli-pozadi-zhdut-v_1798616518_269420.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wait-your-turn-voditeli-pozadi-zhdut-v_1798616518_270607.webp"
+      ],
+      "notes": [
+        "A small ViceHook plugin for GTA VI (build 1.0.2.1). When you stop at a red light, a stop sign, a closed railroad crossing, a closed drawbridge, or behind another car, the drivers behind you wait in line and keep quiet instead of honking and trying to get around you.",
+        "Key Features:",
+        "When you stop at a red or amber light, a stop sign, a closed railroad crossing or drawbridge, or behind another car, your vehicle is marked with the game’s own SET_VEHICLE_WILL_FORCE_OTHER_VEHICLES_TO_STOP flag so drivers wait behind you by themselves (what the flag does exactly is unknown, though cars wait with it and go around without it).",
+        "Horns of cars up to 50 m behind you are muted and their drivers do not yell.",
+        "2 seconds after the light turns green, the crossing or bridge opens, or the car ahead leaves, drivers can honk and yell again; after 5 seconds they may go around you (both timers also keep running if you have driven off by then).",
+        "A railroad crossing or drawbridge counts as closed from when the game closes the road, some time before the gate comes down.",
+        "At a stop sign nothing turns green, so drivers wait up to 30 seconds from when you stop first in line; afterward they may honk and go around you even if you stay stopped (the mod reads stop-sign markers from the game’s road data, some of which may be at junctions or driveways with no visible sign).",
+        "Everything ends immediately when you exit the vehicle or get a wanted level.",
+        "Standing at a green light, an open railroad crossing, or on an open road changes nothing — no other car is steered, slowed, or held.",
+        "New in 1.2.0:",
+        "Drawbridges: drivers wait behind you while the bridge is closed, from when the game closes the road (well before the gate comes down).",
+        "Railroad crossings: the mod detects closing crossings earlier, also before the gate comes down.",
+        "Removed a game memory check that could be slow on some PCs, helping if earlier versions caused slowdowns while standing still.",
+        "Added a second panel, PERFORMANCE, to the debug view showing the cost of each part of the mod; the first panel’s title bar is filled with the color of the verdict.",
+        "If cars still try to pass you at a red light, it appears to be a bug in the game itself: sometimes a traffic light looks red but is actually green to the game, so other drivers also treat it as green, honk, and try to get around you."
+      ],
+      "controls": [
+        "Insert — reload plugins while the game runs.",
+        "ViceMenu > Plugins > Wait Your Turn — toggle the mod off or on in game."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1.",
+        "ViceHook 0.12.0 or newer (0.32.0 or newer is recommended: with it the mod only checks cars around you rather than every vehicle in the game).",
+        "Installation and Updating:",
+        "Install ViceHook (0.32.0 or newer is better).",
+        "Download WaitYourTurn.asi and copy it into your mods folder beside ViceHook.dll.",
+        "Start the game, or press Insert to reload plugins while it runs.",
+        "To update, replace WaitYourTurn.asi with the new one.",
+        "Uninstallation:",
+        "Delete WaitYourTurn.asi (or turn it off in game under ViceMenu > Plugins > Wait Your Turn)."
+      ]
+    },
+    {
+      "id": "252061",
+      "url": "https://libertycity.net/files/gta-6/252061-back-weapon-unrecognized-disable-weapon.html",
+      "name": "Back weapon unrecognized — disable weapon recognition on your back",
+      "description": "Download Back weapon unrecognized — disable weapon recognition on your back for GTA 6. Tired of having to drop your favorite weapons in the middle of a chase just to lose the cops? The SlungWeapon plugin solves this annoyance by preventing the weapon recognition indicator from appearing while your weapon is holstered on your back. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/back-weapon-unrecognized-otkljuchenie_1798614894_504186.webp"
+      ],
+      "notes": [
+        "Tired of having to drop your favorite weapons in the middle of a chase just to lose the cops? The SlungWeapon plugin solves this annoyance by preventing the weapon recognition indicator from appearing while your weapon is holstered on your back. It is a simple yet practical quality-of-life (QoL) improvement for GTA VI that lets you evade the police and cool off your wanted level without discarding your hard-earned arsenal or replacing gear after every escape.",
+        "Key Features:",
+        "Disables the weapon recognition indicator for weapons carried on your back.",
+        "Lets you keep your full loadout while evading the police.",
+        "Removes the need to throw away weapons just to avoid being recognized."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1.",
+        "VODKA-RDNA v1.4.0.",
+        "VISE 1.2.0 (installed separately)."
+      ],
+      "installation": [
+        "Extract SlungWeapon.asi into the plugins folder inside your VODKA-RDNA installation.",
+        "Launch the game — VISE loads the plugin automatically."
+      ]
+    },
+    {
+      "id": "252060",
+      "url": "https://libertycity.net/files/gta-6/252060-adrenaline-plus-increase-adrenaline.html",
+      "name": "Adrenaline Plus — increase adrenaline shot carry limit to 20",
+      "description": "Download Adrenaline Plus — increase adrenaline shot carry limit to 20 for GTA 6. Only three shots of adrenaline fit in vanilla GTA VI, and you cannot even buy more. Adrenaline Plus raises the carry limit up to 20 shots (configurable up to 99) so every one you find counts. Key Features: Carry up to 20 shots of adrenaline inste...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/adrenaline-plus-uvelichenie-limita_1798614726_642474.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/adrenaline-plus-uvelichenie-limita_1798614726_914679.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/adrenaline-plus-uvelichenie-limita_1798614726_509423.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/adrenaline-plus-uvelichenie-limita_1798614726_872855.webp"
+      ],
+      "notes": [
+        "Only three shots of adrenaline fit in vanilla GTA VI, and you cannot even buy more. Adrenaline Plus raises the carry limit up to 20 shots (configurable up to 99) so every one you find counts.",
+        "Key Features:",
+        "Carry up to 20 shots of adrenaline instead of 3, picked up the normal way.",
+        "The real number shows in the weapon wheel.",
+        "Works for both Jason and Lucia.",
+        "The effect of a shot remains the same as in the normal game.",
+        "No menu and no keys — install it and play.",
+        "Settings (plugins\\AdrenalinePlus.ini, restart the game after making changes):",
+        "MaxShots — how many shots you can carry, from 3 to 99 (default 20).",
+        "If removed with more than 3 shots left, the shots may not count down when you use them.",
+        "On any other game version, the carry limit stays at 3.",
+        "Works together with the author’s other mod, Zombix Plus.",
+        "Back up your save before installing mods."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 (PC), story mode.",
+        "VISE 1.2.0 or newer."
+      ],
+      "installation": [
+        "Close GTA VI (plugins are only loaded when the game starts).",
+        "Open the folder where VISE is installed (with VODKA, this is usually %LOCALAPPDATA%\\VODKA).",
+        "Copy both files from the archive’s plugins folder — AdrenalinePlus.asi and AdrenalinePlus.ini — into the plugins folder there.",
+        "Start the game.",
+        "Uninstallation:",
+        "Get down to 3 shots and save the game.",
+        "Close the game and delete AdrenalinePlus.asi and AdrenalinePlus.ini."
+      ]
+    },
+    {
+      "id": "252063",
+      "url": "https://libertycity.net/files/gta-6/252063-cyber-speedometer-digital-vehicle-hud-compact-digital-dashboard-for-gta-vi.html",
+      "name": "Cyber Speedometer – Digital Vehicle HUD — Compact Digital Dashboard for GTA VI",
+      "description": "Download Cyber Speedometer – Digital Vehicle HUD — Compact Digital Dashboard for GTA VI for GTA 6. The mod adds a compact digital dashboard to the bottom-right corner of the screen in GTA VI Story Mode. The display turns on automatically when you start the engine while in the driver’s seat: white digits cast a shadow during the day and glow pa...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cyber-speedometer-digital-vehicle-hud_1798615846_609646.webp"
+      ],
+      "notes": [
+        "The mod adds a compact digital dashboard to the bottom-right corner of the screen in GTA VI Story Mode. The display turns on automatically when you start the engine while in the driver’s seat: white digits cast a shadow during the day and glow pale blue at night.",
+        "Key features:",
+        "Speed in km/h or mph, according to the game settings.",
+        "Ten tachometer segments (the last four are red) and a nine-segment fuel gauge from E to F.",
+        "Warning indicators for low fuel, engine damage, a punctured tire, and an open door or trunk (the fuel and engine indicators turn red in critical conditions).",
+        "The interface automatically hides when using the phone, in first-person view, and while holding the D-pad to open the menu.",
+        "Configure the size, position, and warning thresholds at the beginning of scripts/CyberSpeedometer.luau.",
+        "To configure the HUD, close the game and edit the settings at the top of scripts/CyberSpeedometer.luau.",
+        "Version 0.2.5 features a softer nighttime glow and four red tachometer segments.",
+        "The tachometer is fixed at 8,000 RPM, and the warning thresholds may differ from those of the vehicle’s standard dashboard.",
+        "The HUD itself displays version v0.2.5, while the unchanged native plugin reports version v0.2.4.",
+        "Мод добавляет компактную цифровую приборную панель в правый нижний угол экрана в сюжетном режиме GTA VI. Дисплей включается автоматически при запуске двигателя на водительском сиденье: белые цифры отбрасывают тень днем и подсвечиваются бледно-голубым светом ночью.",
+        "Основные возможности:",
+        "Скорость в км/ч или милях в час в соответствии с настройками игры.",
+        "Десять сегментов тахометра (последние четыре — красные) и девятисегментный индикатор уровня топлива от E до F.",
+        "Индикаторы предупреждений о низком уровне топлива, повреждении двигателя, проколотой шине и открытой двери или багажнике (индикаторы топлива и двигателя становятся красными в критическом состоянии).",
+        "Интерфейс автоматически скрывается при использовании телефона, в виде от первого лица и при удержании крестовины (D-pad) для открытия меню.",
+        "Настройка размера, положения и порогов срабатывания предупреждений в начале файла scripts/CyberSpeedometer.luau.",
+        "Требования:",
+        "GTA VI сборки 1.0.2.1 на Windows x64.",
+        "Установленные ViceHook и VISE 1.2.1 с включенным VISE HUD.",
+        "Установка:",
+        "Закройте игру и лаунчер, сделайте резервную копию предыдущей установки Cyber Speedometer (если она есть).",
+        "Распакуйте архив CyberSpeedometer-v0.2.5-win64.zip и скопируйте папки plugins и scripts в директорию лаунчера, сохранив папку текстур scripts/CyberSpeedometer/v25 в неизменном виде.",
+        "Запустите сюжетный режим, сядьте на водительское сиденье и заведите двигатель — отдельная клавиша активации не требуется.",
+        "Удаление:",
+        "Закройте игру и удалите только plugins/CyberSpeedometer.asi, scripts/CyberSpeedometer.luau и папку scripts/CyberSpeedometer.",
+        "Примечания:",
+        "Для настройки HUD закройте игру и отредактируйте параметры в верхней части файла scripts/CyberSpeedometer.luau.",
+        "В версии 0.2.5 используется более мягкое ночное свечение и четыре красных деления тахометра.",
+        "Шкала тахометра зафиксирована на отметке 8 000 об/мин, а пороги предупреждений могут отличаться от штатной приборной панели автомобиля.",
+        "Сам HUD отображает версию v0.2.5, а неизмененный нативный плагин сообщает о версии v0.2.4."
+      ],
+      "requirements": [
+        "GTA VI build 1.0.2.1 on Windows x64.",
+        "ViceHook and VISE 1.2.1 installed, with VISE HUD enabled."
+      ],
+      "installation": [
+        "Close the game and launcher, and back up your previous Cyber Speedometer installation (if any).",
+        "Extract CyberSpeedometer-v0.2.5-win64.zip and copy the plugins and scripts folders to the launcher directory, keeping the scripts/CyberSpeedometer/v25 texture folder unchanged.",
+        "Start Story Mode, get into the driver’s seat, and start the engine — no separate activation key is required.",
+        "Uninstallation:",
+        "Close the game and delete only plugins/CyberSpeedometer.asi, scripts/CyberSpeedometer.luau, and the scripts/CyberSpeedometer folder."
+      ]
+    },
+    {
+      "id": "252062",
+      "url": "https://libertycity.net/files/gta-6/252062-volkswagen-golf-r-mk7-5.html",
+      "name": "Volkswagen Golf R Mk7.5",
+      "description": "Download Volkswagen Golf R Mk7.5 for GTA 6. A very slightly lowered three-door Volkswagen Golf R Mk7.5 with working details, replacing the Declasse Akane in GTA VI. It installs to the mods folder only and does not modify original game files. Key Features: LED daytime running lights, grille...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-r-mk7-5_1798615564_64645.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-r-mk7-5_1798615564_225695.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-r-mk7-5_1798615564_572825.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-r-mk7-5_1798615564_852316.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-r-mk7-5_1798615564_603878.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-r-mk7-5_1798615564_841995.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-r-mk7-5_1798615564_611746.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-r-mk7-5_1798615564_533598.webp"
+      ],
+      "notes": [
+        "A very slightly lowered three-door Volkswagen Golf R Mk7.5 with working details, replacing the Declasse Akane in GTA VI. It installs to the mods folder only and does not modify original game files.",
+        "Key Features:",
+        "LED daytime running lights, grille light bar, and lit VW badge (no underglow by default; set in game as normal).",
+        "Sweeping rear indicators.",
+        "385 Nm torque and 50:50 all-wheel drive.",
+        "Black Pretoria wheels fitted as standard and sold for other cars at mod shops with Street rims under Forged as «Volkswagen Pretoria Rims».",
+        "Full interior with center screen and stitched R steering wheel (stitching, accent color, and interior material can be changed; seats cannot).",
+        "Windows that open, four working exhausts, and a detailed underside.",
+        "Works with the game’s shops, tuning parts, and phone.",
+        "Adds to the mods folder only without modifying game files.",
+        "Every Akane in the city becomes a Golf R, and the engine sound remains the Akane’s (sounds best when maxed out at a mod shop).",
+        "If something goes wrong, check mods\\ZoomGolf.log — it should say «ready»."
+      ],
+      "requirements": [
+        "Tested on Larp More-Better 0.9.1 only.",
+        "Does not work alongside mods that replace the Akane or the vehicle data files lights_and_vehicleinfo.zmt, common_vehicle.zmt, or vehicles_cars_compact.zmt.",
+        "Installation (Automatic):",
+        "Unpack the zip and make sure the game is closed.",
+        "Double-click «1 Install» and select the requested folders.",
+        "Start the game and spawn: akane.",
+        "Manual Installation or With Your Own VISE:",
+        "By hand: copy everything inside «files» to your mods folder, then create a text file ZoomStream\\game-dir.txt there with the path to your game folder on one line.",
+        "With your own VISE (not tested): copy the contents of files\\ZoomStream\\mods to VISE’s mods folder, and copy ZoomGolf.asi and ZoomGolf.ini to the folder containing ViceHook.dll (leave out ZoomStream.dll and the rest of ZoomStream).",
+        "Uninstallation:",
+        "Run «2 Uninstall» to revert back to the Akane."
+      ]
+    },
+    {
+      "id": "252059",
+      "url": "https://libertycity.net/files/gta-6/252059-trunk-plus-increase-trunk-capacity-for.html",
+      "name": "Trunk Plus — increase trunk capacity for ammo packs, armor vests, and explosives",
+      "description": "Download Trunk Plus — increase trunk capacity for ammo packs, armor vests, and explosives for GTA 6. Only 3 ammo packs, 3 body armor vests, and 3 explosives packs fit in your trunk in vanilla GTA VI. Trunk Plus raises this limit to 10 of each (configurable up to 99) so you stay ready for the next fight. Key Features: Store 10 ammo packs in the t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trunk-plus-uvelichenie-vmestimosti_1798614297_472152.webp"
+      ],
+      "notes": [
+        "Only 3 ammo packs, 3 body armor vests, and 3 explosives packs fit in your trunk in vanilla GTA VI. Trunk Plus raises this limit to 10 of each (configurable up to 99) so you stay ready for the next fight.",
+        "Key Features:",
+        "Store 10 ammo packs in the trunk instead of 3.",
+        "Store 10 body armor vests in the trunk instead of 3.",
+        "Store 10 explosives packs in the trunk instead of 3.",
+        "Buy them at Ammu-Nation and take them out of the trunk the normal way.",
+        "The shop shows the real number, for example 7/10.",
+        "No menu and no keys — install it and play.",
+        "Settings (plugins\\TrunkPlus.ini, restart the game after making changes, values from 3 to 99, default 10):",
+        "AmmoPacks — how many ammo packs fit in the trunk.",
+        "Vests — how many vests fit in the trunk.",
+        "ExplosivesPacks — how many explosives packs fit in the trunk.",
+        "Everything happens in memory while the game runs; no game files are changed.",
+        "On any other game version, the limits stay at 3.",
+        "Works together with the author’s other mods: Zombix Plus and Adrenaline Plus.",
+        "Back up your save before installing mods.",
+        "What happens to extra items if the mod is removed without reducing stock first is not tested."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 (PC), story mode.",
+        "VISE 1.2.0 or newer."
+      ],
+      "installation": [
+        "Close GTA VI (plugins are only loaded when the game starts).",
+        "Open the folder where VISE is installed (with VODKA, this is usually %LOCALAPPDATA%\\VODKA).",
+        "Copy both files from the archive’s plugins folder — TrunkPlus.asi and TrunkPlus.ini — into the plugins folder there.",
+        "Start the game.",
+        "Uninstallation:",
+        "Reduce your trunk stock down to 3 of each item and save the game.",
+        "Close the game and delete TrunkPlus.asi and TrunkPlus.ini."
+      ]
+    },
+    {
+      "id": "252056",
+      "url": "https://libertycity.net/files/gta-6/252056-volkswagen-golf-vii-r-stage-4.html",
+      "name": "Volkswagen Golf VII R Stage 4",
+      "description": "Download Volkswagen Golf VII R Stage 4 for GTA 6. An ultra-realistic Volkswagen Golf VII R Stage 4 for GTA VI on PC by kiki. Features a full 3D model, animated dynamic lights, a realistic engine sound with gear changes, and exhaust pops, bangs, and flames. Key Features: Full 3D model of the Golf...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-golf-vii-r-stage-4_1798613373_175229.webp"
+      ],
+      "notes": [
+        "An ultra-realistic Volkswagen Golf VII R Stage 4 for GTA VI on PC by kiki. Features a full 3D model, animated dynamic lights, a realistic engine sound with gear changes, and exhaust pops, bangs, and flames.",
+        "Key Features:",
+        "Full 3D model of the Golf 7R Stage 4.",
+        "Highly dynamic lights, animated when turned on and off.",
+        "Realistic engine sound with real gear changes.",
+        "Pops, bangs, and exhaust flames.",
+        "Since V7, you bring the car with the menu (F8), not with key 7 shown in the older video.",
+        "If the Golf does not spawn, close the game completely, restart it, and try again.",
+        "If the car appears grey or does not show up at all, update VISE to 1.1.0 or newer (older versions can miss textures or 3D files), then restart the game completely."
+      ],
+      "controls": [
+        "F8, Car mods, Golf 7 R — bring the car.",
+        "H or Circle — lights on / off.",
+        "Handbrake + throttle while stopped — pops and bangs.",
+        "Change the keys in the menu under «Set your keys»."
+      ],
+      "requirements": [
+        "VODKA.",
+        "VISE 1.1.0 or newer (vise-luau, vise-vfs, vise-textures).",
+        "KIKI MENU (free mod by kiki, required).",
+        "Tested on GTA VI version 1.0.2.1."
+      ],
+      "installation": [
+        "Update VISE to version 1.1.0 or newer.",
+        "Install KIKI MENU (required), then close the game completely.",
+        "Open the .zip archive.",
+        "Copy the mods and scripts folders into your VODKA folder (next to vodka.exe) and accept to merge.",
+        "Start the game (the car is only loaded when the game starts)."
+      ]
+    },
+    {
+      "id": "252058",
+      "url": "https://libertycity.net/files/gta-6/252058-automute-mute-on-alt-tab-automatically.html",
+      "name": "AutoMute – Mute on Alt-Tab — automatically mute GTA VI when unfocused",
+      "description": "Download AutoMute – Mute on Alt-Tab — automatically mute GTA VI when unfocused for GTA 6. Automatically mutes GTA VI when you Alt-Tab, minimize the game, or click onto another monitor, and restores audio automatically when you return. Ideal for watching videos, taking calls, or browsing without background game audio. Key Features: Aut...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/automute-mute-on-alt-tab_1798613909_676867.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/automute-mute-on-alt-tab_1798613909_504097.webp"
+      ],
+      "notes": [
+        "Automatically mutes GTA VI when you Alt-Tab, minimize the game, or click onto another monitor, and restores audio automatically when you return. Ideal for watching videos, taking calls, or browsing without background game audio.",
+        "Key Features:",
+        "Automatically mutes GTA VI when it loses focus.",
+        "Restores audio when you return.",
+        "Preserves your existing volume levels.",
+        "Leaves other applications unaffected.",
+        "Automatically restores audio on startup if you previously closed the game while muted.",
+        "Lightweight, with minimal CPU usage.",
+        "No configuration, keybindings, or separate applications required."
+      ],
+      "requirements": [
+        "Tested with VODKA 0.9.2.",
+        "No VISE, ViceHook, or TrueKeys required."
+      ],
+      "installation": [
+        "Close GTA VI.",
+        "Extract the downloaded ZIP.",
+        "Copy AutoMute.dll into your VODKA mods folder.",
+        "Launch the game normally — the mod runs automatically in the background whenever the game is running."
+      ]
+    },
+    {
+      "id": "252057",
+      "url": "https://libertycity.net/files/gta-6/252057-mercedes-amg-a-45-s-4matic.html",
+      "name": "Mercedes-AMG A 45 S 4MATIC+",
+      "description": "Download Mercedes-AMG A 45 S 4MATIC+ for GTA 6. A real Mercedes-AMG A 45 S 4MATIC+ added to GTA VI as a standalone model: it does not replace any GTA 6 car and does not modify any game file. The mod is not finished yet, but it is available to play now. Key Features: 0 to 100 km/h in about 2 se...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mercedes-amg-a-45-s-4matic_1798613551_223873.webp"
+      ],
+      "notes": [
+        "A real Mercedes-AMG A 45 S 4MATIC+ added to GTA VI as a standalone model: it does not replace any GTA 6 car and does not modify any game file. The mod is not finished yet, but it is available to play now.",
+        "Key Features:",
+        "0 to 100 km/h in about 2 seconds, with the front lifting on launch.",
+        "Front doors, hood, and trunk open, using the game’s own entry animations.",
+        "The body takes damage like a vanilla game car.",
+        "Animated lights.",
+        "The car is kept in your save.",
+        "This mod is not finished yet, so you may encounter bugs — the author plans to polish everything in the next update.",
+        "The rear doors do not open."
+      ],
+      "controls": [
+        "F8 — open KIKI MENU, then go to Car mods and select Mercedes A45 S."
+      ],
+      "requirements": [
+        "KIKI MENU (required).",
+        "VISE 1.2.1.",
+        "GTA VI version 1.0.2.1."
+      ],
+      "installation": [
+        "Make sure you have VISE 1.2.1 and KIKI MENU (required) installed.",
+        "Copy the mods, plugins, and scripts folders into the VODKA folder.",
+        "Fully restart the game and press F8."
+      ]
+    },
+    {
+      "id": "252051",
+      "url": "https://libertycity.net/files/gta-6/252051-trunk-anywhere-remote-vehicle-trunk.html",
+      "name": "Trunk Anywhere — remote vehicle trunk loadout wheel on foot",
+      "description": "Download Trunk Anywhere — remote vehicle trunk loadout wheel on foot for GTA 6. Left your rifle in the car three blocks back? Trunk Anywhere lets you hold Tab (or LB / L1) on foot to open your car’s loadout wheel, pick your gear, release, and keep moving. Full keyboard/mouse and controller support included. Key Features: Sma...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/trunk-anywhere-dostup-k-bagazhniku-i_1798612834_109102.webp"
+      ],
+      "notes": [
+        "Left your rifle in the car three blocks back? Trunk Anywhere lets you hold Tab (or LB / L1) on foot to open your car’s loadout wheel, pick your gear, release, and keep moving. Full keyboard/mouse and controller support included.",
+        "Key Features:",
+        "Smart Quick Draw: remembers your last selected weapon so you can tap Tab to draw it and tap again to holster.",
+        "Change your look anywhere: access masks, hats, glasses, armor, and outfit options through the Items wheel.",
+        "Customize your weapons: attach or remove suppressors, toggle flashlights, and switch ammunition types on compatible weapons.",
+        "Stow longarms back into storage without returning to your vehicle.",
+        "Immersive animations: preserves normal weapon-equipping animations and the original physical trunk experience.",
+        "Fully customizable shortcuts, hold duration, notifications, and UI positioning through Trunk Anywhere.ini.",
+        "Controls (Keyboard & Mouse):",
+        "Hold Tab — open remote trunk wheel.",
+        "Release Tab — apply selection.",
+        "Tap Tab — draw or holster last weapon.",
+        "Right Mouse Button — switch between Weapons and Items.",
+        "Q / E — cycle through selections.",
+        "Numpad * — stow longarms.",
+        "Numpad 1 — toggle suppressor.",
+        "Numpad 2 — toggle flashlight.",
+        "Numpad 3 — switch ammo types.",
+        "Numpad 0 — enable or disable the mod without restarting the game (returns to vanilla).",
+        "Controls (Controller — Xbox / PlayStation):",
+        "Hold LB / L1 — open the remote trunk wheel.",
+        "Release LB / L1 — apply selection.",
+        "Tap LB / L1 — quick draw or holster.",
+        "Right Stick — highlight weapons or items.",
+        "RB / R1 — switch between Weapons and Items.",
+        "LT & RT / L2 & R2 — cycle through available options.",
+        "D-Pad Down (in Weapons Wheel) — stow longarms.",
+        "D-Pad Left (in Weapons Wheel) — toggle suppressor.",
+        "D-Pad Up (in Weapons Wheel) — toggle flashlight.",
+        "D-Pad Right (in Weapons Wheel) — switch ammo type.",
+        "View + LS (Xbox) / Share/Create + L3 (PlayStation) — toggle mod on/off.",
+        "Enable Num Lock for numpad shortcuts.",
+        "Controller support is enabled by default and works alongside keyboard and mouse; all bindings can be customized in the [Controller] section of Trunk Anywhere.ini.",
+        "If updating, back up your custom INI settings before replacing both files."
+      ],
+      "requirements": [
+        "VISE 1.0.0 or higher.",
+        "GTA VI build 1.0.2.1.",
+        "Tested with both VODKA and Tequila launchers."
+      ],
+      "installation": [
+        "Close GTA VI and your launcher.",
+        "Open your launcher installation folder: %LOCALAPPDATA%\\vodka for VODKA, or the folder containing tequila.exe for Tequila.",
+        "Extract the downloaded ZIP directly into your launcher folder, merging the plugins folder if prompted.",
+        "Make sure both files are inside the plugins folder: Trunk Anywhere.asi and Trunk Anywhere.ini.",
+        "Launch GTA VI, load Story Mode, and hold Tab to access your remote trunk wheel."
+      ]
+    },
+    {
+      "id": "252050",
+      "url": "https://libertycity.net/files/gta-6/252050-mouse-fly-for-tequila-fly-planes.html",
+      "name": "Mouse Fly for Tequila — fly planes, helicopters, and drones with your mouse",
+      "description": "Download Mouse Fly for Tequila — fly planes, helicopters, and drones with your mouse for GTA 6. Fly planes, helicopters, and drones in GTA VI with your mouse acting as a real analog stick, so the game itself moves the elevator and ailerons. Built exclusively for the Tequila launcher (native engine) with VISE. Key Features: True analog stick...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mouse-fly-for-tequila-upravlenie_1798612672_261904.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mouse-fly-for-tequila-upravlenie_1798612672_153528.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mouse-fly-for-tequila-upravlenie_1798612672_960888.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/mouse-fly-for-tequila-upravlenie_1798612672_877763.webp"
+      ],
+      "notes": [
+        "Fly planes, helicopters, and drones in GTA VI with your mouse acting as a real analog stick, so the game itself moves the elevator and ailerons. Built exclusively for the Tequila launcher (native engine) with VISE.",
+        "Key Features:",
+        "True analog stick mouse control for aircraft.",
+        "In helicopters and drones, the stick stays where you put it so you can fly straight without constantly pushing the mouse.",
+        "Key check: when you enter an aircraft, a message warns you if your keys conflict and detects when Tequila’s on-foot mode (F5) makes the yaw keys roll the plane.",
+        "Most aircraft have no weapons: in testing, the game reported weapons only on the P-996 LAZER, Duster, and DZY 200 drone (in the LAZER, select a weapon with Tab first).",
+        "If A and D roll the plane despite being your yaw keys, press F5 once and assign both roll keys in Tequila.",
+        "Flown so far: P-996 LAZER, Mammatus, Duster, Buzzard, and DZY 200.",
+        "Known Problems:",
+        "Rarely the engine stops in the air without damage for an unknown reason (the mod tries to restart it while you hold W, though this is not proven to help).",
+        "In first person, the cockpit can shake slightly at high speed (the mod does not touch the camera).",
+        "Not tested with a real controller connected."
+      ],
+      "controls": [
+        "Mouse — roll and pitch (nose up / down); on drones, left / right turns the drone and up / down tilts it.",
+        "Hold RMB — look around while the plane keeps flying.",
+        "LMB — fire, if the aircraft has weapons.",
+        "W / S — throttle up / down.",
+        "Hold Tab — weapon wheel (select the weapon with the mouse).",
+        "Yaw and landing gear — your own keys configured in Tequila.",
+        "Settings (F4 → Extensions & Custom Menus → Mouse Fly):",
+        "Mouse fly in planes — on by default.",
+        "Mouse fly in helicopters — on by default (includes drones).",
+        "Invert elevator — on by default (mouse up = nose down).",
+        "Roll sensitivity and Nose sensitivity — five steps each.",
+        "Stick return in planes and Stick return in helicopters — Quick, Normal, Slow, or Stays.",
+        "Key for looking around — on by default.",
+        "Throttle, fire, and look around keys can be changed on the Mouse Fly keys page (take effect after a game restart)."
+      ],
+      "requirements": [
+        "Tequila launcher, native engine (made for and tested on 0.8.3-rc2; does not work in VODKA, Vodka Continued, or Larp More Better).",
+        "VISE (tested on 0.9.10).",
+        "GTA VI build 1.0.2.1.",
+        "Single player only."
+      ],
+      "installation": [
+        "Install VISE in Tequila (Tequila does not come with it) and close the game.",
+        "Copy the mods and scripts folders from the download into your Tequila folder next to tequila.exe, ending up with mods\\MouseFly.dll and scripts\\mousefly.luau.",
+        "Start the game, load your save, and wait about 30 seconds.",
+        "Once only: press F4, open Extensions & Custom Menus → Mouse Fly keys, click Use the recommended keys, and restart the game."
+      ]
+    },
+    {
+      "id": "252054",
+      "url": "https://libertycity.net/files/gta-6/252054-the-cut-robbery-cycle-and-paying-mndez.html",
+      "name": "The Cut — robbery cycle and paying Méndez every 20 minutes",
+      "description": "Download The Cut — robbery cycle and paying Méndez every 20 minutes for GTA 6. Captain Aldo Méndez, the corrupt cop, owns you now. Every 20 minutes he takes 50% of all your money (cash and bank, at least $10,000). If you cannot pay, he takes what you have and calls his cops to relentlessly chase you for 10 minutes with 5 st...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-cut-cikl-ograblenijj-i-vyplaty_1798613144_131341.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-cut-cikl-ograblenijj-i-vyplaty_1798613144_806177.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-cut-cikl-ograblenijj-i-vyplaty_1798613144_201259.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-cut-cikl-ograblenijj-i-vyplaty_1798613144_158768.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/the-cut-cikl-ograblenijj-i-vyplaty_1798613144_361783.webp"
+      ],
+      "notes": [
+        "Captain Aldo Méndez, the corrupt cop, owns you now. Every 20 minutes he takes 50% of all your money (cash and bank, at least $10,000). If you cannot pay, he takes what you have and calls his cops to relentlessly chase you for 10 minutes with 5 stars. Your savings will not last: keep robbing and keep moving.",
+        "The Cycle:",
+        "211 places to rob: 108 stick ups, 35 pawn shops & jewelers, 22 banks, 7 payday loans, and 39 gang hideouts, all shown on the map with their own icon and filter row.",
+        "A robbed place stays shut until the cycle ends (the game’s own timeouts cannot reopen it), including Paint & Spray after you sell a car there.",
+        "13 activities to complete (finish them; quitting does not count): fishing, hunting, races, selling a car, cardio and strength workouts, pool, kayak, jet ski, bicycle, basketball, golf, and mini golf.",
+        "Rob every place and complete every activity to reopen everything and start a new cycle.",
+        "Buying Time:",
+        "Each activity adds 20 minutes to Méndez’s timer once per round, keeping activities in the loop between robberies.",
+        "Pay early from the app and you keep the time you had left.",
+        "His timer stops during missions and races, while the map is open, and while you do an activity that can still add time.",
+        "The Cut Phone App:",
+        "Méndez’s payment card with the countdown, the activity checklist, and every place sorted by distance (pick one to set your GPS).",
+        "Always-on timer at the top of the screen (orange in the last 5 minutes, red while his cops chase you).",
+        "Bank vault doors open by themselves.",
+        "Each story save keeps its own cycle, robberies, activities, and timer."
+      ],
+      "requirements": [
+        "VISE (game build 1.0.2.1) with its Luau script plugin."
+      ],
+      "installation": [
+        "Install VISE (game build 1.0.2.1) with its Luau script plugin.",
+        "Extract the zip into your game folder (the folder that contains vise.ini) and let the plugins and scripts folders merge.",
+        "Start the game (plugins only load at game start).",
+        "Open your phone twice (new app tiles appear on the second open) and tap The Cut."
+      ]
+    },
+    {
+      "id": "252053",
+      "url": "https://libertycity.net/files/gta-6/252053-unlimited-buckme-capacity-raise-the.html",
+      "name": "Unlimited BuckMe Capacity — raise the BuckMe checking limit to $2,147,483,647",
+      "description": "Download Unlimited BuckMe Capacity — raise the BuckMe checking limit to $2,147,483,647 for GTA 6. Raises your BuckMe checking account limit in GTA VI to $2,147,483,647 ($2B). It applies automatically when your save loads, as soon as BuckMe becomes available in Chapter 1. Key Features: Raises the BuckMe checking limit to $2,147,483,647. Applie...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/unlimited-buckme-capacity-uvelichenie_1798612937_423115.webp"
+      ],
+      "notes": [
+        "Raises your BuckMe checking account limit in GTA VI to $2,147,483,647 ($2B). It applies automatically when your save loads, as soon as BuckMe becomes available in Chapter 1.",
+        "Key Features:",
+        "Raises the BuckMe checking limit to $2,147,483,647.",
+        "Applies automatically when your save loads starting in Chapter 1.",
+        "Customizable limit via the MaxBalance setting in the INI file.",
+        "Do not exceed the default value of $2,147,483,647 — it is the safe read-limit for the game, and going higher may cause your bank account to get stuck or corrupted.",
+        "If you plan to uninstall this mod, first reduce your bank account balance to less than $2M, save the game, and then uninstall the mod."
+      ],
+      "requirements": [
+        "VISE.",
+        "GTA VI build 1.0.2.1.",
+        "Tested on Vodka and Tequila launchers."
+      ],
+      "installation": [
+        "Close GTA VI.",
+        "Extract the ZIP into your launcher’s plugins folder (for VODKA, %LOCALAPPDATA%\\vodka\\plugins).",
+        "Check that both BuckMe Capacity.asi and BuckMe Capacity.ini are inside the plugins folder.",
+        "Launch GTA VI and load your save — the new BuckMe limit applies automatically."
+      ]
+    },
+    {
       "id": "252048",
       "url": "https://libertycity.net/files/gta-6/252048-fishing-leonida-expanded-fishing-fish.html",
       "name": "Fishing Leonida — expanded fishing, fish market, boat fleet, and commercial netting",
