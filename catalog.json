@@ -1,6 +1,96 @@
 {
   "rows": [
     {
+      "id": "252175",
+      "url": "https://libertycity.net/files/gta-6/252175-glock-17.html",
+      "name": "Glock 17",
+      "description": "Download Glock 17 for GTA 6. The Klose K17 is now a black Glock 17 Gen 5: its model, icon, and name. Under the hood, it is still the K17: same stats, same ammo, same shop item, same saves, and the sounds do not change. No game file is modified; the mod only adds files throug...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glock-17_1798681650_993891.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glock-17_1798681650_805090.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glock-17_1798681650_775157.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glock-17_1798681650_370062.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glock-17_1798681650_876684.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glock-17_1798681650_368422.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glock-17_1798681650_520569.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glock-17_1798681650_335289.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/glock-17_1798681650_29131.webp"
+      ],
+      "notes": [
+        "The Klose K17 is now a black Glock 17 Gen 5: its model, icon, and name. Under the hood, it is still the K17: same stats, same ammo, same shop item, same saves, and the sounds do not change. No game file is modified; the mod only adds files through VISE.",
+        "On the Glock:",
+        "Frame, slide, trigger, and magazine. The slide moves back when firing, stays back on an empty gun, and the magazine comes out and goes in as on the K17.",
+        "A Glock 17 icon in the HUD.",
+        "A Glock 17 preview in the gun store.",
+        "The K17's looks on the Glock:",
+        "Its 13 patterns and 6 unique K17s: Caminos, Dwnply, EJ, Nite Raptor, PTT, and San4San.",
+        "14 plain two-tone tints and a red trigger.",
+        "Its accessories, remade by hand: 2 suppressors, 4 muzzle devices, 2 lights (Surefire X300U-B and Olight PL-2), the long barrel, 3 long magazines (21, 24, and 33 rounds), a magwell (black, gold, or yellow), tall iron sights, and the plain cover plate.",
+        "The 4 store optics: Trijicon RMR, Vortex Viper, Holosun HE-509T-RD, and Swampfox Kraken, each with a red dot in the window.",
+        "In the VISE menu:",
+        "A \"Glock 17\" page: give the gun, remove it, fill ammo, choose a red dot, move the gun by 5 mm, turn it, reset."
+      ],
+      "requirements": [
+        "GTA VI v1.0.2.1 on PC with a runner that loads VISE",
+        "VISE 1.2.1, with vise-menu and the texture plugin (vise-textures.asi) enabled",
+        "Your own copy of the game",
+        "Tested in game on LMB 0.8.1 with VISE 1.2.1. Not tested on VODKA or with other VISE versions."
+      ],
+      "installation": [
+        "Close the game and extract the whole zip anywhere.",
+        "Run Install.cmd: it finds your LMB / VODKA installs, shows which ones are ready, and installs where you choose. Or copy the \"mods\", \"scripts\", and \"plugins\" folders into your VISE folder by hand (LMB: the bin folder; VODKA: the vodka.exe folder).",
+        "The VISE texture plugin (plugins/vise-textures.asi) must be enabled: if it is in plugins/.disabled, move it into plugins/.",
+        "Start the game. The model files are read when the game starts: after any change, start it again.",
+        "To uninstall: close the game, run Install.cmd and choose [R]emove, or delete the files listed in README.txt. The K17 comes back with its own look. Nothing in your saves is lost."
+      ],
+      "credits": [
+        "Glock 17 Gen 5 model: AisuruArmy (Sketchfab Standard licence).",
+        "Accessories: nine models from Sketchfab under CC BY 4.0 (eNse7en, Socksthecat, D_U, 417000, 8sianDude, epavlenko).",
+        "Scripts, preview plugin, extra parts, and plain tints: made for this mod.",
+        "Screenshots and showcase video by codechrisb.",
+        "Source: https://github.com/Vausito/glock-17"
+      ]
+    },
+    {
+      "id": "252127",
+      "url": "https://libertycity.net/files/gta-6/252127-forzavice-forza-horizon-skill-chain.html",
+      "name": "ForzaVICE — Forza Horizon Skill Chain & Native 3D Phone App",
+      "description": "Download ForzaVICE — Forza Horizon Skill Chain & Native 3D Phone App for GTA 6. ForzaVICE adds a Forza Horizon-style Skill Chain &amp; Multiplier HUD and a native 3D smartphone app (&quot;Horizon&quot;) to offline story mode (build 1.0.2.1, requires VISE 1.2+ ). Features: Authentic Skill HUD : floating Forza Yellow score, skewed multiplie...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/forzavice-forza-horizon-skill-chain_1798657685_725114.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/forzavice-forza-horizon-skill-chain_1798657685_963785.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/forzavice-forza-horizon-skill-chain_1798657685_858557.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/forzavice-forza-horizon-skill-chain_1798657685_982966.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/forzavice-forza-horizon-skill-chain_1798657685_386416.webp"
+      ],
+      "notes": [
+        "ForzaVICE adds a Forza Horizon-style Skill Chain & Multiplier HUD and a native 3D smartphone app (\"Horizon\") to offline story mode (build 1.0.2.1, requires VISE 1.2+ )."
+      ],
+      "features": [
+        "Authentic Skill HUD : floating Forza Yellow score, skewed multiplier badge (x1.0 to x5.0 / x6.0, up to x12.0 during Skill Song x2) with draining countdown edge, strictly sequential single skill capsule, and heartbeat Skill Song emblem.",
+        "Road, 2-wheel, ATV & Aircraft skills : Drift, E-Drift, Near Miss, Wreckage, Air, Speed, Drafting, Clean Racing, Overtake, Barrel Roll, Wheelie, Stoppie, Backflip, Frontflip, 360 Spin, Looping (2,000 pts), Vortex (2,500 pts), Power Dive (1,500 pts), and 6 compound combos.",
+        "6 earned Perks (strict AND gate: total banked AND best chain required): Cool Head, Overdrive x6, Slide Master, Second Chance (absorbs 1 crash per chain), Skill Song x2, and Vice Legend.",
+        "Spoiler-free leaderboard : real story characters unlocked dynamically by chapter (strictly read-only once at boot, zero save writes) plus 5 always-visible VIP rivals ( t12lve , Vakco , Sw3tch , Pink Rabbit , Octet ).",
+        "Native 3D phone app (\"Horizon\") : rendered directly on the in-hand 3D handset render target (690x1206), isolated custom VISE tile with zero collision with Messages or other native apps, dark mode, 4 tabs, and stepped controls for toggle key, language, and SFX volume.",
+        "10 languages : FR, EN, ES, DE, IT, PT, NL, PL, TR, RU.",
+        "Audio : 20 preloaded Lumina SFX WAV cues (default 16%, toggleable subtle UI clicks, MIT).",
+        "What's New in v2.1.1:",
+        "Fixed Horizon phone tile isolation using a dedicated 3-argument custom VISE tile (no stock app cloning, zero conflict with Messages or native apps) plus 4-tick open input debounce.",
+        "Added Pink Rabbit as an always-visible VIP driver (17 leaderboard slots total).",
+        "Includes all v2.1.0 additions: 2-wheel/ATV stunts, aircraft aerobatics (flying vehicles skip fake Air jumps), and Juice.preload() audio warmup."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract ForzaVICE-v2.1.1-Installer.zip and run ForzaVICE-Setup-v2.1.1.exe.",
+        "The installer detects your launcher and game folder and only pre-checks missing VISE components.",
+        "Start the game with PLAY . Press O (rebindable) or RB + Down to toggle ForzaVICE ON/OFF, and open the in-game phone to launch Horizon .",
+        "Links & Credits:",
+        "Source & Releases: GitHub — t12lve/ForzaVICE",
+        "Latest Release: ForzaVICE Releases",
+        "Built on VISE by letilav0 (MIT), 3D handset render-target pattern inspired by Grosskeks (VIPhoneApp) , Lumina SFX (MIT), and Archivo (OFL). Licensed under GPL-3.0-or-later."
+      ]
+    },
+    {
       "id": "252170",
       "url": "https://libertycity.net/files/gta-6/252170-netease-radio-your-netease-cloud-music.html",
       "name": "NetEase Radio — Your NetEase Cloud Music Playlists as a Station on the Car Radio Wheel [VODKA]",
