@@ -1,6 +1,146 @@
 {
   "rows": [
     {
+      "id": "252179",
+      "url": "https://libertycity.net/files/gta-6/252179-leonida-cue-simplified-chinese.html",
+      "name": "Leonida Cue — Simplified Chinese Subtitles for Pedestrian Talk, Police Radio, Radio Shows and Song Lyrics [VISE]",
+      "description": "Download Leonida Cue — Simplified Chinese Subtitles for Pedestrian Talk, Police Radio, Radio Shows and Song Lyrics [VISE] for GTA 6. Leonida Cue Native is a VISE plugin that adds Simplified Chinese subtitles to pedestrian dialogue, police speech, radio shows and song lyrics in GTA 6 (GTA VI) on PC. For each category you can choose native game subtitles, native notifications or...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-cue-simplified-chinese_1798683672_553724.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-cue-simplified-chinese_1798683672_807549.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-cue-simplified-chinese_1798683672_214237.webp"
+      ],
+      "notes": [
+        "Leonida Cue Native is a VISE plugin that adds Simplified Chinese subtitles to pedestrian dialogue, police speech, radio shows and song lyrics in GTA 6 (GTA VI) on PC. For each category you can choose native game subtitles, native notifications or a custom layout; bilingual subtitles (Chinese plus the original) work in the custom layout and, since 0.8.79, in native subtitles and notifications too, and the custom layout has scrolling lyrics.",
+        "Subtitle categories",
+        "The four categories are filtered independently and can appear together.",
+        "Pedestrian dialogue: nearby conversation groups come first. Overhead subtitles above the speaker share up to six slots with the regular subtitle area and work in all three display modes.",
+        "Police speech: radio transmissions and other police lines are checked one by one, and several eligible lines can appear together.",
+        "Radio shows: one programme at a time, favouring closer and clearer sources.",
+        "Song lyrics: follow playback of one song; the custom layout scrolls the lyrics and previews the next line.",
+        "In-game settings",
+        "The panel opens with = (change it in the installer or with PanelHotkey in plugins\\LeonidaCue\\LeonidaCue.ini). Pick a category on the left and its display mode at the top.",
+        "Content and filtering: subtitles per category, the quiet-sound threshold, speaker labels or song titles; overhead plus regular or overhead only for pedestrians, and scrolling lyrics for music in the custom layout.",
+        "Appearance and layout: position, font and background of custom subtitles, and Chinese only or Chinese with the original text.",
+        "General: global quiet-sound filtering, speaker labels and smooth animation.",
+        "New in 0.8.79",
+        "Much faster custom subtitles: the heavy text drawing is moved off the game's main frame loop, and the slight flicker during quick lyric changes is fixed, with the clear outline kept. By the author's measurements against 0.8.78 (custom font at 4×) the average subtitle drawing time is 77.7% lower and the 1% low frame time 13% better.",
+        "A clarity setting for custom subtitles: 1× (Smooth, the default), 2× (Balanced) or 4× (Ultra).",
+        "Native subtitles and native notifications are bilingual too: the translation and the original of each line are shown together as a pair, without mixing with other lines. In native subtitle mode song titles use the speaker highlight colour. Very long bilingual lines in native notifications fall back to one language, as the game limits the length of a notification.",
+        "Each of the four categories (pedestrians, police radio, radio shows and lyrics) can be set to Chinese only, original only or bilingual; in original only, lines without the original text are skipped.",
+        "Lyrics get their own switches for music notes (off, Chinese only, original only or both) and the song title position; in the custom layout the title can stand on its own centred row above the lyrics.",
+        "Size, weight, colour and opacity of custom subtitles can be set apart for the Chinese text, the original and the song title.",
+        "A refreshed in-game panel with quick switches in the sidebar and two sections, Content & Triggers and Appearance & Layout.",
+        "The bundled subtitle catalog is built on GTAVI LocalizationPlus Translations v1.5.0 (1.0.2.1-v1.5.0-4). The author tested it on Suspect Native 3.2.0 with VISE (game 1.0.2.1) and on Darner Native."
+      ],
+      "requirements": [
+        "Hosted launchers (VODKA, LMB 0.8.x and others): VISE 0.7.1 or later, 1.1.0+ recommended. Tested by the author on VODKA and LMB 0.8.1.",
+        "Native launchers (LMB 0.9.x, Darner Native, Hustler, CoinTosser and others): VISE 1.1.0 or later only. Tested on Darner Native and LMB 0.9.1; native notifications in LMB need VISE 1.1.0+.",
+        "Both need the VISE Luau plugin (vise-luau.asi)."
+      ],
+      "installation": [
+        "Close the game and the launcher. Find the folder with the vise_core.dll that loads when you start the game, called below.",
+        "Extract the archive and merge its plugins and scripts folders into the ones under , keeping your other mods. You should get plugins\\LeonidaAudioBridge.asi, plugins\\LeonidaCue\\ (catalog.bin, catalog.version, LeonidaCue.ini, song-titles.tsv, fonts\\NotoSansSC-Regular.otf) and scripts\\diagnostic.luau. The subtitle catalog is included, so there is nothing else to download.",
+        "Start the game and press = to open the settings.",
+        "You can add your own TTF/TTC fonts with Chinese glyphs as Custom1.ttf to Custom8.ttf (up to 24 MB each) in plugins\\LeonidaCue\\fonts\\. When updating, copy catalog.bin and catalog.version from the same release and keep your own LeonidaCue.ini. Full instructions are in manual-install.en.txt inside the archive.",
+        "If subtitles are missing",
+        "A sound may be missing from the catalog, may not match, may be below the volume threshold or may give way to the game's own subtitles: move the category slider to the left. If vise.log reports \"Leonida Cue: overlay_draw unavailable\", check the VISE overlay settings, as the panel needs it. Matching and display happen on your PC, and diagnostic capture in test mode is off by default."
+      ],
+      "credits": [
+        "Leonida Cue Native is a mod by HuafengWuuuuu (MIT licence). The Chinese translation, original text and timings come from GTAVI LocalizationPlus Translations v1.5.0 (community translations under CC BY-SA 4.0). The overhead subtitle ideas draw on the LeonidaSub project. It also uses MinHook and the Google Noto Sans SC font (SIL OFL 1.1)."
+      ]
+    },
+    {
+      "id": "252178",
+      "url": "https://libertycity.net/files/gta-6/252178-speedforce-play-as-the-flash-run-at-500.html",
+      "name": "SpeedForce — Play as the Flash: Run at 500 km/h, Slow Motion, Wall and Water Running, Lightning Attacks [ViceHook, VicePeds]",
+      "description": "Download SpeedForce — Play as the Flash: Run at 500 km/h, Slow Motion, Wall and Water Running, Lightning Attacks [ViceHook, VicePeds] for GTA 6. SpeedForce is a speedster mod for GTA 6 (GTA VI) on PC: change into Flash, run at up to 500 km/h, slow down the world, run up buildings and over water, walk through doors and fight with lightning. It runs with Larp More Better or VODKA through Vi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedforce-play-as-the-flash-run-at-500_1798683641_781709.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedforce-play-as-the-flash-run-at-500_1798683641_492533.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedforce-play-as-the-flash-run-at-500_1798683641_448574.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedforce-play-as-the-flash-run-at-500_1798683641_541364.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedforce-play-as-the-flash-run-at-500_1798683641_136917.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedforce-play-as-the-flash-run-at-500_1798683641_54162.webp"
+      ],
+      "notes": [
+        "SpeedForce is a speedster mod for GTA 6 (GTA VI) on PC: change into Flash, run at up to 500 km/h, slow down the world, run up buildings and over water, walk through doors and fight with lightning. It runs with Larp More Better or VODKA through ViceHook , and the Flash suit is installed with VicePeds . The interface is in English, German, French, Spanish and Russian."
+      ],
+      "features": [
+        "Speed: a gentle everyday level for the city (100 km/h) and three levels of 200, 350 and 500 km/h; every top speed can be set. With Boost on you walk and sprint like anybody and only run at the level's speed while you hold the button.",
+        "Slow motion: the world slows down, you don't; with Boost you sprint at full speed through the slow world.",
+        "Vibrating: go through doors, safe doors and people, and people you walk through don't survive it.",
+        "Attacks: speed punch, vibrating hand, lightning combo, lightning throw and a knife attack. A one-leg slide with sparks from 40 km/h that knocks people over.",
+        "Run up walls, across the roof and down the other side (from 60 km/h), and run on water from 100 km/h.",
+        "Lightning and trail colours: orange, red, yellow, blue, purple, green, white, black, or your own from a colour wheel with a hex value.",
+        "Police recognise you in the suit: at one star they chase you, at two and more they shoot and call for help. Bullets, cars and explosions don't knock Flash down, though he still loses health. God Mode is a switch on the first settings page, off by default.",
+        "Your waypoint's route is drawn on the minimap while you run. The in-game menu has 259 entries on 11 pages, each with a short explanation; settings are saved in SpeedForce.ini.",
+        "Controls (controller / keyboard)",
+        "Change into Flash and back: hold sprint and press Y/Triangle 5 times / hold Shift and press X 5 times.",
+        "Next level: Y/Triangle / Shift + X; Boost: hold RT/R2 / Alt.",
+        "Slow motion: D-pad left twice / Shift + C twice; knife attack: D-pad left once / T; vibrate: RB/R1 / Shift + V.",
+        "Lightning throw: L2 + R2 / both mouse buttons; slide: B/Circle / tap left Ctrl while running.",
+        "Settings: hold L3 + R3 / O. Every action can be rebound in the menu."
+      ],
+      "installation": [
+        "Close the game and open your launcher's mods folder (Larp More Better: mods next to larp.exe; VODKA: usually %LOCALAPPDATA%\\VODKA\\mods).",
+        "Install ViceHook (ViceHook.dll into the mods folder) and VicePeds with its importer. Tested versions: ViceHook 0.29.2, VicePeds 1.0.4.",
+        "Copy everything from the archive's mods folder into your mods folder: SpeedForce.asi, SpeedForce.ini, the SpeedForce folder and SpeedForce-LMB.asi (only needed for Larp More Better; without it the launcher stops before the start screen when it loads a VicePeds character).",
+        "Make the suit: open the VicePeds importer, drop in the Skin\\the_flash_rigged.glb model and save a new character named exactly Flash (the importer needs Python 3.10+ with Pillow). Without the suit the mod still works, but you stay Jason or Lucia.",
+        "Load your story: \"SpeedForce: 1.3.1 loaded\" appears at the bottom left.",
+        "Good to know",
+        "Single player only. While you are Flash the game's autosave waits and is made when you change back, so don't save by hand in the suit. The attacks are brutal, and Blood can be set down to 0; lightning and pulsing screen edges can be turned down or off for photosensitive players. The mod was tested on one PC: 1.3.1 with Larp More Better 0.9.1, while the last full VODKA test was 1.3.0; the French, Spanish and Russian texts were not read by native speakers. Above 350 km/h the city may load more slowly than you run."
+      ],
+      "credits": [
+        "SpeedForce is a mod by derhoodaus-commits (MIT licence). The suit is a modified version of \"The flash (Season 4 suit)\" by Raze 17 (CC BY 4.0), rigged and optimised for GTA VI. The author thanks the makers of ViceHook, VicePeds and Kerosene."
+      ]
+    },
+    {
+      "id": "252177",
+      "url": "https://libertycity.net/files/gta-6/252177-bodycam-body-camera-first-person-view.html",
+      "name": "Bodycam — Body Camera First-Person View: Fisheye Lens, Moving Camera, Weighted Weapons and Face Frames [ViceHook]",
+      "description": "Download Bodycam — Body Camera First-Person View: Fisheye Lens, Moving Camera, Weighted Weapons and Face Frames [ViceHook] for GTA 6. Bodycam makes first person in GTA 6 (GTA VI) story mode look like body camera footage, as in the game Bodycam. It runs on the PC build through ViceHook with ViceMenu: part of the effects is drawn by the BodycamLens.asi plugin, the rest is done by...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bodycam-body-camera-first-person-view_1798683617_898278.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bodycam-body-camera-first-person-view_1798683617_129844.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/bodycam-body-camera-first-person-view_1798683617_330721.webp"
+      ],
+      "notes": [
+        "Bodycam makes first person in GTA 6 (GTA VI) story mode look like body camera footage, as in the game Bodycam. It runs on the PC build through ViceHook with ViceMenu: part of the effects is drawn by the BodycamLens.asi plugin, the rest is done by Lua scripts."
+      ],
+      "features": [
+        "The camera moves with the body: footsteps, turns, braking, and bumps when you drive.",
+        "Lens: fisheye, dark corners that move, chromatic aberration, slightly soft edges and sensor noise.",
+        "Weapons move separately from the camera, with weight, inertia and recoil. Pistols, rifles and shotguns each behave differently.",
+        "White frames lock onto NPC faces and track them, up to 30 metres away and up to six faces at once.",
+        "The settings cover body movement on foot and in vehicles, weapon movement, fisheye on foot and when driving, view width, face frames and their delay, hiding the crosshair, and the strength of each lens effect: dark corners, colour fringe, soft edges and sensor noise."
+      ],
+      "controls": [
+        "F12: turn the mod on and off.",
+        "F4 > Lua mods > Bodycam: settings.",
+        "In VODKA, turn on first person (F7) and set the first-person FOV to 119 in the F10 menu."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1, story mode only.",
+        "ViceHook with ViceMenu: tested on 0.38.0, needs 0.32.0 or newer.",
+        "Tested with VODKA; the author has not tried other loaders."
+      ],
+      "installation": [
+        "With the ViceHook installer: close the game and drag bodycam-2.4.2.zip, without unzipping it, onto install.bat in the ViceHook folder.",
+        "By hand: close the game, copy BodycamLens.asi from the asi folder into the mods folder next to ViceHook.dll, and copy the scripts folder into the same mods folder. You should end up with mods\\scripts\\bodycam\\ holding main.lua, weapon.lua, faces.lua and manifest.ini.",
+        "To uninstall, close the game and delete BodycamLens.asi and the scripts\\bodycam folder. If you used the installer, run install.bat -RemoveMod bodycam.",
+        "Troubleshooting",
+        "The mod isn't in the menu: check that the folder is mods\\scripts\\bodycam and that main.lua is in it.",
+        "The settings are there but the picture looks normal: BodycamLens.asi is missing next to ViceHook.dll.",
+        "Your body or weapon disappears: press F12; if that doesn't help, close heavy programs, as the game may be out of memory.",
+        "The camera rises when you look back on a motorcycle: a known issue that isn't fixed yet.",
+        "The mod saves a few check frames in the mods folder (bodycam-check.png, bodycam-face.png, bodycam-gun.png); you can delete them. When reporting a problem, the author asks you to attach mods\\ViceHook.log."
+      ],
+      "credits": [
+        "Bodycam is a mod by arefloid (MIT licence)."
+      ]
+    },
+    {
       "id": "252175",
       "url": "https://libertycity.net/files/gta-6/252175-glock-17.html",
       "name": "Glock 17",
