@@ -1,6 +1,244 @@
 {
   "rows": [
     {
+      "id": "252268",
+      "url": "https://libertycity.net/files/gta-6/252268-flying-cars-vi-flight-overhaul-for.html",
+      "name": "Flying Cars VI — Flight Overhaul for Vodka: Arcade Flight, Flying NPC Traffic and Chase Cameras [Kerosene]",
+      "description": "Download Flying Cars VI — Flight Overhaul for Vodka: Arcade Flight, Flying NPC Traffic and Chase Cameras [Kerosene] for GTA 6. Flying Cars VI turns the classic GTA flying cars cheat into a full, configurable arcade flight system for GTA 6 (GTA VI) story mode on PC under Vodka. Reach 60 mph, pull back and the car takes off. It is AbstraktDrey&#039;s Vodka edition of Flying Car...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flying-cars-vi-flight-overhaul-for_1798747708_788830.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flying-cars-vi-flight-overhaul-for_1798747708_340131.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flying-cars-vi-flight-overhaul-for_1798747708_24997.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/flying-cars-vi-flight-overhaul-for_1798747708_905811.webp"
+      ],
+      "notes": [
+        "Flying Cars VI turns the classic GTA flying cars cheat into a full, configurable arcade flight system for GTA 6 (GTA VI) story mode on PC under Vodka. Reach 60 mph, pull back and the car takes off. It is AbstraktDrey's Vodka edition of Flying Cars 1.1.0 by iMex6K, reworked with its own flight system, NPC flight and cameras, and controlled from the Kerosene menu."
+      ],
+      "features": [
+        "Full flight controls : progressive takeoff and landing, coordinated banking, diagonal turns, local-axis pitch, unrestricted barrel rolls and loops. The car drives normally until you choose to fly.",
+        "Vehicle-relative speed : powered flight speed from 1.0x to 3.0x of the vehicle's road top speed, so a supercar flies differently from a truck.",
+        "Two NPC flight modes : Classic for unpredictable flying traffic, Intelligent for guided cruising, obstacle avoidance, 3D pursuit, interception and police ram attempts. Player and NPC flight are switched separately.",
+        "Two cameras : Seamless Chase with a world-up view, or Vehicle-Locked that follows the full pitch, yaw and roll of the car.",
+        "Hover Wheels : optional wheel folding with altitude on supported player and nearby NPC vehicles, plus optional vapour trails.",
+        "Vehicle jump with adjustable height, instant repair and flip, classic cheat activation and saved menu preferences.",
+        "Motorcycles and ATVs are experimental and off by default."
+      ],
+      "controls": [
+        "Take off at speed: pull the left stick back; bank and turn with the left stick, down-left or down-right for tighter turns.",
+        "Roll and advanced manoeuvres: hold the handbrake and steer; RT / LT for power and airbrake; right stick to look around.",
+        "Vehicle jump (enable it first): RT + B / R2 + Circle, rebindable.",
+        "Keyboard: Ctrl + Shift + U or typing RIPAZHA toggles player/NPC flight. Controller cheat sequence (if enabled): Xbox X, Down, LB, Up, LT, B, Up, A, Left; PlayStation Square, Down, L2, Up, L1, Circle, Up, Cross, Left."
+      ],
+      "requirements": [
+        "Windows x64, offline story mode, Vodka with game build 1.0.2.1.",
+        "Kerosene 0.14.5-alpha (LARP/Vodka variant) and ViceHook with ViceLuau 0.29.2. Other versions were not tested."
+      ],
+      "installation": [
+        "Close the game and Vodka completely, back up your previous Flying Cars files.",
+        "Extract the archive and merge the mods folder into the Vodka root (next to vodka.exe). Remove other flight mods or a separate FlyingCars script.",
+        "Start Vodka, load a story save, open F4 > Addons > Flying Cars, wait for Script status: Ready and enable Player Flying Cars. Start with Hover Wheels off.",
+        "Version 1.7.4 improves camera continuity and removes the experimental wings. The author notes that live testing of this version is still pending, so some camera jitter and bike problems may occur."
+      ],
+      "credits": [
+        "Flying Cars VI is a mod by AbstraktDrey , based on iMex6K's Flying Cars 1.1.0 (MIT license). Thanks to ACDevkit (Kerosene), Gamen0ut, embrayage (VI-Stance), letilav0 (VISE) and the ViceHook / SafetyHook authors."
+      ]
+    },
+    {
+      "id": "252267",
+      "url": "https://libertycity.net/files/gta-6/252267-fluid-smoke-dynamics-3d-simulated-tyre.html",
+      "name": "Fluid Smoke Dynamics — 3D-Simulated Tyre Smoke, Dust and Snow Spray Lit by the Game's Sun [Vodka, VISE]",
+      "description": "Download Fluid Smoke Dynamics — 3D-Simulated Tyre Smoke, Dust and Snow Spray Lit by the Game's Sun [Vodka, VISE] for GTA 6. Fluid Smoke Dynamics replaces the stock tyre smoke in GTA 6 (GTA VI) on PC with smoke simulated as a 3D fluid. It is a fork of Volumetric Drift Smoke 2.3 by robin00795, built on and for Vodka with VISE (LMB is not tested but should work), and it ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fluid-smoke-dynamics-3d-simulated-tyre_1798747693_860799.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fluid-smoke-dynamics-3d-simulated-tyre_1798747693_141682.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fluid-smoke-dynamics-3d-simulated-tyre_1798747693_227543.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fluid-smoke-dynamics-3d-simulated-tyre_1798747693_910231.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fluid-smoke-dynamics-3d-simulated-tyre_1798747693_844704.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/fluid-smoke-dynamics-3d-simulated-tyre_1798747693_966098.webp"
+      ],
+      "notes": [
+        "Fluid Smoke Dynamics replaces the stock tyre smoke in GTA 6 (GTA VI) on PC with smoke simulated as a 3D fluid. It is a fork of Volumetric Drift Smoke 2.3 by robin00795, built on and for Vodka with VISE (LMB is not tested but should work), and it needs an NVIDIA RTX card with DLSS and Ray Reconstruction turned on."
+      ],
+      "features": [
+        "The game's own sun and moon light the smoke with their real direction, colour and strength; sky light and neon underglow shine into it, and houses, trees and cars cast their shade into it.",
+        "Real shadows from the smoke on the road, walls and cars.",
+        "Smoke comes only from the tyres that really skid, front or rear, depending on how much rubber they burn and the weight on them; a tyre has to get hot before it smokes, and hot tracks keep smoking after a burnout.",
+        "Other vehicles smoke too, up to 16 at once (six nearest by default), including bikes, trucks, trailers and planes touching down. A thin tyre makes a thin stream, a wide one a wall of smoke.",
+        "Dust from dirt, sand and gravel in the colour of the ground just from driving, and white snow spray on snow and ice.",
+        "Smoke hits walls, piles up, slides along them and fills garages; rain, snow, cold and wind change it, slow motion and pause are followed.",
+        "Separate presets for tyre smoke, dirt dust, sand dust and snow: Realistic, Strauss Zelnick (big, soft and slow), OLD (close to 2.3) or your own settings.",
+        "142 settings in the VISE menu (Simple and Advanced pages), with presets for slower graphics cards."
+      ],
+      "requirements": [
+        "GTA 6 on PC with Vodka 0.8.1 or later and VISE (the menu pages need vise-menu with menu extension 1.2 or later).",
+        "An NVIDIA RTX card; in the game options DLSS on and Ray Reconstruction on. Without Ray Reconstruction there is no new smoke, the game's own smoke stays."
+      ],
+      "installation": [
+        "Close the game.",
+        "Unpack the archive and run INSTALL.bat: it finds the game, saves your previous version and settings, removes the old Volumetric Drift Smoke files (two smoke mods must not run at once) and asks whether to use the recommended settings.",
+        "By hand: copy both .asi files from the files folder into Vodka\\bin\\plugins. The .ini in recommended is optional and replaces your own settings.",
+        "UNINSTALL.bat removes the mod together with its settings.",
+        "Known issues",
+        "Other cars can smoke for no reason; set Other Vehicles That Smoke to 0 until it is fixed.",
+        "At dusk, at dawn and in dark places the sun and moon do not light the smoke directly; in the city at night the game turns moonlight off.",
+        "Some ceilings and walls are missed, so smoke can go through them."
+      ],
+      "credits": [
+        "Fluid Smoke Dynamics is a mod by itdoesntmatterwhoiam , based on Volumetric Drift Smoke 2.3 by robin00795 , who made the original mod, its 3D smoke simulation, the connection to DLSS and the hiding of the game's own tyre smoke; the original was ported from Volumetric Drift Smoke for Cyberpunk 2077. Uses MinHook by Tsuda Kageyu (BSD license)."
+      ]
+    },
+    {
+      "id": "252266",
+      "url": "https://libertycity.net/files/gta-6/252266-enhanced-trucks-working-flatbed-car.html",
+      "name": "Enhanced Trucks — Working Flatbed Car Carriers and a D7700 Cherry Picker Basket [VISE]",
+      "description": "Download Enhanced Trucks — Working Flatbed Car Carriers and a D7700 Cherry Picker Basket [VISE] for GTA 6. Enhanced Trucks makes two kinds of work trucks in GTA 6 (GTA VI) story mode actually work: the flatbed of a car carrier can be lowered and raised from its rear levers so you can load and haul cars, and the D7700 cherry picker can be operated from...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/enhanced-trucks-working-flatbed-car_1798747665_541626.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/enhanced-trucks-working-flatbed-car_1798747665_6092.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/enhanced-trucks-working-flatbed-car_1798747665_965252.webp"
+      ],
+      "notes": [
+        "Enhanced Trucks makes two kinds of work trucks in GTA 6 (GTA VI) story mode actually work: the flatbed of a car carrier can be lowered and raised from its rear levers so you can load and haul cars, and the D7700 cherry picker can be operated from its basket with nobody in the cab. It is a VISE plugin for the PC build 1.0.2.1 (Windows x64) and works with Tequila Native PC, LMB, VODKA and VODKA Continued."
+      ],
+      "features": [
+        "Working flatbed on the '97 Benson and the MB2-10 with a carrier bed: stand by either rear lever and hold the button shown on screen to lower or raise the bed.",
+        "Car loading : drive onto the lowered bed, stop in the centre, and once the car is secured raise the bed and drive off with it. To unload, lower the bed, get into the car, follow the unhook prompt and back down slowly.",
+        "D7700 cherry picker : park the truck, leave the cab empty, stand in the basket near the hinge and take control of the boom from there.",
+        "The ramps play the game's own reversing beep while they move; the installer prepares that sound from your local copy of the game.",
+        "Menu text and prompts in all 13 game languages, settings in F4 > Extensions & Custom Menus > Enhanced Trucks.",
+        "Controls (cherry picker)",
+        "Take control / exit: hold / tap Triangle, Y or F.",
+        "Raise or lower: left stick up or down.",
+        "Move only the upper arm: hold Square or X and move the left stick up or down.",
+        "Rotate the base: hold the handbrake and move the left stick left or right."
+      ],
+      "requirements": [
+        "64-bit Windows, GTA VI 1.0.2.1 in story mode.",
+        "VISE and one of the supported launchers: Tequila Native PC, LMB, VODKA or VODKA Continued.",
+        "The first install may need internet access: the installer fetches the vicerpf and FFmpeg tools (checked by their hash) to prepare the beep sound from your game files. A Python 3.12 embedded runtime for the setup scripts is included in the archive."
+      ],
+      "installation": [
+        "Extract the whole archive to a folder outside the game and launcher folders and keep it for uninstalling.",
+        "Double-click Install.bat, choose your launcher, check the folder and press Y to confirm.",
+        "Wait for DONE and start the game. To update, extract the new version and run its Install.bat.",
+        "To uninstall, finish any deliveries, unload the truck, stow the ramp and leave the basket, then run Uninstall.bat, choose the launcher and confirm with Y. Your settings are kept."
+      ],
+      "credits": [
+        "Enhanced Trucks is a mod by GrandBirdWatch (GPL-3.0-only). It uses VISE by letilav0 and code references from VISE and ViceHook (MIT); the setup scripts are adapted with permission from Leonida Outfitters by SirReborn."
+      ]
+    },
+    {
+      "id": "252207",
+      "url": "https://libertycity.net/files/gta-6/252207-chancla-gta6-mod-menu-ps5.html",
+      "name": "Chancla GTA 6 Mod Menu [PS5]",
+      "description": "Download Chancla GTA 6 Mod Menu [PS5] for GTA 6. Chancla is a free mod menu for the story mode of GTA VI on a jailbroken PS5. It has everything you expect from a mod menu, and a lot you probably haven&#039;t seen in one.  Go d mode, fly, no clip, jetpack, wingsuit, run up wa...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_605609.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_112111.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_560460.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_652529.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_711702.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_153955.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_723912.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_707596.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_531173.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_863002.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_270938.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chancla-gtavi-mod-menu-superpowers_1798714787_431620.webp"
+      ],
+      "notes": [
+        "Chancla is a free mod menu for the story mode of GTA VI on a jailbroken PS5. It has everything you expect from a mod menu, and a lot you probably haven't seen in one.",
+        "Go d mode, fly, no clip, jetpack, wingsuit, run up walls, super punch, heat vision, and seven hero sets that turn on many powers at once",
+        "Chaos: zombies, riot, purge night, tornado, hurricane, earthquake, black hole, no gravity, raining animals, and a chaos mode where something new happens every few seconds",
+        "Toys: ramp car, huge ramps, loopings, gravity gun, portal gun, a snake of cars, giant or tiny you, cars and people",
+        "Vehicles: 325 to spawn, garage, car workshop with every part that fits, flying car, UFO, convoy, driving on and under water",
+        "Autopilot: calm or reckless, or tune your own driver",
+        "Weapons: gun workshop, aim help, no recoil, explosive, fire and lightning shots, loadouts",
+        "Style: a clothes shop with 6,312 single pieces, hair, beards and tattoos, and twelve saved looks",
+        "People: bodyguards, copies of yourself, 235 animations, or take over anybody on the street",
+        "Building: 10,721 objects to place, move and copy, and up to six kept builds",
+        "Mini-games: checkpoint race, survival, drift and stunt points, car bowling",
+        "Time: rewind 20 seconds, stop time, keep a moment and come back to it",
+        "World: weather, time, traffic, 397 places, no restricted areas, seven cameras",
+        "Search the whole menu, and a quick wheel for your eight favourites",
+        "Three menu looks in five colours, in English and French"
+      ],
+      "requirements": [
+        "A jailbroken PS5",
+        "GTA VI 01.003.001. 01.002.001 is supported but not tested yet",
+        "Official copies on firmware 14.40 and 14.42 are supported but not tested yet (kstuff needed)"
+      ],
+      "installation": [
+        "Back up your saves. Money and gun parts are saved with your game.",
+        "Open PS5 Payload Manager (or the tool you normally use), add Chancla.elf and launch it.",
+        "Start the game and load your story.",
+        "When it says \"Ready\", press R1 + D-pad Down.",
+        "Launch it again after each restart of the game. Don't use it together with another menu.",
+        "Author: Brackyt",
+        "Credits and bug reports: https://github.com/Brackyt/chancla",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252204",
+      "url": "https://libertycity.net/files/gta-6/252204-vice-city-nye-midnight-fireworks.html",
+      "name": "Vice City NYE – Midnight Fireworks",
+      "description": "Download Vice City NYE – Midnight Fireworks for GTA 6. Vice City NYE – Midnight Fireworks It&#039;s midnight in Vice City! I wanted to do something fun for New Year&#039;s Eve, so I made my first GTA VI mod: a little New Year&#039;s celebration that starts at midnight in real life. Vice City NYE uses your computer&#039;...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-nye-midnight-fireworks_1798712512_381427.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-nye-midnight-fireworks_1798712512_462778.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-nye-midnight-fireworks_1798712512_450191.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-nye-midnight-fireworks_1798712512_655404.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vice-city-nye-midnight-fireworks_1798712512_970571.webp"
+      ],
+      "notes": [
+        "Vice City NYE – Midnight Fireworks",
+        "It's midnight in Vice City!",
+        "I wanted to do something fun for New Year's Eve, so I made my first GTA VI mod: a little New Year's celebration that starts at midnight in real life.",
+        "Vice City NYE uses your computer's local clock, so no matter what time zone you're in, the celebration starts when it's midnight for you.",
+        "A stylised ten-second countdown appears on screen, the in-game clock switches to midnight, and a two-minute fireworks display lights up the sky around you, complete with a big retro pop-art Happy New Year title and a finale."
+      ],
+      "features": [
+        "Automatic New Year's Eve countdown synced to your computer's local time.",
+        "Automatic switch to in-game midnight.",
+        "Colourful 360° fireworks display with native fireworks sounds.",
+        "Two-minute show with a faster finale.",
+        "Custom retro pop-art countdown and Happy New Year graphics.",
+        "Optional cinematic orbiting camera.",
+        "Experimental character head tracking and happy facial expressions.",
+        "Manual preview mode, available whenever you want.",
+        "Automatically updated year for future New Year's celebrations.",
+        "Recommended experience",
+        "I highly recommend finding a rooftop with a clear view of the Vice City skyline before midnight.",
+        "If you're playing with Jason and Lucia together, it's a great opportunity to use the game's own character interactions and enjoy the show together.",
+        "If you'd like some music to accompany the fireworks, you can turn on the game's radio headphones. Just be aware that they tend to drown out the fireworks audio."
+      ],
+      "requirements": [
+        "Developed and tested using:",
+        "VODKA 0.9.2",
+        "VISE 1.2.2",
+        "GTA VI build 1.0.2.1",
+        "VISE: https://github.com/letilav0/VISE"
+      ],
+      "installation": [
+        "Make sure VISE is installed.",
+        "Extract the downloaded ZIP.",
+        "Place ViceCityNYE.luau inside your runner's scripts folder.",
+        "Launch the game in story-mode free roam.",
+        "Enjoy!"
+      ],
+      "controls": [
+        "Numpad 1: Start a ten-second countdown and 25-second preview. Press again to cancel a preview or stop the fireworks.",
+        "Numpad 2: Toggle the cinematic camera during the countdown or fireworks display.",
+        "For the full New Year's celebration, simply have the game running in free roam before 11:59:50 PM on December 31.",
+        "A note on AI",
+        "In the interest of transparency, this is my first mod and I used AI (ChatGPT) to help write the script. I came up with the concept, directed the features and visuals, tested the mod in-game and worked through multiple iterations until I was happy with the result.",
+        "This is an unofficial single-player fan project. Character reactions are experimental, and no external music or added dialogue is included.",
+        "Happy New Year, everyone!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "252253",
       "url": "https://libertycity.net/files/gta-6/252253-rtz-no-npc-remove-pedestrians-and.html",
       "name": "RTZ No NPC — Remove Pedestrians and Traffic or Make the Streets Busier [VISE]",
