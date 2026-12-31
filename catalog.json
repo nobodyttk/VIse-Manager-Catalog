@@ -1,6 +1,157 @@
 {
   "rows": [
     {
+      "id": "252189",
+      "url": "https://libertycity.net/files/gta-6/252189-vicetuberadio-youtube-music-as-a-radio.html",
+      "name": "VIceTubeRadio — YouTube Music as a Radio Wheel Station with a Controller Panel and Phone Remote (Beta)",
+      "description": "Download VIceTubeRadio — YouTube Music as a Radio Wheel Station with a Controller Panel and Phone Remote (Beta) for GTA 6. VIceTubeRadio is a mod for GTA 6 (GTA VI) PC ports that adds YouTube Music as a real station on the radio wheel. It plays from the car like any other station, and you choose the music with the controller in a panel under the radio wheel, without ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicetuberadio-youtube-music-as-a-radio_1798697218_157467.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicetuberadio-youtube-music-as-a-radio_1798697218_636687.webp"
+      ],
+      "notes": [
+        "VIceTubeRadio is a mod for GTA 6 (GTA VI) PC ports that adds YouTube Music as a real station on the radio wheel. It plays from the car like any other station, and you choose the music with the controller in a panel under the radio wheel, without leaving the game. It is in beta: the author updates it often, so expect some bugs. Version 0.3.0 was played in the game on one port (Vodka Continued AMD); the wheel that stays open (0.4.0) and the pause that keeps the station (0.4.1) have been tested only outside the game so far."
+      ],
+      "features": [
+        "A \"YouTube Music\" station on the wheel with the song, the artists and the album cover.",
+        "Sound goes through the game's audio: the car's speakers, the radio volume and the game's effects.",
+        "A panel under the radio wheel with your home page, playlists, albums and their songs. Let go of the d-pad and the wheel stays open, in slow motion, until you close it.",
+        "Search with the controller: on-screen keys, suggestions as you type, recent searches, and songs, videos, artists, albums and playlists.",
+        "Keyboard: Ctrl+Shift+Y opens the same panel for keyboard and mouse.",
+        "Your phone as a remote: scan a QR code, then play, pause, skip, search and change the volume (local network only).",
+        "Follows the radio: tune in and it plays, tune away and it pauses. The in-car dance follows the song's tempo.",
+        "New in 0.4.1: pause and stay on the station (X in the panel, or pause on the phone).",
+        "Controls (in a car)",
+        "Hold d-pad left, pick YouTube Music and let go: the wheel stays open.",
+        "D-pad or right stick: move; A / Cross: choose; B / Circle: back, and from a tab closes the panel.",
+        "LB / RB (L1 / R1): change tab; X / Square: pause or play; Y / Triangle: search.",
+        "Hold X + left / right: previous or next song; hold Y + up / down: volume."
+      ],
+      "installation": [
+        "You need the GTA 6 Xbox Series build 1.0.2.1 on a PC port that loads .asi files, Windows 11 (with the WebView2 Runtime) and the game in a window or borderless.",
+        "Close the game and put VIceTubeRadio.asi and VIceTubeRadio.exe in your port's mods folder.",
+        "Start the game, get in a car and pick YouTube Music on the wheel. To sign in, point your phone's camera at the QR code in the panel, or sign in with the keyboard, or go on without an account.",
+        "The app opens and closes with the game from then on. It never sees your password; the sign-in stays in its own browser profile on your PC. Do not use it together with GTA VI Spotify Radio (vi_radio.asi): if that mod is found, VIceTubeRadio stays idle. Without YouTube Premium, ads play on the station.",
+        "Settings are in VIceTubeRadio.toml next to the .asi: station volume (volume_db), album art as the station icon, other cars' and shops' radios (world_radios), keeping the wheel open (hold_wheel) and more. The auto_update option (on by default) updates the .asi from the author's releases; set it to ask to be asked first, or off to stop checking."
+      ],
+      "credits": [
+        "VIceTubeRadio is a project by Nicknrss (MIT). The station, the in-game audio, the wheel, the dance and the updates are adapted from GTA VI Spotify Radio by c4k3ss (MIT), the access to the controller input comes from Bogdy Menu (ByBogdy and the Kerosene contributors, MIT), and the custom station's wave player method from VI-Patch."
+      ]
+    },
+    {
+      "id": "252111",
+      "url": "https://libertycity.net/files/gta-6/252111-parkour-flips-climb-wall-step-wall-kick.html",
+      "name": "Parkour - Flips, Climb, Wall Step, Wall Kick & Roll [VISE]",
+      "description": "Download Parkour - Flips, Climb, Wall Step, Wall Kick & Roll [VISE] for GTA 6. Flip off roofs, step off walls, climb walls, balconies and even air conditioners, jump far and roll when you land. For Jason and Lucia. Video:  Fixed in 1.1.1: The high climb of 1.1.0 was broken: you stood still in the ai...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/parkour-climb-wall-run-wall-kick-roll_1798648584_247192.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/parkour-climb-wall-run-wall-kick-roll_1798649625_304202.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/parkour-climb-wall-run-wall-kick-roll_1798649625_703109.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/parkour-climb-wall-run-wall-kick-roll_1798649625_881798.webp"
+      ],
+      "notes": [
+        "Flip off roofs, step off walls, climb walls, balconies and even air conditioners, jump far and roll when you land. For Jason and Lucia.",
+        "Video:",
+        "Fixed in 1.1.1:",
+        "The high climb of 1.1.0 was broken: you stood still in the air for a moment. Now the game's own climb is used wherever it can be: one hand, then the other, and up.",
+        "Climbing at a run: press jump and you run on to the wall and climb, no short hop before it.",
+        "Flips turn evenly from the start (they began in the middle of the turn), front and back.",
+        "The roll is one smooth move on the ground, also with few frames per second.",
+        "You keep your speed after a flip or a roll.",
+        "You no longer go through a chain-link fence at an angle.",
+        "New in 1.1.0:",
+        "Front flip : hold R2 + jump (standing, at a run, or in the middle of a jump)",
+        "Backflip : hold R2 + stick back + jump (throws you back, like a real one)",
+        "Roof to roof flip : run at the edge, hold R2 + jump (it looks for the other side and lands you on it)",
+        "Flip off an edge : stand at the edge, hold R2 + jump",
+        "Flip over things : run at it, hold R2 + jump (low walls and cars)",
+        "Wall step : run beside a wall, jump, press jump again (a foot on the wall and on ahead, faster)",
+        "Wall step + grab : nothing more to press (an edge in front of you is grabbed by itself)",
+        "High walls : jump at the wall, standing or running (a leap to the edge, one hand, then the other, and up)",
+        "Hard falls : by themselves (a flip from about 7 m or higher ends in a real fall and costs health)",
+        "Into a wall : by itself (a flip into a wall or a fence knocks you down)",
+        "Fixed in 1.1.0:",
+        "Wall kicks were often weak or did nothing: they are strong every time now.",
+        "Wall runs stopped after about a metre.",
+        "You stood still for a moment after a roll or a climb: now you run on at the same speed.",
+        "High climbs looked as if somebody pulled you up.",
+        "A long jump under a low roof could throw you up through it.",
+        "Turns happened in one frame: now the body comes round.",
+        "The mod moves the character in a safer way, which should help stability.",
+        "From 1.0.2: no more floating through the air after a wall run (thanks to PNSPlayz).",
+        "Already in it:",
+        "Climb : hold jump near an edge (right under it? You step back by yourself and go up)",
+        "Long jump : jump while sprinting",
+        "Wall kick : press jump in the air at a wall in front of you (three at most before you land)",
+        "Roll : by itself when you land moving",
+        "Buttons:",
+        "R2 = RT on Xbox, Alt on the keyboard. Stick back = S on the keyboard. Jump = your normal jump button.",
+        "Flips need empty hands. With somebody right in front of you R2 still punches.",
+        "Mod on / off: hold R1 (RB) + d-pad down, or Ctrl + Shift + J.",
+        "Every move has its own switch: VISE menu > Extensions & Custom Menus > Parkour. There you can also choose to run along walls instead of stepping off them.",
+        "One small script. No other game needed, no game files changed: the animations are the game's own."
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1 and VISE (made and tested with 1.2.2). Story mode only. Tested on VODKA 0.9.2 with a DualSense. Keyboard, Xbox controller and other launchers are not tested in the game yet."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the \"scripts\" folder from the archive into the folder where VISE is installed (beside vodka.exe). Say yes to merge and replace.",
+        "Start the game.",
+        "To remove it, delete scripts\\parkour.luau.",
+        "Some walls can still refuse. Tell me which ones.",
+        "Thanks: Anubis7531 for the idea of the flips, PNSPlayz for the bug report.",
+        "Made with the help of Claude (Anthropic). MIT licence. Source: https://github.com/seenoo010/gta6-parkour",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252188",
+      "url": "https://libertycity.net/files/gta-6/252188-undercover-hitman-style-disguises-take.html",
+      "name": "Undercover — Hitman-Style Disguises: Take Clothes from Bodies and Walk into Restricted Areas [VISE, PengVIn]",
+      "description": "Download Undercover — Hitman-Style Disguises: Take Clothes from Bodies and Walk into Restricted Areas [VISE, PengVIn] for GTA 6. Undercover is a single-player mod for GTA 6 (GTA VI) on PC inspired by the disguises of the Hitman games. Knock someone out, or worse, use the TAKE CLOTHES prompt and wear their outfit: their colleagues take you for one of their own and their pla...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/undercover-hitman-style-disguises-take_1798697206_367106.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/undercover-hitman-style-disguises-take_1798697206_48192.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/undercover-hitman-style-disguises-take_1798697206_902012.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/undercover-hitman-style-disguises-take_1798697206_691170.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/undercover-hitman-style-disguises-take_1798697206_371290.webp"
+      ],
+      "notes": [
+        "Undercover is a single-player mod for GTA 6 (GTA VI) on PC inspired by the disguises of the Hitman games. Knock someone out, or worse, use the TAKE CLOTHES prompt and wear their outfit: their colleagues take you for one of their own and their places open up to you, as long as you do not get too close. The mod runs on VISE scripts; the full version is for Linux with PengVIn, and there is a reduced, experimental version for Windows. It is a work in progress: playable, but some things are not solved yet."
+      ],
+      "features": [
+        "Works with police, security, medics, firefighters, builders, the military and shop staff.",
+        "You can also take the clothes of most other people, though not all of them; those are just for the look and do not disguise you as anyone.",
+        "They know each other: stay too close for too long and suspicion rises, on the game's own detection gauge. Leaders notice sooner and from farther away.",
+        "Running, crouching or drawing a weapon makes it worse; walking and staying behind them helps.",
+        "Restricted areas are the game's own. In the right outfit you can walk in without trespassing. Blow your cover and it counts again.",
+        "When someone is looking, BLEND IN appears near a spot where your character can lean, wait or look busy like everyone else.",
+        "If your cover is blown, that outfit is burned and the police put a star on you. Your own clothes stay where you left them.",
+        "No text on screen, and nothing happens during missions.",
+        "New in 0.5.18",
+        "Rebuilt around the game's own restricted areas and detection gauge.",
+        "BLEND IN uses real spots of the scenery.",
+        "The change of clothes is hidden by the game's rise-to-the-sky transition.",
+        "Gang disguises and gang hideouts are gone: gang clothes are now only clothes."
+      ],
+      "installation": [
+        "You need game version 1.0.2.1 (other versions are not supported) and VISE . The author developed the mod with a lightly modified VISE 0.9.5; it has not been tested with the standard version yet.",
+        "Linux (PengVIn): extract the undercover folder from the PengVIn archive into PengVIn's mods folder (usually ~/.local/share/PengVIn/mods), turn on VISE and Undercover in PengVIn, then restart the game.",
+        "Windows: extract the vise-scripts archive into the folder that already holds VISE's scripts folder and let the folders merge.",
+        "The Windows version is reduced and not tested by the author. Taking clothes and getting your own back, colleagues getting suspicious, blowing your cover and BLEND IN should work, but walking into restricted areas in the right outfit does not, and the detection gauge does not show: suspicion still rises, so your cover can be blown with no warning. That part of the mod is a native Linux module that has no Windows version yet.",
+        "Settings are at the top of scripts/infiltration.luau: distances, how fast suspicion rises and falls, and what makes it worse. Names and comments in the code are in French.",
+        "Known issues",
+        "The wardrobe wheel still shows your usual outfit as the current one while you are disguised.",
+        "A bag taken with the clothes cannot always be removed.",
+        "Hats and glasses are not taken.",
+        "You can only take clothes from someone of the same sex as your character."
+      ],
+      "credits": [
+        "Undercover is a project by CluckinDev (GPL-3.0-or-later). Place positions come from GTA VI Landmarks Data by gtadb.org and contributors (CC BY 4.0), the mod interface from PengVIn (GPL-3.0), and the script engine is VISE by letilav0 (MIT)."
+      ]
+    },
+    {
       "id": "252179",
       "url": "https://libertycity.net/files/gta-6/252179-leonida-cue-simplified-chinese.html",
       "name": "Leonida Cue — Simplified Chinese Subtitles for Pedestrian Talk, Police Radio, Radio Shows and Song Lyrics [VISE]",
