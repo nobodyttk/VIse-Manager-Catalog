@@ -1,6 +1,593 @@
 {
   "rows": [
     {
+      "id": "252203",
+      "url": "https://libertycity.net/files/gta-6/252203-gta6vr-full-openxr-vr-with-hands.html",
+      "name": "GTA6VR — Full OpenXR VR with Hands, Holsters, Steering Wheel and Melee",
+      "description": "Download GTA6VR — Full OpenXR VR with Hands, Holsters, Steering Wheel and Melee for GTA 6. GTA6VR brings the single-player of GTA 6 (GTA VI) on PC to OpenXR VR headsets. Its default rendering mode, Enhanced AFW (Alternate Frame Warping), gives nearly flawless stereoscopic 3D. Draw a pistol from either hip, reach over your shoulder for ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6vr-full-openxr-vr-with-hands_1798712023_889923.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6vr-full-openxr-vr-with-hands_1798712023_519502.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6vr-full-openxr-vr-with-hands_1798712023_360367.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6vr-full-openxr-vr-with-hands_1798712023_154592.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6vr-full-openxr-vr-with-hands_1798712023_188257.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gta6vr-full-openxr-vr-with-hands_1798712023_571153.webp"
+      ],
+      "notes": [
+        "GTA6VR brings the single-player of GTA 6 (GTA VI) on PC to OpenXR VR headsets. Its default rendering mode, Enhanced AFW (Alternate Frame Warping), gives nearly flawless stereoscopic 3D. Draw a pistol from either hip, reach over your shoulder for a rifle, grab the wheel and steer, or play with a gamepad and aim with your headset. The mod is still in development; the current Windows setup targets the Xbox build 1.0.2.1 under a runner.",
+        "Playing in VR",
+        "Movement : walk, crouch, lean and climb.",
+        "Hands : grab, throw, eat and drink.",
+        "Melee : punch, slap or shove; flick the right stick forward once to kick, twice to jump kick.",
+        "Driving : steer with the wheel, the handlebars or the left stick. Auto drive supports cruising and GPS.",
+        "Flying : on the right controller B yaws left and A yaws right.",
+        "HUD : health, stamina and focus on either wrist.",
+        "Trainer : spawn vehicles, get weapons, teleport or change the weather.",
+        "You can use two tracked controllers with VRIK or a gamepad with head aiming. On foot in first person, reach to a hip or shoulder with the right hand and press Grip to draw a weapon: handguns go back with Grip at the same hip, long guns are stowed by returning them to the same shoulder.",
+        "Graphics and performance",
+        "Enhanced Combined Warping (default), plus standard AFW, AER and DIBR.",
+        "Per-eye resolution and late reprojection.",
+        "Upscaling: DLSS, FSR 3.1, FSR 4 and XeSS, with fixed or eye-tracked foveation.",
+        "Frame generation: FSR, DLSS, XeSS, ANR and PD Frame Synthesis (PDFS).",
+        "Desktop 3D: side-by-side, over-under and LeiaSR.",
+        "New in 0.1.64",
+        "Fixed a crash when opening the in-game phone with Darner.",
+        "VODKA Continued is supported in Normal mode (Start-GTA6VR-Normal.cmd); Native mode is only partially supported.",
+        "Falls back to FSR if DLSS is unavailable or fails to start.",
+        "Crash dumps are saved together with the matching session log in a local ZIP."
+      ],
+      "requirements": [
+        "GTA 6 on PC, Xbox build 1.0.2.1, and an OpenXR headset (Quest with Touch / Touch Plus, Valve Index and others).",
+        "A runner that loads mods: the author recommends LMB first, then Darner; VODKA Continued works in Normal mode and the original VODKA still works.",
+        "The author recommends a 72 Hz headset refresh rate and at least 30 FPS before frame generation."
+      ],
+      "installation": [
+        "Install your launcher and select your GTA VI game folder. In LMB, select Prepare to Play.",
+        "Use DLSS if available, or FSR otherwise.",
+        "Extract the mods folder and both .cmd files next to your launcher's executable (for example darner.exe). When updating, replace the files; your settings are kept.",
+        "Run Start-GTA6VR-Normal.cmd. It turns off the launcher's frame generation and Streamline for this session. If auto-detection fails, enter the folder with game_scarlett_master.exe; both scripts remember it.",
+        "Press End and enable VR → OpenXR."
+      ],
+      "controls": [
+        "Toggle the menu: left X + Y (A + B on Valve Index), End on the keyboard.",
+        "Recenter: left X + right stick click (left A + right stick click on Index), Ctrl + Alt + Home on the keyboard.",
+        "All bindings can be remapped under VR → Bindings."
+      ],
+      "credits": [
+        "GTA6VR is a mod by PureDark ; the author says it will be open source soon. It credits GHST Trainer, Kerosene and VI-vr-port."
+      ]
+    },
+    {
+      "id": "252180",
+      "url": "https://libertycity.net/files/gta-6/252180-seat-switcher-0-8.html",
+      "name": "Seat Switcher 0.8",
+      "description": "Download Seat Switcher 0.8 for GTA 6. Seat Switcher 0.8 for GTA 6 A VISE script with a VISE extension menu that lets you switch seats inside vehicles. It is particularly useful in the APC, allowing you to move to and operate its mounted gun. Features: Switch between seats inside a ve...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seat-switcher_1798688214_296398.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seat-switcher_1798688214_406643.webp"
+      ],
+      "notes": [
+        "Seat Switcher 0.8 for GTA 6",
+        "A VISE script with a VISE extension menu that lets you switch seats inside vehicles. It is particularly useful in the APC, allowing you to move to and operate its mounted gun."
+      ],
+      "features": [
+        "Switch between seats inside a vehicle;",
+        "Optional HUD indicator showing which seat you are switching to;",
+        "Supports keyboard and controller input;",
+        "Additional options through the VISE extension menu."
+      ],
+      "controls": [
+        "Xbox controller: Hold B to switch seats;",
+        "Keyboard: H to switch seats.",
+        "Important:",
+        "Controls cannot currently be reassigned through the menu. To change the keys, edit the script file manually;",
+        "The author plans to add key remapping in a future update.",
+        "Installation: drop the mod files into your VISE launcher’s scripts folder. Replace the existing files when updating.",
+        "Download: https://github.com/KooLadeer/Seat-Switcher/releases",
+        "Author: KooLadeer.",
+        "Switch seats and make the most of your vehicle!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252192",
+      "url": "https://libertycity.net/files/gta-6/252192-ober-eats-work-in-food-delivery.html",
+      "name": "Ober Eats: Work in Food Delivery",
+      "description": "Download Ober Eats: Work in Food Delivery for GTA 6. Ober Eats: Work in Food Delivery for GTA 6 Become an Ober Eats courier: accept orders through the app on your in-game phone, pick up food from real locations around the map, carry it in a thermal backpack and deliver it to customers who react and...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ober-eats-work-in-food-delivery_1798701616_606087.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ober-eats-work-in-food-delivery_1798701616_813204.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ober-eats-work-in-food-delivery_1798701616_508335.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ober-eats-work-in-food-delivery_1798701616_747515.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ober-eats-work-in-food-delivery_1798701616_284218.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ober-eats-work-in-food-delivery_1798701616_204840.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ober-eats-work-in-food-delivery_1798701616_992867.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ober-eats-work-in-food-delivery_1798701616_95411.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ober-eats-work-in-food-delivery_1798701616_985189.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ober-eats-work-in-food-delivery_1798701616_121805.webp"
+      ],
+      "notes": [
+        "Ober Eats: Work in Food Delivery for GTA 6",
+        "Become an Ober Eats courier: accept orders through the app on your in-game phone, pick up food from real locations around the map, carry it in a thermal backpack and deliver it to customers who react and talk back.",
+        "This is a beta version. It has been tested on Tequila with VISE 1.2.2, while earlier versions were tested on VODKA. Crashes and fines have only been tested in simulation so far. Back up your save before installing."
+      ],
+      "features": [
+        "330 pickup locations and over 1,000 delivery destinations across the map;",
+        "More than 80 dishes and errands, with available orders changing according to the in-game time;",
+        "An Ober Eats phone app featuring offers, a map, active orders, earnings, receipts, daily goals and fines;",
+        "Accept orders directly from the on-screen interface without taking out your phone;",
+        "Original 3D models of a thermal backpack that can be worn or stored in the trunk, and a paper bag carried in your hand;",
+        "16 customer characters and 2 shop clerks with 410 recorded English voice lines;",
+        "Subtitles in English, Spanish, Portuguese, French, German and Italian;",
+        "Food gradually cools down, and every order has a delivery time limit;",
+        "Earn tips of up to 50% of the fare for fast, damage-free deliveries;",
+        "Crashes damage food: orders with up to 20% damage can still be delivered for a fine, while more severe damage results in a lost order;",
+        "Rush hours offering 25% higher pay;",
+        "Three daily goals with cash bonuses;",
+        "Progress saved with your story save, including orders, earnings, goals and fines;",
+        "English and Spanish menus, selected according to the game's language;",
+        "Keyboard, Xbox and PlayStation controller support."
+      ],
+      "installation": [
+        "Install VISE 1.2.0 or newer in your PC port of GTA 6: https://github.com/letilav0/VISE/releases/latest . No other mods are required;",
+        "Extract the archive and run Install.bat. It detects available game ports and lets you choose one;",
+        "For manual installation, copy the scripts and mods folders into your chosen game port's directory.",
+        "Uninstallation: run Uninstall.bat. Your save and mod settings will be preserved.",
+        "Getting Started:",
+        "Restart the game after installation, open your phone and select the Ober Eats app;",
+        "The thermal backpack costs $35 in cash, paid once."
+      ],
+      "controls": [
+        "F / Y / Triangle — pick up an order or hand it over to a customer;",
+        "K / RB + X / R1 + Square — put an order in the backpack or take it out;",
+        "Z / RB + Down / R1 + Down — open the backpack menu;",
+        "P / RB + Down / R1 + Down — store the backpack in the trunk or take it out;",
+        "O / LB + Y / L1 + Triangle — open the app while the phone is out.",
+        "Known Issues:",
+        "Jason and Lucia only respond through subtitles;",
+        "The crash damage threshold is still being tuned;",
+        "After loading a save, the mod's interface does not appear until the player starts moving.",
+        "Report bugs and issues on GitHub: https://github.com/BryanCisf30/OberEats/issues . Include your game port, VISE version and the [OberEats] lines from vise.log.",
+        "Author: BryanCisf. MIT license: credit BryanCisf when using code from this project. The mod includes adapted code from Ober Driver by armaku and Fish Basket by Patasnijak, and runs on VISE by letilav0. Model files contain game data not covered by the MIT license. Customer voices and cover art were created using AI. Full credits: https://github.com/BryanCisf30/OberEats/blob/main/CREDITS.md .",
+        "A free fan-made parody.",
+        "Deliver on time, keep the food intact and earn those tips!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252202",
+      "url": "https://libertycity.net/files/gta-6/252202-autodriveview-first-person-view-in.html",
+      "name": "AutoDriveView — First-Person View in Vehicles, Camera That Looks into Turns and HUD Toggle [Tequila, VISE]",
+      "description": "Download AutoDriveView — First-Person View in Vehicles, Camera That Looks into Turns and HUD Toggle [Tequila, VISE] for GTA 6. AutoDriveView is a small camera mod for GTA 6 (GTA VI) on PC: it switches to first person when you get into a vehicle and back to third person when you get out. In first person it can also turn the view into the corners as you steer, and one key ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/autodriveview-first-person-view-in_1798711954_997265.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/autodriveview-first-person-view-in_1798711954_267831.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/autodriveview-first-person-view-in_1798711954_278918.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/autodriveview-first-person-view-in_1798711954_409189.webp"
+      ],
+      "notes": [
+        "AutoDriveView is a small camera mod for GTA 6 (GTA VI) on PC: it switches to first person when you get into a vehicle and back to third person when you get out. In first person it can also turn the view into the corners as you steer, and one key hides the HUD for recordings. It is a VISE plugin for Tequila in Native mode, game build 1.0.2.1."
+      ],
+      "features": [
+        "Auto View (Page Up, on at startup): entering any vehicle, including a motorcycle or a passenger seat, selects first person; getting out returns you to third person. A manual camera change lasts until you enter or leave a vehicle or turn Auto View back on.",
+        "Steer Look (End, off at startup): in first-person vehicle view, the camera eases into the turn as you steer with the left stick or A/D and returns toward the centre when you let go. It uses an 18% dead zone and up to 15° to either side. The right stick takes priority for manual looking, and aiming, looking behind and cinematic cameras pause it.",
+        "Hide HUD (Page Down): hides or restores the game HUD through the bundled trainer.ini for Tequila's built-in trainer. It works without the camera plugin.",
+        "Camera switches show a two-second notice in the lower right corner.",
+        "Steer Look reads the first XInput controller and falls back to the game steering axis if there is none. It only sends horizontal look input, so the exact motion depends on the game camera and sensitivity; pitch, FOV and Tequila's auto-centre setting are left alone."
+      ],
+      "requirements": [
+        "GTA 6 on PC, build 1.0.2.1, Windows x64.",
+        "Tequila 0.8.1 in Native mode. Tequila Classic, VODKA and LMB are not supported, and forcing LARP_FIRST_PERSON disables the plugin.",
+        "VISE 1.1.0.",
+        "For Hide HUD, Tequila's built-in trainer must be unlocked."
+      ],
+      "installation": [
+        "Close the game and extract the archive to a temporary folder.",
+        "Copy plugins/AutoDriveView.asi into Tequila's plugins folder, replacing an older copy.",
+        "Find the folder with your active settings.ini, usually Tequila/data/7952987A/. If it has no trainer.ini, copy data/7952987A/trainer.ini there. If it has one, back it up and add the line hide_hud = PageDown under [keys].",
+        "Launch in Native mode, wait for your character to load and press the keys with menus closed.",
+        "Look for \"AutoDriveView: Tequila Native ready 1.3.0\" in vise.log. Close the VISE menu before using Page Down, because it also uses that key. Keep F10 for Tequila settings and F7 for manual camera changes. To remove the mod, delete the ASI and restore your old hide_hud binding.",
+        "Known limits",
+        "The Hide HUD binding was checked against Tequila 0.8.1 source and offline only: the map or pause menu may hide with the HUD, so return to gameplay and press Page Down again. Other overlays can stay visible.",
+        "Only an Xbox controller has been tested; other controller models are not verified.",
+        "If steering has no effect, disable other camera mods while testing."
+      ],
+      "credits": [
+        "AutoDriveView 1.3.0 is a mod by fjtb1989 (MIT license), built with the VISE SDK (MIT)."
+      ]
+    },
+    {
+      "id": "252183",
+      "url": "https://libertycity.net/files/gta-6/252183-volumetric-overhaul-amd-v1-0-fsr-smoke.html",
+      "name": "Volumetric Overhaul AMD v1.0 — FSR Smoke, Dust and Rotor Wash",
+      "description": "Download Volumetric Overhaul AMD v1.0 — FSR Smoke, Dust and Rotor Wash for GTA 6. This mod adapts robin00795&#039;s Volumetric Drift Smoke simulation for AMD graphics cards and FSR. The original GTA VI mod inherited its fluid simulation from Volumetric Drift Smoke for Cyberpunk 2077. This edition adapts the DLSS integration for FSR...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-overhaul-amd-v1-0-fsr-smoke_1798688624_20872.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-overhaul-amd-v1-0-fsr-smoke_1798688624_817196.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-overhaul-amd-v1-0-fsr-smoke_1798688624_846335.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-overhaul-amd-v1-0-fsr-smoke_1798688624_800022.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-overhaul-amd-v1-0-fsr-smoke_1798688624_523998.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-overhaul-amd-v1-0-fsr-smoke_1798688624_801083.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-overhaul-amd-v1-0-fsr-smoke_1798688624_870872.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-overhaul-amd-v1-0-fsr-smoke_1798688624_972531.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-overhaul-amd-v1-0-fsr-smoke_1798688624_690277.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volumetric-overhaul-amd-v1-0-fsr-smoke_1798688624_62699.webp"
+      ],
+      "notes": [
+        "This mod adapts robin00795's Volumetric Drift Smoke simulation for AMD graphics cards and FSR. The original GTA VI mod inherited its fluid simulation from Volumetric Drift Smoke for Cyberpunk 2077. This edition adapts the DLSS integration for FSR and introduces additional smoke effects."
+      ],
+      "features": [
+        "Volumetric 3D drift and burnout smoke for cars and motorcycles, with lingering trails, traffic interaction and scene lighting;",
+        "Surface-aware off-road dust;",
+        "Helicopter rotor wash and dust effects;",
+        "Volumetric hood smoke that responds to engine damage;",
+        "Crash dust that retains momentum, spreads along confirmed walls and skims across the ground;",
+        "Black smoke from burning vehicles. New smoke stops appearing once the flames are extinguished, while existing smoke gradually fades;",
+        "Optional cinematic muzzle jets and trailing smoke wisps.",
+        "Compatibility and Testing:",
+        "GTA 6 PC version 1.0.2.1;",
+        "VISE;",
+        "AMD Radeon RX 9070 XT;",
+        "FSR 4 Quality;",
+        "vodka-rdna v1.5.0-pre.4 with camera snapshot export.",
+        "A compatible patched launcher is recommended for accurate camera matching during rendering. Stock vodka-rdna may use the VISE camera, but smoke can remain unavailable if the FSR context was not created in time. The archive includes the source patch for camera export."
+      ],
+      "installation": [
+        "Close the game and back up any existing fumee_drift.asi and fumee_drift.ini files;",
+        "Copy both files from the archive's plugins folder into your VISE plugins folder;",
+        "Launch the game with FSR enabled;",
+        "Edit the INI file to configure the effects. The default preset uses Resolution = 0.85.",
+        "Performance and Troubleshooting:",
+        "In an offline benchmark involving five burning vehicles on an RX 9070 XT at 3440×1440 output resolution, the smoke renderer achieved the following average frame times:",
+        "Resolution = 0.85 — 5.94 ms;",
+        "Resolution = 1.00 — 7.78 ms.",
+        "Actual in-game performance varies depending on the situation and system load. If you encounter issues, check fumee_drift.log in the plugins folder for camera or FSR context messages.",
+        "Uninstallation:",
+        "Remove fumee_drift.asi and fumee_drift.ini from the plugins folder, or restore your backups."
+      ],
+      "credits": [
+        "Based on Volumetric Drift Smoke v2.3 by robin00795 (Fumee Drift). Its fluid simulation originated from Volumetric Drift Smoke for Cyberpunk 2077. This edition adapts the DLSS integration for FSR and adds new effects. Uses MinHook; its license is included in the archive.",
+        "Original listing: https://libertycity.net/files/gta-6/251194-volumetric-drift-smoke-true-3d.html",
+        "Original source code: https://github.com/robin00795/gta6-volumetric-drift-smoke",
+        "Bring every drift and crash to life with realistic volumetric smoke!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252195",
+      "url": "https://libertycity.net/files/gta-6/252195-kawasaki-ninja-h2-add-on.html",
+      "name": "Kawasaki Ninja H2 (Add-On)",
+      "description": "Download Kawasaki Ninja H2 (Add-On) for GTA 6. Kawasaki Ninja H2 (Add-On) for GTA 6 Adds the Ninja H2 to GTA 6 Story Mode as a new motorcycle with its own spawn name: ninjah2. The model has been rebuilt for GTA 6, and its paint can be customized at a vehicle shop. Features: Spawns in random c...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ninja-h2-add-on_1798703548_331073.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ninja-h2-add-on_1798703548_322052.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ninja-h2-add-on_1798703548_58040.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ninja-h2-add-on_1798703548_378600.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ninja-h2-add-on_1798703548_822573.webp"
+      ],
+      "notes": [
+        "Kawasaki Ninja H2 (Add-On) for GTA 6",
+        "Adds the Ninja H2 to GTA 6 Story Mode as a new motorcycle with its own spawn name: ninjah2. The model has been rebuilt for GTA 6, and its paint can be customized at a vehicle shop."
+      ],
+      "features": [
+        "Spawns in random colours and can be repainted at a shop;",
+        "Custom «Kawasexy» lettering on the fuel tank instead of the real brand name;",
+        "Moving handlebars, front forks, swingarm and wheels;",
+        "Working lights;",
+        "Rider's hands properly positioned on the grips;",
+        "Detailed instrument display (a static image, not animated);",
+        "Handling and sound based on the Carbon RS."
+      ],
+      "requirements": [
+        "GTA 6 for PC (created and tested with Vodka Continued, game version 1.0.2.1);",
+        "OpenSix 0.10 or newer, with its ModLoader and in-game console enabled: https://github.com/mybugga/OpenSix/releases ."
+      ],
+      "installation": [
+        "Close the game and extract the archive;",
+        "Double-click Ninja_H2.o6mod and click Install, or drag the file into the OpenSix window;",
+        "Launch the game, load Story Mode, press the ` key (above Tab), enter veh ninjah2 and press Enter.",
+        "See README.txt for troubleshooting help. To remove the motorcycle, open Tools > Installed GTA VI packages in OpenSix.",
+        "Important:",
+        "While the mod is installed, the game's original Carbon RS will also look like the Ninja H2;",
+        "Cannot be installed alongside another add-on based on the Carbon RS;",
+        "Tested on one PC only.",
+        "Author: GrayFox. The GTA 6 version is heavily modified from the «Kawashaki ninja h2» model by Jonrss on Sketchfab, licensed under CC BY 4.0. Full links are provided in CREDITS.txt inside the archive. Made with OpenSix, Blender and Sollumz.",
+        "Unofficial fan-made modification, not affiliated with Kawasaki or Rockstar Games.",
+        "Enjoy riding the Ninja H2 through Leonida!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "252201",
+      "url": "https://libertycity.net/files/gta-6/252201-radio-swap-vi.html",
+      "name": "Radio Swap VI",
+      "description": "Download Radio Swap VI for GTA 6. Radio Swap VI for GTA 6 Lets you replace the songs on GTA 6&#039;s original radio stations with your own music. Unlike mods that add new stations or play music over the existing radio, Radio Swap VI writes your tracks directly into the original statio...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/radio-swap-vi-replace-the-games-own_1798710412_927810.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/radio-swap-vi-replace-the-games-own_1798710412_409368.webp"
+      ],
+      "notes": [
+        "Radio Swap VI for GTA 6",
+        "Lets you replace the songs on GTA 6's original radio stations with your own music. Unlike mods that add new stations or play music over the existing radio, Radio Swap VI writes your tracks directly into the original stations' music slots. DJs, advertisements, and music playback in NPC vehicles and clubs are preserved."
+      ],
+      "features": [
+        "Replace songs on any supported station, several stations at once, and the club mixes The Vault and Bodega the DJ;",
+        "Display your own song titles and artist names on the radio wheel;",
+        "Change the name and logo of most stations;",
+        "Supports MP3, FLAC, M4A, OGG, WAV, and other common audio formats;",
+        "Automatically matches volume levels to the game's original stations;",
+        "Automatically assigns music slots: short tracks are joined together, and tracks repeat if your collection is small;",
+        "Backs up the original music and lets you undo changes for one station or all stations;",
+        "English and Portuguese interface, with an update button."
+      ],
+      "requirements": [
+        "Your own copy of GTA 6 for PC, version 1.0.2.1;",
+        "A PC port that loads mods from mods\\*.dll, with mods enabled.",
+        "Confirmed working in-game with bogdy 3.1.1 and VODKA Continued 1.1.4 Beta 3 (Legacy Renderer). VODKA Native, bogdy DELUXE, and Darner are listed as supported, but have only been tested outside the game so far."
+      ],
+      "installation": [
+        "Extract the entire archive to any folder;",
+        "Close the game and run RadioSwap.exe;",
+        "Select your PC port's folder and the game folder (the one containing audio.rpf);",
+        "Choose the station you want to replace. Optionally enter a new name and select a logo;",
+        "Add your songs and click Install station. The process takes a few minutes;",
+        "Launch the game.",
+        "To restore the original music, close the game and click Undo this station for the selected station or Undo all to revert every replacement. Do not delete the radioswap-backup folder from the game directory.",
+        "Important:",
+        "Music slots have a fixed duration. Tracks that are too long will fade out early, and DJs may talk over the beginning or end of a song;",
+        "The program is not digitally signed, so Windows may display a warning. The source code is available on GitHub: https://github.com/ThiagoTodeschini/radio-swap-vi;",
+        "No game files or music tracks are included."
+      ],
+      "credits": [
+        "Csence — leonida-radio, radio format and station list;",
+        "vicerpf — text tables;",
+        "FFmpeg — GPLv3.",
+        "Build your own radio experience while keeping the atmosphere of Leonida's original stations!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252172",
+      "url": "https://libertycity.net/files/gta-6/252172-realistic-magazines.html",
+      "name": "Realistic Magazines",
+      "description": "Download Realistic Magazines for GTA 6. Realistic Magazines for GTA 6 Introduces realistic weapon magazine reloading. When reloading, the current magazine is discarded along with all remaining rounds inside it. Those rounds are not returned to your reserve ammunition. You threw the mag...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/realistic-magazines-mod_1798679980_109034.webp"
+      ],
+      "notes": [
+        "Realistic Magazines for GTA 6",
+        "Introduces realistic weapon magazine reloading. When reloading, the current magazine is discarded along with all remaining rounds inside it. Those rounds are not returned to your reserve ammunition. You threw the magazine away instead of simply swapping it.",
+        "Affected weapons:",
+        "Pistols and revolvers;",
+        "SMGs;",
+        "Assault and tactical rifles;",
+        "Sniper rifles;",
+        "AdB M350 machine gun;",
+        "Extended magazines are supported.",
+        "Not affected:",
+        "Shotguns;",
+        "Grenade launchers and rocket launchers;",
+        "Flare gun and stun gun;",
+        "Lever-action weapons;",
+        "Throwables;",
+        "Any weapon the mod does not recognise.",
+        "Recommended companion: Magazine Clip Dump Animation",
+        "For a more immersive experience, the author recommends using Real-Magazine-Drops by TrueViceMod. It visually ejects discarded magazines and makes them fall to the ground.",
+        "Link: https://github.com/TrueViceMods/GTA6-Real-Magazine-Drops/releases/tag/GTA6-Real-Magazine-Drops"
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "VISE (VI Script Extender): https://github.com/letilav0/VISE .",
+        "Created and tested with VODKA 0.9.2 and VISE 1.2.1."
+      ],
+      "installation": [
+        "Close the game;",
+        "Copy the plugins folder from the archive into your VODKA folder, the one containing vodka.exe. Merge the folders if Windows asks;",
+        "Start the game."
+      ],
+      "compatibility": [
+        "Other launchers have not been tested, but the mod should work with any launcher that uses a comparable VISE/plugins folder structure.",
+        "Uninstallation:",
+        "Close the game and delete plugins\\RealisticMagazines.asi."
+      ],
+      "credits": [
+        "Gamen0ut and the Kerosene contributors for discovering where the game stores ammunition data: https://github.com/ACDevkit/Kerosene;",
+        "letilav0 and contributors for VISE.",
+        "Make every reload count — discarded magazines mean discarded ammunition!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252104",
+      "url": "https://libertycity.net/files/gta-6/252104-vicewaves-v0-8-5-custom-radio-and.html",
+      "name": "ViceWaves v0.8.5 — Custom Radio and Spatial Audio Suite",
+      "description": "Download ViceWaves v0.8.5 — Custom Radio and Spatial Audio Suite for GTA 6. ViceWaves v0.8.5 — Custom Radio and Spatial Audio Suite for GTA 6 ViceWaves brings a complete custom radio system, 3D spatial audio and immersion features to GTA 6. It supports up to 22 custom stations at once through the native radio wheel, with...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicewaves-v0-8-5-custom-radio-wheel_1798645090_266563.webp"
+      ],
+      "notes": [
+        "ViceWaves v0.8.5 — Custom Radio and Spatial Audio Suite for GTA 6",
+        "ViceWaves brings a complete custom radio system, 3D spatial audio and immersion features to GTA 6. It supports up to 22 custom stations at once through the native radio wheel, with real album artwork and on-screen track and artist information. The package includes 29 live internet radio stations with MP3/AAC/OGG streaming, FM tuning static and automatic volume leveling. You can also build your own stations from MP3, FLAC, OGG, M4A and WAV files, with support for DJ jingles. The spatial audio system accounts for car cabin acoustics, open doors and trunks, nearby traffic radios, portable boomboxes and nightclub PA systems. NINE1NINE and cabarets also feature dynamic lighting synchronized with the music. Additional features and supported mods are grouped in a dedicated Extras & Mods tab."
+      ],
+      "features": [
+        "Up to 22 custom radio stations with album artwork and track information;",
+        "F3 Radio & Extras Grid with keyboard and controller support;",
+        "29 built-in live internet radio stations with MP3/AAC/OGG streaming;",
+        "FM tuning static and automatic volume leveling;",
+        "Custom stations using MP3, FLAC, OGG, M4A and WAV files;",
+        "Support for DJ jingles and recordings;",
+        "Spatial audio with realistic car cabin, door and trunk acoustics;",
+        "Nearby traffic radios and portable boomboxes;",
+        "Nightclub PA audio and dynamic beat-synchronized lighting;",
+        "Dynamic Leonida Weather with 13 weather presets, accessible via F6;",
+        "Quick Time controls via Shift+F6;",
+        "Storm Sky and No Heat Haze effects;",
+        "Radio playback on the pause map;",
+        "Subwoofer rumble and additional immersion settings;",
+        "Integrated Smart Trunk v1.1.0."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1 and VISE version 1.0.0 or later;",
+        "Supports Tequila, VODKA Continued, LMB and PengVIn (Linux)."
+      ],
+      "installation": [
+        "Enable VISE in your launcher: Mods → Installed → VISE ON;",
+        "Install with one click through Tequila or Mod Manager, or extract the plugins and scripts folders into the bin directory of your Tequila, VODKA or LMB installation;",
+        "Launch the game and press F3 or LB + D-Pad Up on your controller to open the ViceWaves panel.",
+        "Source code and documentation: https://github.com/felizardoneto23-dev/ViceWaves-GTA6",
+        "Give every drive through Leonida its own soundtrack!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252171",
+      "url": "https://libertycity.net/files/gta-6/252171-undress-everything-take-off-single.html",
+      "name": "Undress Everything - Take Off Single Clothing Pieces",
+      "description": "Download Undress Everything - Take Off Single Clothing Pieces for GTA 6. Undress Everything &amp;mdash; Take Off Single Clothing Pieces for GTA 6 A small plugin that removes the game&#039;s restrictions on taking off clothing items. You can now remove almost any piece of clothing: go topless, take off a jacket without wearing ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/aefe864c85dafa45c7d078d4f6c28892.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/5e7334ee9682d177edb4d88baf024a00.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/cba07062b4ddd7b1f3e3bbc0c6199e07.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/5cc4baf4cd77fd0ad27abc8c88e8ea2e.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/740f43901ba2eefded12a264c2beab09.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/550ad9e42a0a055dcf24f4b6573ca187.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/1b3ec73034f5313f8f97f5d06d67a333.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/e08081e411353f283a71fe54a586aca8.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/7eee19049fc8e80cb08af276a8c7dba3.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/7ffdba72cab431510bcb96e491fac06e.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ddfcaa89199a819af5a579504c6bda1c.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/764b15209960d541aadf56c139b4252e.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/6e9d091582a274a5a9b4e9f256d1b442.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/8d03d1d555b55d8de7447ba9cdd55a1c.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/c7055b28f5af62ac7ebaaf88b1be6238.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/66f895992a243e972c4a67459fb991e5.webp"
+      ],
+      "notes": [
+        "Undress Everything — Take Off Single Clothing Pieces for GTA 6",
+        "A small plugin that removes the game's restrictions on taking off clothing items. You can now remove almost any piece of clothing: go topless, take off a jacket without wearing anything underneath, or remove your bottoms entirely. Nightwear can also be set to a fully nude version, with this option available as a toggle."
+      ],
+      "features": [
+        "Remove clothing items without the game's usual restrictions;",
+        "Fully remove tops and pants;",
+        "Wear jackets without an underlying clothing layer;",
+        "Toggle the fully nude nightwear option;",
+        "Automatically save the outfit to your game save;",
+        "Preserve the look in custom outfits you create.",
+        "Jacket and Nipple Fix:",
+        "Some jackets and tops have body sections hidden by the model's geometry. This additional script restores those missing body parts for:",
+        "Biker Jackets;",
+        "Cropped Denim Jackets;",
+        "Cropped Tank Tops.",
+        "Currently, only the listed clothing types are covered. More fixes may be added in future updates.",
+        "How It Works:",
+        "The plugin changes the game's clothing removal rules, allowing tops and pants to be completely removed. It also monitors the game's internal clothing list and intercepts automatic clothing additions, preventing the game from putting an item back when it detects that one is missing."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "VISE installed. Tested with version 1.2.0;",
+        "Tested on Tequila 1.0.0 using the Native Renderer.",
+        "Installation: copy the mod files into the plugins folder.",
+        "The body model is from VICBBE by fxceless.",
+        "Enjoy greater freedom when customizing your character!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252114",
+      "url": "https://libertycity.net/files/gta-6/252114-food-delivery-and-survival-system.html",
+      "name": "Food Delivery and Survival System",
+      "description": "Download Food Delivery and Survival System for GTA 6. Food Delivery and Survival System for GTA 6 This mod adds a food delivery app to the in-game phone along with a survival needs system. You can order food directly from your smartphone, choosing delivery by motorcycle or car. Every food item has i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/_1798651903_685451.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/_1798699459_644475.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/_1798699459_247490.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/_1798699459_694804.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/_1798699459_776095.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/_1798699459_469398.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/_1798699459_257467.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/_1798699459_86012.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/_1798699459_402486.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/_1798699459_24919.webp"
+      ],
+      "notes": [
+        "Food Delivery and Survival System for GTA 6",
+        "This mod adds a food delivery app to the in-game phone along with a survival needs system. You can order food directly from your smartphone, choosing delivery by motorcycle or car. Every food item has its own calorie and hydration values. These nutritional properties also apply to food from the original game."
+      ],
+      "features": [
+        "Adds a new food delivery app to the in-game phone;",
+        "Order food delivered by motorcycle or car;",
+        "Each food item has calorie and hydration values;",
+        "Original in-game food also receives nutritional properties;",
+        "Eating too much increases intestinal strain;",
+        "Reaching 100% intestinal strain results in the character's death;",
+        "Hunger and thirst directly affect the character's condition;",
+        "When either hunger or thirst reaches zero, the character starts losing strength, becomes exhausted, moves more slowly and may faint or even die;",
+        "During rainy weather, delivery riders may refuse orders unless offered extra payment;",
+        "Display your character's physical condition by pressing the Down Arrow key."
+      ],
+      "requirements": [
+        "VODKA;",
+        "VickHook."
+      ],
+      "installation": [
+        "Extract the archive;",
+        "Copy all included files and folders into the mods directory located alongside VickHook.",
+        "The mod is ready to use once installed.",
+        "Keep your character fed and hydrated to survive in Leonida!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252091",
+      "url": "https://libertycity.net/files/gta-6/252091-diaz-speedometer-customizable-digital.html",
+      "name": "Diaz Speedometer — Customizable Digital HUD",
+      "description": "Download Diaz Speedometer — Customizable Digital HUD for GTA 6. Diaz Speedometer — Customizable Digital HUD for GTA 6 A digital and customizable speedometer HUD for GTA 6 Story Mode, developed from scratch with a focus on accuracy, lightweight performance and real-time customization. About the Project: Diaz S...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedometer-v1-0_1798634028_833099.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/speedometer-v1-0_1798634028_670569.webp"
+      ],
+      "notes": [
+        "Diaz Speedometer — Customizable Digital HUD for GTA 6",
+        "A digital and customizable speedometer HUD for GTA 6 Story Mode, developed from scratch with a focus on accuracy, lightweight performance and real-time customization.",
+        "About the Project:",
+        "Diaz Speedometer is a customizable digital HUD for GTA 6 single-player / offline mode. It provides real-time vehicle telemetry, an individual odometer for each vehicle, functional turn signals with automatic shut-off after completing a turn, and an integrated settings menu.",
+        "Main Features:",
+        "Real-time speed and RPM: digital speed display in MPH or KM/H, current gear indicator and segmented RPM bar with a configurable rev limiter;",
+        "Turn signals with automatic shut-off: positioned on the outer edges of the dashboard, with pulsing green animations when activated; supports keyboard and D-pad controls without interfering with the in-game phone;",
+        "Automatic turn signal shut-off after turning in the selected direction and straightening the vehicle;",
+        "Individual vehicle mileage: a separate odometer record is saved for each vehicle based on its model and licence plate;",
+        "Fuel and engine condition: real-time bars and percentage indicators for fuel level and engine integrity, ranging from 0% to 100%;",
+        "GPS destination distance: displays the remaining distance to the marked map destination;",
+        "Integrated settings menu: adjust HUD position along the X/Y axes, scale, size, themes and individual colours for speed, RPM, fuel, engine, background and other elements;",
+        "Customizable measurement units, realistic calculations and fine-tuning options.",
+        "How the Settings Menu Works:",
+        "Open the in-game settings menu with F2 or Home. Changes are applied in real time, with a HUD preview available. You can adjust the position, size, colour theme, individual element colours, RPM rev limiter, measurement units, speed and other fine-tuning options. Settings can be restored to their defaults or saved in speedometer.ini.",
+        "The HUD automatically hides during transitions, while viewing the map, during pauses and cutscenes, and whenever you are outside a vehicle. The only exception is the preview mode while the settings menu is open.",
+        "How It Works:",
+        "The plugin reads vehicle telemetry through Vice Hook and draws the dashboard and numerical indicators on screen using polygons every frame while you are inside a vehicle. Turn signals are toggled with left and right keyboard presses or the corresponding D-pad inputs. Up and down inputs are ignored to avoid interfering with other game functions. The indicators track the vehicle's steering and yaw, switching off automatically once the vehicle returns to a straight trajectory. Each vehicle's mileage is automatically saved to disk as you drive."
+      ],
+      "requirements": [
+        "GTA 6 Story Mode / Offline;",
+        "Game launcher;",
+        "Vice Hook — required. Always keep it updated; the latest available version is recommended."
+      ],
+      "installation": [
+        "Download and extract the speedometer folder;",
+        "Open the mods folder inside speedometer;",
+        "Copy speedometer.ini and speedometer.asi into your launcher's mods folder;",
+        "Make sure Vice Hook is up to date and launch the game through your launcher.",
+        "Known Issues:",
+        "There are currently no known issues.",
+        "Notice and Scope:",
+        "Designed exclusively for educational purposes and single-player / offline use. Do not use in online modes. This project is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive.",
+        "License:",
+        "DCEL-Offline. Please refer to the included LICENSE file for the terms of use.",
+        "Developed by Diaz.",
+        "Customize your dashboard and keep track of every mile across Leonida!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "252189",
       "url": "https://libertycity.net/files/gta-6/252189-vicetuberadio-youtube-music-as-a-radio.html",
       "name": "VIceTubeRadio — YouTube Music as a Radio Wheel Station with a Controller Panel and Phone Remote (Beta)",
