@@ -1,6 +1,45 @@
 {
   "rows": [
     {
+      "id": "252253",
+      "url": "https://libertycity.net/files/gta-6/252253-rtz-no-npc-remove-pedestrians-and.html",
+      "name": "RTZ No NPC — Remove Pedestrians and Traffic or Make the Streets Busier [VISE]",
+      "description": "Download RTZ No NPC — Remove Pedestrians and Traffic or Make the Streets Busier [VISE] for GTA 6. RTZ No NPC is a script for GTA 6 (GTA VI) on PC that controls how busy the streets are: remove pedestrians while keeping traffic, clear the whole city of people and NPC vehicles, make the streets quieter or twice as busy. The mod is written in Lu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-no-npc-remove-pedestrians-and_1798740255_78926.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-no-npc-remove-pedestrians-and_1798740255_223057.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rtz-no-npc-remove-pedestrians-and_1798740255_241959.webp"
+      ],
+      "notes": [
+        "RTZ No NPC is a script for GTA 6 (GTA VI) on PC that controls how busy the streets are: remove pedestrians while keeping traffic, clear the whole city of people and NPC vehicles, make the streets quieter or twice as busy. The mod is written in Luau for VISE 1.0.1 with the Luau plugin and targets offline story mode on game build 1.0.2.1."
+      ],
+      "features": [
+        "No pedestrians — removes NPCs on foot while road traffic keeps moving.",
+        "Empty world (default on first launch) — clears ambient pedestrians and NPC traffic across the map.",
+        "Quiet streets — about 30% of normal pedestrian and vehicle density.",
+        "Busy streets — about twice the normal pedestrian and vehicle density.",
+        "Normal population — switch the mod off and the game repopulates the streets.",
+        "The mod remembers your selection and pauses during missions and cutscenes.",
+        "The \"Remove leftovers\" switch (on by default) clears any NPC that slips through as soon as it comes into range.",
+        "New in 0.1.5 : blocks more kinds of spawning, starts while the game loads, does much less work while you play and now removes buses too."
+      ],
+      "controls": [
+        "F1 — toggle the mod.",
+        "Ctrl + F1 — cycle modes while the mod is on.",
+        "VISE menu → Extensions & Custom Menus → RTZ NPC MOD."
+      ],
+      "installation": [
+        "Close the game and launcher. If you used the v0.1.4 test build, move plugins/rtz_nonpc_engine.asi out of the game folder.",
+        "Save your game and park any car you want to keep in a garage: player vehicles left outside may despawn, especially in Empty world.",
+        "Merge the scripts folder from the archive into the folder containing vise.ini (scripts/rtz_nonpc.luau and scripts/lib/rtz_nonpc_config.luau, keep the paths).",
+        "To uninstall, switch the mod off with F1, close the game and delete those two files.",
+        "The initial cleanup can take up to 30 seconds, and you may notice some stutters while it runs. An occasional NPC may still appear briefly. Story characters and indoor shop staff remain. If traffic does not come back after switching the mod off, restart the game. Avoid running other crowd or traffic mods at the same time."
+      ],
+      "credits": [
+        "RTZ No NPC is a project by RTZ (apotyonpython), MIT license."
+      ]
+    },
+    {
       "id": "252231",
       "url": "https://libertycity.net/files/gta-6/252231-viceshot-free-camera-speed-blur-and.html",
       "name": "ViceShot — Free Camera, Speed Blur and Film Looks in the Photo Studio [Vodka]",
