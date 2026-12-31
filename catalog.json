@@ -1,6 +1,752 @@
 {
   "rows": [
     {
+      "id": "252170",
+      "url": "https://libertycity.net/files/gta-6/252170-netease-radio-your-netease-cloud-music.html",
+      "name": "NetEase Radio — Your NetEase Cloud Music Playlists as a Station on the Car Radio Wheel [VODKA]",
+      "description": "Download NetEase Radio — Your NetEase Cloud Music Playlists as a Station on the Car Radio Wheel [VODKA] for GTA 6. NetEase Radio is a single-player mod for GTA 6 (GTA VI) on PC (Windows x64, game version 1.0.2.1, VODKA 0.9.1) that adds a NetEase Cloud Music station to the game&#039;s own radio wheel. You pick the playlist before you play, outside the game, and in ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/netease-radio-your-netease-cloud-music_1798675366_640914.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/netease-radio-your-netease-cloud-music_1798675366_879991.webp"
+      ],
+      "notes": [
+        "NetEase Radio is a single-player mod for GTA 6 (GTA VI) on PC (Windows x64, game version 1.0.2.1, VODKA 0.9.1) that adds a NetEase Cloud Music station to the game's own radio wheel. You pick the playlist before you play, outside the game, and in the car the music plays like regular radio, through the game's car mixing and radio volume. No native station is replaced. ViceHook and VISE are not required; you need a NetEase Cloud Music account and an internet connection."
+      ],
+      "features": [
+        "A station of its own on the radio wheel with a square tile and a name in the game's style; the name follows your Windows language (Simplified Chinese, Traditional Chinese or English) or can be set by hand.",
+        "Out-of-game setup: NetEaseRadioWeb.exe opens a local page in your browser (the service listens on 127.0.0.1 only) with QR sign-in from the NetEase Cloud Music app, your playlists, track search, and a pinned starting track or a random start.",
+        "Four playback settings: play order (list loop, shuffled round, single-track loop), audio quality (standard, high, lossless), what happens to program time while you are away from the station (keeps counting or freezes), and the station name language.",
+        "Each track is downloaded whole, decoded with Media Foundation to 48 kHz stereo and fed to the game mixer; near the end of a track the next one is prefetched in the background for a smoother transition.",
+        "Pausing and loading in the game always freeze program time; several cars on this station hear the same moment of the program."
+      ],
+      "installation": [
+        "Close the game and any older copy of the setup tool.",
+        "Copy mods\\NetEaseRadio.dll from the archive into VODKA's mods folder (next to vodka.exe), and mods\\NetEaseRadio\\NetEaseRadioWeb.exe into mods\\NetEaseRadio\\.",
+        "Run NetEaseRadioWeb.exe, sign in with the QR code on the page that opens, choose a playlist and save your settings. Then stop the tool with Ctrl+C in its console window and start the game; the tool cannot run while the game is running.",
+        "In a car, open the radio wheel and pick the NetEase Cloud Music station manually.",
+        "To upgrade, replace both files together and keep config.ini and cookie.txt in mods\\NetEaseRadio\\. To uninstall, delete mods\\NetEaseRadio.dll and the mods\\NetEaseRadio\\ folder; the mod does not write to game saves.",
+        "Good to know",
+        "Your sign-in is stored in plain text in cookie.txt; do not share that file. Signing out removes it.",
+        "The first time you pick the station it has to fetch the audio URL, download and decode the whole track (about 8.5 seconds for a 31 MB lossless FLAC in the author's test); coming back to the station and resuming from pause can also take a moment.",
+        "Regular playlists are read up to their first 200 tracks, and a search returns up to 30 results. Whether a song plays depends on your account rights, copyright, region and network.",
+        "The playback position is not kept between game sessions; sign-in, playlist and settings are.",
+        "The setup tool and documentation are in Chinese. The mod has only been tested with GTA 6 1.0.2.1 and VODKA 0.9.1 in single player."
+      ],
+      "credits": [
+        "NetEase Radio is a project by baobaolaodie (MIT license). Sign-in, playlists, the play queue and the web page are adapted from gtavi-netease-radio by VideoStarVox, and the in-game station, text, tile and audio hookup from GTA VI Spotify Radio by c4k3ss (both MIT). The NetEase Cloud Music name and logo belong to their owners."
+      ]
+    },
+    {
+      "id": "252122",
+      "url": "https://libertycity.net/files/gta-6/252122-native-keyboard-mouse-support.html",
+      "name": "Native Keyboard & Mouse Support",
+      "description": "Download Native Keyboard & Mouse Support for GTA 6. Native Keyboard &amp; Mouse Support for GTA 6 (PS5) This mod adds keyboard and mouse support to GTA 6 on PlayStation 5, bringing the controls closer to the familiar PC experience. It features mouse aiming, integrated keyboard and mouse button prompts...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinput_1798654126_568325.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinput_1798654126_778980.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinput_1798654126_363114.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinput_1798654126_181365.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinput_1798654126_290701.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinput_1798654126_904745.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinput_1798654126_513444.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vinput_1798654126_308230.webp"
+      ],
+      "notes": [
+        "Native Keyboard & Mouse Support for GTA 6 (PS5)",
+        "This mod adds keyboard and mouse support to GTA 6 on PlayStation 5, bringing the controls closer to the familiar PC experience. It features mouse aiming, integrated keyboard and mouse button prompts, automatic input switching, and a dedicated in-game settings tab."
+      ],
+      "features": [
+        "Native 1:1 mouse aiming;",
+        "Keyboard and mouse button prompts integrated into the game's interface;",
+        "Automatic input switching depending on the gameplay context;",
+        "Dedicated in-game settings tab;",
+        "Customizable keyboard and mouse controls."
+      ],
+      "compatibility": [
+        "Platform: PlayStation 5;",
+        "Firmware: 14.40;",
+        "Game version: 01.002.001;",
+        "Story Mode only.",
+        "Author: fyrlin.",
+        "An unofficial independent community project.",
+        "Feel free to report bugs or suggest improvements in the comments to support further development.",
+        "Enjoy a PC-style control experience on PlayStation 5!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252169",
+      "url": "https://libertycity.net/files/gta-6/252169-frosted-homes-storage-34-homes-and-10.html",
+      "name": "Frosted Homes & Storage — 34 Homes and 10 Hangars, Garages for Cars, Boats and Planes, Furniture and a Mod Shop from the Phone [VIper]",
+      "description": "Download Frosted Homes & Storage — 34 Homes and 10 Hangars, Garages for Cars, Boats and Planes, Furniture and a Mod Shop from the Phone [VIper] for GTA 6. Frosted Homes &amp; Storage is a property mod for story mode in the PC port of GTA 6 (GTA VI), built on VIper: homes to buy, garages for your cars, docks for boats, hangars for planes, furniture, a mod shop and a dashboard, all run from a single app ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/frosted-homes-storage-34-homes-and-10_1798673694_436934.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/frosted-homes-storage-34-homes-and-10_1798673694_554225.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/frosted-homes-storage-34-homes-and-10_1798673694_400832.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/frosted-homes-storage-34-homes-and-10_1798673694_377382.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/frosted-homes-storage-34-homes-and-10_1798673694_48158.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/frosted-homes-storage-34-homes-and-10_1798673694_67852.webp"
+      ],
+      "notes": [
+        "Frosted Homes & Storage is a property mod for story mode in the PC port of GTA 6 (GTA VI), built on VIper: homes to buy, garages for your cars, docks for boats, hangars for planes, furniture, a mod shop and a dashboard, all run from a single app on your character's phone."
+      ],
+      "features": [
+        "Homes and hangars : 34 homes for sale, from a $4,500 motel room to a $900,000 estate, plus 10 hangars at the airfields. Pay at once or in parts, sell again later and see your purchase history.",
+        "You can carry up to $1,000,000 instead of the game's $20,000, so the big homes are within reach.",
+        "Sleep, save, heal and change clothes at home. Turn on a safe zone, or go straight to a home from the phone.",
+        "Cars, boats and planes : every home has room for 10 cars and 10 boats, every hangar for 10 planes. One button stores whatever you are in, wherever you are.",
+        "Your mechanic brings any stored car: near your home it comes to your driveway, elsewhere he drives it to you. Set your own driveway and dock, and give cars favourites and nicknames.",
+        "Every stored car is insured: claim it on the phone when it is wrecked. Sell cars you don't need.",
+        "Workshop and mod shop : engine, brakes, tires, body, paint and the parts that fit your car, shown on the car before you pay. Cars wear as you drive and need service now and then; slow it down or turn it off in Settings.",
+        "Furniture : over 3,000 items of 260 kinds with pictures and prices, ready-made rooms and six whole-home designs, or save your own. Clear out a home's own furniture and bring it back any time. Sit, sleep, cook, shower, work out and more with your furniture.",
+        "Home life : parties, a partner who moves in, 26 breeds of pets, a cash safe and an alarm clock.",
+        "Dashboard : speed, gear, revs, fuel and condition while you drive; pick the units, corner and size in Settings, or turn it off.",
+        "Four colour themes for the app: Midnight, Lagoon, Violet and Black."
+      ],
+      "controls": [
+        "Show or hide the app with the phone out: Y on a controller, Tab on the keyboard.",
+        "Choose with the D-pad or arrow keys, open or confirm with A or Enter, go back with B or Backspace, next or last list with RB/LB or E/Q.",
+        "Placing furniture: place with A or Enter, place and take another with X or U, cancel with B or Backspace, turn with LB/RB or Page Up/Page Down, change style with D-pad left/right or the arrow keys, use furniture with D-pad right or E."
+      ],
+      "installation": [
+        "You need GTA 6 build 1.0.2.1 in offline story mode and VIper 0.2.27-beta.1 or newer. No other mod is needed.",
+        "Close the game and VIper.",
+        "Unzip the archive into your game folder, the one with the game's program in it. The mods folder in the zip joins the one already there, so you end up with mods/frosted_homes_storage.dll and the mods/frosted-homes-storage folder with the pictures.",
+        "Start the game through VIper, take out your phone and press Y (keyboard: Tab).",
+        "Don't use it together with another mod that takes over the phone's screen, such as VIper Phone OS. If you have the older Frosted Homes & Garages, remove it first: this mod stays off while the old one is there, and homes and cars from the older mod are not carried over. To remove it, delete mods/frosted_homes_storage.dll; your homes and vehicles are saved in mods/frosted-homes-storage, so keep that folder if you may come back.",
+        "Known issues",
+        "D-pad down can open the game's map while the furniture or mod shop menu is up.",
+        "An item in your hand moves in small steps, a few times a second.",
+        "Loading an older save sets your cash back to what it was then; homes, vehicles and furniture stay as they are.",
+        "Only one car can be out at a time."
+      ],
+      "credits": [
+        "Frosted Homes & Storage is a project by Frosty9999 (licence GPL-3.0-or-later). It grew out of viper-mods / mod-safehouses; thanks to ZeOliphant96 for the original request and playtesting, VIper and its contributors, ACDevkit and the Kerosene contributors (reading car parts), joeplenty (Menyoo for GTA VI, car part names), the gtadb.org contributors (GTA VI Landmarks Data, CC BY 4.0) and LibertyCity (airfield locations). Aileron font (CC0)."
+      ]
+    },
+    {
+      "id": "252168",
+      "url": "https://libertycity.net/files/gta-6/252168-javimap-in-game-map-and-checklist-5246.html",
+      "name": "JaviMap — In-Game Map and Checklist: 5,246 Spots, Nearby Radar and One-Press GPS [ViceHook]",
+      "description": "Download JaviMap — In-Game Map and Checklist: 5,246 Spots, Nearby Radar and One-Press GPS [ViceHook] for GTA 6. JaviMap is an in-game interactive map and checklist for the PC version of GTA 6 (GTA VI): a panel over Story Mode with every random event, easter egg, collectible and activity in Leonida, search, and a GPS waypoint in one press. It is an .asi plu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/javimap-in-game-map-and-checklist-5246_1798673651_135932.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/javimap-in-game-map-and-checklist-5246_1798673651_837263.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/javimap-in-game-map-and-checklist-5246_1798673651_153078.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/javimap-in-game-map-and-checklist-5246_1798673651_752481.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/javimap-in-game-map-and-checklist-5246_1798673651_817903.webp"
+      ],
+      "notes": [
+        "JaviMap is an in-game interactive map and checklist for the PC version of GTA 6 (GTA VI): a panel over Story Mode with every random event, easter egg, collectible and activity in Leonida, search, and a GPS waypoint in one press. It is an .asi plugin with a Lua script for ViceHook 0.31.0 or newer and works on LMB / LarpMoreBetter, VODKA, Vodka Continued, VODKA Legacy and other ViceHook hosts. Offline Story Mode only."
+      ],
+      "features": [
+        "5,246 spots in 69 categories : 267 random events, 201 easter eggs, 3,675 collectibles (47 categories) and 1,103 activities (20 categories).",
+        "Nearby Radar : the 10 spots closest to you with distance, category filters, sorting and a one-press GPS waypoint; Roll one picks a random unfinished spot.",
+        "Waypoints use the game's real GPS route, progress is ticked off and kept in a separate progress.json, so your game saves are never touched. Optionally a spot is marked done when you arrive.",
+        "Every spot has details, spawn conditions, tips and a photo.",
+        "English and Chinese search (with pinyin), an on-screen keyboard for controllers, paste from the clipboard and the last 6 queries.",
+        "Full controller and mouse support, UI scale and a DPI correction for scaled displays."
+      ],
+      "controls": [
+        "Open/close: PageUp or R3 + D-pad Left.",
+        "Navigate: D-pad, arrows or WASD, left stick; tabs: LB/RB or Q/E; back: B, Backspace, Esc or right-click.",
+        "Waypoint: A, Enter or left-click (again to clear); mark done: hold A or Space.",
+        "Search: F, / or X on a controller (on-screen keyboard).",
+        "Scroll details with the mouse wheel, right stick or PgDn; UI scale with — and =."
+      ],
+      "installation": [
+        "Close the game completely. ViceHook 0.31.0+ is required (if your launcher setup does not include it).",
+        "Extract the archive and merge its mods folder into the game's mods folder (the one with ViceHook.dll). Do not create mods/scripts/scripts.",
+        "Keep javimap-raw-reader.exe next to gta6-map-pad-hold.asi: the mouse in the panel works through this separate process.",
+        "Start Story Mode and press PageUp. Your progress.json is never overwritten by an update.",
+        "Spot photos are downloaded from the internet (from gta6map.io) when you open a card and kept locally. On VODKA the automatic F6 cursor release depends on the build; if it does not happen, press F6 yourself. Some easter-egg markers are approximate, and random events and street vehicles have spawn conditions. The cursor updates with the game's frames. Version 0.8.1 fixes mouse camera isolation and the character switch wheel on LMB."
+      ],
+      "credits": [
+        "JaviMap is a project by jav (ctform) . VODKA mouse input by Xurkon, the separate input process idea by LightEastDS (TrueKeys). Spot data from GTA6Help (CC BY 4.0), GTAVIMap by jeanropke, GTA VI Landmarks Data (gtadb, CC BY 4.0) and gta6map.io."
+      ]
+    },
+    {
+      "id": "252163",
+      "url": "https://libertycity.net/files/gta-6/252163-outlaw-bulletproof-glass-burst-proof.html",
+      "name": "Outlaw – Bulletproof Glass, Burst-Proof Tyres & Reinforced Car",
+      "description": "Download Outlaw – Bulletproof Glass, Burst-Proof Tyres & Reinforced Car for GTA 6. OUTLAW Plate Armor is a GTA 6 mod that turns any vehicle with an OUTLAW license plate into a tougher ride for your criminal activities. Once the plate is installed, the vehicle gains increased damage resistance, bulletproof windows and burst-proo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/outlaw-vitres-blindes-pneus-pare-balles_1798672165_648992.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/outlaw-vitres-blindes-pneus-pare-balles_1798672165_610157.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/outlaw-vitres-blindes-pneus-pare-balles_1798672165_29784.webp"
+      ],
+      "notes": [
+        "OUTLAW Plate Armor is a GTA 6 mod that turns any vehicle with an OUTLAW license plate into a tougher ride for your criminal activities. Once the plate is installed, the vehicle gains increased damage resistance, bulletproof windows and burst-proof tyres. The level of protection is configurable"
+      ],
+      "features": [
+        "Adjustable damage reduction from 100% (normal damage) down to 0% (near-indestructibility);",
+        "Bulletproof windows;",
+        "Burst-proof tyres;",
+        "Works with any vehicle fitted with an OUTLAW plate;",
+        "Protection activates when you enter the vehicle and remains active as long as the plate is installed;",
+        "The plate stays on the vehicle. Even if your saved personal vehicle is destroyed, you can call it back using your phone and it will return with its OUTLAW plate;",
+        "Very lightweight: according to the author, it causes no noticeable stuttering."
+      ],
+      "installation": [
+        "Close the game;",
+        "In Tequila, open MODS → Install mod and select the mod's ZIP archive;",
+        "In-game, enter a vehicle, open the VISE menu and navigate to Vehicle Menu → Sirens, Lights & Appearance → Set Plate: OUTLAW;",
+        "Wait one second for the protection to activate."
+      ],
+      "requirements": [
+        "GTA 6 PC build 1.0.2.1, Story Mode;",
+        "VISE (tested with version 1.2.0);",
+        "Tequila 1.0.0 Native. Only this setup has been tested."
+      ],
+      "configuration": [
+        "Settings are available in OutlawPlate.ini or through the Settings button in Tequila:",
+        "Plates — comma-separated list of license plates that receive protection;",
+        "DamageTakenPercent — percentage of damage taken: 100 = normal damage, 50 = half damage, 20 = one-fifth damage, 0 = near-indestructibility;",
+        "BulletproofGlass — enable or disable bulletproof windows (true/false);",
+        "BurstproofTyres — enable or disable burst-proof tyres (true/false).",
+        "Important: Configuration changes take effect after the next game launch.",
+        "Additional information and limitations:",
+        "The vehicle body can still bend and the car can still be destroyed, although this is extremely difficult at 0%;",
+        "Damage reduction is calculated as an average, so exceptionally powerful impacts, such as a rocket hit, may still get through;",
+        "Already broken windows do not repair themselves. Repair the vehicle first;",
+        "To disable the effects, change the license plate through the same VISE menu or select Reset License Plate. Damage resistance stops immediately, while the windows and tyres return to normal after the vehicle respawns — for example, after storing it and taking it out again or calling it back.",
+        "Idea and testing: HazeDelKfar.",
+        "Code written with Claude (AI). Source code included under the MIT License.",
+        "Thanks to the VISE and Tequila teams for making this mod possible.",
+        "Make OUTLAW your ticket to surviving the most dangerous jobs in Leonida!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252023",
+      "url": "https://libertycity.net/files/gta-6/252023-one-handed-on-demand.html",
+      "name": "One-Handed on Demand",
+      "description": "Download One-Handed on Demand for GTA 6. One-Handed on Demand is a GTA 6 mod that lets you freely switch between one-handed and two-handed weapon handling. It only changes the visual position of the character&#039;s hands and weapon, without affecting weapon stats, shooting mechanics or any ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/one-handed-on-demand_1798665120_257274.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/one-handed-on-demand_1798665120_655134.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/one-handed-on-demand_1798665120_697194.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/one-handed-on-demand_1798665120_661460.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/one-handed-on-demand_1798665120_499288.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/one-handed-on-demand_1798665120_899729.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/one-handed-on-demand_1798665120_934012.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/one-handed-on-demand_1798665120_56993.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/one-handed-on-demand_1798665120_233967.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/one-handed-on-demand_1798665120_978941.webp"
+      ],
+      "notes": [
+        "One-Handed on Demand is a GTA 6 mod that lets you freely switch between one-handed and two-handed weapon handling. It only changes the visual position of the character's hands and weapon, without affecting weapon stats, shooting mechanics or any other weapon properties."
+      ],
+      "features": [
+        "Switch freely between one-handed and two-handed handling;",
+        "Configurable settings.",
+        "Important: This is a purely cosmetic mod that only changes how the weapon is held.",
+        "Official GitHub: https://github.com/Aciseus/One-Handed-on-Demand",
+        "Switch up your weapon stance whenever you feel like it!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252150",
+      "url": "https://libertycity.net/files/gta-6/252150-ghost-rider-bikes.html",
+      "name": "Ghost Rider Bikes",
+      "description": "Download Ghost Rider Bikes for GTA 6. Ghost Rider Bikes transforms your GTA 6 motorcycle into a hellish machine inspired by Ghost Rider. Flaming wheels leave burning trails on the road, while powerful jumps, directional boosts and enhanced stunts let you pull off spectacular rides. F...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ghost-rider-bikes_1798664306_918622.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ghost-rider-bikes_1798664306_489858.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ghost-rider-bikes_1798664306_930294.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ghost-rider-bikes_1798664306_700040.webp"
+      ],
+      "notes": [
+        "Ghost Rider Bikes transforms your GTA 6 motorcycle into a hellish machine inspired by Ghost Rider. Flaming wheels leave burning trails on the road, while powerful jumps, directional boosts and enhanced stunts let you pull off spectacular rides."
+      ],
+      "features": [
+        "Flaming wheels and burning trails on the road;",
+        "Ground and air boost;",
+        "Charged jumps reaching up to 15 metres in Fire Mode;",
+        "Normal jumps reaching up to 2 metres without Fire Mode;",
+        "Rear-wheel bunny hops;",
+        "Enhanced wheelies and front-wheel riding, including on motorcycles such as the Avarus;",
+        "Backflip assistance for the Avarus;",
+        "Temporary protection against damage from high falls;",
+        "Dynamic character sweating while Fire Mode is active, gradually fading after deactivation;",
+        "Automatic flame deactivation when dismounting."
+      ],
+      "controls": [
+        "PlayStation:",
+        "R2 + L2 (hold for 2 seconds) — toggle Fire Mode;",
+        "Circle — jump. Hold and release for a higher jump;",
+        "L3 (hold) — boost;",
+        "Left stick down — wheelie;",
+        "Left stick up — front-wheel riding.",
+        "Xbox:",
+        "RT + LT (hold for 2 seconds) — toggle Fire Mode;",
+        "B — jump. Hold and release for a higher jump;",
+        "LS (hold) — boost;",
+        "Left stick down — wheelie;",
+        "Left stick up — front-wheel riding.",
+        "Keyboard:",
+        "W + S (hold for 2 seconds) — toggle Fire Mode;",
+        "B — jump. Hold and release for a higher jump;",
+        "X (hold) — boost;",
+        "W + I — wheelie;",
+        "W + K — front-wheel riding;",
+        "S + K — braking stoppie.",
+        "Important: Normal jumps, wheelies and front-wheel riding work without Fire Mode. Boost and powered jumps require Fire Mode."
+      ],
+      "requirements": [
+        "VISE with Luau scripting enabled."
+      ],
+      "installation": [
+        "Install VISE and enable Luau scripting support;",
+        "Extract the contents of the included scripts folder into your VISE scripts folder;",
+        "Launch the game and get on a motorcycle.",
+        "Based on Vice Wheelie 1.5.2 by Claus.",
+        "Modified and expanded by Tickley Things.",
+        "Turn every motorcycle ride into a blazing spectacle across Leonida!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "252103",
+      "url": "https://libertycity.net/files/gta-6/252103-bbc-continued-1-0-2.html",
+      "name": "BBC Continued 1.0.2",
+      "description": "Download BBC Continued 1.0.2 for GTA 6. BBC Continued brings together ten mods for GTA 6 single-player on PC. Choose your favourites through the included launcher or open Pause → Mod Settings while playing. Take a long drive through Vice City in first person, listen to your own music o...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/5d2bc49cfed82117268a613e84304d66.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/05823e5b6087f46c7b1dc3b515494263.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/f8c7ee7319ceee4a6e9cb35aa49abac5.webp"
+      ],
+      "notes": [
+        "BBC Continued brings together ten mods for GTA 6 single-player on PC. Choose your favourites through the included launcher or open Pause → Mod Settings while playing. Take a long drive through Vice City in first person, listen to your own music on the radio and change outfits at your vehicle's trunk."
+      ],
+      "features": [
+        "On the road:",
+        "First Person — adds a fourth camera view for on-foot movement and driving. Once enabled, press F4 to switch views;",
+        "Custom Radio — adds your own music to the in-game radio wheel. Supports local audio files, web radio, Spotify and YouTube;",
+        "Classic Mode — provides seven independent switches, letting you enable showroom vehicles or change combat and reputation rules separately;",
+        "Chainsaw — adds a melee weapon with custom sound effects and controller feedback.",
+        "A new look:",
+        "Open your wardrobe at the vehicle's trunk, mix individual clothing pieces and switch between characters;",
+        "Salon Plus — lets you try any hairstyle at every salon;",
+        "Body Studio — allows you to preview facial and body changes;",
+        "Lucia Emotes — adds 71 animations, 12 poses and five moods.",
+        "Important:",
+        "Designed for GTA 6 single-player on PC only;",
+        "Requires your own game files and a compatible Windows PC port;",
+        "Adults only (18+);",
+        "The optional Intimacy module contains explicit adult scenes and is disabled by default;",
+        "First Person and Classic Mode are also disabled by default."
+      ],
+      "installation": [
+        "Close the game and extract the ZIP archive into a separate folder;",
+        "Using the launcher: run BBC-Continued.exe, select the folder you use to launch the game, and click Install. The launcher will download the latest mod pack. Then click Play to start the game;",
+        "Offline installation: copy the included mods and custom-radios folders into your port folder, next to bin if present;",
+        "For Suspect, Coroq and older ports, refer to README.txt.",
+        "The gallery includes the project cover artwork and two screenshots of the BBC Continued launcher, showing its interface and individual mod settings.",
+        "Project website: https://bbc-continued.vercel.app/",
+        "RPN Community:",
+        "Discord: https://discord.com/invite/nwwRcbG92f;",
+        "Fluxer: https://fluxer.gg/B1jpDQW4 .",
+        "Created by C1yHAX and c0d1ngf1eber.",
+        "Continued from BBC Mods 0.7.87 by fxceless.",
+        "Full credits are available on the project's GitHub page.",
+        "License: GPL-3.0-or-later.",
+        "Explore Vice City with your favourite music and a style of your own!"
+      ]
+    },
+    {
+      "id": "252101",
+      "url": "https://libertycity.net/files/gta-6/252101-jojoswap.html",
+      "name": "JojoSwap",
+      "description": "Download JojoSwap for GTA 6. JoJo Swap is a GTA 6 mod that replaces Jason with Jotaro Kujo and Lucia with DIO Brando from JoJo’s Bizarre Adventure. The character models and voices are taken from All Star Battle R and Eyes of Heaven. They speak Japanese with English subtitles...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jojoswap_1798641873_704697.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jojoswap_1798641873_437320.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jojoswap_1798641873_605650.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jojoswap_1798641873_409102.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jojoswap_1798641873_287341.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/jojoswap_1798641873_724731.webp"
+      ],
+      "notes": [
+        "JoJo Swap is a GTA 6 mod that replaces Jason with Jotaro Kujo and Lucia with DIO Brando from JoJo’s Bizarre Adventure.",
+        "The character models and voices are taken from All Star Battle R and Eyes of Heaven. They speak Japanese with English subtitles. Original voice acting is retained during cutscenes."
+      ],
+      "features": [
+        "Jason is replaced by Jotaro, and Lucia by DIO;",
+        "Jotaro and DIO replace the original character names in subtitles, menus and the phone;",
+        "Many mission descriptions have been rewritten;",
+        "Jotaro has 10 outfits from Parts 3 and 4;",
+        "DIO has 12 outfits from Parts 1 and 3, as well as Heaven Ascension;",
+        "Cal is replaced by Kakyoin;",
+        "Another 21 Story Mode characters are replaced with JoJo characters. Their identities are kept secret to avoid spoilers;",
+        "All other characters retain their original voices.",
+        "Important:",
+        "The mod only works with the game set to English;",
+        "This is a beta release, tested by the author only through Chapter 1;",
+        "Back up your saves before installing."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1 (Xbox build);",
+        "VODKA Continued (the author uses version 1.1.4);",
+        "VISE 1.1.0 with vise-vfs.asi and vise-textures.asi."
+      ],
+      "installation": [
+        "Copy the plugins and mods folders from the archive into your VODKA directory;",
+        "Jotaro will appear in Jason's wardrobe under Jackets;",
+        "Lucia will be replaced by DIO as soon as you load the game;",
+        "Settings are stored in plugins\\JojoSwap.ini. The file is created automatically the first time you launch the game.",
+        "Uninstallation:",
+        "Put Jason back in his normal clothes and save the game;",
+        "Delete all files named JojoSwap from the plugins folder;",
+        "Delete the jojo folders from mods\\stream and mods\\textures.",
+        "Let the streets of Leonida become the stage for an unforgettable JoJo showdown!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252093",
+      "url": "https://libertycity.net/files/gta-6/252093-wallpapers-expanded.html",
+      "name": "Wallpapers Expanded",
+      "description": "Download Wallpapers Expanded for GTA 6. Wallpapers Expanded is a GTA 6 mod that lets you use your own pictures and animated GIFs as in-game phone wallpapers. It adds a dedicated app to the phone, allowing you to select an image and apply it instantly. Features: Animated GIF support on ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wallpapers-expanded_1798636391_168877.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wallpapers-expanded_1798636391_546282.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wallpapers-expanded_1798636391_741836.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wallpapers-expanded_1798636640_423834.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/wallpapers-expanded_1798636391_222883.webp"
+      ],
+      "notes": [
+        "Wallpapers Expanded is a GTA 6 mod that lets you use your own pictures and animated GIFs as in-game phone wallpapers. It adds a dedicated app to the phone, allowing you to select an image and apply it instantly."
+      ],
+      "features": [
+        "Animated GIF support on the phone's home screen;",
+        "Move and zoom each wallpaper individually;",
+        "Shuffle mode: automatically changes the picture whenever you open the phone, start the game or reach a set timer interval;",
+        "Create custom picture sets for Shuffle;",
+        "App colours automatically adapt to the selected wallpaper;",
+        "Xbox, PlayStation and keyboard support, with on-screen control prompts."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1 running on VODKA or Tequila;",
+        "VISE 0.7 or later with its menu plugin;",
+        "Windows 10 or 11 (64-bit)."
+      ],
+      "installation": [
+        "Close the game and copy WallpapersExpanded.asi into the plugins folder of VODKA or Tequila;",
+        "Load your save once to let the mod create the scripts\\phone-wallpapers folder;",
+        "Place your PNG, JPG, BMP or GIF files in that folder;",
+        "Open the in-game phone and select Wallpapers.",
+        "Update: replace the .asi file with the new version.",
+        "Uninstallation: delete WallpapersExpanded.asi and WallpapersExpanded.ini from the plugins folder.",
+        "Important: Single-player only. No game files are modified.",
+        "Thanks to letilav0 for VISE — https://github.com/letilav0/VISE, and to seven, whose Homestead mod inspired the phone app.",
+        "Give your in-game phone a wallpaper that feels like your own!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252160",
+      "url": "https://libertycity.net/files/gta-6/252160-leonida-fuel-refuel-boats-helicopters.html",
+      "name": "Leonida Fuel — Refuel Boats, Helicopters and Planes",
+      "description": "Download Leonida Fuel — Refuel Boats, Helicopters and Planes for GTA 6. Leonida Fuel adds paid refuelling for helicopters, planes and boats to GTA 6 Story Mode, making fuel management an important part of gameplay. A full aircraft tank lasts approximately 30 minutes at cruising speed. Features: Fuel trucks at airfiel...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-fuel-refuel-boats-helicopters_1798669482_974355.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-fuel-refuel-boats-helicopters_1798669858_735515.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-fuel-refuel-boats-helicopters_1798669482_311076.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/leonida-fuel-refuel-boats-helicopters_1798669482_440535.webp"
+      ],
+      "notes": [
+        "Leonida Fuel adds paid refuelling for helicopters, planes and boats to GTA 6 Story Mode, making fuel management an important part of gameplay. A full aircraft tank lasts approximately 30 minutes at cruising speed."
+      ],
+      "features": [
+        "Fuel trucks at airfields: the vehicle automatically finds its way to you, navigating around buildings and parked vehicles;",
+        "A mechanic gets out, walks over to your aircraft and refuels it using a realistic fuel hose;",
+        "59 built-in helipads, with rooftops supported as well;",
+        "Fuel pumps for yachts and small boats;",
+        "Low-fuel warnings at 20% and 10%. When these warnings appear, all known fuel locations are displayed on the map;",
+        "Emergency fuel delivery when you run out of fuel away from a station;",
+        "Settings for tank capacity, fuel prices (including free refuelling), warnings, sounds and more."
+      ],
+      "controls": [
+        "Refuel, call or cancel the fuel truck, request emergency fuel — E or D-Pad Right;",
+        "Change the amount of fuel — Left Arrow or D-Pad Left.",
+        "Important: Stay still while refuelling. Yachts must be anchored."
+      ],
+      "requirements": [
+        "GTA 6 Story Mode build 1.0.2.1;",
+        "VISE Luau."
+      ],
+      "installation": [
+        "Back up your save and close the game;",
+        "Locate your VISE folder — the one containing vise.log. For Tequila Native, this is the native folder. On other ports, it is usually the folder containing the program that launches the game;",
+        "Copy the scripts and plugins folders from the archive's native directory into your VISE folder, merging the contents;",
+        "Launch Story Mode, land on a helipad or at an airfield with some fuel missing, and remain stationary. The refuelling prompt will appear in the bottom-right corner.",
+        "Configuration: settings are located near the top of scripts/brandstof.luau.",
+        "Compatibility and limitations:",
+        "Early release, tested only on Tequila Native. It is expected to work with all ports supported by VISE;",
+        "The mechanic has been tested with helicopters, but not yet with planes;",
+        "Do not use alongside Running on Fumes, as both mods modify fuel consumption;",
+        "Yacht Life: Extended requires version 0.0.5 or later for compatibility.",
+        "Source code: https://github.com/Paradox101/leonida-fuel",
+        "Plan your fuel stops and make every journey count!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252100",
+      "url": "https://libertycity.net/files/gta-6/252100-vehicle-garland.html",
+      "name": "Vehicle Garland",
+      "description": "Download Vehicle Garland for GTA 6. Vehicle Garland is a GTA 6 mod that adds a multicoloured light garland around the exterior outline of your vehicle. Give your ride a festive RGB glow! The mod places numerous coloured light sources along the sides, roof, front and rear of the veh...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vehicle-garland_1798641786_879618.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vehicle-garland_1798641786_593543.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vehicle-garland_1798641786_718607.webp"
+      ],
+      "notes": [
+        "Vehicle Garland is a GTA 6 mod that adds a multicoloured light garland around the exterior outline of your vehicle. Give your ride a festive RGB glow! The mod places numerous coloured light sources along the sides, roof, front and rear of the vehicle. The lighting follows the vehicle as it moves and can remain constantly illuminated or flash at a configurable speed."
+      ],
+      "features": [
+        "Multiple RGB light sources distributed around the vehicle's outer contour;",
+        "Dynamic lighting that follows the vehicle's position and direction;",
+        "Continuous glow or flashing at an adjustable speed;",
+        "Customisable brightness and individual RGB colour channels;",
+        "Slightly staggered light placement to avoid forming a straight line;",
+        "Real-time lighting without modifying game archives."
+      ],
+      "requirements": [
+        "VISE 1.2.2 or later;",
+        "A working VODKA/VISE runner with ASI plugin loading support."
+      ],
+      "installation": [
+        "Close the game and launcher;",
+        "Copy VehicleGarland.asi and VehicleGarland.ini into the vodka-continued-win64/plugins folder;",
+        "Launch the game."
+      ],
+      "controls": [
+        "F8 — open or close the menu;",
+        "Q / E — switch between the MAIN and COLOR tabs;",
+        "Enter — enable the glow on the current vehicle;",
+        "Space — toggle the glow on or off;",
+        "Esc — close the menu;",
+        "Up / Down — select a slider;",
+        "Left / Right — adjust the selected slider. Hold a key to change the value continuously."
+      ],
+      "configuration": [
+        "MAIN tab:",
+        "Speed — flashing speed from 0 to 10. Set to 0 for a constant glow;",
+        "Brightness — lighting brightness from 1 to 10.",
+        "COLOR tab:",
+        "R — red RGB channel, from 0 to 255;",
+        "G — green RGB channel, from 0 to 255;",
+        "B — blue RGB channel, from 0 to 255.",
+        "Note: On different vehicle types, light sources may appear slightly above or below the body surface due to differences in vehicle dimensions and shape.",
+        "Uninstallation: close the game and delete VehicleGarland.asi and VehicleGarland.ini from the vodka-continued-win64/plugins folder.",
+        "Give your vehicle a colourful RGB makeover and light up the streets of Leonida!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252098",
+      "url": "https://libertycity.net/files/gta-6/252098-build-you-own-mission.html",
+      "name": "Build You Own Mission",
+      "description": "Download Build You Own Mission for GTA 6. Story Mode. Press HOME to create objectives, add characters and vehicles, then play your mission with map markers, dialogue, checkpoints and a payout at the end. Link missions into complete storylines and share them as files. Important: The mod i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-you-own-mission_1798640981_675749.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-you-own-mission_1798640981_131433.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-you-own-mission_1798640981_212358.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-you-own-mission_1798640981_965851.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-you-own-mission_1798640981_376440.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-you-own-mission_1798640981_57214.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-you-own-mission_1798640981_181799.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/build-you-own-mission_1798640981_298589.webp"
+      ],
+      "notes": [
+        "Story Mode. Press HOME to create objectives, add characters and vehicles, then play your mission with map markers, dialogue, checkpoints and a payout at the end. Link missions into complete storylines and share them as files.",
+        "Important: The mod is in beta, so bugs and unexpected issues are possible. Back up your game folder and save before installing.",
+        "Editor features:",
+        "38 objective types: reach a location, drive somewhere, eliminate enemies, survive, lose the police, set up crews that drive in or chase you, take a ride with a character, arrange plane drops, spawn enemy boats, threaten or beat up NPCs, follow targets, destroy vehicles, hack or search objects, make phone calls, trigger dialogue, issue orders to your crew, change time and weather, set cash rewards and much more;",
+        "Loot and cargo: use the game's own pickups and stash bag, store goods in a car trunk, sell them to a fence, carry boxes and bags with native animations, and load or unload vans, planes and boats;",
+        "Character setup: friends, enemies, partners and bystanders, each with their own model, weapon, health, vehicle, seat and driving style;",
+        "Storylines: chain missions together so completing one unlocks the next, with its own map marker;",
+        "Import and export: save individual missions and entire stories as files, with automatic backups.",
+        "Character behaviour:",
+        "Friends fight alongside you, including from cars and boats, and follow your orders;",
+        "Enemies can see and hear you, alert each other, call for help and fight back. The police react as well;",
+        "Chasers stay in their vehicles and pursue you until their car is destroyed or you manage to escape.",
+        "Included missions:",
+        "The four-chapter story Bailey and Lofra’s Air Drop, both played as Lucia;",
+        "Supply Run and Dock Run;",
+        "Two built-in test missions: Partner & Chase and Cargo & Gear.",
+        "Important: The mod has only been tested on GTA 6 version 1.0.2.1 (Xbox build) with VODKA 0.9.0 and VISE 0.9.0. One additional line must be added to vise.ini. See the installation instructions for details.",
+        "Included Kerosene build:",
+        "The archive contains a modified, unofficial build of Kerosene 0.14.5-alpha by ACDevkit and the Kerosene contributors (MIT License). Build Missions uses it to handle the game's own pickups, stash bag items and weapons, create and delete mission vehicles, and help friends identify who is chasing you. Please do not report issues with this modified build to the Kerosene team. The changes are available on the mod's GitHub page: https://github.com/ACDevkit/Kerosene",
+        "Known issues:",
+        "Big Sea and the newest features have received the least testing;",
+        "Phone text messages do not work with VODKA 0.9.0 and appear as notifications instead;",
+        "Mission music is mostly silent;",
+        "Cargo & Gear gives the player a K17 pistol and $100, which remain in the save.",
+        "Installation: follow the instructions included in the archive and add the specified line to vise.ini.",
+        "To report a bug, describe what happened and include the lines from vise.log in your game folder that start with [Build Missions].",
+        "Discord: W7xy6b9ryF",
+        "Turn your ideas into complete criminal adventures!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252092",
+      "url": "https://libertycity.net/files/gta-6/252092-enhanced-airliners-aircraft-crash-and.html",
+      "name": "Enhanced Airliners — Aircraft Crash and Destruction Overhaul",
+      "description": "Download Enhanced Airliners — Aircraft Crash and Destruction Overhaul for GTA 6. Enhanced Airliners — Aircraft Crash and Destruction Overhaul for GTA 6 A major overhaul of passenger airliner and small jet crashes in GTA 6. Instead of a brief explosion, aircraft burn for several minutes with large flames and thick black smoke....",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/enhanced-airliners-realistic-crashes_1798634752_568575.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/enhanced-airliners-realistic-crashes_1798634752_727887.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/enhanced-airliners-realistic-crashes_1798634752_489089.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/enhanced-airliners-realistic-crashes_1798634752_363914.webp"
+      ],
+      "notes": [
+        "Enhanced Airliners — Aircraft Crash and Destruction Overhaul for GTA 6",
+        "A major overhaul of passenger airliner and small jet crashes in GTA 6. Instead of a brief explosion, aircraft burn for several minutes with large flames and thick black smoke. Their roofs develop charred openings, exposing the cabin, while the wreck remains on the ground. Airport fire crews and ambulances respond to incidents, extinguish the flames and leave the wreckage behind. The mod also adds damaged airport surfaces, scattered luggage, passengers and improved aircraft behaviour around blocked runways.",
+        "Important: This is a test version. GTA 6 has significant limitations in its aircraft system, so some planned features could not be implemented. Expect bugs, potentially numerous ones, incorrect aircraft parts and FPS drops around crashes. Back up your game before installing and report any issues you encounter, including what happened beforehand.",
+        "Crash Features:",
+        "Extended fires instead of a single explosion: aircraft burn for minutes with large flames and thick black smoke;",
+        "Roof openings: passenger airliners develop two openings in the roof, while small jets develop one. Their edges are charred, the seats are visible, and you can climb inside;",
+        "Aircraft shot down or crashing from the sky explode on impact with the ground and immediately develop all the planned roof openings;",
+        "Ground impacts trigger progressive destruction: fire first appears inside the cabin behind the windows, followed by the first roof opening and then the second;",
+        "Engine hits cause the engine to catch fire. Flames spread to the wheels, the landing gear gives way, the aircraft leans over, and the roof eventually opens;",
+        "Only the part directly hit is detached. Only a rocket striking the middle of the fuselage sets the entire aircraft on fire;",
+        "Fire from the cockpit escapes through the windscreen;",
+        "Heavy wreckage: fuselages, wings and wheels no longer fly around like empty cans.",
+        "Ground Damage and Debris:",
+        "When an aircraft crashes onto the airport's flat ground, it leaves a hollow along its path that you can walk into;",
+        "The aircraft loses its wheels in such an impact;",
+        "Luggage and aircraft debris are scattered around the wreck, and some pieces can catch fire.",
+        "Airport Features:",
+        "Fire Brigade: up to five fire engines and two ambulances can respond to a crash;",
+        "Fire crews use their own water cannons and extinguish the fire in approximately two minutes;",
+        "Once the fire is completely out, emergency vehicles leave, but the wreck remains;",
+        "The first fire response comes from the airport's own fire station. For subsequent fires, or when the incident is too far from the station, vehicles arrive from nearby locations;",
+        "Passengers: people can sit inside a Boeing 747 cabin when it is near the player. The default number is 40, with a maximum of 100. Passengers are absent when you are piloting the aircraft yourself;",
+        "Improved airport traffic: aircraft stop when another plane blocks their path instead of driving into it;",
+        "Aircraft approaching a blocked runway perform a go-around instead of attempting to land."
+      ],
+      "configuration": [
+        "A dedicated mod menu opens with Delete (controller: RB + D-pad Down). The interface is available in English and Traditional Chinese.",
+        "Crash:",
+        "Speed at which the aircraft explodes;",
+        "Detachment of only the parts that are hit;",
+        "Roof openings;",
+        "Dents in the fuselage and wings (disabled by default);",
+        "Breaking into separate pieces (disabled by default);",
+        "Ground hollows;",
+        "Damage to nearby characters;",
+        "Camera shake.",
+        "Fire:",
+        "Fire and smoke size;",
+        "Fireball size;",
+        "How long wrecks continue burning;",
+        "Time until a wreck explodes when no fire brigade responds.",
+        "Airport:",
+        "Enable or disable the fire brigade;",
+        "Adjust the number of passengers.",
+        "Enhanced Gore Compatibility:",
+        "The mod menu is designed to be shared with a future version of Enhanced Gore: https://github.com/ChuangHoward902/gta6-enhanced-gore .",
+        "With the current Enhanced Gore 1.5.1, its menu uses End instead, since both mods use Delete by default.",
+        "Limitations:",
+        "Only passenger airliners and small jets are affected. Helicopters remain unchanged, while fighter jets retain the game's original explosion without roof openings;",
+        "The fuselage remains in one piece. Enabling the break-apart option removes the interior cabin;",
+        "Roof openings may appear with a delay. If an aircraft crashes far away, its roof may initially look intact when you approach, until the game loads the more detailed model;",
+        "Ground hollows only appear on flat airport surfaces;",
+        "The fire brigade only responds at the airport. Elsewhere, wrecks burn until the fire goes out on its own;",
+        "Passengers are only available in the Boeing 747;",
+        "Wind affects the direction of the flames, so on windy days they may not cover the roof openings;",
+        "The mod has a performance cost, especially with large fires, heavy smoke and many passengers. All of these can be reduced in the settings;",
+        "The game may occasionally close due to a graphics driver reset. The author experiences this issue even without the mod and has not identified its cause;",
+        "Single-player only.",
+        "Tested Compatibility:",
+        "LarpMoreBetter 0.8.1 with ViceHook 0.33.0 — the main development environment and the setup used for almost all testing;",
+        "LarpMoreBetter 0.9.1 (Native) — confirmed working, but only briefly tested. Using a trainer's \"Explode Vehicle\" command on a Boeing 747 causes its fuselage to disappear. Normal crashes work correctly;",
+        "LarpMoreBetter with VISE 1.2.1 instead of ViceHook — confirmed working, but only briefly tested;",
+        "Other launchers (LARP, Darner, Tequila and VODKA) have not been tested;",
+        "Testing was performed on a single PC: Radeon RX 9070 XT, Ryzen 7 7800X3D and 64 GB DDR5-6000. NVIDIA and Intel graphics cards have not been tested."
+      ],
+      "requirements": [
+        "Your own copy of GTA 6, Xbox build 1.0.2.1;",
+        "A launcher that already runs the game;",
+        "Original ViceHook or VISE."
+      ],
+      "installation": [
+        "Close the game;",
+        "With ViceHook, place EnhancedAirliners.asi in the mods folder containing ViceHook.dll;",
+        "With VISE, place EnhancedAirliners.asi in the plugins folder alongside vise_core.dll;",
+        "Start the game and press Delete to open the Enhanced Airliners menu.",
+        "Settings are stored in EnhancedAirliners.ini next to the plugin.",
+        "Uninstallation: Delete EnhancedAirliners.asi and EnhancedAirliners.ini. The mod does not modify any original game files.",
+        "Licence and Source Code: The modification is free to use, share and modify with credit. Selling it is prohibited.",
+        "Source code: https://github.com/ChuangHoward902/gta6-enhanced-airliners",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "251956",
+      "url": "https://libertycity.net/files/gta-6/251956-protocol-burnout-ffb-wheel-control.html",
+      "name": "Protocol: Burnout — FFB Wheel Control",
+      "description": "Download Protocol: Burnout — FFB Wheel Control for GTA 6. Protocol: Burnout combines racing wheel support, force feedback, camera tools and adjustable mirrors in one standalone plugin. It offers flexible vehicle control settings, several predefined driving modes and the ability to save custom configurat...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/protocol-burnout-ffb-wheel-control_1798669462_186059.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/protocol-burnout-ffb-wheel-control_1798669462_961950.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/protocol-burnout-ffb-wheel-control_1798669462_845006.webp"
+      ],
+      "notes": [
+        "Protocol: Burnout combines racing wheel support, force feedback, camera tools and adjustable mirrors in one standalone plugin. It offers flexible vehicle control settings, several predefined driving modes and the ability to save custom configurations for individual vehicles."
+      ],
+      "features": [
+        "DirectInput support for steering wheels, pedals, shifters and button boxes;",
+        "Separate device and button assignments with axis inversion;",
+        "Manual H-pattern, sequential and realistic PRND automatic transmissions;",
+        "Eco, Comfort, Standard, Sport, Drift and persistent Custom tuning modes;",
+        "Independent steering weight, road feel and advanced Force Feedback settings;",
+        "Head tracking, camera positioning, drift camera and Lock to Horizon;",
+        "Adjustable mirrors with per-vehicle model profiles and optional reverse tilt;",
+        "Digital HUD with day/night themes and customizable positioning;",
+        "Parking sensors with visual and audible warnings;",
+        "Silent blind-spot monitoring.",
+        "Changes in version 0.9:",
+        "Redesigned interface and digital HUD;",
+        "Added parking sensors and blind-spot monitoring;",
+        "Improved automatic creep and low-speed control;",
+        "Added five-level driving adjustments, a profile diagram and persistent Custom tuning;",
+        "Added selective settings import and export, including camera and mirror profiles;",
+        "Added real-time pedal, steering and controller-button monitoring;",
+        "Added reverse mirror tilt and initial mirror adjustments;",
+        "Added an option to hide the driver in cockpit view;",
+        "Improved engine start/stop behavior and HUD power-state display;",
+        "Added custom HUD and menu positioning;",
+        "Added rev-limit warnings."
+      ],
+      "installation": [
+        "Close the game and launcher;",
+        "Extract Protocol-Burnout-0.9.zip;",
+        "Copy ProtocolBurnout.dll into your launcher's mods folder, replacing the previous version;",
+        "Keep your existing INI files and vehicle profiles;",
+        "Disable the separate Camera Tools and Better Car Mirrors DLLs, as their features are integrated into Protocol: Burnout;",
+        "Start the game and open the menu with F9 or RB/R1 + D-pad Down;",
+        "Configure your devices in the Controls section.",
+        "Requirements and Compatibility:",
+        "GTA 6, game build 1.0.2.1;",
+        "Windows x64;",
+        "Recommended GTA steering sensitivity: 4;",
+        "Locally tested with Vodka Continued, Tequila and MOZA hardware;",
+        "TrackIR head tracking confirmed;",
+        "Universal compatibility with all launchers and hardware is not guaranteed;",
+        "Manual installation only. No VISE or companion application required.",
+        "This modification would not have been possible without Wheel Bridge by maruyamajin and GTA6-Wheel by kipavy.",
+        "Download: https://github.com/fbxx0/Protocol-Burnout/releases/tag/0.9",
+        "Support FBX: https://buymeacoffee.com/fbxx",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "252159",
       "url": "https://libertycity.net/files/gta-6/252159-vitube-youtube-music-radio-station-in.html",
       "name": "VITube — YouTube Music Radio Station, In-Game Phone App and Control From Your Phone [ViceHook]",
