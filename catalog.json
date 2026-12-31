@@ -1,6 +1,41 @@
 {
   "rows": [
     {
+      "id": "252275",
+      "url": "https://libertycity.net/files/gta-6/252275-villain-fpv-first-person-a-speedometer.html",
+      "name": "Villain-FPV — First Person, a Speedometer With a Live Settings Overlay, Gated Manual Shifting and a Driving Camera [Windows, Linux]",
+      "description": "Download Villain-FPV — First Person, a Speedometer With a Live Settings Overlay, Gated Manual Shifting and a Driving Camera [Windows, Linux] for GTA 6. Villain-FPV is a big story-mode mod for GTA 6 (GTA VI) on PC (build 1.0.2.1): first person on foot and in vehicles, a speedometer with five layouts, gated manual shifting, a living driving camera and a separate field of view for each of the four ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/villain-fpv-first-person-a-speedometer_1798754784_265788.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/villain-fpv-first-person-a-speedometer_1798754784_565262.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/villain-fpv-first-person-a-speedometer_1798754784_795390.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/villain-fpv-first-person-a-speedometer_1798754784_756398.webp"
+      ],
+      "notes": [
+        "Villain-FPV is a big story-mode mod for GTA 6 (GTA VI) on PC (build 1.0.2.1): first person on foot and in vehicles, a speedometer with five layouts, gated manual shifting, a living driving camera and a separate field of view for each of the four gameplay cameras. Everything can be tuned in game through an overlay (F6 or hold D-Pad Down + RB) or in villain_fpv.ini, which reloads while you play. One file: villain_fpv.dll for Windows and villain_fpv.so for Linux."
+      ],
+      "features": [
+        "First person as the 4th step of View / V (or Camera Menu 1-4), on foot and in vehicles. First Person Driving Only mode glides into first person as you get in and back out as you leave.",
+        "Driving camera (fp-drivecam) : per-class eye offsets, head motion under acceleration, braking, cornering, bumps and gear shifts, horizon levelling and speed FOV; the seat position can be moved and saved per vehicle model.",
+        "FOV from 60 to 130 degrees, separate for third and first person on foot and in vehicles; aiming, scopes and sprint scale with it.",
+        "Mirrors and sunvisors : aim the left, right and rearview mirrors with the stick or WASD, saved per vehicle, and flip down the driver and passenger sunvisors.",
+        "Speedometer : dial, forza, nfs, man6, gear and off layouts, an odometer (one total or per vehicle, optionally with realistic starting mileage), a boost gauge for turbo cars, headlight, check engine, wheel slip and turn signal lamps, 20 colour presets and minimap zoom.",
+        "Manual gearbox based on NativeTransmission: dedicated gas and brake, a true reverse and Park, launch control, exhaust pops, a jake brake, optional ABS, TCS, ESP, viscous LSD and adaptive AWD, engine wear and optional stalling.",
+        "Steering wheel and pedals with an H-shifter and force feedback (DirectInput8 on Windows, evdev on Linux), plus SimHub UDP telemetry.",
+        "GPS : x3GPS routing presets, a next-turn banner above the speedometer and optional 3D turn arrows in the world.",
+        "Quick actions : repair, refuel or recharge, clear wanted level, hazards, all windows, register the vehicle, remove trackers, traffic and parked car density, and Fair Races without rubber-banding."
+      ],
+      "installation": [
+        "Extract the archive for your system and put villain_fpv.dll (Windows) or villain_fpv.so (Linux) into your mods folder. Do not replace any .exe.",
+        "Turn off any other first-person mod or setting, including one built into your launcher, or the camera will stay stuck in first person.",
+        "Start the game: villain_fpv.ini and villain_fpv.log appear beside the mod.",
+        "Under Proton on Linux, use the Windows version. To update, just replace the file: the mod removes an old villain_fps.dll and migrates its settings. Crisp mirror reflections need full-resolution reflections. If Windows Defender flags the dll, the author suggests adding the mods folder to the exclusions."
+      ],
+      "credits": [
+        "Villain-FPV is a project by Villain (GPL-3.0-or-later). Manual gearbox by 0xAuro (NativeTransmission), MonolithBI and jackonick; driving camera by Stygia (fp-drivecam); wheel support by kipavy ( Wheel Support ) and benzobak83; routing by Alexr03 ( x3GPS ); lamps and HUD popup dodge by Vinxai ( YASS ); turn-by-turn banner by evaildev (DriveHUD)."
+      ]
+    },
+    {
       "id": "252268",
       "url": "https://libertycity.net/files/gta-6/252268-flying-cars-vi-flight-overhaul-for.html",
       "name": "Flying Cars VI — Flight Overhaul for Vodka: Arcade Flight, Flying NPC Traffic and Chase Cameras [Kerosene]",
