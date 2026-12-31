@@ -1,6 +1,98 @@
 {
   "rows": [
     {
+      "id": "252218",
+      "url": "https://libertycity.net/files/gta-6/252218-yass-speedometer-in-the-games-hud-style.html",
+      "name": "YASS — Speedometer in the Game's HUD Style with Gear, Fuel, Nitrous and Lamps [VISE]",
+      "description": "Download YASS — Speedometer in the Game's HUD Style with Gear, Fuel, Nitrous and Lamps [VISE] for GTA 6. YASS: Yet Another Simple Speedo is a speedometer for GTA 6 (GTA VI) on PC, drawn by VISE. The dial sits at the bottom right, opposite the minimap, follows the style of the game&#039;s own HUD and gets out of the way when the game needs that space. Ver...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yass-speedometer-in-the-games-hud-style_1798726069_235019.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yass-speedometer-in-the-games-hud-style_1798726069_813004.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yass-speedometer-in-the-games-hud-style_1798726069_30375.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yass-speedometer-in-the-games-hud-style_1798726069_531437.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yass-speedometer-in-the-games-hud-style_1798726069_647200.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/yass-speedometer-in-the-games-hud-style_1798726069_8333.webp"
+      ],
+      "notes": [
+        "YASS: Yet Another Simple Speedo is a speedometer for GTA 6 (GTA VI) on PC, drawn by VISE. The dial sits at the bottom right, opposite the minimap, follows the style of the game's own HUD and gets out of the way when the game needs that space. Version 5.1.4 is made for game build 1.0.2.1 and VISE 0.9.0 or newer; on any other build it switches itself off. A separate build for PengVIn on Linux is included.",
+        "What it shows",
+        "Speed in KPH or MPH; in aircraft and boats in knots if you like.",
+        "Rev bar : the engine's real revs. At the white mark the bar and the gear turn red: time to shift. In boats and planes it shows engine power without a shift mark; for helicopters it stays empty.",
+        "Gear , R for reverse; boats only show R, aircraft and bicycles nothing.",
+        "Right bar: fuel (yellow at 25%, red at 15%); in electric vehicles battery charge with a battery symbol, detected automatically.",
+        "Left bar: nitrous, only in cars that have it; the symbol turns blue while it is in use.",
+        "Lamps: engine (yellow and red at the same damage where the game says \"Engine damaged\" and \"Critical engine damage\"), wheel slip on the driven wheels, low and high beams, the car's own indicators, underglow and anchor on boats, landing gear on aircraft (green down, yellow moving, red broken).",
+        "Everything except speed and revs can be switched off.",
+        "Two styles",
+        "Rounded : round ends and a thin light outline, like the game's map.",
+        "Square : straight ends and a thin dark outline, like the game's compass.",
+        "You can switch styles in the menu, even while driving.",
+        "What it does by itself",
+        "Fades in when you get into a vehicle and out when you get out.",
+        "Moves up exactly as far as needed when a phone message or call appears below it, and moves left for button prompts.",
+        "Moves left of the panel when you browse races; during a race it stays above or to the left of the lap, place and time, your choice.",
+        "Fades out when you look at the phone, disappears at once for the car menu, weapon wheel and cinematic camera, and is hidden while paused.",
+        "If you prefer, it can hide instead of moving, or do nothing.",
+        "Screens and HDR",
+        "Any aspect ratio: on screens wider than 16:9 it follows the minimap, in the middle area or at the screen edge.",
+        "Six sizes, each drawn on its own, so digits and symbols stay sharp.",
+        "HDR is detected automatically: the dial uses HDR colours and matches the brightness of the game's HUD.",
+        "One file, well under 0.1 ms per frame. It only reads the game's memory and never writes to it."
+      ],
+      "controls": [
+        "End opens the settings; YASS is also in the pause menu.",
+        "In the menu: Up/Down select, Left/Right change, End closes."
+      ],
+      "installation": [
+        "Install VISE 0.9.0 or newer and close the game: plugins only load at startup.",
+        "Unpack YASS-5.1.4.zip and copy its plugins folder into the game folder where VISE is installed; let Windows merge the folders and replace the file.",
+        "Start the game, get into a vehicle and press End for the settings.",
+        "To update, do the same again: your settings are kept in plugins\\yass.ini. Coming from version 4 or older, also delete scripts\\yass.luau and scripts\\lib\\yass_art_*.luau. To remove, delete plugins\\yass.asi and plugins\\yass.ini.",
+        "For PengVIn on Linux: unpack the YASS-PengVIn archive, copy the yass folder into PengVIn's mods folder (usually ~/.local/share/PengVIn/mods) and switch on VISE and YASS in PengVIn's Mods tab. Settings are under Pause > Settings > PengVIn > Mods > YASS.",
+        "If something is wrong, check the [yass] lines in vise.log in the game folder: they say whether the plugin loaded, whether VISE is new enough and whether the game build is supported."
+      ],
+      "credits": [
+        "YASS is a project by Vinxai (MIT licence). The plugin interface comes from VISE (MIT); digits and letters are drawn with DINish Condensed (SIL Open Font License)."
+      ]
+    },
+    {
+      "id": "252219",
+      "url": "https://libertycity.net/files/gta-6/252219-framedvi-your-photos-as-phone-wallpaper.html",
+      "name": "FramedVI — Your Photos as Phone Wallpaper and a Lock Screen with Time, Weather and Reminders [VISE]",
+      "description": "Download FramedVI — Your Photos as Phone Wallpaper and a Lock Screen with Time, Weather and Reminders [VISE] for GTA 6. FramedVI is a plugin for GTA 6 (GTA VI) on PC (Xbox build 1.0.2.1 played through VODKA) with VISE. It puts the photos you take with the in-game phone camera, and your own pictures from a folder on your PC, on the phone&#039;s home screen and lock scre...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/framedvi-your-photos-as-phone-wallpaper_1798726093_823673.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/framedvi-your-photos-as-phone-wallpaper_1798726093_211763.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/framedvi-your-photos-as-phone-wallpaper_1798726093_182052.webp"
+      ],
+      "notes": [
+        "FramedVI is a plugin for GTA 6 (GTA VI) on PC (Xbox build 1.0.2.1 played through VODKA) with VISE. It puts the photos you take with the in-game phone camera, and your own pictures from a folder on your PC, on the phone's home screen and lock screen, and gives the phone a lock screen with the game's time, the weather and the phone's reminders. Before 2.0.0 it was called Phone Wallpaper."
+      ],
+      "features": [
+        "Photos from the Gallery : open a photo in the Gallery app and press P (or click the right stick). A window opens where you choose the part of the photo the phone shows and where it goes: home screen, lock screen or both.",
+        "Your own pictures : put them in the Imported Photos folder in your Pictures folder and they show up as an album in the Gallery (the newest 48; JPG, PNG, BMP, a GIF's first frame, TIFF, plus WebP, HEIC and AVIF where Windows can read them). Pictures can come and go while the game runs. The mod only reads the folder and never sends your pictures anywhere.",
+        "Lock screen : when you take the phone out it shows the time and weekday from the game clock, the weather now and for the next four hours, and the first five reminders over your photo. Press Up again to open the phone.",
+        "The photo is cut to the phone screen's shape, never stretched, and a Darkness bar sets how dark it is (0–80%). Your choice is kept for the next session.",
+        "A wallpaper picked in the phone's Settings app takes the photo's place, so you can go back to the game's own wallpapers.",
+        "Every key can be changed in FramedVI.ini and applies without a restart; the lock screen and the album can be turned off there too (lock_screen=0, imported_photos=0).",
+        "Wallpaper window controls",
+        "Mouse, arrow keys or right stick/D-pad move the part; mouse wheel, LB and RB zoom.",
+        "Tab or Y: next screen (home, lock, both).",
+        "F or X: fit again; LT and RT: lighter and darker.",
+        "Space or A: set as wallpaper; Esc , R or B: close without changes."
+      ],
+      "installation": [
+        "You need VODKA and VISE in VODKA's folder (vise_core.dll and a plugins folder beside vodka.exe). The lock screen needs VISE 0.9.1+, the Imported Photos album 0.9.5+. Version 2.1.0 was tested with VODKA 0.8.1 and VISE 0.9.7.",
+        "Close the game and copy the plugins and scripts folders from the archive into the folder with vodka.exe: FramedVI.asi goes into plugins, framedvi_lock_screen.luau and its framedvi_lock_screen folder into scripts.",
+        "If you had Phone Wallpaper or FramedVI 2.0.0, delete PhoneWallpaper.asi and the old phone_wallpaper_lock_screen files first, or FramedVI stays off. Your settings and chosen photos carry over by themselves.",
+        "Start the game.",
+        "Note: the author tested it with one set of mods and with a controller simulated through XInput. PlayStation controllers that VODKA reads directly don't work the window. The game's built-in albums can't be set as wallpaper, only your own photos (My Photos) and Imported Photos. If something goes wrong, remove the mod."
+      ],
+      "credits": [
+        "FramedVI is a project by jazzuui (MIT licence), using the VISE plugin interface (MIT)."
+      ]
+    },
+    {
       "id": "252203",
       "url": "https://libertycity.net/files/gta-6/252203-gta6vr-full-openxr-vr-with-hands.html",
       "name": "GTA6VR — Full OpenXR VR with Hands, Holsters, Steering Wheel and Melee",
