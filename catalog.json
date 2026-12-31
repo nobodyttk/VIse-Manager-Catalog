@@ -1,6 +1,146 @@
 {
   "rows": [
     {
+      "id": "252231",
+      "url": "https://libertycity.net/files/gta-6/252231-viceshot-free-camera-speed-blur-and.html",
+      "name": "ViceShot — Free Camera, Speed Blur and Film Looks in the Photo Studio [Vodka]",
+      "description": "Download ViceShot — Free Camera, Speed Blur and Film Looks in the Photo Studio [Vodka] for GTA 6. ViceShot — an upgrade for the built-in photo studio of GTA 6 (GTA VI) on PC: a free camera, speed blur, spinning wheels, a light just for your car and film looks. Everything sits in the game&#039;s own photo studio menu, in clearer tabs, so there is n...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceshot-free-camera-speed-blur-and_1798733069_22551.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceshot-free-camera-speed-blur-and_1798733069_224490.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceshot-free-camera-speed-blur-and_1798733069_382442.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceshot-free-camera-speed-blur-and_1798733069_36283.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceshot-free-camera-speed-blur-and_1798733069_864363.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/viceshot-free-camera-speed-blur-and_1798733069_814277.webp"
+      ],
+      "notes": [
+        "ViceShot — an upgrade for the built-in photo studio of GTA 6 (GTA VI) on PC: a free camera, speed blur, spinning wheels, a light just for your car and film looks. Everything sits in the game's own photo studio menu, in clearer tabs, so there is no extra menu to open. Since version 2.0.0 it is a single ViceShot.dll for the mods folder of Vodka Continued or Vodka Reborn: it no longer replaces anything of Vodka, and updating Vodka does not remove it."
+      ],
+      "features": [
+        "Free Camera — leaves the character behind and flies anywhere, at the speed of the studio's own Camera Speed setting.",
+        "Speed Blur — the scenery streaks past your vehicle according to how fast it really goes, while the car stays sharp.",
+        "Wheel Spin — the wheels of the last vehicle you drove look like they are turning, tyres included.",
+        "Subject Light — brightens or darkens the last vehicle you drove and nothing else.",
+        "7 moods (Teal and Orange, Golden Hour, Neon, Noir and more), clarity, vibrance, faded blacks and film halation.",
+        "Black and white with colored filters, split toning, light leaks and a camcorder look.",
+        "Creative blur (miniature or edges) with round, hexagon, octagon, star or heart lights.",
+        "Anamorphic flares and cinema bars from 1.85 to 2.76.",
+        "English and French interface, following the game's language.",
+        "Controls (Free Camera, Xbox controller)",
+        "Turn the camera on in the Framing tab; it is off each time you open the studio.",
+        "Left stick — forward, back and to the sides; right stick — look around.",
+        "RT / LT — up / down.",
+        "Y — hide and bring back the studio interface; with the interface hidden, D-pad up/down zooms and left/right tilts.",
+        "Click the left stick — back to where the camera started.",
+        "The camera goes through walls, and far from your character the world can be less detailed."
+      ],
+      "requirements": [
+        "Game build 1.0.2.1 on PC.",
+        "Vodka Continued 1.1.4 (tested with its native engine) or Vodka Reborn 1.1.0. Other versions may work but have not been tried.",
+        "DLSS switched on at any quality. Without it, or with FSR or XeSS, you get the menu and the Free Camera, but no effects."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy ViceShot.dll into the mods folder beside vodka-continued.exe or vodka-reborn.exe (create the folder if it is not there).",
+        "Start the game as usual and open the photo studio.",
+        "Coming from 1.0.0? Remove it first: delete its vodka-continued.exe and give vodka-continued.exe.original its name back. To remove the mod, close the game and delete ViceShot.dll. Photos are saved by Vodka as PNG in the screenshots folder of Vodka's data.",
+        "Good to know",
+        "Speed Blur is meant for a moving vehicle: drive, then open the photo studio and hold still for about half a second — the blur gets finer over 12 frames.",
+        "Thin things right beside the car, such as leaves behind a spoiler, can leave small marks in the blur.",
+        "The author has only tested it on an RTX 4080 at 4K with HDR.",
+        "The environment variable LARP_PHOTO_MENU=0 brings back the game's own menu; ViceShot.log next to the mod shows what it did."
+      ],
+      "credits": [
+        "ViceShot is a project by therealyoy0 (GPL-3.0-or-later license). It uses parts of Vodka Continued by ClemEsBot1 and contributors (going back to VODKA by skuza); the Free Camera is written after Free Camera Photo Studio by HTTPJXRDN and contributors (MIT)."
+      ]
+    },
+    {
+      "id": "252233",
+      "url": "https://libertycity.net/files/gta-6/252233-gtamari-katamari-style-ball-that-rolls.html",
+      "name": "GTAmari — Katamari-Style Ball That Rolls Up People, Cars and Whole Buildings [ViceHook]",
+      "description": "Download GTAmari — Katamari-Style Ball That Rolls Up People, Cars and Whole Buildings [ViceHook] for GTA 6. GTAmari — a Katamari Damacy-like gameplay mod for the story mode of GTA 6 (GTA VI) on PC, with its own character, music and sounds. It runs through the ViceHook mod loader. Turn it on and a ball appears in front of you. Push it around, and whatev...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gtamari-katamari-style-ball-that-rolls_1798733118_901100.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gtamari-katamari-style-ball-that-rolls_1798733118_776741.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gtamari-katamari-style-ball-that-rolls_1798733118_652270.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/gtamari-katamari-style-ball-that-rolls_1798733118_81055.webp"
+      ],
+      "notes": [
+        "GTAmari — a Katamari Damacy-like gameplay mod for the story mode of GTA 6 (GTA VI) on PC, with its own character, music and sounds. It runs through the ViceHook mod loader. Turn it on and a ball appears in front of you. Push it around, and whatever is small enough sticks to it. The ball grows, so bigger things stick next: signs and hydrants, then people and cars, then trees and whole buildings. Turn it off and everything goes back to where it was found."
+      ],
+      "features": [
+        "Everything sticks by size: props, people, vehicles and, with the GTAmariMap.asi plugin, buildings, walls, fences and trees.",
+        "You see it grow: the ball gets bigger, so does your character, and the camera moves back.",
+        "What you take stays gone, also when you look back from far away or return later in the round.",
+        "Goals and a clock: six sizes from 2 m to 40 m (2 m in 4:00, then 4, 7, 12, 20 and 40 m, each with more time). The clock can be turned off.",
+        "Water: the ball floats, dives with you and picks up fish.",
+        "Three hard hits in a row knock things off the ball.",
+        "Character, ball, music and sounds are settings you can swap without changing code.",
+        "When a round ends, however it ends, the city is put back."
+      ],
+      "controls": [
+        "Page Down or L1 + D-pad Down (LB + D-pad Down) — turn the mode on and off (get out of any vehicle first).",
+        "Walk to roll the ball, sprint to go faster; right stick or mouse to look around.",
+        "A thing sticks when its bulk is at most 75% of the ball's width: a person from a ball of about 1 m, a car from about 3 m. A round also ends when you die, get into a vehicle or start a mission."
+      ],
+      "installation": [
+        "Install ViceHook 0.30.0 or newer (ViceHook 0.31.0 and newer need GTAmari 0.1.2).",
+        "Don't unzip GTAmari: close the game and drag the zip onto install.bat in the ViceHook folder.",
+        "Start the game, load your save, get out of any vehicle and press Page Down.",
+        "By hand: unzip the archive and put the whole scripts folder into your mods folder (the one with ViceHook.dll) so you get scripts\\gtamari\\main.lua, plus GTAmariMap.asi from the asi folder; ViceLua.asi or ViceMenu.asi from ViceHook must be in mods too. To remove: run install.bat -RemoveMod gtamari, or delete scripts\\gtamari and GTAmariMap.asi."
+      ],
+      "configuration": [
+        "gtamari.ini is created on first run: the toggle key, sound and music volume, your own music and sound files, the ball model (prop_am_swissball_01a by default), the character during a round, the camera pull-back, the clock, and picking up streets and bridges with a ball over 10 m.",
+        "Known problems",
+        "This is an early version: the game can still crash with a very big ball, though rarely (most test rounds to 60–100 m ended well). Now and then a copy of a small object reappears where it was picked up; your character's hair doesn't grow; a taken building's invisible walls stay; rows of more than 30 identical pieces never stick; at 100 m the ball is full. Autosave is not stopped while you play as another character, so use a save you can spare."
+      ],
+      "credits": [
+        "GTAmari is a project by StackOwOFlow (MIT license). The sounds, the music and the character Rivet are generated by the project's own scripts. The mod layout and plugin SDK come from ViceHook (MIT, Ethan Aldrich), and the way your size changes follows the method used in Kerosene."
+      ]
+    },
+    {
+      "id": "252232",
+      "url": "https://libertycity.net/files/gta-6/252232-better-crims-partner-robs-stores-takes.html",
+      "name": "Better Crims — Partner Robs Stores, Takes the Passenger Seat, Matches Your Guns and Clothes, First Person [VISE]",
+      "description": "Download Better Crims — Partner Robs Stores, Takes the Passenger Seat, Matches Your Guns and Clothes, First Person [VISE] for GTA 6. Better Crims — a story mode mod for GTA 6 (GTA VI) on PC that turns your partner into a real accomplice: they keep up with what you do, get two new orders (take the passenger seat and rob the store), and you get a first person view. It works whet...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-crims-partner-robs-stores-takes_1798733096_401695.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-crims-partner-robs-stores-takes_1798733096_309895.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-crims-partner-robs-stores-takes_1798733096_900876.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/better-crims-partner-robs-stores-takes_1798733096_652570.webp"
+      ],
+      "notes": [
+        "Better Crims — a story mode mod for GTA 6 (GTA VI) on PC that turns your partner into a real accomplice: they keep up with what you do, get two new orders (take the passenger seat and rob the store), and you get a first person view. It works whether you play as Jason or Lucia. It is a VISE plugin (.asi); every feature has its own switch and is off until you turn it on."
+      ],
+      "features": [
+        "Rob the place — your partner smashes the display cases or empties the tills of the store you are in and hands you each full bag. In a jewellery store they leave the till alone, plan their way through the store and climb over a counter when that is shorter, while you keep your gun out.",
+        "Rush — order them to hurry while robbing: they grab more at a time but lose one grab in five.",
+        "Passenger seat — send your partner to the car next to you (or your last car), move them over from the driver's seat, or call them out again.",
+        "Preferred guns — one long gun per slot for each character: when you take yours out of the trunk, your partner takes theirs. Quick equip takes out both with one press in the trunk wheel.",
+        "Clean clothes and masks — change into clothes the police don't know and your partner does too; with a full mask they add a hat and glasses to their gaiter or bandana.",
+        "Bags — stow a stash bag in the trunk and your partner stows theirs; hand over a full bag without opening a menu, each of you can carry two.",
+        "First person — on foot and while aiming, with a field of view slider from 60 to 120 degrees.",
+        "A settings page of its own in the pause menu (Partner, Camera and Buttons tabs) plus an entry in the VISE mods menu."
+      ],
+      "controls": [
+        "Hold D-pad right to open your partner's menu: R2 (RT) robs the place, L2 (LT) sends them to the passenger seat. Triangle (Y, F on keyboard) marks a preferred gun, D-pad left is quick equip, R3 switches to first person. Every button and key can be rebound."
+      ],
+      "installation": [
+        "You need GTA VI build 1.0.2.1 on PC and VISE 0.9.9 or newer.",
+        "Close the game and put better_crims.asi in your launcher's plugins folder (in Tequila the folder is called mods).",
+        "Start the game, open the pause menu, choose Better Crims and turn on what you want.",
+        "To update, replace better_crims.asi — your settings are kept. To remove it, delete better_crims.asi and better_crims.json. If you have Partner Memory, remove it: it is now part of this mod.",
+        "Versions",
+        "1.12.60 — a test build for the newer launchers with VISE 1.2.0: your partner takes about half of the guards in the room and shoots at an arm or a leg, chosen guards glow, bank tills can be robbed, the passenger seat order works at a locked car (key cloner or slim jim), and the pause menu page works with frame generation. The author has not yet tried this version in VODKA, VCRR or Tequila, or with VISE older than 1.2.0.",
+        "1.10.0 — the last full release.",
+        "Good to know",
+        "Your partner does nothing during missions or cutscenes. If your partner disappears, their bags can go with them, so put the bags in the trunk first. The author made and tested the mod with VODKA and a PlayStation controller, and robberies mostly in jewellery stores. No game files are changed: the mod edits a few bytes of two game scripts in memory and hooks two places in the game's code through VISE, and leaves them alone on a different game version."
+      ],
+      "credits": [
+        "Better Crims is a project by OHHIM (MIT license); part of version 1.12 is by kunaiss. It runs on VISE (MIT); Kerosene and Deep Pockets showed how the gun inventory is laid out, and Extended Trunk Outfits by Vausito showed how to edit a game script in memory safely."
+      ]
+    },
+    {
       "id": "252218",
       "url": "https://libertycity.net/files/gta-6/252218-yass-speedometer-in-the-games-hud-style.html",
       "name": "YASS — Speedometer in the Game's HUD Style with Gear, Fuel, Nitrous and Lamps [VISE]",
