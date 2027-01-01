@@ -1,6 +1,366 @@
 {
   "rows": [
     {
+      "id": "252354",
+      "url": "https://libertycity.net/files/gta-6/252354-leonidasub-real-time-subtitles-for.html",
+      "name": "LeonidaSub — Real-Time Subtitles for Pedestrians, Car Radio, Police Radio and Song Lyrics [ViceHook, VISE, PengVIn]",
+      "description": "Download LeonidaSub — Real-Time Subtitles for Pedestrians, Car Radio, Police Radio and Song Lyrics [ViceHook, VISE, PengVIn] for GTA 6. LeonidaSub brings real-time subtitles to four audio channels of GTA 6 (GTA VI) that the game leaves uncaptioned: pedestrian conversations, car radio hosts, news and ads, police radio chatter during pursuits, and song lyrics. It reads the active a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonidasub-real-time-subtitles-for_1798812486_598764.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonidasub-real-time-subtitles-for_1798812486_689571.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonidasub-real-time-subtitles-for_1798812486_4056.webp"
+      ],
+      "notes": [
+        "LeonidaSub brings real-time subtitles to four audio channels of GTA 6 (GTA VI) that the game leaves uncaptioned: pedestrian conversations, car radio hosts, news and ads, police radio chatter during pursuits, and song lyrics. It reads the active audio state and speaker positions directly inside the game process and draws captions on screen, along with a compact police dispatch card in the top-left corner. It runs on Windows x64 (through ViceHook or VISE), Linux and Steam Deck (native PengVIn plugin or Wine / Proton) and macOS Apple Silicon; offline single-player only, game build 1.0.2.1."
+      ],
+      "features": [
+        "Pedestrians : captions smoothly track each speaker's head at 144 Hz, scale down and fade with distance, overlapping conversations are staggered, and captions can optionally hide behind walls.",
+        "Car radio : DJ banter, news, talk segments and ads above the native dialogue; a local recording index of the player's own audio.rpf tells shows apart.",
+        "Police radio and dispatch card : captions below the dialogue, by default only during pursuits, flashing-star searches or near police; the card sums up sighting status, vehicle, suspect outfit and backup units and clears itself when the stars drop.",
+        "Song lyrics : the current line is highlighted on the right with smooth scrolling — original, translated or bilingual, plus an optional track card.",
+        "Captions hide when you pause, alt-tab or enter a cutscene.",
+        "The interface and dispatch card are in 15 languages; subtitles come in English (SDH) plus GTAVI-LocalizationPlus language packs: Simplified and Traditional Chinese, Korean and Russian."
+      ],
+      "controls": [
+        "\\ opens the six-tab settings panel; on a gamepad, LB + RB + D-pad down .",
+        "End opens the layout preview: drag regions with the mouse, right-click to reset.",
+        "; cycles subtitle languages, Page Up shows or hides all subtitles, Page Down toggles target-only and bilingual."
+      ],
+      "installation": [
+        "Install ViceHook (or VISE) and close the game.",
+        "Extract the Windows archive next to ViceHook.dll (into plugins for pure VISE) and run install-subtitles.bat: option 1 installs all four channels (~165 MiB download, up to 3 GiB on disk), option 2 skips police radio (~30 MiB). The subtitle databases are downloaded during setup and are not in the archive.",
+        "The second archive is a package to drag onto ViceHook's install.bat; after it, run leonidasub-pack fetch ./LeonidaSub/db once.",
+        "In game, press End to arrange the regions and \\ to open the settings.",
+        "The mod checks the author's release page for new versions every 6 hours, verifies checksums and updates itself; the mode can be changed in the settings (\\ → Advanced → Auto update: Auto, Notify, Off). If VCRUNTIME140.dll is missing, install the Microsoft Visual C++ x64 Redistributable. To remove it, run uninstall-leonidasub.bat."
+      ],
+      "credits": [
+        "LeonidaSub is a project by Rakanrkk and the LeonidaSub contributors (MIT license). Subtitle databases and translations come from the GTAVI-LocalizationPlus-Translations project (liusihang)."
+      ]
+    },
+    {
+      "id": "252353",
+      "url": "https://libertycity.net/files/gta-6/252353-variable-weather-everywhere-changing.html",
+      "name": "VarIable Weather Everywhere — Changing Weather with Rain, Thunderstorms and Hurricanes Instead of Endless Sun [larp, VODKA, PengVIn]",
+      "description": "Download VarIable Weather Everywhere — Changing Weather with Rain, Thunderstorms and Hurricanes Instead of Endless Sun [larp, VODKA, PengVIn] for GTA 6. VarIable Weather Everywhere is a mod for the PC version of GTA 6 (GTA VI) under larp and its forks (LarpCity and others, VODKA) that makes the weather more varied. It is a single DLL in larp&#039;s mods folder: no launcher, no script hook, no mod menu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/variable-weather-everywhere-changing_1798812458_350663.webp"
+      ],
+      "notes": [
+        "VarIable Weather Everywhere is a mod for the PC version of GTA 6 (GTA VI) under larp and its forks (LarpCity and others, VODKA) that makes the weather more varied. It is a single DLL in larp's mods folder: no launcher, no script hook, no mod menu. On Linux it is a native .so for PengVIn. In the game the weather barely changes: each day's weather comes from the season, and the season comes from the story chapter. Chapter 1 is a mostly clear winter, and on this build the story never moves the season on, so most playthroughs see sun after sun. The mod fixes that without making you play further into the story."
+      ],
+      "features": [
+        "Fair spells take about 40% of the time (fair_share): the mod lets go completely and the game plays its own weather for your chapter.",
+        "Unsettled spells take the rest: the mod's own weather, never plain sun. Clouds, overcast, thunder, rain and storms follow one another freely; some spells are storm systems with rain, thunderstorms, tropical storms and a rare hurricane.",
+        "A spell lasts 10 to 90 minutes of play (about 35 on average), and a weather within it usually 4 to 12 minutes. A stretch of rain and storms never outlasts about an hour and a half.",
+        "The weather carries on after loading a save or restarting the game: VarIableWeather.state next to the DLL remembers it.",
+        "Every change is the game's own smooth transition over a minute or so, and thunder and storms add lightning flashes.",
+        "Rain that falls : under larp most rain weathers point at dry precipitation presets, so the mod gives them the game's own rainy presets (rain_fix).",
+        "Missions that set their own weather are left alone, and the mod takes over again about 20 seconds after they end.",
+        "Settings (VarIableWeather.ini)",
+        "enabled turns the mod on or off; fair_share is the percentage of fair weather.",
+        "spell_minutes_min / spell_minutes_max set the spell length in minutes.",
+        "variance sets how restless the weather is: low, medium, high, extreme.",
+        "hurricanes enables rare hurricanes; rain_fix fixes dry rain; force keeps one weather all the time, for example Thunderstorm.",
+        "dev is a development mode with Page Up, Page Down, Home, End and Delete hotkeys."
+      ],
+      "installation": [
+        "Copy VarIableWeather.dll and VarIableWeather.ini into larp's mods folder, next to bin, series-x.cmd and options.ini (under VODKA, next to vodka.exe). Create it if it isn't there.",
+        "Start the game as usual.",
+        "Under VODKA keep its Weather Fix off (Rain Fix can stay on). Under larp-more-better add the line LARP_WEATHER_FIX = 0 to env.ini next to options.ini.",
+        "Linux (PengVIn): copy the VarIableWeather folder from the PengVIn archive into your mods folder and enable the mod in PengVIn Launcher → Mods.",
+        "The author hasn't tested it under VODKA yet. What the mod does is written to VarIableWeather.log. To uninstall, delete VarIableWeather.dll, .ini and .state."
+      ],
+      "credits": [
+        "VarIable Weather Everywhere is a project by Adstar123 (GPL-3.0-or-later license)."
+      ]
+    },
+    {
+      "id": "252352",
+      "url": "https://libertycity.net/files/gta-6/252352-czech-translation-czech-subtitles-menus.html",
+      "name": "Czech Translation — Czech Subtitles, Menus, Phone and Mission Objectives [VODKA]",
+      "description": "Download Czech Translation — Czech Subtitles, Menus, Phone and Mission Objectives [VODKA] for GTA 6. Czech Translation is an unofficial Czech translation of the GTA 6 (GTA VI) story mode for the PC version running under VODKA. It translates the game&#039;s subtitles and menus, settings, button prompts, mission objectives, the phone, text messages and...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/czech-translation-czech-subtitles-menus_1798812438_516036.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/czech-translation-czech-subtitles-menus_1798812438_644579.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/czech-translation-czech-subtitles-menus_1798812438_697488.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/czech-translation-czech-subtitles-menus_1798812438_934740.webp"
+      ],
+      "notes": [
+        "Czech Translation is an unofficial Czech translation of the GTA 6 (GTA VI) story mode for the PC version running under VODKA. It translates the game's subtitles and menus, settings, button prompts, mission objectives, the phone, text messages and some of the social media posts. The translation works offline while you play: no Python, translation model or API key is needed. The mod doesn't change the game archives, camera settings or saves, and the launcher stays in its own language. This is public beta 0.1.0-beta.2: it is a machine translation with targeted proofreading, so some lines may stay in English or have the wrong gender or meaning."
+      ],
+      "features": [
+        "TitulkyCZ.dll + TitulkyCZ.csb — Czech dialogue and subtitles.",
+        "RozhraniCZ.dll + RozhraniCZ.csb — menus, phone, missions, labels and speaker names.",
+        "DialogyCZ.csb — 488,537 complete lines matched by ID and exact text, so the mod tries to translate the whole original line before the game splits it into subtitles.",
+        "The interface dictionary has 70,728 entries and 943 speaker IDs are recognised; minigame texts, messages, objectives, descriptions and collectible cards are translated too.",
+        "The second beta fixes Czech and English lines alternating in cars and adds matching for parts of timed subtitles and punctuation variants.",
+        "Includes an editor for your own corrections (not needed to play; Python 3.10+ is only required for editing)."
+      ],
+      "requirements": [
+        "Game version 1.0.2.1 and VODKA 0.7.5 on Windows x64, with your own installed copy of the game.",
+        "Game language set to English in the launcher: the Czech text is picked by the English original."
+      ],
+      "installation": [
+        "Close the game. If you already use a Czech translation, move its old files to a backup outside the mods folder.",
+        "Copy the contents of the archive's mods folder (all five files) straight into the mods folder next to vodka.exe, usually %LOCALAPPDATA%\\VODKA\\mods. Avoid nesting mods\\mods.",
+        "In the launcher, under Mods, enable Native mods and both Czech DLLs. Under Settings → Game & Launcher → Game Language choose English.",
+        "Start the game and turn on subtitles and, optionally, speaker names in the settings.",
+        "If something doesn't work, check the English language setting, the game version, that native mods are enabled and that the matching .csb sits next to each DLL; don't mix files from different versions. Details are written to RozhraniCZ.log and TitulkyCZ.log. When updating, replace all five files at once. Song titles, some names, brands and interjections are intentionally left in the original, and text drawn inside images or videos is not changed."
+      ],
+      "credits": [
+        "Czech Translation is a project by tomik520i ."
+      ]
+    },
+    {
+      "id": "252343",
+      "url": "https://libertycity.net/files/gta-6/252343-mirae-lucia-face-mod.html",
+      "name": "Mirae - Lucia Face Mod",
+      "description": "Download Mirae - Lucia Face Mod for GTA 6. Mirae gives Lucia an original new face in GTA VI on PC, with a matching skin tone for her whole body. What changes: New face shape, nose, lips, jaw and neck New eye shape, with grey irises that fade from dark to light Thin, straight eyebrows Clea...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mirae-lucia-face-mod_1798807890_151174.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mirae-lucia-face-mod_1798807890_541136.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mirae-lucia-face-mod_1798807890_595426.webp"
+      ],
+      "notes": [
+        "Mirae gives Lucia an original new face in GTA VI on PC, with a matching skin tone for her whole body.",
+        "What changes:",
+        "New face shape, nose, lips, jaw and neck",
+        "New eye shape, with grey irises that fade from dark to light",
+        "Thin, straight eyebrows",
+        "Clean, light skin, with the same tone on the head and body",
+        "The new face also shows from far away",
+        "Body shape, outfits, hairstyles, tattoos, animations, voice, saves and Jason stay the same."
+      ],
+      "requirements": [
+        "Windows 10 or 11, 64-bit",
+        "Your own copy of the game, version 1.0.2.1",
+        "Python 3.10 or newer, 64-bit (tick \"Add python.exe to PATH\" when installing it)",
+        "Microsoft Visual C++ Redistributable x64",
+        "Internet connection the first time you run the installer",
+        "No script loader or other mod is needed."
+      ],
+      "installation": [
+        "Extract the zip to any folder outside the game folder.",
+        "Close the game and its launcher.",
+        "Run Install.cmd.",
+        "Paste the path of the folder that contains packs.rpf and press Enter.",
+        "Wait for the \"Done\" message, then start the game and switch to Lucia.",
+        "The installer backs up the original parts. To remove the mod, close the game and its launcher, run Uninstall.cmd and paste the same folder. Do not delete the Jasonifier_Backup folder while the mod is installed."
+      ],
+      "compatibility": [
+        "Uninstall other Lucia face mods first, such as Ada Only or Lucia Look Mod. Mods that do not change her head, eyes or skin should work. For offline single-player only.",
+        "Known limits:",
+        "First-person arms may keep the original skin tone.",
+        "Hats, glasses and piercings may sit slightly off.",
+        "Not every outfit, hairstyle and cutscene has been tested.",
+        "Mirae is a work in progress and may get updates. No game files are included."
+      ],
+      "credits": [
+        "Mirae by Kajin777. Thanks to anoxxymane and the Jasonifier contributors, and to Matt, author of Ada Only, for his published research.",
+        "Source code and bug reports: https://github.com/Kajin777/Mirae",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252292",
+      "url": "https://libertycity.net/files/gta-6/252292-mod-studio-vi-hybrid-mod-manager-for.html",
+      "name": "Mod Studio VI — Hybrid Mod Manager for VISE and ViceHook",
+      "description": "Download Mod Studio VI — Hybrid Mod Manager for VISE and ViceHook for GTA 6. Two mod loaders, one story-mode profile. Want to use Speed Trap with VISE and Chrono VI with ViceHook? Mod Studio VI checks the same profile for both, shows where each file will go and lets you resolve supported hotkey conflicts before you instal...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mod-studio-vi-hybrid-mod-manager-for_1798766755_106423.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mod-studio-vi-hybrid-mod-manager-for_1798766755_320624.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mod-studio-vi-hybrid-mod-manager-for_1798766755_661720.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mod-studio-vi-hybrid-mod-manager-for_1798766755_995249.webp"
+      ],
+      "notes": [
+        "Two mod loaders, one story-mode profile. Want to use Speed Trap with VISE and Chrono VI with ViceHook? Mod Studio VI checks the same profile for both, shows where each file will go and lets you resolve supported hotkey conflicts before you install.",
+        "0.11.0 · Latest Windows release on GitHub",
+        "The catalog groups matching listings. Compare versions and choose a source on the mod page. Compatible feeds now fill in more images, descriptions and install notes. The bell next to Favorites checks tracked mods, VISE, ViceHook and Studio for updates.",
+        "Upgrading from 0.10.0? Close Studio, back up its folder and extract the Windows ZIP over your installation once. Keep your data folders. Studio will notify you of future stable releases and verify the ZIP before installing with your approval.",
+        "How hybrid mode works:",
+        "Each mod keeps its own loader. On a compatible Suspect Native profile, Studio checks VISE and ViceHook versions, looks for duplicate components and routes recognized scripts and plugins to their respective folders. Once you start the game, the Hybrid page can confirm whether Windows sees both loaders in the same game process.",
+        "What you can do:",
+        "Browse the latest additions, filter by source and compare mods. Import a local ZIP or prepare several installs together.",
+        "Test a mod against the active profile. Spot conflicting files, shared keys and known missing requirements. Remap supported Lua, Luau and INI shortcuts without editing the original ZIP.",
+        "Review verified dependencies and file destinations before confirming the installation.",
+        "Enable, disable, verify and restore managed packages by profile. Check for supported loader updates from the app.",
+        "Getting started:",
+        "Extract the entire ZIP to a writable folder and run Mod Studio VI.exe . Choose EN or FR . Try the Lab first to inspect a ZIP away from your game.",
+        "Back up your game save separately. Close the game and launcher. For hybrid mode, select the existing Suspect Native profile containing both mods and native .",
+        "Open a mod, run the compatibility test, review the preview and confirm. Launch that same profile in Native mode and check the Hybrid page.",
+        "Requirements: Windows x64, .NET Desktop Runtime 8 and WebView2. The hybrid checks in 0.11.0 recognize VISE 1.2.2 or 1.2.5 with ViceHook 0.38.1 or 0.39.0.",
+        "Development release for offline story mode. The scan does not run scripts. Seeing both loaders in memory confirms their presence, not the behavior of every mod. Test each mod in game. Studio backups cover mod files only. Game and launcher not included.",
+        "By Aktarus · Source code · Setup guide · Report an issue",
+        "Released under GNU GPLv3 only with section 7 terms. Thanks to the VISE, ViceHook, Blood and aVIary contributors.",
+        "The four screenshots show the desktop app, as seen in the official GitHub README.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252285",
+      "url": "https://libertycity.net/files/gta-6/252285-vcpdfr-0-2-0-police-mod-vicehook.html",
+      "name": "VCPDFR 0.2.0: Police Mod  [ViceHook]",
+      "description": "Download VCPDFR 0.2.0: Police Mod  [ViceHook] for GTA 6. Play GTA 6 story mode as a cop. VCPDFR is a free, open source police mod for PC. Pick one of 16 agencies, take a patrol car and go to work. Pull people over, check their license, run the plate, then write a ticket, let them go or arrest them. Ans...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vcpdfr-0-2-0-police-mod-for-gta-6_1798758997_572001.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vcpdfr-0-2-0-police-mod-for-gta-6_1798758997_913128.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vcpdfr-0-2-0-police-mod-for-gta-6_1798758997_589108.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vcpdfr-0-2-0-police-mod-for-gta-6_1798758997_950812.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vcpdfr-0-2-0-police-mod-for-gta-6_1798758997_542761.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vcpdfr-0-2-0-police-mod-for-gta-6_1798758997_89885.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vcpdfr-0-2-0-police-mod-for-gta-6_1798758997_911877.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vcpdfr-0-2-0-police-mod-for-gta-6_1798758997_781576.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vcpdfr-0-2-0-police-mod-for-gta-6_1798758997_129486.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vcpdfr-0-2-0-police-mod-for-gta-6_1798758997_545509.webp"
+      ],
+      "notes": [
+        "Play GTA 6 story mode as a cop. VCPDFR is a free, open source police mod for PC.",
+        "Pick one of 16 agencies, take a patrol car and go to work. Pull people over, check their license, run the plate, then write a ticket, let them go or arrest them. Answer 59 kinds of 911 calls, collect evidence, chase the ones who run, and call in backup, SWAT, a K-9 or the helicopter. There is a career mode if you want one.",
+        "New in 0.2.0:",
+        "Detective: whole cases, with a scene to search and people who lie to you",
+        "Air One: work the camera in the police helicopter",
+        "Bank robberies and street crews",
+        "Hurricanes",
+        "106 odd calls, and yes, one is a rooster",
+        "A newspaper, report cards and Internal Affairs",
+        "Spanish and French",
+        "You need: GTA VI on PC (Xbox Series build 1.0.2.1) and ViceHook 0.36.0 or newer. Single player only."
+      ],
+      "installation": [
+        "Close the game.",
+        "Get the newest ViceHook and put ViceHook.dll in your mods folder.",
+        "Open the zip and copy everything in its mods folder into your mods folder.",
+        "Start story mode and press M.",
+        "Updating? Copy the new files over the old ones. Your settings and career stay.",
+        "A lot of this is brand new, so expect a bug here and there.",
+        "Website and install guide: https://im2slothy.github.io/VCPDFR/",
+        "Source code: https://github.com/Im2Slothy/VCPDFR",
+        "The video and our Discord are on the website."
+      ],
+      "credits": [
+        "VCPDFR is a fork of LPDFR by LPDFRMOD and carries on from the earlier VCPDFR by TheLinuxChoiceee. The siren controller is based on 6LS and Luxart Vehicle Control by Lt. Caine, Faction and TrevorBarns, with siren recordings by Jefflix. ViceHook is by 0x000NULL. French by authentik91, Simplified Chinese by CSTG-XiaoAI. The full list is on the website. License: GPL-3.0-or-later.",
+        "Attention! The mod sends an anonymous launch count to the author (count.im2slothy.com).",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252283",
+      "url": "https://libertycity.net/files/gta-6/252283-mis-ruedas-1-1.html",
+      "name": "Mis Ruedas 1.1",
+      "description": "Download Mis Ruedas 1.1 for GTA 6. Want to be able to purchase the bikes in the game (except for the rental bike) or the electric skateboard, actually own them, request them whenever you want, and even sell stolen ones (except for the rental bike)? Then this mod is for you! You ca...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mis-ruedas-app-compra-pide-y-vende_1798758598_501136.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mis-ruedas-app-compra-pide-y-vende_1798758598_315190.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mis-ruedas-app-compra-pide-y-vende_1798758598_517206.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mis-ruedas-app-compra-pide-y-vende_1798758598_949098.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mis-ruedas-app-compra-pide-y-vende_1798758598_156449.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mis-ruedas-app-compra-pide-y-vende_1798758598_745501.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mis-ruedas-app-compra-pide-y-vende_1798758598_456207.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mis-ruedas-app-compra-pide-y-vende_1798758598_741602.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mis-ruedas-app-compra-pide-y-vende_1798758598_529776.webp"
+      ],
+      "notes": [
+        "Want to be able to purchase the bikes in the game (except for the rental bike) or the electric skateboard, actually own them, request them whenever you want, and even sell stolen ones (except for the rental bike)? Then this mod is for you!",
+        "You can access the My Wheels app on your phone and purchase a bicycle or an electric skateboard directly from there. Once purchased, you can request it whenever you want. You will only need to buy it again if the vehicle falls into the ocean, explodes, or catches fire.",
+        "If you steal one of these vehicles, simply stay on it, open the app, and the option to sell it will appear.",
+        "When you own an electric skateboard, you can recharge its battery and repair its motor at any of the charging stations available in the game. The first time, you will need to approach one of these stations, get as close as possible to the charging station, and press F5 . You can do this either while riding the vehicle or on foot. The option will appear on the screen. After that, you won't need to do it again, and all charging stations will be unlocked.",
+        "Whenever you purchase, request, or sell a vehicle, a random NPC will show up to deliver or pick up the vehicle. They will greet you and then leave."
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the \"scripts\" folder from this ZIP file into the VISE scripts folder and accept the replacement prompt.",
+        "Requirements: GTA VI 1.0.2.1 (tested with LARP AMD 4.7.4) and VISE 1.2.0 with Luau support."
+      ],
+      "controls": [
+        "Arrow keys / D-pad: Navigate.",
+        "ENTER / SPACE / A: Select.",
+        "CTRL, Right Click, BACKSPACE or B: Go back.",
+        "If the icon says \"WEATHER\"",
+        "Move the selection to page 2 on the home screen, then go back. If it still shows the wrong icon, put your phone away and take it out again.",
+        "Thanks to armaku for the assets!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252251",
+      "url": "https://libertycity.net/files/gta-6/252251-rydeme-driver-0-1-1-beta-the-taxi.html",
+      "name": "RydeMe Driver 0.1.1 Beta — The taxi-driving job you’ve been waiting for",
+      "description": "Download RydeMe Driver 0.1.1 Beta — The taxi-driving job you’ve been waiting for for GTA 6. What if you could hail a taxi in Vice City—and end up behind the wheel yourself? We wanted RydeMe Driver to feel like a natural part of the GTA VI world. In Rockstar’s universe, even a simple coffee run can turn into a story worth sharing with fr...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-driver-0-1-1-beta-ta-samaja_1798739314_18384.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-driver-0-1-1-beta-ta-samaja_1798739314_778031.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-driver-0-1-1-beta-ta-samaja_1798794183_608448.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/rydeme-driver-0-1-1-beta-ta-samaja_1798794183_589386.webp"
+      ],
+      "notes": [
+        "What if you could hail a taxi in Vice City—and end up behind the wheel yourself?",
+        "We wanted RydeMe Driver to feel like a natural part of the GTA VI world. In Rockstar’s universe, even a simple coffee run can turn into a story worth sharing with friends. We’ve brought that same spirit to the life of a taxi driver. Ride requests pop up on your character’s phone, passengers chat in the backseat, and your driving style—like how you handled that last corner—might just earn you a review asking, \"Where should I send the dry-cleaning bill?\"",
+        "How a shift works:",
+        "Register your own vehicle or choose one of six available rentals. Head out on duty and decide which fares to accept; you’ll see the route and the fare upfront. The mini-map will display the distance to your destination, along with a timer for paid waiting time.",
+        "Your driving—speed, sudden braking, and accidents—affects your rating. To move up from \"Economy\" to \"Standard\" and eventually \"Premium,\" you’ll need to both earn and maintain a high rating. After your shift, check your trip history, review tips and expenses, and transfer your net earnings to your in-game account via BuckMe.",
+        "Installation and Controls:",
+        "For Story Mode only. Tested on Windows using Vodka Continued 1.1.4 and VISE 1.2.1. The interface is available in both Russian and English.",
+        "Close the game and back up your save files. Copy the contents of the `scripts` folder from the archive into `%LOCALAPPDATA%\\VODKA\\scripts`. Launch the game and open RydeMe Driver on your character’s phone. Use the arrow keys to navigate, the left mouse button (LMB) to confirm, and the right mouse button (RMB) to go back.",
+        "In this beta version, some branded vehicles may not be accepted at gas stations or repair shops. If this happens, use the service buttons provided in the rental vehicle’s info card. If the bot banner doesn't appear, check the messages on your phone.",
+        "An unofficial mod by TKHOR. Based on OberDriver by Armaku; the MIT license is included. The staged screenshots show examples of orders and earnings.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252254",
+      "url": "https://libertycity.net/files/gta-6/252254-volkswagen-saveiro-g5-estilodub-add-on.html",
+      "name": "Volkswagen Saveiro G5 EstiloDub [Add-On]",
+      "description": "Download Volkswagen Saveiro G5 EstiloDub [Add-On] for GTA 6. Brazilian lowered VW Saveiro Cross G5 with a full sound system in the bed. It is an add-on for GTA 6 on PC: it does not replace any car, and the cars you already have stay installed. Features: Its own wheels Lowered suspension Subwoofers in the b...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-saveiro-g5-estilodub-add-on_1798740649_302949.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-saveiro-g5-estilodub-add-on_1798740649_715123.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-saveiro-g5-estilodub-add-on_1798740649_161541.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-saveiro-g5-estilodub-add-on_1798740649_429433.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-saveiro-g5-estilodub-add-on_1798740649_565743.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-saveiro-g5-estilodub-add-on_1798740649_810858.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/volkswagen-saveiro-g5-estilodub-add-on_1798740649_824794.webp"
+      ],
+      "notes": [
+        "Brazilian lowered VW Saveiro Cross G5 with a full sound system in the bed. It is an add-on for GTA 6 on PC: it does not replace any car, and the cars you already have stay installed."
+      ],
+      "features": [
+        "Its own wheels",
+        "Lowered suspension",
+        "Subwoofers in the bed",
+        "LEDs in the cabin and in the sound system",
+        "Working headlights, taillights, brake and reverse lights",
+        "Opening doors, hood and tailgate",
+        "Optional extras (you choose in the installer):",
+        "Radio F3: press F3 inside the car and play music from YouTube",
+        "Subwoofers that move with the bass (needs Radio F3)",
+        "App on the in-game phone to change the LED colors",
+        "Engine stays on when you leave the car"
+      ],
+      "requirements": [
+        "GTA 6 on PC (game 1.0.2.1) through the Tequila, VODKA Continued, VODKA or LARP launcher",
+        "carloader (the installer can download it from its official GitHub)",
+        "Menyoo DX12, only for the optional extras"
+      ],
+      "installation": [
+        "Close the game.",
+        "Right click the zip, Properties, Unblock, OK. Then extract everything.",
+        "Run INSTALL.bat (English) or INSTALAR.bat (Portuguese). It finds your launcher folder or asks for the path.",
+        "Answer Y or N to each question.",
+        "When it says DONE, open the game and press F4 to spawn it.",
+        "Spawn name: savdub",
+        "Hash: 0x671B34DC41690F62",
+        "Menyoo does not load in the native mode. On Tequila keep \"Experimental: Native PC renderer\" off. On VODKA Continued set the Renderer to LEGACY. The car itself does not need Menyoo.",
+        "To remove it, run REMOVE.bat.",
+        "Made on VODKA Continued. On Tequila 1.0.0 (classic mode) the car and the extras load, but the LED app was not tested there yet. On plain VODKA and LARP the car was not tested in game yet."
+      ],
+      "credits": [
+        "Original model: Vagalume3D, Igor 3D and others",
+        "GTA V version: LowRider Customs",
+        "Port to GTA 6: yDeath",
+        "The images are 3D renders of the mod model, not in-game screenshots."
+      ]
+    },
+    {
       "id": "252334",
       "url": "https://libertycity.net/files/gta-6/252334-blackline-private-private-chauffeur-job.html",
       "name": "Blackline Private — Private Chauffeur Job from a Phone App: Fares up to $4,000, Ratings and Receipts [VISE, phone-kit]",
