@@ -1,6 +1,266 @@
 {
   "rows": [
     {
+      "id": "252225",
+      "url": "https://libertycity.net/files/gta-6/252225-malunggay-pandesal-cart-add-on.html",
+      "name": "Malunggay Pandesal Cart [Add-On]",
+      "description": "Download Malunggay Pandesal Cart [Add-On] for GTA 6. Adds a drivable malunggay pandesal cart: a motorcycle with a bread cart sidecar, like the ones seen on the streets in the Philippines. This is my own original 3D model, made from scratch for this mod. It isn&#039;t ported from another game or taken fr...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malunggay-pandesal-cart-add-on_1798730911_378711.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malunggay-pandesal-cart-add-on_1798730911_39800.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malunggay-pandesal-cart-add-on_1798730911_778048.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/malunggay-pandesal-cart-add-on_1798730911_150439.webp"
+      ],
+      "notes": [
+        "Adds a drivable malunggay pandesal cart: a motorcycle with a bread cart sidecar, like the ones seen on the streets in the Philippines.",
+        "This is my own original 3D model, made from scratch for this mod. It isn't ported from another game or taken from someone else's work. The pandesal call is my own recording too, from 2017."
+      ],
+      "features": [
+        "Three real wheels: they spin, and the front one steers",
+        "Plays the pandesal call from the cart while you ride, and stops when you get off",
+        "Shelves full of pandesal at the back",
+        "\"Malunggay Pandesal\" signs with sharp, readable lettering",
+        "The rider's hands and feet fit the grips and footrests",
+        "Collision that covers the sidecar too",
+        "Its own spawn name, pandesal: nothing in the game has to be replaced by hand"
+      ],
+      "requirements": [
+        "GTA 6 running on PC (made and tested with Vodka Continued, game version 1.0.2.1)",
+        "OpenSix 0.10 or newer (free), with its mod loader and in-game console enabled: https://github.com/mybugga/OpenSix/releases"
+      ],
+      "installation": [
+        "Close the game and unzip this download.",
+        "Double-click Malunggay_Pandesal.o6mod and click Install (or drag it onto the OpenSix window).",
+        "Start the game, load story mode, press the ` key (above Tab), type veh pandesal , and press Enter.",
+        "README.txt has help if something goes wrong, and instructions on how to remove the cart.",
+        "Good to know:",
+        "It drives like the game's Verus ATV and uses its engine sound. While installed, the Verus may look like the cart too",
+        "It can't be installed together with another add-on made from the Verus",
+        "The call has its own volume setting (see README.txt); the game's volume settings don't affect it",
+        "It stays level in normal turns, but take a corner too fast and it tips over, pandesal and all",
+        "The turn signals don't light up, and the colour can't be changed",
+        "Tested on one PC"
+      ],
+      "credits": [
+        "Original model, mod by GrayFox (myself). Inspired by real pandesal carts; the motorcycle is modelled after the Rusi Macho 125. The wheels are the game's own. Unofficial fan-made mod, not affiliated with Rusi or Rockstar Games."
+      ]
+    },
+    {
+      "id": "252284",
+      "url": "https://libertycity.net/files/gta-6/252284-discordleonida-lite-real-discord-on-gta.html",
+      "name": "DiscordLeonida Lite — Real Discord on GTA VI's 3D Phone (CPU Renderer, QR Zoom, HUD Notifs)",
+      "description": "Download DiscordLeonida Lite — Real Discord on GTA VI's 3D Phone (CPU Renderer, QR Zoom, HUD Notifs) for GTA 6. DiscordLeonida Lite v0.9.3 brings your real Discord account natively to GTA VI&#039;s 3D in-game phone, with a Lite performance edition designed to keep your FPS smooth even with DLSS Frame Generation and Ray Tracing. Official fork of CodeChrisB/Disco...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/discordleonida-lite-real-discord-on-gta_1798758880_600939.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/discordleonida-lite-real-discord-on-gta_1798758880_546401.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/discordleonida-lite-real-discord-on-gta_1798758880_848084.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/discordleonida-lite-real-discord-on-gta_1798758880_413802.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/discordleonida-lite-real-discord-on-gta_1798758880_257968.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/discordleonida-lite-real-discord-on-gta_1798758880_463464.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/discordleonida-lite-real-discord-on-gta_1798758880_637499.webp"
+      ],
+      "notes": [
+        "DiscordLeonida Lite v0.9.3 brings your real Discord account natively to GTA VI's 3D in-game phone, with a Lite performance edition designed to keep your FPS smooth even with DLSS Frame Generation and Ray Tracing.",
+        "Official fork of CodeChrisB/DiscordPhoneMod (https://github.com/CodeChrisB/DiscordPhoneMod) by CodeChrisB.",
+        "Interactive Discord-style Guide & QR Zoom Tutorial (FR/EN): https://t12lve.github.io/discordleonida/",
+        "Source & Releases: https://github.com/t12lve/discordleonida/releases/latest",
+        "Key Features:",
+        "Lite Mode: voice calls and screen sharing are disabled by default for better FPS.",
+        "CPU renderer by default (CPU/GPU choice in the installer): avoids conflicts with the GPU, DLSS Frame Generation, and Ray Tracing (pluginsphone_discord.ini).",
+        "Adaptive capture (~15 FPS active, ~2.5 FPS idle, 0 when the phone is away) plus native HUD notifications while the phone is put away.",
+        "One-step QR code login zoom-out (Ctrl + -, Ctrl + 6 on AZERTY, LB, or Menu -> Zoom 75%), with automatic reset to 100% after login.",
+        "Optional pause for other mods' hotkeys (disabled by default; toggle in Menu -> Lite & Display).",
+        "Custom pink-violet Leonida Croc icon. Strict discord.com / discord.gg lock."
+      ],
+      "installation": [
+        "Portable pack: extract DiscordLeonida-v0.9.3-Portable.zip and run Installer.cmd with GTA VI closed.",
+        "Windows installer: available on GitHub Releases (auto-detects Tequila Classic/Native, VODKA, Darner, LMB, Beddie, VISE >= 1.2.2, and WebView2).",
+        "Requirements: GTA VI 1.0.2.1, VISE >= 1.2.2, Microsoft Edge WebView2 Runtime.",
+        "Privacy: Never share your phone_discord_data folder (local login session).",
+        "Credits: Original project by CodeChrisB (MIT License). Modifications by t12lve (NOTICE.md).",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252216",
+      "url": "https://libertycity.net/files/gta-6/252216-vicecrew-start-your-own-gang-crew.html",
+      "name": "ViceCrew — Start Your Own Gang: Crew, Headquarters, 40 Territories, Turf Wars and Robberies [VISE]",
+      "description": "Download ViceCrew — Start Your Own Gang: Crew, Headquarters, 40 Territories, Turf Wars and Robberies [VISE] for GTA 6. Give your gang a name, pick a color and take the map. ViceCrew adds your own gang to story mode: hire people on the street, move into hideouts already in the game, run the business from an app on the in-game phone, and bring your crew along when ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicecrew-start-your-own-gang-crew_1798725208_824111.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicecrew-start-your-own-gang-crew_1798725208_405548.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicecrew-start-your-own-gang-crew_1798725208_260753.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicecrew-start-your-own-gang-crew_1798725208_20494.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicecrew-start-your-own-gang-crew_1798725208_826321.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicecrew-start-your-own-gang-crew_1798725208_844321.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicecrew-start-your-own-gang-crew_1798725208_559573.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicecrew-start-your-own-gang-crew_1798725208_830857.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicecrew-start-your-own-gang-crew_1798725208_9989.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicecrew-start-your-own-gang-crew_1798725208_24340.webp"
+      ],
+      "notes": [
+        "Give your gang a name, pick a color and take the map. ViceCrew adds your own gang to story mode: hire people on the street, move into hideouts already in the game, run the business from an app on the in-game phone, and bring your crew along when you rob a store or go to war.",
+        "I am the author. The source code and every version are on GitHub: https://github.com/pdkomito/vicecrew-gta6",
+        "From nobody to boss",
+        "Open ViceCrew on the phone and choose a name and one of eight colors;",
+        "Buy a headquarters and furnish it: safe, gun locker, workbench, key rack;",
+        "Hire people face to face on the street, arm them and give each one a job;",
+        "Buy or take by force the 40 territories on the map.",
+        "Your crew",
+        "Up to 20 people. Four can walk, drive, fight and rob with you;",
+        "No seat left in your car? They take one parked nearby and drive behind you;",
+        "In a robbery, one holds the room and one watches the door. When the police come for you, they answer;",
+        "They talk to you and to each other, and tell you when someone goes down.",
+        "The business",
+        "They gather material, make the product, sell it and stand guard while you do something else;",
+        "Pay them once a day, or they lose loyalty and leave;",
+        "What the gang owns is what you see: the shelves, the drums and the safe fill up and empty.",
+        "War and deals",
+        "Eight rival gangs hold 27 of the 40 places. Go in with your crew and take them;",
+        "Rivals warn before they attack. Get back in time or lose product and cash;",
+        "Send gifts and make partners: they stop attacking, and the street pays you more.",
+        "New in 0.2.0",
+        "A gang place is now only for the gang: the people, the drugs and the furniture the game had there leave;",
+        "The doors to the street come locked, with a keypad on each side and a code you choose;",
+        "Light switches on the wall, or Lights in the app;",
+        "Abandon a place from the app, and it goes back to how the game had it.",
+        "Made to feel like part of the game",
+        "Your orders go through the gang's group chat, in the Messages on the phone;",
+        "Your places show on the game's own map, with a card showing what each one earns;",
+        "Everything lives in your save. Load an older save and the gang goes back with it;",
+        "Keyboard or controller, with Xbox and PlayStation buttons on screen;",
+        "English and Brazilian Portuguese, picked from the language of your game."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1, story mode only;",
+        "VISE (tested on 1.1.0): https://github.com/letilav0/VISE/releases"
+      ],
+      "installation": [
+        "Close the game and back up your save folder;",
+        "Open your VISE folder, the one with vise_core.dll;",
+        "Extract the archive there and let it merge the plugins folder;",
+        "Start the game, load a save and open the app with the crown on the phone.",
+        "Updating from 0.1.0: extract the archive over the old version. Your gang is kept.",
+        "How to remove: close the game and delete plugins/vicecrew.asi. Your saves still load.",
+        "Good to know",
+        "The controller was tested with simulated input, not with a physical one yet;",
+        "The headquarters is one of the 40 places. Houses and apartments do not count;",
+        "With the apps of other mods on the phone, ViceCrew can end up on its second page: go down past the last row.",
+        "What would you call your gang? Bugs and ideas: comments here or https://github.com/pdkomito/vicecrew-gta6/issues",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252302",
+      "url": "https://libertycity.net/files/gta-6/252302-curbside-buy-and-sell-cars-on-the-phone.html",
+      "name": "Curbside — Buy and Sell Cars on the Phone and at 11 Dealerships: New and Used Cars, Private Buyers and Stolen Car Sales [VISE]",
+      "description": "Download Curbside — Buy and Sell Cars on the Phone and at 11 Dealerships: New and Used Cars, Private Buyers and Stolen Car Sales [VISE] for GTA 6. Curbside lets you buy and sell cars in GTA 6 (GTA VI) story mode on PC (game build 1.0.2.1), either through an app on the in-game phone or right on the lots of Leonida&#039;s own dealerships. It runs on VISE (made and tested with VISE 1.2.2) under Vod...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/curbside-buy-and-sell-cars-on-the-phone_1798776377_938390.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/curbside-buy-and-sell-cars-on-the-phone_1798776377_704920.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/curbside-buy-and-sell-cars-on-the-phone_1798776377_7293.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/curbside-buy-and-sell-cars-on-the-phone_1798776377_722415.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/curbside-buy-and-sell-cars-on-the-phone_1798776377_893600.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/curbside-buy-and-sell-cars-on-the-phone_1798776377_423625.webp"
+      ],
+      "notes": [
+        "Curbside lets you buy and sell cars in GTA 6 (GTA VI) story mode on PC (game build 1.0.2.1), either through an app on the in-game phone or right on the lots of Leonida's own dealerships. It runs on VISE (made and tested with VISE 1.2.2) under Vodka Continued 1.1.4–1.1.5 and Larp More Better 0.8.1 and 0.9.1.",
+        "Important: the mod spends your game money and sells cars for good. Back up your story saves before you use it for the first time."
+      ],
+      "features": [
+        "Curbside phone app : 158 new cars with the game's own pictures and prices based on the real cars behind them, plus a used car list that changes every night at midnight.",
+        "11 dealerships on the map : stand next to a car with a sale sticker or one in the showroom, see its price and hold Y to buy it. Your car goes to your garage.",
+        "Used cars with mileage, condition and a title. Crashes stay on a car's record and lower its price.",
+        "Delivery : free the next game morning after 8 am, or a $250 rush delivery that takes about 30 seconds.",
+        "Sell your cars : take Sell With A Click's money at once, or list the car and meet a private buyer somewhere in the city who pays more. Not everyone is as nice as they sound, so you can fit a GPS tracker to your car.",
+        "Sell stolen cars (new in 1.2): register a stolen car at Pay 'n' Spray and it shows up under Sell a Car. Be honest about the title or claim it is clean; buyers check expensive cars more often. The shady marketplace Five Finger Autos buys stolen cars on the spot with no questions asked, for less.",
+        "You can sell cars bought from Curbside, registered stolen cars and five story cars (Coquette '64, Hustler, Gauntlet Hellfire, Kamacho and Jugular); the mod asks twice before you sell a story car.",
+        "Settings : key bindings, how fast buyers come, how often robberies happen, dealership icons on the map. Orders, listings and car history are kept inside your story save."
+      ],
+      "controls": [
+        "Numpad + : open Curbside without the phone (Num Lock on).",
+        "Up/Down to move, Q and E to jump a page, Enter to pick, Backspace to go back.",
+        "Hold Y to buy the car next to you at a dealership, hold Q to decline when you are asked.",
+        "Numpad +, Y and Q can be changed in the app under Settings → Key bindings."
+      ],
+      "installation": [
+        "Close the game and back up your story saves.",
+        "Open the folder that has vise_core.dll in it: %LOCALAPPDATA%\\vodka-continued for Vodka Continued, %LOCALAPPDATA%\\larp-more-better\\bin for Larp More Better 0.8, or the folder with larp.exe and larp-launcher.exe for Larp More Better 0.9 (not the bin folder).",
+        "Copy the plugins and scripts folders from the archive into it (not into mods). You should get plugins\\curbside.asi and the scripts\\curbside* files.",
+        "Start the game, load your save and take out the phone. The Curbside icon (a white car in front of a sunset) may be on the second page.",
+        "To buy a car you need money in the bank (not cash), a free garage space and no more than one car out of the garage. Motorcycles and work trucks are not for sale yet; buses, aircraft and police, army or rescue vehicles never will be. Every car comes as a plain version of its model, so rims or trim can differ a little from the one on the lot. The mod works alongside PandaMart . To update, copy the new files over the old ones with the game closed. To remove it, take down your listings, cancel your orders, save, then delete plugins\\curbside.asi and the six scripts\\curbside* files."
+      ],
+      "credits": [
+        "Curbside is a project by HoodRaticus (GPL-3.0-or-later; the source code is in the archive's source folder). The author credits PandaMart (Leering and contributors) and Vice All You Can Buy, which the plugin is adapted from, VISE (letilav0 and contributors), and Kerosene (ACDevkit) together with afkarxyz for research on the cars and their pictures."
+      ]
+    },
+    {
+      "id": "252264",
+      "url": "https://libertycity.net/files/gta-6/252264-real-currency-reimagined-real-world.html",
+      "name": "Real Currency Reimagined – Real World Money for GTA VI",
+      "description": "Download Real Currency Reimagined – Real World Money for GTA VI for GTA 6. This mod replaces the appearance of in-game money with selectable international currency styles. Bring a new level of realism and immersion to the streets of Leonida with five selectable currency styles, all accessible directly through the game’s...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-currency-reimagined-real-world_1798746358_957084.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-currency-reimagined-real-world_1798746358_907711.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-currency-reimagined-real-world_1798746358_724543.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-currency-reimagined-real-world_1798746358_598148.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/real-currency-reimagined-real-world_1798746358_426791.webp"
+      ],
+      "notes": [
+        "This mod replaces the appearance of in-game money with selectable international currency styles.",
+        "Bring a new level of realism and immersion to the streets of Leonida with five selectable currency styles, all accessible directly through the game’s native pause menu.",
+        "Available Currencies:",
+        "United States Dollar (USD)",
+        "Australian Dollar (AUD)",
+        "British Pound (GBP)",
+        "Euro (EUR)",
+        "Canadian Dollar (CAD)",
+        "Original GTA VI Currency"
+      ],
+      "features": [
+        "Multiple banknote denominations for each currency.",
+        "Reworked cash pickups, folded notes, bundles, rolls, and stacks.",
+        "Updated scattered cash, vault money, and flying-money effects.",
+        "Detailed banknote textures and matching material maps.",
+        "Dedicated settings page integrated into the native pause menu.",
+        "Keyboard and controller support.",
+        "Automatically saves your preferred currency.",
+        "Easily restore the original GTA VI currency.",
+        "No additional hotkeys or external configuration programs.",
+        "No permanent modifications to original game archives.",
+        "How It Works:",
+        "Open the pause menu and select Real Currency Reimagined. Choose your preferred currency and restart the game to apply your selection.",
+        "You can switch between available currencies or restore the original GTA VI money at any time by changing your selection and restarting.",
+        "The mod changes the visual appearance of money only. Prices, balances, rewards, and the in-game economy remain completely unchanged."
+      ],
+      "compatibility": [
+        "Confirmed and tested:",
+        "VODKA 0.9.2",
+        "Tequila Classic 1.1.0",
+        "VISE 1.2.1",
+        "Expected compatibility — not yet live-tested:",
+        "VISE 1.2.5",
+        "VODKA Continued 1.1.5",
+        "mandy 2.2.6",
+        "PengVIn 0.3.3 through Proton/Wine",
+        "WingVIn and PengVIn native Linux mode are currently unsupported. Tequila Native has not been tested."
+      ],
+      "requirements": [
+        "GTA VI game build 1.0.2.1 (tested build)",
+        "VISE",
+        "VISE Texture Replacement Plugin (vise-textures)",
+        "A compatible runner",
+        "Important Notes:",
+        "Restarting the game is required when changing currencies.",
+        "Other mods replacing the same money textures may conflict.",
+        "Banknote artwork is intended exclusively for virtual, in-game use."
+      ],
+      "credits": [
+        "Developed by LikesMod .",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "252295",
       "url": "https://libertycity.net/files/gta-6/252295-native-night-vision-the-games-own-night.html",
       "name": "Native Night Vision — The Game's Own Night Vision Filter with 9 Styles, Picture Controls and a Goggles Only Mode [Kerosene]",
