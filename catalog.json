@@ -1,6 +1,85 @@
 {
   "rows": [
     {
+      "id": "252309",
+      "url": "https://libertycity.net/files/gta-6/252309-advance-control-state-aware-keyboard.html",
+      "name": "Advance Control — State-Aware Keyboard and Mouse Controls with Separate Bindings On Foot, in Vehicles, Aircraft, the Phone and Menus [VISE]",
+      "description": "Download Advance Control — State-Aware Keyboard and Mouse Controls with Separate Bindings On Foot, in Vehicles, Aircraft, the Phone and Menus [VISE] for GTA 6. Advance Control is a VISE plugin for GTA 6 (GTA VI) that reworks keyboard and mouse input. Unlike the built-in keyboard scheme of the runners, it does not use one fixed layout: input is split into character states, and each state has its own bind...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/advance-control-state-aware-keyboard_1798790832_355937.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/advance-control-state-aware-keyboard_1798790832_780151.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/advance-control-state-aware-keyboard_1798790832_958798.webp"
+      ],
+      "notes": [
+        "Advance Control is a VISE plugin for GTA 6 (GTA VI) that reworks keyboard and mouse input. Unlike the built-in keyboard scheme of the runners, it does not use one fixed layout: input is split into character states, and each state has its own binding table — on foot, aiming, melee, ground vehicles, aircraft, bicycles, swimming, parachuting, radio, phone and game menus."
+      ],
+      "features": [
+        "State-aware controls : a separate layout for every state; each binding can inherit from a fallback table (aiming falls back to on foot, for example), override it or be disabled.",
+        "Proper keyboard and mouse support : blocks duplicate game and runner input and turns keys, mouse buttons and the wheel into input of a virtual Xbox controller.",
+        "Mouse : mouse-to-right-stick mode with sensitivity and vertical invert, or native 1:1 aiming that bypasses stick quantization.",
+        "Analog triggers : LT/RT ramp up smoothly while a key is held, with adjustable press and release times.",
+        "Several keys per controller button ; individual bindings can be switched off for a given state.",
+        "Key prompts : the game's button icons are replaced with keyboard icons (92 icons included, replaceable with your own PNGs).",
+        "Camera : disables camera auto-centering on foot, in cars, in aircraft and on boats.",
+        "Live reload : keymap.ini is checked about once per second, so you can tune bindings while playing."
+      ],
+      "controls": [
+        "F4 — VISE extension menu: toggle Advance Control and reload the keymap.",
+        "Ctrl+Alt+Shift+F12 — emergency disable.",
+        "F1–F20 are reserved and cannot be bound; F21–F24, letters, digits, arrows, modifiers, Mouse1–Mouse5 and the wheel are available."
+      ],
+      "installation": [
+        "Install VISE 0.5.0 or newer (the author tested it with VISE 0.7.1).",
+        "Extract the archive into your VISE folder, merging its plugins folder with the VISE plugins folder (advance_control.asi, advance_control.ini and the advance_control folder with keymaps and icons).",
+        "Start the game. The default layout is already filled in advance_control/keymap.ini; reference templates listing every key are keymap.template.ini (English) and keymap.template-ZHC.ini (Chinese).",
+        "The main switches are in advance_control.ini next to the asi: enabled, debug, virtual_pad and the camera auto-centering options. Changes to this file apply after restarting or reloading VISE. Put comments on their own line, not after a value.",
+        "Known issues: in some missions the mouse does not control the required action. In the boat-cleaning mission, for example, native aiming does not hook the right stick, so the water gun only moves with the right-stick keys (I/J/K/L by default). If keymap.ini contains an unknown button or key name, the whole file is rejected and the previous layout stays active."
+      ],
+      "credits": [
+        "Advance Control is a project by Shaun-Fong (GPL-3.0 licence), split out of his VISE build (advance_control 0.17.25). It uses the MinHook library (BSD-2-Clause)."
+      ]
+    },
+    {
+      "id": "252310",
+      "url": "https://libertycity.net/files/gta-6/252310-configurable-police-dispatch-police.html",
+      "name": "Configurable Police Dispatch — Police Response Delay from 1 to 500 Seconds and Automatic Wanted Level Reset [VISE]",
+      "description": "Download Configurable Police Dispatch — Police Response Delay from 1 to 500 Seconds and Automatic Wanted Level Reset [VISE] for GTA 6. Configurable Police Dispatch is a VISE plugin for GTA 6 (GTA VI) build 1.0.2.1 that adds a configurable delay before the first police response. While the timer runs, police dispatch is held back; once it expires, the police behave as in the vanil...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/configurable-police-dispatch-police_1798790850_838785.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/configurable-police-dispatch-police_1798790850_521213.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/configurable-police-dispatch-police_1798790850_611700.webp"
+      ],
+      "notes": [
+        "Configurable Police Dispatch is a VISE plugin for GTA 6 (GTA VI) build 1.0.2.1 that adds a configurable delay before the first police response. While the timer runs, police dispatch is held back; once it expires, the police behave as in the vanilla game. It applies to all incidents and crimes."
+      ],
+      "features": [
+        "Initial response delay : 1 to 500 seconds, adjustable in game. The delay starts when a wanted period is detected.",
+        "Once the delay expires, dispatch is fully released: the game sends as many units as its normal wanted-level logic requests.",
+        "The delay does not restart after each unit or after another crime during the same heat period.",
+        "Fire and ambulance dispatches are unaffected.",
+        "Automatic heat reset : a 0–500 second timer that clears your wanted level when it runs out; 0 disables it.",
+        "Manual clear : press C while the menu is open.",
+        "Temporary zero wanted-level readings do not reset an active heat period or restart the delay. After heat is cleared, the next wanted period gets a fresh initial delay.",
+        "Version 0.3 redesigns the settings menu as a side panel showing the current delay, the heat reset timer and the number of held dispatch calls. The plugin only uses clean VISE handles."
+      ],
+      "controls": [
+        "F7 — open or close the settings menu (the key can be changed in the ini).",
+        "Tab — switch between settings.",
+        "Left/Down and Right/Up — decrease or increase the value by 1 second.",
+        "Page Down / Page Up — by 10 seconds.",
+        "C — clear heat (while the menu is open)."
+      ],
+      "installation": [
+        "Install VISE .",
+        "Place police_response_time.asi and police_response_time.ini into bin\\vise\\plugins, replacing any previous version of the plugin.",
+        "Launch the game.",
+        "Settings are stored in police_response_time.ini next to the asi: response_delay_seconds (the delay), heat_reset_seconds (heat reset) and menu_key (the menu key). The ini in the archive sets the delay to 100 seconds; without it the plugin uses 30 seconds. The author recommends keeping a backup of your previous asi in case you need to revert."
+      ],
+      "credits": [
+        "Configurable Police Dispatch is a project by kardashev-source (GPL-3.0 licence). Screenshots are frames from the author's video (RunsInCircles channel) showcasing version 0.3."
+      ]
+    },
+    {
       "id": "252308",
       "url": "https://libertycity.net/files/gta-6/252308-nocat-menu-story-mode-menu-skybase.html",
       "name": "nocat.menu — Story Mode Menu: Skybase, Zombie City Survival, UFO, Portal Gun and Mod Shop Anywhere [ViceHook]",
