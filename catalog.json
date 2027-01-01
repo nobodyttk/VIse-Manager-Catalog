@@ -1,6 +1,30 @@
 {
   "rows": [
     {
+      "id": "252357",
+      "url": "https://libertycity.net/files/gta-6/252357-save-game-cartel-bank-heist-with-raul.html",
+      "name": "Save Game — Cartel Bank Heist with Raul, $100,000 and 4 Upgraded Cars",
+      "description": "Download Save Game — Cartel Bank Heist with Raul, $100,000 and 4 Upgraded Cars for GTA 6. A GTA VI save game placed right before the start of the Cartel Bank Heist with Raul. It is a great option for players who want to jump straight into this mission without having to complete the previous stages of the game. Lucia and Jason have max...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/sokhranenie-nachalo-ograblenija-banka_1798814177_255274.webp"
+      ],
+      "notes": [
+        "A GTA VI save game placed right before the start of the Cartel Bank Heist with Raul. It is a great option for players who want to jump straight into this mission without having to complete the previous stages of the game. Lucia and Jason have maximum relationship levels, and both characters have the Professional criminal profile. The bank account contains $100,000 , and the garage includes 4 upgraded cars ready for use during your playthrough.",
+        "Save Features",
+        "Save game right before the Cartel Bank Heist with Raul.",
+        "Maximum relationship level between Lucia and Jason.",
+        "Professional criminal profile for both characters.",
+        "$100,000 in the bank account.",
+        "4 upgraded vehicles."
+      ],
+      "installation": [
+        "Download and extract the archive.",
+        "If you are using the Vodka launcher, copy the extracted files to:",
+        "C:\\Users\\YourUsername\\AppData\\Local\\vodka\\data\\0009000000000001\\saves",
+        "For other launchers, the save game folder location may vary. Find the appropriate directory and copy the files there."
+      ]
+    },
+    {
       "id": "252354",
       "url": "https://libertycity.net/files/gta-6/252354-leonidasub-real-time-subtitles-for.html",
       "name": "LeonidaSub — Real-Time Subtitles for Pedestrians, Car Radio, Police Radio and Song Lyrics [ViceHook, VISE, PengVIn]",
