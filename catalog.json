@@ -1,6 +1,546 @@
 {
   "rows": [
     {
+      "id": "252334",
+      "url": "https://libertycity.net/files/gta-6/252334-blackline-private-private-chauffeur-job.html",
+      "name": "Blackline Private — Private Chauffeur Job from a Phone App: Fares up to $4,000, Ratings and Receipts [VISE, phone-kit]",
+      "description": "Download Blackline Private — Private Chauffeur Job from a Phone App: Fares up to $4,000, Ratings and Receipts [VISE, phone-kit] for GTA 6. Blackline Private is a private chauffeur job for GTA 6 (GTA VI) story mode on PC: start a shift from the in-game phone, pick up passengers across Leonida and earn up to $4,000 per trip. Smooth driving helps your passenger rating and tips, and aft...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/blackline-private-private-chauffeur-job_1798805281_491578.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/blackline-private-private-chauffeur-job_1798805281_651721.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/blackline-private-private-chauffeur-job_1798805281_664115.webp"
+      ],
+      "notes": [
+        "Blackline Private is a private chauffeur job for GTA 6 (GTA VI) story mode on PC: start a shift from the in-game phone, pick up passengers across Leonida and earn up to $4,000 per trip. Smooth driving helps your passenger rating and tips, and after each drop-off you can open a receipt to see what you earned. It is a Luau script mod for VISE with a phone-kit app, for the Xbox Series 1.0.2.1 build of the game under a VODKA-compatible runner. It is based on Ober Driver by Armaku and started as Paradise Taxi."
+      ],
+      "features": [
+        "Phone app with three tabs : Home (today's earnings, trips and rating, start shift), Trips (receipts for the last five trips) and Earnings (totals for the current save, average fare, rating, best streak and most frequent drop-off area).",
+        "Fares : a random base fare of $200–$1,000, $185 per planned mile and $0.30 per estimated minute, capped at $4,000 including the tip. Detours and delays do not raise the fare.",
+        "Requested trips are 0.5 to 12 miles long; every shuffled set of 20 requests includes two executive routes of 7–12 miles.",
+        "Booking prompt with a countdown: offers are accepted automatically when it runs out. Follow the GPS to the pickup, wait for boarding and drive to the destination.",
+        "Payments go to BuckMe, with cash as a fallback when the account is unavailable.",
+        "End shift asks for confirmation; ending mid-trip cancels that fare. Driver statistics are kept in your story save.",
+        "Prices and distance bands can be changed in blackline_config.luau with the game closed. App brightness starts at 40% and cycles through 100%, 80%, 65%, 50% and back."
+      ],
+      "controls": [
+        "D-pad left / right or Left / Right: switch between Home, Trips and Earnings.",
+        "D-pad up / down or Up / Down: move through actions.",
+        "A or Enter: select or change brightness.",
+        "B or Backspace / Esc: go back or close the app."
+      ],
+      "installation": [
+        "You need GTA 6 1.0.2.1 (Xbox Series build) on PC with a compatible VODKA runner, Windows 10 or 11 with the Microsoft Edge WebView2 Runtime, VISE 0.6.0 or newer with the Luau host, and phone-kit 0.3.0 or newer (the dazacode.phone-kit framework package; its sample apps are optional).",
+        "Check that another phone-kit app opens in your game, then close the game.",
+        "Extract the archive. With Keystone: put the ghosty224.blackline-private folder into the game's mods folder next to dazacode.phone-kit (mod.json one folder below mods) and run keystone check, then keystone play.",
+        "Manual install: open ghosty224.blackline-private and merge its scripts folder into the game folder with your existing scripts. scripts/blackline_driver.luau and scripts/phone_kit/apps/blackline/app.json must exist.",
+        "Load a story save, get behind the wheel of a civilian car with a free passenger seat, open Blackline Private and choose Start shift. When the app shows Ready, close the phone completely to start receiving requests.",
+        "Updating from v1.2: install phone-kit first, back up your save and any edited fare settings, and keep only one copy of Blackline active. Old driver statistics use the same save format. If the icon is missing or the app is stuck on Connecting, check the next phone page, the folder paths, phone-kit and WebView2, and replace the whole Blackline app folder; error codes and the relevant lines of vise.log and phone_kit_host.log help with bug reports. To uninstall, remove the Blackline mod folder and keep shared dependencies."
+      ],
+      "credits": [
+        "Blackline Private is a fan project by Ghosty224 (MIT license), based on OberDriver by Armaku (MIT). Earlier phone drawing work is credited to Sylvester404's VICEHUSTLING; thanks to dazacode for phone-kit and to the VISE project. The Inter font by The Inter Project Authors is distributed under the SIL Open Font License."
+      ]
+    },
+    {
+      "id": "252256",
+      "url": "https://libertycity.net/files/gta-6/252256-ford-f-250-deboxe-add-on.html",
+      "name": "Ford F-250 Deboxe [Add-On]",
+      "description": "Download Ford F-250 Deboxe [Add-On] for GTA 6. Brazilian lowered Ford F-250 with a full sound system in the bed. It is an add-on for GTA 6 on PC: it does not replace any car, and the cars you already have stay installed. Features: Its own chrome wheels Lowered suspension Subwoofers in the bed...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ford-f-250-deboxe-add-on_1798740792_673307.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ford-f-250-deboxe-add-on_1798740792_551906.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ford-f-250-deboxe-add-on_1798740792_874972.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ford-f-250-deboxe-add-on_1798740792_738549.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ford-f-250-deboxe-add-on_1798740792_776174.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/ford-f-250-deboxe-add-on_1798740792_839452.webp"
+      ],
+      "notes": [
+        "Brazilian lowered Ford F-250 with a full sound system in the bed. It is an add-on for GTA 6 on PC: it does not replace any car, and the cars you already have stay installed."
+      ],
+      "features": [
+        "Its own chrome wheels",
+        "Lowered suspension",
+        "Subwoofers in the bed and speakers in the cabin",
+        "LEDs in the cabin and in the sound system",
+        "Working headlights, taillights, brake and reverse lights",
+        "Opening doors, hood and tailgate",
+        "Optional extras (you choose in the installer):",
+        "Radio F3: press F3 inside the car and play music from YouTube",
+        "Subwoofers that move with the bass (needs Radio F3)",
+        "Black smoke from the exhaust",
+        "App on the in-game phone to change the LED colors",
+        "Engine stays on when you leave the car"
+      ],
+      "requirements": [
+        "GTA 6 on PC (game 1.0.2.1) through the Tequila, VODKA Continued, VODKA or LARP launcher",
+        "carloader (the installer can download it from its official GitHub)",
+        "Menyoo DX12, only for the optional extras"
+      ],
+      "installation": [
+        "Close the game.",
+        "Right click the zip, Properties, Unblock, OK. Then extract everything.",
+        "Run INSTALL.bat (English) or INSTALAR.bat (Portuguese). It finds your launcher folder or asks for the path.",
+        "Answer Y or N to each question.",
+        "When it says DONE, open the game and press F4 to spawn it.",
+        "Spawn name: dbx250",
+        "Hash: 0x9F0C6F92D1AFB19D",
+        "Menyoo does not load in the native mode. On Tequila keep \"Experimental: Native PC renderer\" off. On VODKA Continued set the Renderer to LEGACY. The car itself does not need Menyoo.",
+        "To remove it, run REMOVE.bat.",
+        "Made on VODKA Continued. On Tequila 1.0.0 (classic mode) the car and the extras load, but the LED app was not tested there yet. On plain VODKA and LARP the car was not tested in game yet."
+      ],
+      "credits": [
+        "Original model: Mts Ulhoa",
+        "Emblems: Valkirio_3D (Equipe Tocar) / LowRider Customs",
+        "Port to GTA 6: yDeath"
+      ]
+    },
+    {
+      "id": "252280",
+      "url": "https://libertycity.net/files/gta-6/252280-wonder-weapons.html",
+      "name": "Wonder Weapons",
+      "description": "Download Wonder Weapons for GTA 6. Eight wonder weapons from Call of Duty Zombies, playable in the game. Throw cars down the street with the Thundergun, freeze and shatter people with the Winter&#039;s Howl, or open a black hole in the middle of traffic. They are new weapons and replac...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/wonder-weapons_1798756139_35345.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/wonder-weapons_1798756139_16282.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/wonder-weapons_1798756139_465042.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/wonder-weapons_1798756139_885763.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/wonder-weapons_1798756139_372493.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/wonder-weapons_1798756139_177364.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/wonder-weapons_1798756139_845855.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/wonder-weapons_1798756139_64575.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/wonder-weapons_1798756139_240472.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/wonder-weapons_1798756139_309156.webp"
+      ],
+      "notes": [
+        "Eight wonder weapons from Call of Duty Zombies, playable in the game. Throw cars down the street with the Thundergun, freeze and shatter people with the Winter's Howl, or open a black hole in the middle of traffic. They are new weapons and replace nothing. Made for the Xbox version 1.0.2.1, offline.",
+        "New in 1.1:",
+        "The weapons work from cars, bikes and boats",
+        "Teammates can't be hurt by the wonder weapons (you can switch this off)",
+        "New Options page in the menu: reach, strength, how long people stay frozen or small, volume, brightness, camera shake, endless ammo, menu key and more. Your choices are saved",
+        "Effects are always part of the game world",
+        "Updating from 1.0: close the game and the launcher and run the new Setup.bat right over it. Your settings stay.",
+        "The wonder weapons:",
+        "Thundergun: one shot of air that throws people, cars and things away",
+        "Wunderwaffe DG-2: lightning that jumps from one person to the next",
+        "Ray Gun: green bolts that burst where they land",
+        "Ray Gun Mark II: three beams a shot, through everybody in line",
+        "Winter's Howl: freezes people. Hit them again or walk into them and they shatter",
+        "Wave Gun: people swell, float up and pop, and cars blow up",
+        "Apothicon Servant: opens a black hole that pulls in people, things and cars",
+        "31-79 JGb215: makes people tiny. Walk into them to kick them"
+      ],
+      "features": [
+        "Every weapon has its own model, sounds, effects, holding pose and reload",
+        "A side menu to choose them. You can move the camera while it is open",
+        "Works on foot and from cars, bikes and boats",
+        "An Options page to tune the weapons, saved between sessions",
+        "Works with keyboard and controller",
+        "An uninstaller that puts everything back as it was",
+        "You need:",
+        "Your own copy of the game, Xbox version 1.0.2.1, unchanged",
+        "A launcher that loads mods (VODKA Continued, VODKA, larp, VIctory, darner and others), with ViceHook 0.32 or newer. If Kerosene opens in your game, you already have ViceHook",
+        "9 GB free on the launcher's drive during setup, 3 GB after it"
+      ],
+      "installation": [
+        "Close the game and the launcher, and back up your save.",
+        "Extract the whole zip into a folder, not into the game's folder.",
+        "Run Setup.bat. It finds the game and your launcher, or asks you to drag them onto the window. It builds the mod on your PC from your own copy of the game, which is only read and never changed. This takes about 5 to 10 minutes.",
+        "If the mod loader is missing, Setup offers to download it from its GitHub page. Type y.",
+        "Start the game with your launcher.",
+        "How to use:",
+        "Open the menu with F3, or RB + d-pad left on a controller",
+        "Move with the arrows or the d-pad, pick with Enter or A, go back with Backspace or B",
+        "Change strength, reach, sounds, looks and the menu key under Options",
+        "To remove the mod, put the guns away in the menu, save, close the game and run Uninstall.bat.",
+        "Good to know:",
+        "Mods that replace the same game archives (common.rpf, script.rpf, weapon or menu textures) are off while this one is installed.",
+        "Loose clothing of shrunken people can stay full size.",
+        "Thanks:",
+        "Treyarch: the original models, textures, sounds and effects (Call of Duty: Black Ops and Black Ops 3)",
+        "TheSkyeLord: the weapon port these guns were built on",
+        "0x000NULL: vicerpf , its mod loader and ViceHook",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "252333",
+      "url": "https://libertycity.net/files/gta-6/252333-leonida-armor-co-armor-your-cars-from-a.html",
+      "name": "Leonida Armor Co. — Armor Your Cars from a Phone App: Levels 1–4, Bulletproof Glass and Tires [VISE]",
+      "description": "Download Leonida Armor Co. — Armor Your Cars from a Phone App: Levels 1–4, Bulletproof Glass and Tires [VISE] for GTA 6. Leonida Armor Co. is a vehicle armor shop for GTA 6 (GTA VI) story mode on PC: an app on your character&#039;s phone where you armor your own cars, fit bulletproof glass and tires or remove the armor. It is a Luau script mod for VISE 0.5.0 on the Xbox...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-armor-co-armor-your-cars-from-a_1798805253_905329.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-armor-co-armor-your-cars-from-a_1798805253_707610.webp"
+      ],
+      "notes": [
+        "Leonida Armor Co. is a vehicle armor shop for GTA 6 (GTA VI) story mode on PC: an app on your character's phone where you armor your own cars, fit bulletproof glass and tires or remove the armor. It is a Luau script mod for VISE 0.5.0 on the Xbox Series 1.0.2.1 build of the game. The app is drawn on the screen of the phone the character holds, so it moves with their hand and uses the game's own font. It comes with a tweaked build of Palmshift , the car marketplace app, which opens from inside the armor app. The app text is in Portuguese (Blindagem means armor)."
+      ],
+      "features": [
+        "Armor levels : level 1 for $10,000, level 2 for $25,000, level 3 with bulletproof glass for $60,000 and level 4 with bulletproof glass for $120,000.",
+        "Extras : bulletproof tires for $15,000 and armor removal (no refund).",
+        "Your garage : every car of yours that you get into is remembered and listed with its real model name (281 models) and its current upgrades. Cars that are not nearby show as guardado (stored).",
+        "Scheduled orders : an order for a stored car is installed, and only then charged, the next time you get that car out and stop. A scheduled order can be cancelled.",
+        "Every purchase needs a second press: the row turns dark orange and shows confirmar? (confirm?).",
+        "Armored cars take gunfire much better: doors, tires and bulletproof glass. The glass is put back if the game removes it.",
+        "Money is taken from your wallet first, then from your bank; the optional bucksmee.asi plugin adds its extra account.",
+        "The armor, glass and tires are the game's own vehicle parts installed with the game's own functions, nothing new is added to the game files.",
+        "If drawing on the phone fails, the app falls back to an adjustable overlay: Ctrl + arrows move it, Alt + arrows resize it.",
+        "Palmshift 0.1.1, tweaked : it has no icon of its own (the phone only has room for two extra mod icons) and opens from the Comprar carros (Palmshift) button in the armor app; Shift selects and R goes back, like on the game's phone. Otherwise it is Palmshift 0.1.1 as released."
+      ],
+      "controls": [
+        "Move: arrow keys / D-pad.",
+        "Select / confirm: Shift or Enter / A.",
+        "Back / close: R, Backspace or Esc / B (in the Palmshift search screen R types the letter R)."
+      ],
+      "installation": [
+        "You need GTA 6 1.0.2.1 on PC and VISE 0.5.0 with Luau (vise-luau.asi). All libraries the scripts use ship with a stock VISE 0.5.0, no other files are needed.",
+        "Close the game and back up your story save: purchases spend in-game money.",
+        "Extract the archive and copy its scripts folder into the VISE scripts folder next to the runner executable, merging the folders.",
+        "Start story mode, wait about 10 seconds, get into one of your cars, stop it, open the phone and choose the shield icon.",
+        "Pick a level and press Shift twice to confirm.",
+        "To uninstall, close the game and delete blindagem_oficina.luau, palmshift_rt.luau, palmshift_rt.png, the palmshift_photos folder and lib/nomes_carros.luau from the VISE scripts folder.",
+        "This is a 0.1.0 beta. The author tested it in game on one setup; other runners and other VISE versions are not tested. The garage lists only the cars you have driven since installing the mod, because it cannot read the game's own vehicle app yet. A car whose model is not in the name list shows as Carro. Palmshift reads only your bank balance, so it can show less money than the armor app."
+      ],
+      "credits": [
+        "Leonida Armor Co. is a project by KentaroEc (GPL-3.0-or-later with additional attribution terms). Based on vise-trailer by bagelshootingvertigo . Palmshift by Piixell (GPL-3.0-or-later and MIT), the car name list from Garage Lens by GreyTheImp (MIT), VISE by letilav0 ."
+      ]
+    },
+    {
+      "id": "252321",
+      "url": "https://libertycity.net/files/gta-6/252321-vicemeridian-offline-map-and-progress.html",
+      "name": "ViceMeridian — offline map and progress tracker",
+      "description": "Download ViceMeridian — offline map and progress tracker for GTA 6. ViceMeridian is an interactive offline map and progress tracker for GTA VI, designed for Windows. It is more than just a collection of markers: the map, route planner, and progress log work in tandem, allowing you to explore Leonida at your own p...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicemeridian-oflajjn-karta-i-treker_1798799787_101895.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicemeridian-oflajjn-karta-i-treker_1798799787_740868.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicemeridian-oflajjn-karta-i-treker_1798799787_231387.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicemeridian-oflajjn-karta-i-treker_1798799787_458738.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicemeridian-oflajjn-karta-i-treker_1798799787_611501.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicemeridian-oflajjn-karta-i-treker_1798799787_289067.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicemeridian-oflajjn-karta-i-treker_1798799787_369151.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicemeridian-oflajjn-karta-i-treker_1798799787_239906.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicemeridian-oflajjn-karta-i-treker_1798799787_794062.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicemeridian-oflajjn-karta-i-treker_1798799787_371686.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicemeridian-oflajjn-karta-i-treker_1798799787_114540.webp"
+      ],
+      "notes": [
+        "ViceMeridian is an interactive offline map and progress tracker for GTA VI, designed for Windows. It is more than just a collection of markers: the map, route planner, and progress log work in tandem, allowing you to explore Leonida at your own pace while keeping track of everything you’ve discovered.",
+        "The map features over 12,000 locations, including secrets, collectibles, challenges, and various other points of interest. You can search for locations by name, toggle specific categories, and hide items you’ve already found. Each location entry includes hints and images, and the map can be viewed in both 2D and 3D.",
+        "Plan routes between selected locations, mark your discoveries, and monitor your progress via the log, which includes an overview, 100% completion goals, missions, and a collection album. You can also create multiple profiles to manage separate playthroughs.",
+        "Optionally, you can connect VISE, which integrates in-game data to provide GPS functionality and automatic progress tracking—including an in-game map overlay. VISE is not required to use the offline map.",
+        "Requirements and Installation: Requires Windows x64 and Microsoft Edge WebView2. Download either the installer or the portable ZIP archive from the project page. Run the installer, or extract the entire contents of the archive into a dedicated folder before launching the application. Please note that an executable file (EXE) without the accompanying \"data\" directory does not constitute a complete portable build.",
+        "Project and latest downloads: https://github.com/Knavt/ViceMeridian",
+        "I am the creator of the ViceMeridian project, hosted in the Knavt GitHub repository.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "252294",
+      "url": "https://libertycity.net/files/gta-6/252294-armslist.html",
+      "name": "ArmsList",
+      "description": "Download ArmsList for GTA 6. ArmsList — Leonida&#039;s Premier Peer-to-Peer Hardware Exchange Got a &quot;liberated&quot; sidearm gathering dust in the trunk? List it on ArmsList and let someone across the county make it their problem. Built for buyers who prefer speed over paperwork and s...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/armslist_v1_1798768973_394752.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/armslist_v1_1798768973_307261.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/armslist_v1_1798768973_25348.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/armslist_v1_1798768973_851111.webp"
+      ],
+      "notes": [
+        "ArmsList — Leonida's Premier Peer-to-Peer Hardware Exchange Got a \"liberated\" sidearm gathering dust in the trunk?",
+        "List it on ArmsList and let someone across the county make it their problem.",
+        "Built for buyers who prefer speed over paperwork and sellers who don't ask where the serial number went. Daily rates for hardware may change, bonuses are added to arms in high demand.",
+        "Inspired by Cash For Guns (Vazagal)",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "252298",
+      "url": "https://libertycity.net/files/gta-6/252298-toyota-supra-mk4-2jz.html",
+      "name": "Toyota Supra MK4 2JZ",
+      "description": "Download Toyota Supra MK4 2JZ for GTA 6. A JDM legend, rebuilt for Leonida. This Supra features a turbocharged 2JZ, rear-wheel drive and around 500 hp at the wheels. Features: Custom six-speed, rear-wheel-drive handling tuned for drifting Engine sound recorded from a real turbo Supra, i...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/toyota-supra-mk4-2jz_1798771612_274658.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/toyota-supra-mk4-2jz_1798771612_658427.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/toyota-supra-mk4-2jz_1798771612_290357.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/toyota-supra-mk4-2jz_1798771612_716886.webp"
+      ],
+      "notes": [
+        "A JDM legend, rebuilt for Leonida. This Supra features a turbocharged 2JZ, rear-wheel drive and around 500 hp at the wheels."
+      ],
+      "features": [
+        "Custom six-speed, rear-wheel-drive handling tuned for drifting",
+        "Engine sound recorded from a real turbo Supra, including gear changes",
+        "Detailed 2JZ engine bay, interior, rims, badges and lights",
+        "Working body damage, with visible metalwork and intercooler when bumpers come off",
+        "Three levels of detail",
+        "The Supra is eager to slide and holds long drifts on the throttle. For the best handling, fit track slick tires at the car shop."
+      ],
+      "requirements": [
+        "GTA 6, build 1.0.2.1",
+        "VISE 1.2.2"
+      ],
+      "installation": [
+        "Install VISE 1.2.2.",
+        "Close the game and launcher.",
+        "Extract the archive and copy the mods, packages, plugins and scripts folders into your VISE folder. Merge folders if prompted.",
+        "Launch the game. The mod replaces the Penumbra FF; the car shop will still use that name.",
+        "Credits : Created by Handsome Jax. Based on “Toyota Supra MK IV (1994)” by Martin Trafas (CC BY 4.0). Engine sounds by editboy23 (CC0) and qopsinonstudios (CC BY 4.0, modified).",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252326",
+      "url": "https://libertycity.net/files/gta-6/252326-real-jewelry-stores.html",
+      "name": "Real Jewelry Stores",
+      "description": "Download Real Jewelry Stores for GTA 6. Real Jewelry Stores makes the jewelry stores and pawn shops really sell. In the game you can rob them, but apart from one necklace in the story they sell you nothing. With this mod you walk in, look at a display case or talk to the clerk, see the...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/real-jewelry-stores_1798802592_960318.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/real-jewelry-stores_1798802592_574336.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/real-jewelry-stores_1798802592_788049.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/real-jewelry-stores_1798802592_449541.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/real-jewelry-stores_1798802592_855858.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/real-jewelry-stores_1798802592_16132.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/real-jewelry-stores_1798802592_288720.webp"
+      ],
+      "notes": [
+        "Real Jewelry Stores makes the jewelry stores and pawn shops really sell. In the game you can rob them, but apart from one necklace in the story they sell you nothing. With this mod you walk in, look at a display case or talk to the clerk, see the jewels on Jason or Lucia, and pay for the ones you like."
+      ],
+      "features": [
+        "All 34 stores on the map: 21 jewelry stores and 13 pawn shops.",
+        "Each display case sells the kinds of jewelry that lie in it. In the jewelry stores the clerk shows you everything.",
+        "Necklaces, watches, bracelets, rings, earrings and piercings, shown on your character and up close before you buy.",
+        "202 pieces of the game's own, nearly all at the game's prices, and 26 unique ones if you turn them on.",
+        "Blanc & Giroux watches are sold only in the Blanc & Giroux store.",
+        "160 rings of the people in the street, for the right or the left hand.",
+        "What you buy goes into the wardrobe at home and stays in your save.",
+        "You pay from your wallet, or with BuckMe when the cash is not enough. Nothing is free.",
+        "Robberies stay as they are: nothing is offered while you hold a weapon, rob the store or are wanted.",
+        "Texts in English and Portuguese."
+      ],
+      "requirements": [
+        "Game version 1.0.2.1",
+        "VISE , tested with 1.2.2 on Tequila (Native)"
+      ],
+      "installation": [
+        "Save your game.",
+        "Extract the archive into the folder that holds the \"scripts\" folder of VISE, so that you get scripts/real_jewelry_stores.luau.",
+        "How to use it:",
+        "Press Y at a display case, or hold LT at the clerk of a jewelry store and press Y. On the keyboard, use the keys on the screen. At pawn shops and at The Siren's Chest only the display cases sell.",
+        "Good to know",
+        "The rings of pedestrians are on by default. If you have problems with the game or a save, turn them off in the VISE menu under Extensions > Real Jewelry Stores.",
+        "Before you remove the mod, have Jason and Lucia take off the rings of pedestrians and save. The game does not know these rings without the mod. Everything else you bought is the game's own."
+      ],
+      "credits": [
+        "VISE by letilav0 (MIT License): the list of jewelry, the recipes for changing clothes and the kit that draws the screen",
+        "Kerosene by ACDevkit (MIT License): part of the list of pedestrians' rings",
+        "ViceNET by trevaun23 (MIT License): how to add an option to the list on a person",
+        "Real Garages VI by korpsicle (MIT License): how an item is added",
+        "vi-data by ragetools: where the stores are, what stands in the display cases and the colors of the pieces",
+        "Source code: GitHub"
+      ]
+    },
+    {
+      "id": "252210",
+      "url": "https://libertycity.net/files/gta-6/252210-vicebnb.html",
+      "name": "Vicebnb",
+      "description": "Download Vicebnb for GTA 6. Turn eligible properties into short-term rentals or book a home for your characters. ViceBnB supports Leonida Local, Homestead and VI Interiors, with matching properties shown only when the relevant mods are installed. Features: Rent any availabl...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicebnb_1798718013_494663.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicebnb_1798718013_40979.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicebnb_1798718013_948733.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicebnb_1798718013_679977.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/vicebnb_1798718013_521817.webp"
+      ],
+      "notes": [
+        "Turn eligible properties into short-term rentals or book a home for your characters. ViceBnB supports Leonida Local, Homestead and VI Interiors, with matching properties shown only when the relevant mods are installed."
+      ],
+      "features": [
+        "Rent any available residence in the VI Interiors catalogue: up to 179 homes with VI Interiors API 4 or later.",
+        "Browse homes by region or within 2 km. Sort by distance, name or price, and filter for available properties.",
+        "Book a stay for either protagonist. Each character can have one booking at a time. Stays last two real-world hours, including offline time.",
+        "Manage eligible Leonida Local and Homestead properties as rentals. Each home has one shared income record.",
+        "Follow directions to your booked home and check out through **My Stays**.",
+        "Bookings use the shared wallet. There are no early refunds. Privacy changes apply on the next visit. ViceBnB does not modify property locks, sleep, saves or storage.",
+        "Requirements and installation:",
+        "Install `ViceBnB-LARP.zip` through aVIary with VISE. Update the scripts and reader together. Existing bookings retain their property IDs and rates.",
+        "VI Interiors rentals require VI Interiors API 4 or later. The base mod includes 32 homes; the More Homes add-on provides another 147. Only installed homes are listed. Locked or occupied properties cannot be booked.",
+        "Property compatibility:",
+        "Vice Living properties appear as informational entries. A matching Leonida Local or Homestead deed enables hosting. Vice Living’s rent flag suspends ViceBnB listings and income for matching homes. Reopen the portfolio to refresh it. Vice Living-only homes cannot earn through ViceBnB.",
+        "The Windows reader checks `homestead-owned.tsv` and `homestead-ledger.tsv` in the data folder beside `bin`. It reads these files without editing them. A valid Homestead deed requires a matching purchase sequence and paying inventory; only the paying character can host. Leonida Local takes priority at shared addresses.",
+        "Unknown records, inconsistent receipts or files larger than 4 MiB can suspend Homestead listings. The reader cannot distinguish story slots that share the same data files.",
+        "Rates and testing: The original seven rates are unchanged. Other rates are estimated from property value: value divided by 3,000, rounded to the nearest $5, with a $40 minimum.",
+        "Catalogue data is by CrumbleCode and PhialsBasement (GPL-3.0-or-later). Automated tests cover the full property list. In-game verification of some reader and property scenarios is pending.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252213",
+      "url": "https://libertycity.net/files/gta-6/252213-black-ops-2-weapons.html",
+      "name": "Black Ops 2 Weapons",
+      "description": "Download Black Ops 2 Weapons for GTA 6. 65 guns from Call of Duty: Black Ops 2, added to the game as new weapons. They replace nothing: each has its own model, textures, sounds, name, description, picture and stats, and its own fire rate, magazine and ammo. Made for the Xbox version 1....",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/black-ops-2-weapons_1798723270_219860.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/black-ops-2-weapons_1798723270_113308.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/black-ops-2-weapons_1798723270_911681.webp"
+      ],
+      "notes": [
+        "65 guns from Call of Duty: Black Ops 2, added to the game as new weapons. They replace nothing: each has its own model, textures, sounds, name, description, picture and stats, and its own fire rate, magazine and ammo. Made for the Xbox version 1.0.2.1, offline. The download has none of the game's files. Setup builds the mod on your PC from your own copy of the game, which is only read and never changed."
+      ],
+      "features": [
+        "65 guns: pistols, assault rifles, submachine guns, machine guns, sniper rifles, shotguns and launchers, from the B23R, AN-94 and MSMC to the DSR 50, Blundergat, Death Machine and War Machine",
+        "Shot and reload sounds from Black Ops 2",
+        "A side menu with a picture and stats for each gun. You can move the camera while it is open",
+        "Works with keyboard and controller, and the menu does not open the phone",
+        "\"Fill ammo\" and \"Put BO2 guns away\" in the menu",
+        "An uninstaller that puts everything back as it was",
+        "You need:",
+        "Your own copy of the game, Xbox version 1.0.2.1, unchanged",
+        "A launcher that loads mods, with ViceHook (if Kerosene opens in your game, you already have it)",
+        "9 GB free on the launcher's drive during setup, 3 GB after it"
+      ],
+      "installation": [
+        "Close the game and the launcher, and back up your save.",
+        "Extract the whole zip into a folder, not into the game's folder.",
+        "Run Setup.bat. It finds the game and your launcher, or asks you to drag them onto the window. Building takes about 5 to 10 minutes.",
+        "If the mod loader is missing, Setup offers to download it from its GitHub page. Type y.",
+        "Start the game and press F2, or RB + d-pad right on a controller.",
+        "To remove it, choose \"Put BO2 guns away\" in the menu, save, close the game and run Uninstall.bat.",
+        "Good to know:",
+        "Tested with VODKA Continued. Setup also knows VODKA, larp, VIctory, darner and other launchers that load ViceHook, but the guns have not been tried there yet.",
+        "The guns use the game's own holding and reload animations, and are not sold in gun shops.",
+        "Another mod that replaces the same game archives (common.rpf, script.rpf, weapon or menu textures) is off while this one is installed.",
+        "Thanks:",
+        "Treyarch: the original gun models, textures and sounds (Call of Duty: Black Ops 2)",
+        "TheSkyeLord: the weapon ports they were taken from",
+        "0x000NULL: vicerpf , its mod loader and ViceHook"
+      ]
+    },
+    {
+      "id": "252262",
+      "url": "https://libertycity.net/files/gta-6/252262-maze-center.html",
+      "name": "Maze Center",
+      "description": "Download Maze Center for GTA 6. Maze Center is a small Windows program that installs, updates and repairs the Maze mods for you. It finds your launcher&#039;s folder, puts every file where it belongs and checks it. Mods it installs: Maze Speedworks: engines, handling and armour in t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-center_1798746282_59667.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-center_1798746108_122579.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-center_1798746108_479051.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-center_1798746108_672045.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-center_1798746282_69906.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/maze-center_1798746108_216793.webp"
+      ],
+      "notes": [
+        "Maze Center is a small Windows program that installs, updates and repairs the Maze mods for you. It finds your launcher's folder, puts every file where it belongs and checks it.",
+        "Mods it installs:",
+        "Maze Speedworks: engines, handling and armour in the workshop",
+        "Maze Engines: a model for every swapped engine. Needs Maze Speedworks, which comes along by itself",
+        "Maze Wheels: 43 new rims",
+        "Maze Exhausts: 22 new exhausts",
+        "Maze Dyno: a dyno on your in-game phone"
+      ],
+      "features": [
+        "Installs the mods you tick and updates them when a new version is out",
+        "Installs or updates VISE or ViceHook, which the mods need to run",
+        "Repairs a mod by downloading only its missing or damaged files",
+        "Moves a mod that is in the wrong folder",
+        "Takes back the last change, or removes a mod and keeps its settings",
+        "Packs the logs into one ZIP for a bug report, without your Windows user name",
+        "In English, German, French, Spanish, Portuguese and Polish"
+      ],
+      "installation": [
+        "Unpack the archive anywhere, for example on your desktop. It doesn't belong in the game or mods folder.",
+        "Close the game and start MazeCenter.exe.",
+        "If your launcher has neither VISE nor ViceHook, press Install ViceHook or VISE first.",
+        "Tick the mods you want and press Install .",
+        "You need Windows 10 or 11, game build 1.0.2.1 and a launcher. The program downloads the mods from my GitHub page, so it needs the internet, and checks every file with SHA-256. It isn't signed, so Windows may show a warning. The source code is public: github.com/rfg533/MazeCenter",
+        "Credits: Made by maze179. The code and images were made with AI (Claude). Thanks to letilav0 for VISE and 0x000NULL for ViceHook .",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252270",
+      "url": "https://libertycity.net/files/gta-6/252270-track-menu-beta-0-4-2-custom-music.html",
+      "name": "Track Menu Beta 0.4.2 - Custom Music & Digital Radio (PS5)",
+      "description": "Download Track Menu Beta 0.4.2 - Custom Music & Digital Radio (PS5) for GTA 6. Track Menu is a custom music player and immersive automotive audio system for GTA VI on PS5, created by PedroModz (yDarkJS). Features: Play your own MP3 and 16-bit PCM WAV files, with custom cover artwork, playlists, shuffle, repeat, artist editi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/track-menu-beta-0-4-2-custom-music_1798749213_402710.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/track-menu-beta-0-4-2-custom-music_1798749213_269935.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/track-menu-beta-0-4-2-custom-music_1798749213_868761.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/track-menu-beta-0-4-2-custom-music_1798749213_318531.webp"
+      ],
+      "notes": [
+        "Track Menu is a custom music player and immersive automotive audio system for GTA VI on PS5, created by PedroModz (yDarkJS).",
+        "Features: Play your own MP3 and 16-bit PCM WAV files, with custom cover artwork, playlists, shuffle, repeat, artist editing and English, Spanish and Brazilian Portuguese support. Enjoy simulated cabin acoustics, distance-based external sound, subwoofer, camera shake and a real-time mixer. Beta 0.4.2 adds an interactive digital car radio, a separate Radio library for custom mixes, music from surrounding NPC traffic and session-based music memory for up to eight vehicles.",
+        "Requirements: GTA VI Story Mode, compatible PS5 homebrew environment and VIModLoader Beta 0.34. Reference setup: PS5 firmware 14.42, GTA VI 01.003.001. Other environments are not guaranteed.",
+        "Installation: Back up your saves and close the game. Extract the ZIP and copy Track.asi and the Track folder into /data/GTAVI-MODS/. Add your own authorized music to Track/UserTracks/ or Track/Radio/; see the guides included in both folders. Refresh the VIModLoader catalog and wait for mods to be ready before opening Story Mode. Hold R3 and tap R1 to open the main menu. Enable Digital panel under Customization, then Left + Square in a vehicle opens it. Updating from 0.3.2? Replace Track.asi, add the new panel textures and Radio folder, and preserve your settings and existing music.",
+        "Offline Story Mode only. Beta software may crash. No music, game files, loader binaries or source code are included.",
+        "Official repository and updates: https://github.com/yDarkJS/Track-Menu",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252272",
+      "url": "https://libertycity.net/files/gta-6/252272-leonida-baseball-0-1-beta-playable.html",
+      "name": "Leonida Baseball 0.1 beta - Playable Baseball Match",
+      "description": "Download Leonida Baseball 0.1 beta - Playable Baseball Match for GTA 6. Play a whole baseball match in Leonida: pitch, bat, run the bases and field, with its own scoreboard, mini map and match menu. A full match: Choose who bats first 1, 3, 5 or 9 innings Intro flyover of the field Pitching: Aim and charge the power ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-baseball-0-1-beta-playable_1798751453_902836.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-baseball-0-1-beta-playable_1798751453_268047.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-baseball-0-1-beta-playable_1798751453_947420.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-baseball-0-1-beta-playable_1798751453_308656.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-baseball-0-1-beta-playable_1798751453_337512.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-baseball-0-1-beta-playable_1798751453_578344.webp"
+      ],
+      "notes": [
+        "Play a whole baseball match in Leonida: pitch, bat, run the bases and field, with its own scoreboard, mini map and match menu.",
+        "A full match:",
+        "Choose who bats first",
+        "1, 3, 5 or 9 innings",
+        "Intro flyover of the field",
+        "Pitching:",
+        "Aim and charge the power bar",
+        "Your arm gets tired: the longer you pitch, the harder it is to hit the zone",
+        "Batting and running:",
+        "Timing decides: foul, weak hit, base hit or a rare home run",
+        "Run to the next base or hold back",
+        "Fielding:",
+        "A full opposing team",
+        "They throw you out or catch the ball in the air",
+        "Extras:",
+        "30 custom animations",
+        "Own scoreboard, mini map and home run banners",
+        "English and Portuguese"
+      ],
+      "requirements": [
+        "GTA VI PC, build 1.0.2.1",
+        "VISE 0.7.1 or newer"
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the \"scripts\" and \"mods\" folders into your VISE folder.",
+        "Start the game.",
+        "Go to the baseball icon (Crystal Field), stand in the circle and press F.",
+        "Controls: (keyboard / controller)",
+        "Swing: left click or Space / A",
+        "Run / go back: E, Q / RB, LB",
+        "Aim: arrows / left stick",
+        "Power: hold Space / hold A",
+        "Throw to base: 1 2 3 4 / B Y X A",
+        "Quit: W A S D / hold B",
+        "Known issues (beta):",
+        "If menu and scoreboard disappear (low memory), close the game completely and open it again.",
+        "Bats may pile up on the ground in long matches.",
+        "Music is not included.",
+        "Remove:",
+        "Delete scripts/beisebol*.luau, scripts/lib/beisebol_*.luau, scripts/lib/placar_hud.luau, scripts/placar, scripts/sons_beisebol and mods/stream/addon/custom@beisebol*.zcd. No game files are replaced."
+      ],
+      "credits": [
+        "VISE by letilav0 (MIT), required, not included. Animations adapted from Mixamo.",
+        "Fan-made, story mode only. Not affiliated with Rockstar Games or Take-Two.",
+        "Permissions:",
+        "Reupload: no. Use in paid mods: no. Edits: only with my permission.",
+        "GitHub: https://github.com/domkerrs6/leonida-baseball",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "252318",
       "url": "https://libertycity.net/files/gta-6/252318-immersive-timeskip-wait-on-a-bench-and.html",
       "name": "Immersive Timeskip — Wait on a Bench and Skip to Any of the Next 12 Hours with a Sky Camera Trip [VISE]",
