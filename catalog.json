@@ -1,6 +1,412 @@
 {
   "rows": [
     {
+      "id": "252413",
+      "url": "https://libertycity.net/files/gta-6/252413-beige-shapewear-a-new-figure-for-lucia.html",
+      "name": "Beige Shapewear — A New Figure for Lucia: Copy Another Woman's Body or Set 34 Body Parts [VISE]",
+      "description": "Download Beige Shapewear — A New Figure for Lucia: Copy Another Woman's Body or Set 34 Body Parts [VISE] for GTA 6. Beige Shapewear is a GTA 6 (GTA VI) mod that gives Lucia another figure: copy the body of another woman from the game, set 34 body parts by hand, or do both. Lucia keeps her own face, skin tone and clothes. It is a VISE plugin for offline story m...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/7caa84c24efb12761b95480596d297c7.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/6b623d6a01f87705c3e043acb9b9adb4.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/21bb69a5bfe96847a92f413289a545fb.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/a92973c6846eca7eecb81a12d8cfa28a.webp"
+      ],
+      "notes": [
+        "Beige Shapewear is a GTA 6 (GTA VI) mod that gives Lucia another figure: copy the body of another woman from the game, set 34 body parts by hand, or do both. Lucia keeps her own face, skin tone and clothes. It is a VISE plugin for offline story mode on the Xbox Series 1.0.2.1 PC build, and nothing in the game files or your saves is changed."
+      ],
+      "features": [
+        "Copy a body : about 40 ready bodies of the game's women (Yolanda, Linda, Maryam Ansari, Rosella Gallo and others), plus Lucia-Default (her own) and Lucia-Improved, which is set by default: a slimmer waist and a bigger butt and chest than her own.",
+        "34 body parts from -100 to 100: butt, hips, thighs and calves, breasts and chest, waist, belly and back, arms, shoulders and neck, fat and muscle separately. Your values go on top of the copied body.",
+        "training = on keeps what she trains and eats in the game visible on top of the new figure, off keeps the body exactly as set.",
+        "debug = on rereads the settings within about a second after you save them, so you see the change while you play, with a message on screen saying whose body she has.",
+        "The copy of Lucia in the clothes menu gets the body too.",
+        "Messages in English or Spanish.",
+        "Sliders app",
+        "The second archive contains the optional Beige Shapewear Sliders program: a slider for each of the 34 parts, a list of bodies to start from, undo and redo. Put beige-shapewear-sliders.exe into the plugins folder with the mod and start it with a double-click. It opens in a Microsoft Edge window, which comes with Windows. To see Lucia change while you play, turn on Hot reload in its Options tab and restart the game."
+      ],
+      "installation": [
+        "Install VISE (the mod was made with 0.9.10) and start the game once: vise.log should appear next to the program that runs the game, for example vodka.exe.",
+        "Close the game and back up your saves.",
+        "Copy the plugins folder from the archive into the folder with that program and let Windows merge the folders.",
+        "Start the game and load a save as Lucia: she should have the Lucia-Improved body.",
+        "To change the body, edit plugins\\beige-shapewear.ini in Notepad: copy = name from beige-shapewear-characters.ini (or none for her own body), single parts such as butt_fat = 45, enabled = off to turn the mod off.",
+        "When updating, replace beige-shapewear.asi and beige-shapewear-characters.ini and keep your own beige-shapewear.ini. To remove the mod, delete the files starting with beige-shapewear from plugins.",
+        "Good to know",
+        "So far it has only been tried on VODKA; it should work with other programs that run the game with VISE.",
+        "With chest_fat or breast_together above 85, skin can show through some clothes.",
+        "Do not combine it with another mod that changes Lucia's body. If ReCast puts someone else in Lucia's place, the mod stays off.",
+        "If the game build or code is not as expected, the mod stays off and writes the reason to vise.log."
+      ],
+      "credits": [
+        "Beige Shapewear is a mod by Silverking-dev (MIT license; the body list beige-shapewear-characters.ini is under GNU GPL 3). The body values come from Peng Boy by RisPNG, vi-body-sliders by Baysul and heavy-weight-kerosene by sweetbellly, the women's names from ReCast by Chaneklaus."
+      ]
+    },
+    {
+      "id": "252384",
+      "url": "https://libertycity.net/files/gta-6/252384-open-mic-rhythm-game.html",
+      "name": "Open Mic - Rhythm Game",
+      "description": "Download Open Mic - Rhythm Game for GTA 6. Open Mic adds a rhythm game to GTA 6. Go to a stage, pick a song from the game&#039;s radio and play guitar with Jason and Lucia. Features: 8 stages, marked with a microphone on the map 523 songs from the game&#039;s radio Easy, Medium, Hard and Expert Wat...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_174182.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_499195.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_20474.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_916503.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_620153.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_407611.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_951834.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_839278.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_123322.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_92805.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_997482.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/open-mic-rhythm-game_1798827472_763872.webp"
+      ],
+      "notes": [
+        "Open Mic adds a rhythm game to GTA 6. Go to a stage, pick a song from the game's radio and play guitar with Jason and Lucia."
+      ],
+      "features": [
+        "8 stages, marked with a microphone on the map",
+        "523 songs from the game's radio",
+        "Easy, Medium, Hard and Expert",
+        "Watch mode, where the band plays by itself",
+        "Jason and Lucia play together if both are there. If not, a local plays bass",
+        "Overdrive: hit the glowing notes to fill it, then use it for double points",
+        "Controller and keyboard, and you can change the buttons"
+      ],
+      "controls": [
+        "Start: hold L2 or right mouse, look at the stage and press the button it shows",
+        "Notes: L2, L1, R1, R2 or D, F, J, K",
+        "Overdrive: any face button or Space",
+        "Pause or quit: hold D-pad down or Delete"
+      ],
+      "requirements": [
+        "Game version 1.0.2.1",
+        "VISE (tested with 1.2.2)",
+        "Only tested on Tequila 1.1.0 (native version)"
+      ],
+      "installation": [
+        "Install VISE if you don't have it.",
+        "Close the game.",
+        "Extract the zip into the folder that has vise_core.dll. On Tequila that's the \"native\" folder.",
+        "Start the game and go to a microphone on the map.",
+        "If you already have VI Emotes, skip replacing its files when Windows asks.",
+        "To uninstall, delete the files listed in README.txt.",
+        "Good to know:",
+        "There is no music in the download. The songs play from your own game files, and the mod doesn't change them",
+        "You can't start a song while wanted or on a mission",
+        "Single player only"
+      ],
+      "credits": [
+        "VISE by letilav0 (MIT)",
+        "Movement plugin from VI Emotes (MIT)",
+        "Crowd sounds by Gregor Quendel (CC BY 4.0)",
+        "Fonts: Roboto (Apache 2.0), Barlow Condensed and Lexend (OFL 1.1)",
+        "Some body movement is based on the game's own animations",
+        "Made with help from Claude",
+        "Not made or approved by Rockstar or Take-Two.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252377",
+      "url": "https://libertycity.net/files/gta-6/252377-long-trains-0-1.html",
+      "name": "Long Trains 0.1",
+      "description": "Download Long Trains 0.1 for GTA 6. This mod increases the length of standard freight and passenger trains to 15 carriages plus a locomotive. 20 train configurations have been modified. Metro and special-purpose trains remain unchanged. Tested on GTA VI 1.0.2.1, Vodka Continued 1.1...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/longtrains-0-1_1798822681_345352.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/longtrains-0-1_1798822681_41872.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/longtrains-0-1_1798822681_102797.webp"
+      ],
+      "notes": [
+        "This mod increases the length of standard freight and passenger trains to 15 carriages plus a locomotive. 20 train configurations have been modified. Metro and special-purpose trains remain unchanged.",
+        "Tested on GTA VI 1.0.2.1, Vodka Continued 1.1.3, Windows 10, Ryzen 5 5600X, RTX 3070, and 32 GB of RAM. The screenshots show an in-game passenger train. This is an initial test version; long-term stability is still being verified."
+      ],
+      "installation": [
+        "Close the game and extract the LongTrains archive.",
+        "Download vicerpf 0.19.1.",
+        "Install the mod using vicerpf, specifying the \"Game\" folder and the \"Vodka\\mods\" folder. PowerShell commands are provided in the README.txt file.",
+        "If you do not have a mod loader yet, install vicerpf Mod Loader 0.2.10. The file \"vicerpf_mods.dll\" must be placed in the \"Vodka\\mods\" folder.",
+        "Launch the game as usual.",
+        "Simply copying the contents of the archive into the \"mods\" folder is not sufficient. ViceHook is not required for this mod. Do not manually replace the original \"common.rpf\" file. Mods that alter the same train parameters may cause conflicts. Thanks to 0x000NULL for vicerpf and vicerpf Mod Loader."
+      ]
+    },
+    {
+      "id": "252412",
+      "url": "https://libertycity.net/files/gta-6/252412-showroom-bros-photos-and-ratings-of.html",
+      "name": "Showroom Bros — Photos and Ratings of Your Own Cars in the Scooter Bros Phone App [VISE]",
+      "description": "Download Showroom Bros — Photos and Ratings of Your Own Cars in the Scooter Bros Phone App [VISE] for GTA 6. Showroom Bros is a GTA 6 (GTA VI) story mode mod that turns the name-only car list of the Scooter Bros phone app into a showroom: select a car and its photo opens under its name, right on the phone, together with its five ratings. It is a VISE pl...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/showroom-bros-photos-and-ratings-of_1798841439_879917.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/showroom-bros-photos-and-ratings-of_1798841439_991932.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/showroom-bros-photos-and-ratings-of_1798841439_527365.webp"
+      ],
+      "notes": [
+        "Showroom Bros is a GTA 6 (GTA VI) story mode mod that turns the name-only car list of the Scooter Bros phone app into a showroom: select a car and its photo opens under its name, right on the phone, together with its five ratings. It is a VISE plugin with a Luau script for the Xbox Series 1.0.2.1 PC build."
+      ],
+      "features": [
+        "Your own car : its paint, parts and livery, photographed in the game.",
+        "Five ratings, parts included : top speed, acceleration, asphalt, off-road and strength, worked out by the game for the car as you built it (a modified Sultan went from 4.9 to 8.2 in top speed).",
+        "Always up to date : a new photo is taken when you register, repaint or modify a car.",
+        "Works wherever the car is: outside, in a garage or impounded.",
+        "A car without a photo yet shows the empty studio with the ratings of its model.",
+        "Ratings are written 5.1 or 5,1, following the language of your game.",
+        "Nothing is written to your save and no game files are modified.",
+        "How it works",
+        "Load your game and stay outdoors for a minute or two. The mod photographs each of your cars once, about 4 to 6 seconds each, while you play; the game can be a little less smooth meanwhile.",
+        "Open Scooter Bros on your phone and go down the list.",
+        "Change a car and drive out of the shop: its new photo appears a minute or two later.",
+        "Photos wait while you are inside a building or where there is only water around. The mod makes a copy of your car in a small studio under the ground, takes its picture through the game's mirror and removes the copy. Each photo is about 160 KB, at most four per car, in plugins\\ShowroomBros\\cars."
+      ],
+      "controls": [
+        "Ctrl + Shift + L hides or shows the pictures."
+      ],
+      "configuration": [
+        "In plugins\\ShowroomBros\\ShowroomBros.ini: Photos=0 shows only the empty studio with model ratings, Ratings=0 shows the photo alone, Log=1 writes more lines to vise.log."
+      ],
+      "installation": [
+        "You need GTA 6 1.0.2.1 with VISE (tested with 1.2.1) and its Luau scripts, which VISE installs by itself.",
+        "Remove GarageLens.asi or ViceGaragePics.asi from the plugins folder: they use the same places in the game, and Showroom Bros stays off while one of them is there.",
+        "With the game closed, copy the plugins and scripts folders from the archive next to tequila.exe or vodka.exe.",
+        "To remove the mod, delete plugins\\ShowroomBros.asi, the plugins\\ShowroomBros folder and scripts\\showroom_bros.luau.",
+        "The author played it on Tequila 1.1.0 with VISE 1.2.1 and a controller. Earlier versions were played on VODKA 0.9.2, this one has not been checked there yet, nor with a very large garage. Most boats and aircraft have no ratings in the game, so none are shown."
+      ],
+      "credits": [
+        "Showroom Bros is a mod by JGtm (MIT license). It builds on Garage Lens by GreyTheImp (following the app's list, none of its pictures are used) and ViceGaragePics by ViceGarage (the way to photograph a saved car). Thanks to VISE, ViceHook, MinHook and the Figtree font."
+      ]
+    },
+    {
+      "id": "252400",
+      "url": "https://libertycity.net/files/gta-6/252400-vitello-de-wing-stock-rear-wing-removal.html",
+      "name": "Vitello De-Wing (Stock Rear Wing Removal)",
+      "description": "Download Vitello De-Wing (Stock Rear Wing Removal) for GTA 6. A clean OEM+ style mod for the Vitello in GTA VI. It removes the factory rear wing for a smoother, more understated look while keeping the rest of the car completely stock. Features: Removes the stock rear wing from the Vitello Keeps the original...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vitello-de-wing-stock-rear-wing-removal_1798836083_379903.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vitello-de-wing-stock-rear-wing-removal_1798836083_608985.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vitello-de-wing-stock-rear-wing-removal_1798836083_972653.webp"
+      ],
+      "notes": [
+        "A clean OEM+ style mod for the Vitello in GTA VI. It removes the factory rear wing for a smoother, more understated look while keeping the rest of the car completely stock.",
+        "Tested in-game after installing from the release archive.",
+        "Does not affect other vehicles or mod-shop spoiler parts.",
+        "English and Chinese install guides are included.",
+        "If you like the cleaner silhouette, feel free to leave feedback or report any issues.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ],
+      "features": [
+        "Removes the stock rear wing from the Vitello",
+        "Keeps the original skeleton, skinning, factory materials, textures and collision",
+        "Stock front bumper, headlights, body lines and interior",
+        "Uses VISE stream overrides — no RPF rebuilding and no changes to the base game",
+        "Easy to install and fully reversible"
+      ],
+      "requirements": [
+        "GTA VI 1.0.2.1",
+        "VODKA + VISE (tested with VISE bundle 1.2.1)",
+        "enable_stream_overrides = true in your vise-vfs configuration",
+        "No other mod replacing the same Vitello model files"
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the mods folder from the archive into your vodka-win64 directory and merge it.",
+        "Make sure the files are located at: vodka-win64\\mods\\stream\\vitello-dewing\\",
+        "Start the game and use the Vitello — the stock wing should be gone.",
+        "To uninstall, simply delete the vitello-dewing folder.",
+        "Known issue:",
+        "At close range the wing is removed, but at some medium-to-far distances the stock wing may briefly reappear. This is caused by a current tool limitation: only the first LOD of the mid model can be exported, so one mid/far LOD is still stock. It is visual only and does not affect collision or handling. A future update is planned once full LOD export is supported."
+      ]
+    },
+    {
+      "id": "252403",
+      "url": "https://libertycity.net/files/gta-6/252403-getaway-report-how-did-that-chase-go.html",
+      "name": "Getaway Report – How Did That Chase Go?",
+      "description": "Download Getaway Report – How Did That Chase Go? for GTA 6. Four stars, one bent door and no idea how you got out of there? Getaway Report keeps count. When the chase is over, a neon sign lights up with a police light bar that flashes red and blue, and calms down once you are safe. Features: Four endings:...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/getaway-report-how-did-that-chase-go_1798837000_699527.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/getaway-report-how-did-that-chase-go_1798837000_747154.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/getaway-report-how-did-that-chase-go_1798837000_361041.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/getaway-report-how-did-that-chase-go_1798837000_466436.webp"
+      ],
+      "notes": [
+        "Four stars, one bent door and no idea how you got out of there? Getaway Report keeps count. When the chase is over, a neon sign lights up with a police light bar that flashes red and blue, and calms down once you are safe."
+      ],
+      "features": [
+        "Four endings: Lost 'em, Heat's off, Wasted and Busted",
+        "How long the chase was and the most stars you had",
+        "Shots fired and cops killed, or the distance and your top speed when it was a clean run",
+        "How you got away, or how much money it cost you",
+        "Kilometres or miles, and the card stays 5 to 20 seconds",
+        "Show Last Report brings the card back",
+        "Sits above the minimap and waits until you are back from the hospital",
+        "Reads only, your save is not changed"
+      ],
+      "requirements": [
+        "Game build 1.0.2.1",
+        "VISE 1.2 or newer",
+        "Tested only on larp-more-better"
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the folder scripts from the zip into LarpMoreBetter/bin .",
+        "Start the game. Settings: VISE menu → Extensions & Custom Menus → Getaway Report.",
+        "Uninstall: delete scripts/getaway_report.luau, scripts/lib/getaway_report_look.luau and the folder scripts/getaway_report.",
+        "Please note: Chases shorter than 10 seconds get no card. The mod's texts are in English.",
+        "Credits: VISE by letilav0 (MIT). Fonts based on Pacifico, Saira and Sofia Sans (SIL Open Font License). Pricedown (in the zip) and Rage Italic (used in the pictures of the signs) belong to their owners and are not under the mod's licence.",
+        "The cover is an edited game screenshot, the mod does not change the road signs. \"Busted\" is from the game. \"Lost 'em\" and \"Wasted\" are previews: the mod's own drawing over a game screenshot.",
+        "Source code and bug reports: https://github.com/davehornik/gtaVI-mods/tree/main/getaway-report",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252406",
+      "url": "https://libertycity.net/files/gta-6/252406-nuke-mod.html",
+      "name": "Nuke Mod",
+      "description": "Download Nuke Mod for GTA 6. Launch a nuclear missile at the city from a red button in the president&#039;s bunker, watch it happen, then walk out into what is left. Made for the Xbox version 1.0.2.1, offline. What happens: A missile from the 1960s breaks out of the ocean and fli...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nuke-mod_1798837158_289840.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nuke-mod_1798837158_564292.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nuke-mod_1798837158_133299.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nuke-mod_1798837158_23060.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nuke-mod_1798837158_434550.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nuke-mod_1798837158_597531.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nuke-mod_1798837158_107833.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nuke-mod_1798837158_828640.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nuke-mod_1798837158_337121.webp"
+      ],
+      "notes": [
+        "Launch a nuclear missile at the city from a red button in the president's bunker, watch it happen, then walk out into what is left. Made for the Xbox version 1.0.2.1, offline.",
+        "What happens:",
+        "A missile from the 1960s breaks out of the ocean and flies to the city",
+        "A cutscene set to classical music from the game's own radio, with the flash and the fireball timed to it",
+        "The city is hit: people burn to ash, cars and people are thrown through the streets, and the blast wave runs through the buildings",
+        "After the cutscene the mushroom cloud stands over the map, the sky is brown, ash falls and the streets are empty",
+        "The shock wave still has to reach you. Stay in the bunker, or be outside when it comes",
+        "The same button takes everything back",
+        "The button:",
+        "It stands on the president's desk in the bunker on Sharktooth Island (door code 010317). A glass cover keeps it shut until you have finished the bunker side quest. Then press F, or Y on a controller. If you don't want to do the quest, the READ ME tells how to open the cover with one line.",
+        "You need:",
+        "Your own copy of the game, Xbox version 1.0.2.1",
+        "A launcher that loads mods (VODKA Continued, VODKA, larp, VIctory, darner and others), with ViceHook 0.32 or newer. If Kerosene opens in your game, you already have ViceHook",
+        "FSR turned on in the graphics settings. Without it the nuke can't be seen"
+      ],
+      "installation": [
+        "Close the game and the launcher, and back up your save.",
+        "Extract the whole zip into a folder, not into the game's folder.",
+        "Run Setup.bat. It finds the game and your launcher, or asks you to drag them onto the window. This takes a few seconds.",
+        "Turn on FSR and start the game with your launcher.",
+        "To remove the mod, run Uninstall.bat.",
+        "Good to know:",
+        "No game files are in the download. The music and the alarm are taken out of your own copy the first time the game starts. The game's folder is only read, never changed",
+        "Launch it between missions, not during one",
+        "Thanks:",
+        "0x000NULL: ViceHook and vicerpf"
+      ]
+    },
+    {
+      "id": "252404",
+      "url": "https://libertycity.net/files/gta-6/252404-custom-crosshair-your-shape-colour-and.html",
+      "name": "Custom Crosshair – Your Shape, Colour and Size",
+      "description": "Download Custom Crosshair – Your Shape, Colour and Size for GTA 6. The game&#039;s crosshair hard to see, or just not yours? Pick the shape, the colour and the size, and watch it change right in the pause menu. Features: Six shapes: Cross, Cross + dot, T, Circle, Circle + dot, Dot Eight colours, Vice Pink included Si...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/custom-crosshair-your-shape-colour-and_1798837014_184458.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/custom-crosshair-your-shape-colour-and_1798837014_705322.webp"
+      ],
+      "notes": [
+        "The game's crosshair hard to see, or just not yours? Pick the shape, the colour and the size, and watch it change right in the pause menu."
+      ],
+      "features": [
+        "Six shapes: Cross, Cross + dot, T, Circle, Circle + dot, Dot",
+        "Eight colours, Vice Pink included",
+        "Size, gap, thickness, outline and opacity",
+        "Live preview in the pause menu: Esc → VISE Plugins → madPsyko's Mods",
+        "Shows exactly when the game would show its own",
+        "Turn it off and the game's crosshair is back at once"
+      ],
+      "requirements": [
+        "Game build 1.0.2.1 (in another build the plugin does nothing)",
+        "VISE 1.2 or newer, for the page in the pause menu a recent one (tested with 1.2.6)",
+        "Tested only on larp-more-better"
+      ],
+      "installation": [
+        "Close the game.",
+        "Copy the folder plugins from the zip into LarpMoreBetter/bin .",
+        "Start the game and aim. Settings: Esc → VISE Plugins → madPsyko's Mods → Crosshair, or VISE menu → Extensions & Custom Menus → Custom Crosshair.",
+        "Uninstall: delete CustomCrosshair.asi and CustomCrosshair.ini from bin/plugins, and madPsykoMods.ini if you have no other mod of mine.",
+        "Please note: The crosshair is fixed: it does not open up when you move or shoot, does not turn red on an enemy and has no hit marker.",
+        "Compatibility: Other launchers, such as Tequila and VODKA, may work too, but I can't test them. If something goes wrong, please write your launcher and its version, your VISE version, what you did, and the CustomCrosshair lines from vise.log (without your user name).",
+        "ViceHook: support is built in, but not tested in the game yet. The settings are in ViceMenu → Plugins, without the pause menu page and the update message. If you try it, please tell me how it went.",
+        "Update check: Once per start the mod asks GitHub whether a new version is out, and tells you on the in-game phone. Nothing is downloaded or sent about you, but GitHub sees your IP address, as with every web page. Turn it off in the tab Updates, or before the first start with notify=0 under [Updates] in plugins/madPsykoMods.ini.",
+        "Credits: The VISE project by letilav0 described how the game's HUD decides what to show (MIT, the licence is in the zip).",
+        "The picture is an edited game screenshot. The mod does not change the road signs in the game.",
+        "Source code and bug reports: https://github.com/davehornik/gtaVI-mods/tree/main/custom-crosshair",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252336",
+      "url": "https://libertycity.net/files/gta-6/252336-lucia-lumire-k-beauty-look-for-lucia.html",
+      "name": "Lucia Lumière - K-Beauty Look for Lucia",
+      "description": "Download Lucia Lumière - K-Beauty Look for Lucia for GTA 6. This mod changes Lucia&#039;s face, skin and body shape in one go. It took a while because I wanted installing it to be as light and simple as possible. Start the app, press one button, and that&#039;s it. The app finds the folder Darner is in by itself. A...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lucia-lumire-k-beauty-look-for-lucia_1798805412_86552.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lucia-lumire-k-beauty-look-for-lucia_1798805412_361570.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lucia-lumire-k-beauty-look-for-lucia_1798805412_158611.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lucia-lumire-k-beauty-look-for-lucia_1798805412_507397.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lucia-lumire-k-beauty-look-for-lucia_1798805412_915945.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lucia-lumire-k-beauty-look-for-lucia_1798805412_432566.webp"
+      ],
+      "notes": [
+        "This mod changes Lucia's face, skin and body shape in one go.",
+        "It took a while because I wanted installing it to be as light and simple as possible.",
+        "Start the app, press one button, and that's it. The app finds the folder Darner is in by itself.",
+        "As for the CNF build... I was waiting to make the mod work with it, but it looks like I'll have to watch how it goes for a while.",
+        "What changes:",
+        "Face shape, eyes and teeth",
+        "Skin of the face and body",
+        "Body shape (with a light breast and butt bounce; clothes are fitted to the shape too)",
+        "The face is a fictional character made with AI. It is not based on a real person.",
+        "Hair and clothes are the game's own.",
+        "The new look stays in cutscenes and after changing outfits.",
+        "Install:",
+        "Close the game and unpack the archive anywhere.",
+        "Start LuciaLumiere.exe and press [Apply].",
+        "Press [Start game], or start Darner as usual.",
+        "No new game needed. It works right away with the save you already have.",
+        "Remove:",
+        "Press [Undo] in the app to get the original Lucia back.",
+        "Game files and saves are not changed."
+      ],
+      "requirements": [
+        "Game version 1.0.2.1",
+        "Darner 12.27.01 or newer (the versions I actually played on are 12.28.01 and 12.30.01)",
+        "Not tested on any build other than Darner. (If you are used to working with AI, it can probably adapt the mod for you if you ask.)",
+        "If a blue warning window shows up the first time",
+        "Windows shows it because the app was made by one person and is not signed. Press [More info], then [Run anyway].",
+        "If you would rather not use the app, take LuciaLumiere.dll and LuciaLumiereBody.dll from the folder \"직접 넣기\" in the archive and put them in the mods folder next to darner.exe.",
+        "If your antivirus warns you, or VirusTotal detects",
+        "something",
+        "It is a false positive. What gets flagged is the act itself: an unsigned exe made by one person copying a .dll into a folder.",
+        "Real malware does infect computers this way, so it is right to be careful with files like this.",
+        "With other mods:",
+        "You can change the body shape to your taste with Modmee or Kerosene. The face and skin stay as they are.",
+        "Kerosene: change it in Player > Wardrobe > Body Shape. It starts from this mod's body, and bounce and clothes fit follow Kerosene's settings.",
+        "Modmee: the body comes out as set in Modmee. To start from this mod's body, press [Copy the Lumière figure] in the app, then paste it in Modmee.",
+        "The README in the archive has the detailed steps. Checked in game with Kerosene 0.15.6 and Modmee 0.43.8.",
+        "If another mod changes Lucia's face or skin, that mod's look is shown. To see this one, remove the other.",
+        "If it does not work:",
+        "The app tells you whether the look was applied properly the last time you played. If it was not, please post what LuciaLumiere.log and LuciaLumiereBody.log in the mods folder say in a comment. That helps me find the cause quickly.",
+        "License:",
+        "The license for the modeling in this mod belongs to VeinT. Modifying it and distributing the result without permission is not allowed.",
+        "The exceptions are the body file (LuciaLumiereBody.dll) and its source, which are under GPL-3.0, and the other works listed in the credits, which keep their own licenses."
+      ],
+      "credits": [
+        "Tool used to make the face shape: Google GNM (Apache-2.0)",
+        "Body shape: based on the code of Modmee (GPL-3.0), credit KLVS and Z-ROX. The source of this part is in the folder \"체형 소스\" in the archive.",
+        "The way the game reads a changed archive: vicerpf (MIT, Copyright (c) 2026 Ethan Aldrich)",
+        "App font: Paperlogy (OFL)",
+        "A fan work, not connected with Rockstar Games.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Under no circumstances Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "252396",
       "url": "https://libertycity.net/files/gta-6/252396-rising-ocean-tsunami-flood-mod-rising.html",
       "name": "Rising Ocean & Tsunami Flood Mod — Rising Water, Dry World, Giant Waves and Storms in an F6 Menu [VODKA, larp]",
