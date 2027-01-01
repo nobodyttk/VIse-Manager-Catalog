@@ -1,6 +1,109 @@
 {
   "rows": [
     {
+      "id": "252289",
+      "url": "https://libertycity.net/files/gta-6/252289-more-jacked-strength-levels-5-to-10-for.html",
+      "name": "More-Jacked — Strength Levels 5 to 10 for Jason and Lucia and a Boombox to Carry [VISE]",
+      "description": "Download More-Jacked — Strength Levels 5 to 10 for Jason and Lucia and a Boombox to Carry [VISE] for GTA 6. More-Jacked is a GTA 6 (GTA VI) story mode mod for PC that adds six more strength levels (5 to 10) for Jason and Lucia and lets you carry a boombox on your shoulder. It runs as a plugin and script for VISE 0.9.5 on game version 1.0.2.1. The game ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/more-jacked-strength-levels-5-to-10-for_1798761915_332467.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/more-jacked-strength-levels-5-to-10-for_1798761915_380796.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/more-jacked-strength-levels-5-to-10-for_1798761915_567849.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/more-jacked-strength-levels-5-to-10-for_1798761915_865899.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/more-jacked-strength-levels-5-to-10-for_1798761915_91110.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/more-jacked-strength-levels-5-to-10-for_1798761915_433167.webp"
+      ],
+      "notes": [
+        "More-Jacked is a GTA 6 (GTA VI) story mode mod for PC that adds six more strength levels (5 to 10) for Jason and Lucia and lets you carry a boombox on your shoulder. It runs as a plugin and script for VISE 0.9.5 on game version 1.0.2.1.",
+        "The game stops strength at level 4. With the mod, every finished gym exercise after the strength bar is full counts toward the next level, and the character's body visibly grows."
+      ],
+      "features": [
+        "Levels 5 to 10 : fill up the game's own strength first, then every finished gym exercise counts: 3 exercises each for levels 5 and 6, 4 for 7 and 8, 5 for 9 and 10. Stopping halfway doesn't count.",
+        "Separate training : Jason and Lucia train separately and each has their own build. Jason grows all over, mostly up top; Lucia gets stronger legs and curves, while her arms and back grow slowly.",
+        "Both keep their level: play as one, and the other stays jacked next to you.",
+        "In the panel you can pick any level you've earned or go back to 4, and hold Space to compare with the original body.",
+        "Free choice : press 8 in the panel to unlock every level with no training.",
+        "Boombox : two speakers, the red Boombox and the Party Tube, carried on the shoulder or under the arm. The hand really holds it: move, turn or tilt the speaker and the arm follows.",
+        "The speaker plays the game's radio: pick a station in the panel, which also shows what's on; the game's own radio button works too.",
+        "You can open a trunk or a door with the speaker on your shoulder. In cars, swimming, on ladders, with weapons, in fights and during gym exercises the speaker goes away and comes back afterwards.",
+        "Levels, speaker and settings are kept by the mod; the game's own save isn't touched."
+      ],
+      "controls": [
+        "Everything is in the panel, opened with F8.",
+        "Left / Right : change what's on the line: level, speaker, station, how to carry it.",
+        "Down / Up : next or previous line.",
+        "Hold Left / Right : move, turn or tilt the speaker.",
+        "Hold Space : compare with the body the game gave you.",
+        "8 : free choice on or off.",
+        "9 : open the panel with another key.",
+        "Backspace : close."
+      ],
+      "installation": [
+        "You need the PC build of the game, version 1.0.2.1, with VISE 0.9.5 already working (tested with LarpMoreBetter 0.8.1; other launchers with VISE 0.9.5 should work but are untested; Linux is untested). VISE is not included.",
+        "Close the game, extract the archive and run Install.cmd. It finds your launcher by itself: press Enter to say yes, or N to choose another folder. The installer works offline, needs no admin rights and changes no game file.",
+        "By hand: copy the plugins, scripts and mods folders into your launcher's folder (for LarpMoreBetter, that's bin).",
+        "Start the game, press F8 and go to the gym.",
+        "To remove it: with the game closed, delete plugins\\jacked.asi, scripts\\jacked.luau and mods\\stream\\addon\\jacked_arm.zcd, and the body goes back to how the game made it.",
+        "Troubleshooting",
+        "F8 does nothing: another mod may use it; if VISE didn't load the mod, run the installer again.",
+        "\"Plugin missing\" in the panel: close the game completely and start it again.",
+        "\"Not for this game version\": the mod was made for 1.0.2.1 and stays off on others.",
+        "At levels 9 and 10 some clothes may clip."
+      ],
+      "credits": [
+        "More-Jacked is a project by 1FalseMemory (GPL-3.0 license; the plugin source is included in the archive, in the source folder). Thanks to KLVS and Z-ROX (Modmee character editor) and SixNG, who worked out where the game keeps its body controls, and to the VISE team for the platform."
+      ]
+    },
+    {
+      "id": "252290",
+      "url": "https://libertycity.net/files/gta-6/252290-vertix-wardrobe-wardrobe-menu-to-search.html",
+      "name": "Vertix Wardrobe — Wardrobe Menu to Search, Preview and Really Unlock Any Clothing Item [ViceHook]",
+      "description": "Download Vertix Wardrobe — Wardrobe Menu to Search, Preview and Really Unlock Any Clothing Item [ViceHook] for GTA 6. Vertix Wardrobe (formerly Outfit Unlocker VI / Wardrobe Unlocker) is a wardrobe menu for GTA 6 (GTA VI) story mode: search every clothing item in the game, try it on your character and unlock it for real, so it goes into the game&#039;s own wardrobe a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vertix-wardrobe-wardrobe-menu-to-search_1798761939_870607.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vertix-wardrobe-wardrobe-menu-to-search_1798761939_767525.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vertix-wardrobe-wardrobe-menu-to-search_1798761939_973954.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vertix-wardrobe-wardrobe-menu-to-search_1798761939_181163.webp"
+      ],
+      "notes": [
+        "Vertix Wardrobe (formerly Outfit Unlocker VI / Wardrobe Unlocker) is a wardrobe menu for GTA 6 (GTA VI) story mode: search every clothing item in the game, try it on your character and unlock it for real, so it goes into the game's own wardrobe and your save exactly as if you had bought or found it. It is a ViceHook plugin for the Xbox Series build 1.0.2.1 on the VODKA and Vodka-RDNA PC runners. Story mode only: the mod switches itself off if it detects an online session."
+      ],
+      "features": [
+        "The whole wardrobe : every item you can buy, loot or get from an encounter, for Jason and for Lucia. Live search by name, item id or key (several words in any order, colour names), filters for character, category and owned/locked.",
+        "Preview : Enter puts the item on, and a fitting-room camera beside the menu shows it, close up for watches, rings, glasses and shoes. Moving off the item, Esc or closing the menu puts your own outfit back exactly. Hold Delete (X on a controller) to compare with your own outfit.",
+        "Real unlocks : the item is granted through the game's own award, then the mod reads it back from the wardrobe, backs up your saves and has the game autosave. The row shows Pending save until the save is written, then Owned. Unlocked items stay after you remove the mod.",
+        "Legit Unlock (optional): each unlock pays the item's store price from your cash.",
+        "Item panel: a picture of the item, its store price, whether you own it and how you get it in the game (store, loot, reward, story).",
+        "Looks tab: save what you're wearing as a look, then wear, replace or delete it later; looks live in the mod's own file and never touch the game's save.",
+        "Hair, tattoos and makeup the game can't unlock can be applied (Apply haircut, Apply tattoo and so on): they stay on your character but aren't added to the wardrobe.",
+        "Favourites, recently previewed items, sorting by name, price or owned/locked, owned counts per category, an item's colours on one row, and menu size, side and background opacity settings.",
+        "Every action works with keyboard and controller.",
+        "Paid content: Ultimate Edition items appear only if the game's own entitlement check says you own the edition; the mod never bypasses it. Pre-order items you don't own are hidden. Previews and unlocks are blocked during missions, cutscenes, loading screens and character switches.",
+        "Item pictures are downloaded from cdn.gtafits.com the first time an item is shown (about 5 KB each) and kept in mods\\VertixWardrobe\\pictures. Set download=0 under [pictures] in VertixWardrobe.ini to turn this off."
+      ],
+      "controls": [
+        "F11 or hold RB + D-pad up : open/close the menu (the key can be changed in Settings).",
+        "Up/Down: move; Left/Right or Tab: filters and tabs; Left/Right on an item: pick its colour.",
+        "Enter / A: preview, then the unlock options; Esc / B: back.",
+        "Ctrl+D / Y: favourite; type letters on the Browse tab to search.",
+        "Shift+Left/Right or right stick: turn the camera; mouse wheel: zoom."
+      ],
+      "installation": [
+        "Close the game.",
+        "Install ViceHook 0.29.2 or newer into your runner's mods folder (beside vodka.exe) with its install.bat. The ViceHook.dll stand-in that ships with VISE won't work: you need the real ViceHook.",
+        "Copy VertixWardrobe.asi, VertixWardrobe.manifest.ini and the VertixWardrobe folder from the archive into the runner's mods folder.",
+        "Start the game and load a story save. After a few seconds a Ready card appears.",
+        "To uninstall, delete mods\\VertixWardrobe.asi and mods\\VertixWardrobe.manifest.ini (keep mods\\VertixWardrobe if you want the backups). Unlocked items stay in your save.",
+        "Limitations",
+        "Build 1.0.2.1 only; on other builds the menu opens but unlocking is off.",
+        "Outfit sets (Outfits & Uniforms) can't be previewed, but can be unlocked. Gloves are experimental.",
+        "ViceHook's camera functions are only partly verified on this build: if the fitting-room camera doesn't work, the game's camera is used."
+      ],
+      "credits": [
+        "Vertix Wardrobe is a project by KennelyRay . It uses ViceHook (MIT), item names and categories from Kerosene (MIT, ACDevkit), store prices and shop lists from LeonidaPedia, and item pictures from gtafits.com."
+      ]
+    },
+    {
       "id": "252275",
       "url": "https://libertycity.net/files/gta-6/252275-villain-fpv-first-person-a-speedometer.html",
       "name": "Villain-FPV — First Person, a Speedometer With a Live Settings Overlay, Gated Manual Shifting and a Driving Camera [Windows, Linux]",
