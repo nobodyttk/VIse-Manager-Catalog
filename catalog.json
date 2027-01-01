@@ -1,6 +1,57 @@
 {
   "rows": [
     {
+      "id": "252308",
+      "url": "https://libertycity.net/files/gta-6/252308-nocat-menu-story-mode-menu-skybase.html",
+      "name": "nocat.menu — Story Mode Menu: Skybase, Zombie City Survival, UFO, Portal Gun and Mod Shop Anywhere [ViceHook]",
+      "description": "Download nocat.menu — Story Mode Menu: Skybase, Zombie City Survival, UFO, Portal Gun and Mod Shop Anywhere [ViceHook] for GTA 6. nocat.menu is a free, open-source story mode menu for GTA 6 (GTA VI), built for the controller (Xbox, PlayStation and Switch pads) with full keyboard support. It runs as a ViceHook plugin on the Xbox Series build 1.0.2.1 under PC runners and stan...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nocat-menu-story-mode-menu-skybase_1798783586_487407.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nocat-menu-story-mode-menu-skybase_1798783586_974795.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nocat-menu-story-mode-menu-skybase_1798783586_257773.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nocat-menu-story-mode-menu-skybase_1798783586_50497.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nocat-menu-story-mode-menu-skybase_1798783586_88161.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/nocat-menu-story-mode-menu-skybase_1798783586_812142.webp"
+      ],
+      "notes": [
+        "nocat.menu is a free, open-source story mode menu for GTA 6 (GTA VI), built for the controller (Xbox, PlayStation and Switch pads) with full keyboard support. It runs as a ViceHook plugin on the Xbox Series build 1.0.2.1 under PC runners and stands on the Kerosene code base, with features from more than a hundred other open mods gathered in one place.",
+        "What's new in 0.6",
+        "A new Skybase: a two-storey base high over Vice Beach with a gun shop, a clothes shop, a barber and a tattooist that have real clerks and open the game's own store screens, all free.",
+        "Seven custom cars to drive off the ramp with a booster at the end, and seven portals to Port Gellhorn, Mount Kalaga, Vice Beach, Key Lento, Downtown, Ambrosia and Grassrivers.",
+        "A lounge upstairs with a bartender and guests, a pool table, a jukebox that plays the radio stations and a TV with games; a gun locker, an ammo crate, parachutes and a helicopter on the roof.",
+        "The base stays in the sky when you jump, drive or fly off, and makes room by itself near missions, shops and scenes. The game saves nothing while you are up there.",
+        "Best runs and scores are kept again in Zombie City Survival, Speed Bomb, Get Hit by Cars, Whole City Hates You and Fist Fights.",
+        "Highlights",
+        "Portal Gun: the game's own secret portal, one blue and one purple, on floors, walls and ceilings, keeping your speed.",
+        "Fly a UFO: the alien ship from the game's own mission or a metal saucer, with a beam that lifts cars and people.",
+        "Zombie World, Zombie City (the city from the game's zombie arcade game) and Zombie City Survival with points and street shops for guns, armour and ammo.",
+        "Mod Shop anywhere that shows each part on your car as you scroll, My Garage with saved cars in 3D, stance, air suspension, engine swaps, nitrous, manual gearbox and launch control.",
+        "Unlock Everything: all 513 trading cards, treasures, guns, clothes, skills and the map, at once or one by one.",
+        "Easter Eggs: teleports to over 150 secrets with a hint and the chapter you need; the hidden 2002 Malibu Club without the puzzle.",
+        "Replay and Ghost, radio on foot through earbuds, neon underglow, drone, jetpack, tornado, flamethrower, lightning and gravity guns.",
+        "Pages of the menu",
+        "Player: god mode, never wanted, run speed, super jump, noclip, first person, cash, invisibility, super strength and 1,424 animations.",
+        "Wardrobe and models: 6,311 pieces for Jason and Lucia, 10,001 NPC pieces, makeup, hair, tattoos and 2,540 people and animals to play as.",
+        "Weapons: 130 weapons and 130 variants with every part, finish and camo, loadouts, unlimited ammo, no recoil and explosive rounds; aim assist and ESP options for the story.",
+        "Spawner: 327 vehicles, trains, people, bodyguard squads and 1,627 items; Teleport to 1,414 named places and 1,800 collectables.",
+        "World, Fun, Quality of Life, Visuals and camera, and a Builder with 4,800 objects; the menu itself has four colours, search, favourites, presets and eleven languages."
+      ],
+      "controls": [
+        "Open or close: F4 or P on the keyboard; hold RB (R1) and press D-pad up on a controller.",
+        "Arrows or D-pad to move and change values, Enter or A (Cross) to select, Backspace or B (Circle) to go back, / to search everything."
+      ],
+      "installation": [
+        "Install ViceHook (tested with 0.32.0).",
+        "Copy the mods folder from the archive over the one that holds ViceHook.dll.",
+        "If Kerosene.asi is there, take it out: do not run both.",
+        "Back up your saves and start the game.",
+        "When updating from 0.3, copy the whole mods folder again, not only nocat.asi. To remove the menu, delete nocat.asi and the nocat folder. Tested with Larp More Better 0.8.1; VODKA and Tequila were tested with an earlier version; other runners can be used but were not tried by the author. Story mode only. Rows marked EXP are experiments and may do nothing."
+      ],
+      "credits": [
+        "nocat.menu is a project by VisaHolder . The menu stands mostly on Kerosene by ACDevkit and contributors (MIT) and uses ViceHook by Ethan Aldrich (MIT); it also credits VISE by letilav0, Riptide by Dev-gu, gta6-fov-wheel by ChuangHoward902, Octane by Nihtmaere, gta6-vise-mods by LoronsoDev, CompletionistVI by bigFloofster, Buzzacaro Menu by Buzzacar0 and the authors of over 100 other open mods, with their licences in the licenses folder. The author's own files may be used, changed and shared with visible credit and a link to the project."
+      ]
+    },
+    {
       "id": "252225",
       "url": "https://libertycity.net/files/gta-6/252225-malunggay-pandesal-cart-add-on.html",
       "name": "Malunggay Pandesal Cart [Add-On]",
