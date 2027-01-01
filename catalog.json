@@ -1,6 +1,110 @@
 {
   "rows": [
     {
+      "id": "252295",
+      "url": "https://libertycity.net/files/gta-6/252295-native-night-vision-the-games-own-night.html",
+      "name": "Native Night Vision — The Game's Own Night Vision Filter with 9 Styles, Picture Controls and a Goggles Only Mode [Kerosene]",
+      "description": "Download Native Night Vision — The Game's Own Night Vision Filter with 9 Styles, Picture Controls and a Goggles Only Mode [Kerosene] for GTA 6. Native Night Vision is night vision for GTA 6 (GTA VI) story mode, made as a Kerosene addon. It uses the game&#039;s own night vision filter (EquipmentNightVision) rather than an overlay drawn on top, and lets you adjust how it looks, how it sounds an...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-night-vision-the-games-own-night_1798769246_837636.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-night-vision-the-games-own-night_1798769246_78123.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-night-vision-the-games-own-night_1798769246_59761.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-night-vision-the-games-own-night_1798769246_189655.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-night-vision-the-games-own-night_1798769246_197675.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-night-vision-the-games-own-night_1798769246_131329.webp"
+      ],
+      "notes": [
+        "Native Night Vision is night vision for GTA 6 (GTA VI) story mode, made as a Kerosene addon. It uses the game's own night vision filter (EquipmentNightVision) rather than an overlay drawn on top, and lets you adjust how it looks, how it sounds and how you turn it on."
+      ],
+      "features": [
+        "The game's own filter , not an overlay drawn on top.",
+        "9 colour styles: the original and 8 alternatives (the screenshots show green, olive, amber and other variants).",
+        "Picture controls: strength, exposure, bloom, noise and noise size.",
+        "Goggles Only mode: night vision only works while your character wears night vision goggles and turns off when they come off. It recognises Tactical Goggles 2 (men's and women's) and the goggles from the \"Bird in the Hand\" look.",
+        "On and off sounds with their own volume. You can replace them with yours: on.wav and off.wav in the NativeNightVision folder, or on.mp3 and off.mp3 instead.",
+        "Keyboard and controller: hold a key or d-pad left, with an adjustable hold time.",
+        "Your settings are saved between sessions."
+      ],
+      "configuration": [
+        "Style — Original or Style 1–8.",
+        "Strength — 20–150% (100% is the game's).",
+        "Exposure — −2.0 to +2.0.",
+        "Bloom and Noise — 0–300%, Noise Size — 25–300%.",
+        "Goggles Only — on/off.",
+        "Sound Volume — 0–100%, Hold Time — 0–1500 ms (0 is instant).",
+        "D-pad Left (Controller) — on/off."
+      ],
+      "controls": [
+        "Hold Ctrl+N — turn night vision on or off; you can change the key in Kerosene.",
+        "Hold d-pad left — the same on a controller, on foot only (in vehicles it is the radio). It is ignored while Kerosene's menu is open or another button is held."
+      ],
+      "requirements": [
+        "GTA VI running under VODKA.",
+        "Kerosene 0.13.5 or later, with the ViceHook it comes with.",
+        "The author tested it on the Xbox Series build 1.0.2.1 with VODKA 0.9.0, Kerosene 0.14.5-alpha and ViceHook 0.29.2; other versions and loaders are untested."
+      ],
+      "installation": [
+        "Extract the archive into VODKA's mods folder, next to Kerosene.asi: you should get NativeNightVision.asi and a NativeNightVision folder with on.wav and off.wav.",
+        "Start the game, or press Insert if it is already running.",
+        "Open Kerosene and go to Addons > Native Night Vision.",
+        "To uninstall it, delete NativeNightVision.asi and the NativeNightVision folder.",
+        "Technical details: one 64-bit .asi written in C++17, with no extra DLLs. The filter is applied through ViceHook's time-cycle functions and adjusted through the game's postfx_* variables. If a ViceHook function it needs is missing, the addon's page says so. It does not modify game files or connect to the internet."
+      ],
+      "credits": [
+        "Native Night Vision is a project by thisfkngletters (MIT license). The Kerosene addon header is by ACDevkit and the Kerosene contributors (MIT)."
+      ]
+    },
+    {
+      "id": "252296",
+      "url": "https://libertycity.net/files/gta-6/252296-private-domicile-rent-an-rv-and-live-in.html",
+      "name": "Private Domicile — Rent an RV and Live in It: Sleep, Coffee, a Table and Driving from the Back [VISE]",
+      "description": "Download Private Domicile — Rent an RV and Live in It: Sleep, Coffee, a Table and Driving from the Back [VISE] for GTA 6. Private Domicile is a story-mode mod for GTA 6 (GTA VI) on PC that lets you rent an &#039;83 Willard Moocher RV for $1,400 and live in it: sleep, sit at the table, pour a coffee, wash up and grab an apple. It all runs on the game&#039;s own prompts, animat...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/private-domicile-rent-an-rv-and-live-in_1798769308_353044.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/private-domicile-rent-an-rv-and-live-in_1798769308_38994.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/private-domicile-rent-an-rv-and-live-in_1798769308_54101.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/private-domicile-rent-an-rv-and-live-in_1798769308_678915.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/private-domicile-rent-an-rv-and-live-in_1798769308_809108.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/private-domicile-rent-an-rv-and-live-in_1798769308_684978.webp"
+      ],
+      "notes": [
+        "Private Domicile is a story-mode mod for GTA 6 (GTA VI) on PC that lets you rent an '83 Willard Moocher RV for $1,400 and live in it: sleep, sit at the table, pour a coffee, wash up and grab an apple. It all runs on the game's own prompts, animations and phone, with no custom menus. The mod is written in Luau for VISE and was tested with VISE 0.9.7 on GTA VI 1.0.2.1."
+      ],
+      "features": [
+        "Rent by phone: the Paradise RVs app rents the RV for $1,400 from BuckMe and drops it off on the nearest road. While renting you can have it brought to you for $60, return it, or pick first or third person for the inside.",
+        "Texts: Paradise RV Park texts you when the RV arrives, before it is picked up and when the rental is over. Texts wait until you put the phone away.",
+        "Go inside: at the side door. If Jason and Lucia are both close by, they both come in. The RV has to stand about level; on a slope you are asked to find a flatter spot. Weapons are put away as you go in, and you can take them out again.",
+        "Coffee, apples and the sink: these are the game's own interactions with its own animations and effects; the icons on the prompt show what each one restores.",
+        "Table: take either bench, the other character may join you. The phone works as usual.",
+        "Sleep: both undress and lie down; the alarm changes the wake-up time. You wake up with full stamina and a longer stamina bar, and with the plugin installed you are no longer \"Tired\".",
+        "Drive off: walk to the front to take the wheel; to go to the back again, stop and hold the exit button.",
+        "Don't break in: a returned RV is locked. Slim jim the door or smash a window and you get 2 stars at once, the rental firm calls the police, and they look for the RV too.",
+        "The rental ends when the RV is wrecked, left alone for 12 game hours, or more than 2 km away. The 12 hours only count while you are away from it, so your time never runs out inside."
+      ],
+      "controls": [
+        "Side door, outside/inside — tap F (Y on a controller): go inside/outside.",
+        "Bed and table benches — tap F: lie down, sit down.",
+        "Coffee maker, apples, sink — hold F.",
+        "Front of the RV — tap F: drive.",
+        "Driver's seat, stopped — hold F: go to the back (a tap gets out as usual).",
+        "Controller prompts switch by themselves."
+      ],
+      "installation": [
+        "Install VISE .",
+        "Close the game.",
+        "Unzip the archive into your game folder, so that scripts and plugins merge with yours.",
+        "Start the game, load your save and open Paradise RVs on the phone.",
+        "Files: scripts\\private_domicile.luau is the mod; scripts\\private_domicile\\ holds the pictures and font for the phone app; plugins\\private_domicile_rest.asi is an optional plugin that clears \"Tired\" after a night. To remove the mod, close the game and delete those three.",
+        "Known limits",
+        "Texts are pop-ups only and are not kept in the Messages app.",
+        "The police always know your face and clothes as well as the RV.",
+        "This is the first version, 0.1."
+      ],
+      "credits": [
+        "Private Domicile is a project by nnhhpp (MIT license). How the app gets onto the phone comes from OberDriver by armaku (MIT); the app's font is Inter (SIL Open Font License)."
+      ]
+    },
+    {
       "id": "252289",
       "url": "https://libertycity.net/files/gta-6/252289-more-jacked-strength-levels-5-to-10-for.html",
       "name": "More-Jacked — Strength Levels 5 to 10 for Jason and Lucia and a Boombox to Carry [VISE]",
