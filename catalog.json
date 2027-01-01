@@ -1,6 +1,104 @@
 {
   "rows": [
     {
+      "id": "252380",
+      "url": "https://libertycity.net/files/gta-6/252380-lucia-shape-body-shape-sliders-for.html",
+      "name": "Lucia Shape — Body Shape Sliders for Lucia and Play as Mandy or Vicki [VISE]",
+      "description": "Download Lucia Shape — Body Shape Sliders for Lucia and Play as Mandy or Vicki [VISE] for GTA 6. Lucia Shape is a GTA 6 (GTA VI) mod that lets you adjust Lucia&#039;s body shape in game and switch to Mandy&#039;s or Vicki&#039;s look, with separate presets and settings for each look. It runs as a VISE 0.4.0 plugin in single player on the Xbox Series 1.0.2....",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/57631f92bb429a9f311ca79ed6a9eee3.webp"
+      ],
+      "notes": [
+        "Lucia Shape is a GTA 6 (GTA VI) mod that lets you adjust Lucia's body shape in game and switch to Mandy's or Vicki's look, with separate presets and settings for each look. It runs as a VISE 0.4.0 plugin in single player on the Xbox Series 1.0.2.1 PC build (Windows x64 runner or Proton)."
+      ],
+      "features": [
+        "Play as : cycle between Lucia, Vicki and Mandy. She keeps her inventory and wardrobe, and each look has its own sliders.",
+        "Lower body : preset and overall size, plus separate butt, hips, thighs, calves and belly controls.",
+        "Upper body : bust preset and bust size, plus separate breasts, cleavage, waist and torso controls.",
+        "Ready-made body presets: base, natural, curvy, big, max and several strip-club dancer variants; bust presets including ones for Vicki and Mandy.",
+        "The mod only drives the game's own body-shape controls; anything not set by a preset or slider keeps the game's value.",
+        "Presets can be edited in presets.ini, and your chosen settings are kept in lucia-shape-state.ini.",
+        "Optional slider menu: replaces the standard VISE 0.4.0 menu so values change with Left and Right."
+      ],
+      "controls": [
+        "F4 — VISE Menu, then Extensions & Custom Menus → Lucia Shape.",
+        "+ and − — adjust a preset or slider.",
+        "Enter on Play as — switch looks.",
+        "With the optional slider menu — Left/Right ."
+      ],
+      "installation": [
+        "Set up VISE 0.4.0 (skip this if F4 already opens VISE Menu).",
+        "Close the game and unzip the Lucia Shape Windows x64 archive.",
+        "From its plugins folder, copy lucia-shape.asi and the entire lucia-shape folder into the VISE plugins folder that already contains vise-menu.asi.",
+        "Start the game as Lucia, press F4 and choose Extensions & Custom Menus → Lucia Shape.",
+        "Slider menu (second archive, optional): install Lucia Shape first and close the game, move your original vise-menu.asi somewhere safe outside plugins and copy the vise-menu.asi from the archive into plugins. Put the original back to undo. Skip this if you use another custom VISE menu. On Proton, if F4 does nothing, check that VISE's xinput1_4.dll is next to the runner and set WINEDLLOVERRIDES=\"xinput1_4=n,b\".",
+        "Uninstall: switch back to Lucia, turn off Apply shape, close the game and delete lucia-shape.asi. Before updating, back up any edits to presets.ini; you can keep lucia-shape-state.ini with your settings."
+      ],
+      "credits": [
+        "Lucia Shape is a project by Baysul . The slider menu is based on VISE 0.4.0 by letilav0 (MIT licence) with the extension slider patch, and uses Kerosene catalog data (ACDevkit and contributors, MIT) and Dear ImGui (Omar Cornut, MIT)."
+      ]
+    },
+    {
+      "id": "252370",
+      "url": "https://libertycity.net/files/gta-6/252370-iphone-duo-for-gta-6-1-0-beta.html",
+      "name": "iPhone Duo for GTA 6: 1.0 beta",
+      "description": "Download iPhone Duo for GTA 6: 1.0 beta for GTA 6. This is the first beta. The phone in your character&#039;s hand becomes an iPhone that opens like a book, with two pages inside. You can play with it, but you may find bugs. Tell me in the comments what is wrong and what you want to have. That decides...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_665905.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_527290.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_807300.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_458009.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_542635.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_386565.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_213556.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_637785.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_438166.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_804226.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_890532.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_242896.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_647092.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_213093.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_197118.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_687335.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_632595.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/iphone-duo-for-gta-6-1-0-beta_1798821571_546991.webp"
+      ],
+      "notes": [
+        "This is the first beta. The phone in your character's hand becomes an iPhone that opens like a book, with two pages inside. You can play with it, but you may find bugs. Tell me in the comments what is wrong and what you want to have. That decides what I fix first.",
+        "Hold Triangle. It opens.",
+        "It opens in your hand. Hold Triangle (Y on Xbox) for a moment and the Duo opens. Hold it again and it closes. A short press still does what the game does with it.",
+        "Two pages. Each one opens its own app, and they stay open: music on the left, messages on the right. L2 is the left page, R2 the right one.",
+        "YouTube over both pages. Press L2 or R2 twice on the side of the video.",
+        "11 colours: Star White, Night Sky, Burgundy, Black, Silver, Gold, Orange, Blue, Green, Purple and Pink. Choose one in the installer, and change it on the phone: Controls, Phone colour.",
+        "Everything of Marni OS",
+        "Lock screen and home screen with widgets, and your own pictures as wallpaper, also shuffled.",
+        "YouTube, YouTube Music and the radio of the game. The music goes on when you put the phone away.",
+        "Messages and calls: people text you and call you, and you choose what you say.",
+        "AirPods and AirPods Max you can wear, in ten colours. In a call your character holds the phone in his hand then, not at his ear.",
+        "Health, Notes, Calculator, Find My, Snake and 2048.",
+        "The game's own apps and the apps of your other mods open from it.",
+        "9 languages: English, Chinese (Simplified and Traditional), Spanish, French, Portuguese, German, Italian and Russian.",
+        "Known in this beta",
+        "The game's own apps (camera, WhatUp, Contacts and more) and the apps of other mods open on the small screen outside. The Duo closes for them and opens again after.",
+        "In a car, move to the other page with the D-pad. L2 and R2 are for driving there.",
+        "Signing in to YouTube Premium does not work yet.",
+        "You need",
+        "GTA 6 build 1.0.2.1.",
+        "VODKA or Tequila, with VISE 0.9.9 or newer. Tequila: open the launcher, go to Mods, Installed, and turn on VISE.",
+        "For YouTube: Microsoft Edge WebView2. Windows 11 has it already.",
+        "Install",
+        "Close the game fully.",
+        "Extract the whole ZIP to a folder.",
+        "Double-click Install.bat, pick where you play, then pick a colour.",
+        "Start the game, take out the phone and hold Triangle.",
+        "You have my iPhone 18? One phone at a time. The installer switches the iPhone 18 off, and your pictures, AirPods and settings stay. To go back: run Uninstall.bat of the Duo first, then Install.bat of the iPhone 18.",
+        "By hand: copy the folders mods, plugins and scripts into the folder of your launcher and let Windows merge them. README.txt explains every folder.",
+        "Remove it: close the game and run Uninstall.bat. The old phone comes back.",
+        "by Marni. Please don't upload it again or sell it. Fan-made mod, not made or approved by Apple or Rockstar Games. Headphone base models: \"Airpods MAX\" by Empty and \"Air Pods\" by alexking.can (sketchfab.com), CC BY 4.0, changed by Marni.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "252357",
       "url": "https://libertycity.net/files/gta-6/252357-save-game-cartel-bank-heist-with-raul.html",
       "name": "Save Game — Cartel Bank Heist with Raul, $100,000 and 4 Upgraded Cars",
