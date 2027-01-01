@@ -1,6 +1,84 @@
 {
   "rows": [
     {
+      "id": "252396",
+      "url": "https://libertycity.net/files/gta-6/252396-rising-ocean-tsunami-flood-mod-rising.html",
+      "name": "Rising Ocean & Tsunami Flood Mod — Rising Water, Dry World, Giant Waves and Storms in an F6 Menu [VODKA, larp]",
+      "description": "Download Rising Ocean & Tsunami Flood Mod — Rising Water, Dry World, Giant Waves and Storms in an F6 Menu [VODKA, larp] for GTA 6. Rising Ocean &amp; Tsunami Flood Mod is a mod for the GTA 6 (GTA VI) PC build 1.0.2.1 on VODKA or larp that lets you flood Leonida: the ocean rises, falls or drains away completely, with adjustable waves, tsunamis and storm weather, all controlled fr...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/rising-ocean-tsunami-flood-mod-rising_1798834086_472040.webp"
+      ],
+      "notes": [
+        "Rising Ocean & Tsunami Flood Mod is a mod for the GTA 6 (GTA VI) PC build 1.0.2.1 on VODKA or larp that lets you flood Leonida: the ocean rises, falls or drains away completely, with adjustable waves, tsunamis and storm weather, all controlled from an in-game F6 menu."
+      ],
+      "features": [
+        "Water motion: Rising, Stopped or Lowering, plus a random rise/lower mode (every 5–45 seconds).",
+        "Live water height, rise/lower speed in metres per second, target and start height.",
+        "Water coverage mode: Full World, Normal or No Water (dry world).",
+        "Uncapped 3D wave strength, wave width (negative values make ultra-dense waves) and uncapped wave speed; wave direction, choppiness and foam.",
+        "Uniform waves: inland ponds and lakes get the same full 3D ocean waves.",
+        "Tsunami cycle with adjustable peak height and intensity.",
+        "Real weather storm override and a water vehicle spawner.",
+        "Underwater post-processing editor: clarity, haze, tint, reflections and foam.",
+        "A master \"Mod Enabled\" switch — when it is off, the mod restores the game's own water and costs no FPS.",
+        "Multiplayer water and wave sync: in the automatic mode the mod hooks into the ViceLink (v0.17.1+) and GotTwoApplesMP co-op mods, so everyone in the session sees the same flood; a manual host/client UDP mode for LAN is also in the menu."
+      ],
+      "controls": [
+        "F6 (controller: L1 + D-Pad Down ) — open/close the menu.",
+        "Arrows / D-Pad — navigate and adjust, hold Shift or R1 for a 10x step; Enter on a numeric slider lets you type an exact value.",
+        "Enter / Space / Cross — toggle or spawn.",
+        "F5 — quick stop / go while the menu is closed, F8 — turn the flood mod on or off instantly."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the mods folder from the archive into your game / launcher folder — the one that contains vodka.exe or larp.exe (or your mods folder).",
+        "Launch the game and press F6. The settings are stored in mods\\rising-ocean.ini."
+      ],
+      "credits": [
+        "Rising Ocean & Tsunami Flood Mod is a project by FabulousHotdog ."
+      ]
+    },
+    {
+      "id": "252395",
+      "url": "https://libertycity.net/files/gta-6/252395-vi-ultrawide-ultrawide-and-any.html",
+      "name": "VI-Ultrawide — Ultrawide and Any Resolution with a Properly Scaled HUD, 16:9 UI Option and FOV Scaling [VIctory, larp, Mandy, Darner, Tequila]",
+      "description": "Download VI-Ultrawide — Ultrawide and Any Resolution with a Properly Scaled HUD, 16:9 UI Option and FOV Scaling [VIctory, larp, Mandy, Darner, Tequila] for GTA 6. VI-Ultrawide is a drop-in dxgi.dll that brings ultrawide and any-resolution support to the GTA 6 (GTA VI) PC build 1.0.2.1 with a properly scaled HUD. It works with the PC ports VIctory, CNF / larp, PengVIn and Mandy / Leonida and their forks, an...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vi-ultrawide-ultrawide-and-any_1798834059_66046.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vi-ultrawide-ultrawide-and-any_1798834059_374821.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vi-ultrawide-ultrawide-and-any_1798834059_543366.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vi-ultrawide-ultrawide-and-any_1798834059_961846.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vi-ultrawide-ultrawide-and-any_1798834059_492240.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vi-ultrawide-ultrawide-and-any_1798834059_568513.webp"
+      ],
+      "notes": [
+        "VI-Ultrawide is a drop-in dxgi.dll that brings ultrawide and any-resolution support to the GTA 6 (GTA VI) PC build 1.0.2.1 with a properly scaled HUD. It works with the PC ports VIctory, CNF / larp, PengVIn and Mandy / Leonida and their forks, and also loads as a mod in Darner, Tequila and LMB (LarpMoreBetter) 0.9+. It changes nothing in the ports themselves."
+      ],
+      "features": [
+        "Automatic resolution: runs at your monitor's resolution out of the box (auto_res).",
+        "Any resolution and aspect ratio from 640x360 up to 7680x4320: 16:9, 21:9, 32:9, 16:10, 4:3 and more (res_x, res_y).",
+        "FOV scaling: 3D and cutscenes use the real aspect ratio, so nothing is stretched; fov_scale widens or narrows the view.",
+        "Proper UI adjustment: the HUD, minimap, D-pad markers and menus keep their 4K proportions and sit in the right place at any resolution; hud_scale makes them smaller or larger.",
+        "ui_16x9 keeps the HUD and menus in the middle 16:9 while the world fills the screen; map_ultrawide lets the pause-menu map alone use the whole width.",
+        "safezone_min_x / safezone_min_y lower the in-game Safe Zone floor (0.93), so the HUD can be pulled toward the centre on super-ultrawide screens.",
+        "Binoculars and scopes without rainbow streaks at the sides, optional cutscenes without black bars, fit or fill for loading-screen art.",
+        "Native rendering: optionally turn off the game's upscaler or all game and port upscaling (disable_upscaling).",
+        "Borderless fullscreen, fitted with black bars or stretched (borderless_fullscreen, scale_to_fit, stretch_to_fit)."
+      ],
+      "installation": [
+        "VIctory, PengVIn, CNF / larp, Mandy: copy dxgi.dll right next to the port's executable you launch (victory.exe, larp.exe or leonida.exe), not into the GTA VI game folder. It must stay named dxgi.dll. uw-options.ini is created next to it on the first start. On larp / LarpCity 1.2.4+ leave resolution = default in the port's settings.ini, otherwise larp does the ultrawide output itself and the mod steps aside.",
+        "Darner, Tequila, LMB 0.9+: these ports make the picture ultrawide themselves, so the mod only adds ui_16x9 and map_ultrawide. Rename dxgi.dll to VI-Ultrawide.dll and put it into the port's mods folder (Tequila: \\mods\\, Darner: \\native\\mods\\ or %LOCALAPPDATA%\\darner\\mods\\), then pick an ultrawide resolution in the port's launcher.",
+        "It can also be loaded through the author's VI-DLL-Loader as DLL_Loader\\dlls\\VI-Ultrawide.dll.",
+        "Linux / Proton users need the DLL overrides listed by the author for each port (dxgi=n,b).",
+        "To uninstall, delete dxgi.dll and uw-options.ini.",
+        "Version 0.1.11 adds safezone_min_x / safezone_min_y and fixes the pause-map cursor ring drifting at non-16:9 resolutions exactly 2160 pixels tall (5120x2160, 5160x2160).",
+        "Known issues: on screens wider than 16:9 some title cards (chapter titles, \"Just Like Paradise\") and the intro cutscene are stretched, the intro can jitter on some forks, and 7680x4320 native rendering can run out of video memory. Mostly tested on Linux; Windows results are welcome."
+      ],
+      "credits": [
+        "VI-Ultrawide is a project by outcome (MIT licence), with the safe-zone option contributed by Defenex."
+      ]
+    },
+    {
       "id": "252380",
       "url": "https://libertycity.net/files/gta-6/252380-lucia-shape-body-shape-sliders-for.html",
       "name": "Lucia Shape — Body Shape Sliders for Lucia and Play as Mandy or Vicki [VISE]",
