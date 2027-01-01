@@ -1,6 +1,862 @@
 {
   "rows": [
     {
+      "id": "252318",
+      "url": "https://libertycity.net/files/gta-6/252318-immersive-timeskip-wait-on-a-bench-and.html",
+      "name": "Immersive Timeskip — Wait on a Bench and Skip to Any of the Next 12 Hours with a Sky Camera Trip [VISE]",
+      "description": "Download Immersive Timeskip — Wait on a Bench and Skip to Any of the Next 12 Hours with a Sky Camera Trip [VISE] for GTA 6. Immersive Timeskip is a Luau script for VISE in GTA 6 (GTA VI) story mode: wait on a bench and watch the city change around you. Pick an hour, take a short trip above the streets, and return to the same seat. No trip to a safehouse or sleeping an...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/immersive-timeskip-wait-on-a-bench-and_1798798365_485751.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/immersive-timeskip-wait-on-a-bench-and_1798798365_950641.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/immersive-timeskip-wait-on-a-bench-and_1798798365_192600.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/immersive-timeskip-wait-on-a-bench-and_1798798365_712404.webp"
+      ],
+      "notes": [
+        "Immersive Timeskip is a Luau script for VISE in GTA 6 (GTA VI) story mode: wait on a bench and watch the city change around you. Pick an hour, take a short trip above the streets, and return to the same seat. No trip to a safehouse or sleeping animation is needed.",
+        "How to wait",
+        "Sit on an interactive bench in free roam and give your character a moment to settle. Regular chairs and other seats are excluded.",
+        "Choose WAIT using the on-screen prompt (on DualSense you can tap Square).",
+        "Check the current time at the upper right of the minimap and select one of the next 12 whole hours. At 10:30 PM the first choice is 11:00 PM today, followed by midnight tomorrow; the last choice is 10:00 AM tomorrow.",
+        "Confirm to wait, or use Back to leave the clock unchanged. The picker closes after 90 seconds; if your selected hour has already passed, open WAIT again to refresh the options."
+      ],
+      "features": [
+        "A camera transition climbs from your position above the streets; once the camera is high enough the game clock moves to the chosen hour. The sky view lasts about 1.5 seconds, then the camera retraces its climb and restores your view.",
+        "The menu follows the game's 12/24-hour preference. WAIT, TODAY and TOMORROW are translated into English, French, Italian, German, Spanish, Portuguese, Polish, Russian, Japanese, Korean and both Chinese scripts.",
+        "Missions, wanted levels, combat, phone use and incoming calls block WAIT. Leaving the bench closes the picker; if something blocking happens on the way up, the skip is cancelled and the camera returns.",
+        "Waiting only advances the clock: the script never gives health, forces a save or teleports the character. Hunger follows the game's own rules. Protection against cardio or muscle loss is unverified; the script leaves fitness stats alone."
+      ],
+      "controls": [
+        "T at the WAIT prompt — open the hour list with keyboard and mouse",
+        "Up / Down — highlight an hour",
+        "Enter or left click — confirm the highlighted time",
+        "Backspace , Esc or right click — cancel",
+        "Ctrl + L during the transition — emergency stop if the camera gets stuck (it cannot undo a clock change that already happened)",
+        "The controller prompt works for gamepad navigation."
+      ],
+      "installation": [
+        "Install VISE with its standard script libraries (version 1.2.5 was used for development). Enable the VISE HUD for the minimap clock.",
+        "Close the game and extract the archive into the folder containing your VISE installation. On Tequila, merge the included scripts folder into Tequila's scripts folder.",
+        "Check that you have scripts/ImmersiveTimeskip.luau alongside scripts/lib/. Remove any old BenchTime.luau or BenchProbeTest.luau first, or you can get duplicate prompts.",
+        "To uninstall, close the game and remove only scripts/ImmersiveTimeskip.luau, leaving the shared libraries in place. If WAIT never appears, try another interactive bench outside a mission and check that game_ui and list_menu_helpers are in scripts/lib."
+      ],
+      "credits": [
+        "Immersive Timeskip is a project by legal7k , built with VISE by letilav0. The clock uses the game's own font when available."
+      ]
+    },
+    {
+      "id": "252316",
+      "url": "https://libertycity.net/files/gta-6/252316-rain-lens-raindrops-on-the-camera.html",
+      "name": "Rain Lens — Raindrops on the Camera, Really Wet Roads and Puddles, 4 Presets and 40+ Settings [ViceHook]",
+      "description": "Download Rain Lens — Raindrops on the Camera, Really Wet Roads and Puddles, 4 Presets and 40+ Settings [ViceHook] for GTA 6. Rain Lens adds raindrops on the camera and really wet roads to GTA 6 (GTA VI) on the PC build (offline ports). It is a plugin for ViceHook ; ReShade is optional. Features Drops on the lens (Classic): glass beads that bend the picture behind them,...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/rain-lens-raindrops-on-the-camera_1798798286_390052.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/rain-lens-raindrops-on-the-camera_1798798286_492981.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/rain-lens-raindrops-on-the-camera_1798798286_410831.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/rain-lens-raindrops-on-the-camera_1798798286_309718.webp"
+      ],
+      "notes": [
+        "Rain Lens adds raindrops on the camera and really wet roads to GTA 6 (GTA VI) on the PC build (offline ports). It is a plugin for ViceHook ; ReShade is optional."
+      ],
+      "features": [
+        "Drops on the lens (Classic): glass beads that bend the picture behind them, merge, run down and leave trails.",
+        "NFS style: big soft discs that come and go. Use it alone or together with the drops.",
+        "Speed pulls the water: drops stretch and fly from the middle of the screen to the edges as you drive faster.",
+        "Light spectrum: colours split at the rim of each drop.",
+        "Really wet roads: the road turns dark and shiny, puddles appear, and it dries slowly after the rain.",
+        "Dry under a roof: no new drops in tunnels, garages and buildings.",
+        "Only in a vehicle: one switch, if you want a clean picture on foot.",
+        "Clear minimap: drops stay off the map.",
+        "4 presets: GTA 5, Drizzle, Heavy, Racing.",
+        "More than 40 settings: amount, size, spacing, roundness, bend, softness, pull, streaks, puddles, drying time and more.",
+        "Its own menu: mouse or keyboard, in English and Vietnamese. Keys and clicks do not reach the game while it is open.",
+        "ReShade is optional: with ReShade it runs as a shader, without it the mod draws by itself.",
+        "Light: files are written on a separate thread, and it does not scan the game's memory while you play."
+      ],
+      "controls": [
+        "\\ (above Enter) — open or close the menu",
+        "Ctrl + \\ — test rain on or off, no need to wait for the weather",
+        "Arrow keys or mouse — pick a row and change it; drag a slider or use the mouse wheel",
+        "Tab — next page",
+        "Enter — switch on or off, or put a slider back to its default",
+        "Backspace or the X button — close"
+      ],
+      "installation": [
+        "You need GTA 6 Xbox build 1.0.2.1 on a PC port and ViceHook in the game's mods folder (it comes with Kerosene too).",
+        "Close the game and its launcher and extract the whole archive.",
+        "Run INSTALL_RAINLENS.bat. It looks for the game; with several copies, type the number of the one you want. If it finds nothing, drag the game's mods folder onto the bat file.",
+        "Start the game and press Ctrl + \\ to see it right away, then \\ for the menu.",
+        "By hand: copy files/RainLens.asi into the game's mods folder; with ReShade, also copy files/RainLens.fx into reshade-shaders/Shaders. To update, run the new installer: your settings stay and the old version is saved. UNINSTALL_RAINLENS.bat removes the mod or goes back to the previous version.",
+        "Good to know",
+        "The first drops can take about 10 seconds after loading while Rain Lens looks for ReShade.",
+        "Puddles take a little grip away from the tyres. Lower Road > Puddles if you do not want that.",
+        "If a mission or another menu sets the ground wetness, Rain Lens leaves it alone.",
+        "First person is clear by default; turn on General > Also in first person to see drops there.",
+        "Played in game on Tequila 1.1.0 (with ReShade) and Suspect 3.1.1+ (without). Larp More Better and VODKA are supported by the installer but not played yet; ReShade may be needed there.",
+        "If something is wrong, the log is RainLens.log in the mods folder.",
+        "Version 1.0.1: the keys at the bottom of the menu and long tips no longer run out of the panel, and menu text sits in the middle of its row."
+      ],
+      "credits": [
+        "Rain Lens is a project by Martin Phạm (MART1NVNNNN), GPL-3.0-or-later; the source code is included in the archive. It uses ViceHook by Ethan Aldrich (MIT), ReShade add-on headers by crosire (BSD-3-Clause) and Dear ImGui by Omar Cornut (MIT); the ground wetness values were found with the help of Tequila by recompdev, and the menu look was inspired by Suspect's F10 menu."
+      ]
+    },
+    {
+      "id": "252317",
+      "url": "https://libertycity.net/files/gta-6/252317-4k-for-potatoes-real-4k-photos-from.html",
+      "name": "4K for Potatoes — Real 4K Photos from Photo Studio on PCs That Can't Run the Game in 4K [ViceHook] (Test Version)",
+      "description": "Download 4K for Potatoes — Real 4K Photos from Photo Studio on PCs That Can't Run the Game in 4K [ViceHook] (Test Version) for GTA 6. 4K for Potatoes is a plugin for GTA 6 (GTA VI) on the PC build for those whose PC can&#039;t run the game in 4K: its photos can still be 4K. Save a photo in Photo Studio as usual, and next to the normal photo you get a second one, twice as wide and tw...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/4k-for-potatoes-real-4k-photos-from_1798798337_650495.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/4k-for-potatoes-real-4k-photos-from_1798798337_676023.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/4k-for-potatoes-real-4k-photos-from_1798798337_655724.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/4k-for-potatoes-real-4k-photos-from_1798798337_254071.webp"
+      ],
+      "notes": [
+        "4K for Potatoes is a plugin for GTA 6 (GTA VI) on the PC build for those whose PC can't run the game in 4K: its photos can still be 4K. Save a photo in Photo Studio as usual, and next to the normal photo you get a second one, twice as wide and twice as high — 3840x2160 if you play at 1080p. It is put together from small pieces that the game drew one after the other. No AI upscaling of the finished photo, and no hotkey. It runs on ViceHook .",
+        "How it works",
+        "Your graphics card never has to draw a whole 4K picture at once: each piece is as big as your normal screen, so it only takes longer. Made and tested on an RTX 2060 SUPER with 8 GB, playing at 1080p.",
+        "Dry weather: about 1.5 minutes, usually 16 pieces, every pixel drawn by the game with DLSS off.",
+        "Rain or wet ground: 2.5 to 3 minutes, 25 pieces, drawn with your own settings (DLSS stays on if you use it).",
+        "Photos go to Pictures\\Grand Theft Auto VI, with 4K at the end of the name, as PNG files of about 9 to 22 MB.",
+        "If the pieces do not fit together, you keep the normal photo and the mod tells you why.",
+        "If your launcher already makes 4K photos itself, the mod stays off."
+      ],
+      "installation": [
+        "You need game build 1.0.2.1 on PC (on any other build the mod stays off and says so in Photo4K.log) and ViceHook in your launcher's mods folder.",
+        "Copy Photo4K.asi from the archive's mods folder into your launcher's mods folder, next to ViceHook.dll.",
+        "Start the game, open Photo Studio, frame your shot and save the photo as usual.",
+        "Hold still until it says \"4K photo saved\". The messages show inside Photo Studio.",
+        "To remove it, delete Photo4K.asi and Photo4K.log."
+      ],
+      "configuration": [
+        "Optional environment variables: PHOTO4K_PIECES (pieces each way, 2 to 5; 0 turns the mod off), PHOTO4K_SETTLE_MS (how long each piece waits before it is taken, 3000), PHOTO4K_SHARPEN (0 to 1, 0.5), PHOTO4K_RAW and PHOTO4K_KEEP_DIR (keep the pieces of photos), PHOTO4K_FORCE=1 (also run beside a launcher that makes 4K photos itself).",
+        "Known problems",
+        "0.1.0 is a test version. Earlier builds saved 4K photos in the game, in dry weather and in the rain; the last change, which keeps the launcher's own message out of rainy photos, has not been tried in the game yet. Only tested with Tequila (native) so far.",
+        "FPS counters and warnings that a launcher draws over the game can end up in the photo. Turn them off first.",
+        "Things that move, such as fire, smoke and rain, can differ a little from piece to piece.",
+        "The game froze once during a photo; the cause is not known."
+      ],
+      "credits": [
+        "4K for Potatoes is a project by affifuddin-hazam , GPL-3.0-or-later. It stands on Tequila and Darner (the places in the game for the upscaler, the drawing size, the reset and the effects over the picture), VODKA (how a photo is drawn at full size), VI-Patch by ZiZc3 (the values without lens flares), ViceEditor by crxhvrd (reading the finished picture and hiding the interface), the idea of Photo Studio PLUS, MinHook by Tsuda Kageyu and ViceHook. The same author made Persistent Cars and Persistent Bodyguard ."
+      ]
+    },
+    {
+      "id": "252315",
+      "url": "https://libertycity.net/files/gta-6/252315-realistic-damage-for-pengvin-cars.html",
+      "name": "Realistic Damage for PengVIn — Cars Crumple, Fold Around What They Hit and Lose Parts, Hard Hits Kill the Engine [Linux]",
+      "description": "Download Realistic Damage for PengVIn — Cars Crumple, Fold Around What They Hit and Lose Parts, Hard Hits Kill the Engine [Linux] for GTA 6. Realistic Damage for PengVIn is a native PengVIn mod for GTA 6 (GTA VI) on Linux: cars crumple, fold and break more like real ones. It is an unofficial port of LoronsoDev&#039;s Realistic Damage (the original for VISE is here ), with folding added. VI...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/realistic-damage-for-pengvin-cars_1798798262_621042.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/realistic-damage-for-pengvin-cars_1798798262_629133.webp"
+      ],
+      "notes": [
+        "Realistic Damage for PengVIn is a native PengVIn mod for GTA 6 (GTA VI) on Linux: cars crumple, fold and break more like real ones. It is an unofficial port of LoronsoDev's Realistic Damage (the original for VISE is here ), with folding added. VISE isn't needed."
+      ],
+      "features": [
+        "More crumpling: 2x for your car and 3x for the cars around you by default, each adjustable from 0.5x to 20x.",
+        "Your car folds around what it hits: a pole leaves a deep notch in the nose, a wall flattens the whole front. The faster, the deeper: about 0.9 m at 60 mph. Fold depth, fold area, the deepest fold (10–40% of the car) and the speed folding starts from are all adjustable.",
+        "Hard hits wreck your car: losing 60 mph in one hit kills the engine (the speed is adjustable).",
+        "Other cars fold too, where they are hit and around what they hit, with their own settings. Their engine keeps running unless one hit takes 60 mph off them. Up to six other cars fold at the same time.",
+        "Boats take damage too: ramming something hurts the hull and engine, and hard or repeated hits sink the boat. It has its own switch.",
+        "Parts break off: bumpers, doors and bonnets come off where a car is hit hard, and wheels can break off (new in 1.2.1: the part and wheel switches now really work).",
+        "Damaged engines keep failing: a badly damaged engine wears down while it runs, until it dies. Start threshold, time to death, idle and speed wear are configurable.",
+        "Mission cars are left alone unless you turn them on.",
+        "Ctrl + Shift + D turns the mod on and off (rebindable)."
+      ],
+      "requirements": [
+        "PengVIn stable 0.3.1 or newer, or a recent nightly (tested on nightly 10e2413d)",
+        "Game version 1.0.2.1",
+        "Linux x86_64"
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the archive into ~/.local/share/PengVIn/mods/ (create the mods folder if it is missing).",
+        "Switch Realistic Damage on in the PengVIn Launcher, under Mods.",
+        "Start the game, get in a car and hit something.",
+        "Settings are in Pause → PengVIn → Mods → Realistic Damage: up and down move, left and right change a value, Enter or A turns a switch or opens a page, hold Y or Delete for the defaults, Esc or B goes back. Other cars have their own page. To uninstall, remove it in the PengVIn Launcher or delete the realistic-damage folder."
+      ],
+      "credits": [
+        "Realistic Damage for PengVIn is a project by StrawberryEggRoll , GPL-3.0-or-later because it includes PengVIn's mod library. The original mod and the research into the game's functions are by LoronsoDev (MIT). The per-frame design and the way nearby cars are read follow the PengVIn port of Mimi's Police Overhaul."
+      ]
+    },
+    {
+      "id": "252314",
+      "url": "https://libertycity.net/files/gta-6/252314-adjustable-car-mirrors-tilt-and-turn.html",
+      "name": "Adjustable Car Mirrors — Tilt and Turn the Side and Center Mirrors from the Driver's Seat, Wider Side View [VISE]",
+      "description": "Download Adjustable Car Mirrors — Tilt and Turn the Side and Center Mirrors from the Driver's Seat, Wider Side View [VISE] for GTA 6. Adjustable Car Mirrors is a plugin for GTA 6 (GTA VI) on the PC build that lets you adjust the left, right and center mirrors of any car while you sit in it, like in a real one. On most vehicles only the glass moves and the reflection follows, an...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/adjustable-car-mirrors-tilt-and-turn_1798798248_271604.webp"
+      ],
+      "notes": [
+        "Adjustable Car Mirrors is a plugin for GTA 6 (GTA VI) on the PC build that lets you adjust the left, right and center mirrors of any car while you sit in it, like in a real one. On most vehicles only the glass moves and the reflection follows, and your settings are remembered for each vehicle model. The side mirrors can also show a wider view than the game gives them. It runs on VISE with its built-in ViceHook support."
+      ],
+      "features": [
+        "Three mirrors. Select the left, center or right mirror, tilt it up and down and turn it left and right.",
+        "Remembered per model. Mirror positions are saved for each vehicle model in AdjustableCarMirrors.positions.ini. Delete that file to reset every vehicle.",
+        "Wider view. The side mirrors can show a wider view, from 0 (as in the game) to 10 (widest), 5 by default. It stays off until you turn it on.",
+        "Limits for each mirror. In the settings file each mirror has its own limits in degrees from where the game has it (25 left and right, 15 up and down by default), and the turning speed can be set (15 degrees per second).",
+        "Live settings. Changes to AdjustableCarMirrors.ini apply about a second after you save, also while the game is running. If a value is not valid, the game shows which one and the default is used."
+      ],
+      "controls": [
+        "Num Lock has to be on. All keys can be changed.",
+        "Numpad 1 — select the next mirror: left, center, right",
+        "Numpad 8 / 2 — tilt up / down",
+        "Numpad 4 / 6 — turn left / right",
+        "Numpad 5 — reset the position of the selected mirror",
+        "Numpad 9 / 7 — wider / narrower view in the selected side mirror",
+        "Numpad 3 — switch both side mirrors between the wider view and the game's own",
+        "Numpad * — wrong part moving? Try the next one; the choice is remembered for that model"
+      ],
+      "installation": [
+        "You need game version 1.0.2.1 (on other versions the mod does nothing) and VISE.",
+        "Copy AdjustableCarMirrors.asi into the VISE plugins folder.",
+        "Start the game. The mod creates its settings file next to itself.",
+        "To remove the mod, close the game and delete the files in plugins whose names start with AdjustableCarMirrors.",
+        "Good to know",
+        "On some vehicles, mostly trucks such as the Benson, the glass, housing and arm are a single piece, so the mod can only turn the whole mirror. Set TurnOnePieceMirrors=0 to leave those mirrors still. The center mirror usually turns as a whole too, like a real one.",
+        "Adjust the mirrors on a fully repaired car: on a damaged car they do not visibly move until it is repaired.",
+        "The game only updates reflections when a part of the vehicle moves, so while you adjust, the mod moves the hood (or the trunk or a door) by an amount too small to see. You may hear it.",
+        "At large angles the glass can poke through its housing. The wider view makes things look smaller and can look cut into thin strips on straight edges, which is why it is off by default.",
+        "\"View: not available, too many mods\" means that all your VISE mods together have used up the 128 places VISE lets them change. Turning the mirrors can still work.",
+        "Version 0.1.1 fixes stutter and high processor use (the mod no longer searches the game's memory all the time) and the errors it kept adding to vise.log."
+      ],
+      "credits": [
+        "Adjustable Car Mirrors is a project by quadlt1 , MIT license. It runs on VISE by letilav0."
+      ]
+    },
+    {
+      "id": "252288",
+      "url": "https://libertycity.net/files/gta-6/252288-gentle-v1-1-0-an-immersive-mkb-mod.html",
+      "name": "Gentle v1.1.0 — An immersive M/KB mod",
+      "description": "Download Gentle v1.1.0 — An immersive M/KB mod for GTA 6. Gentle v1.1.0 &amp;mdash; a lightweight QoL immersion mod for M/KB &amp;mdash; Featuring Dynamic Walking, Sprinting &amp; Driving. Also fixes for Pool, Weightlifting, Cycling, Kyaking and Angle-grinding. Walk with the crowd, cruise through traffic or pull up...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/gentle-v1-1-0-a-lightweight-qol_1798760831_590551.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/gentle-v1-1-0-a-lightweight-qol_1798760831_566164.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/gentle-v1-1-0-a-lightweight-qol_1798760831_251594.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/gentle-v1-1-0-a-lightweight-qol_1798760831_883682.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/gentle-v1-1-0-a-lightweight-qol_1798760831_338169.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/gentle-v1-1-0-a-lightweight-qol_1798760831_536590.webp"
+      ],
+      "notes": [
+        "Gentle v1.1.0 — a lightweight QoL immersion mod for M/KB — Featuring Dynamic Walking, Sprinting & Driving. Also fixes for Pool, Weightlifting, Cycling, Kyaking and Angle-grinding.",
+        "Walk with the crowd, cruise through traffic or pull up and lean against your car. Gentle brings analogue control to M/KB and fixes some awkward minigame controls along the way.",
+        "Tired of driving everywhere at full speed? Dynamic driving is here.",
+        "Gentle is a lightweight quality of life and immersion mod for mouse and keyboard players, bringing analogue-style controls to GTA VI."
+      ],
+      "features": [
+        "Gentle Walk & Sprint : Adjustable walking and sprinting speeds using the mouse wheel.",
+        "Gentle Drive, Sail & Flight: Dynamic throttle control with independent settings for land, water and air vehicles.",
+        "Gentle Steering: Adjustable steering pressure for finer control at high speeds.",
+        "Gentle Idle: Additional idle animations, including leaning against cars and walls, sitting on ledges and pose switching.",
+        "Gentle Pool: Proper mouse aiming, cue ball placement and spin control.",
+        "Gentle Cycle: Natural cycling controls with adjustable pedalling speed.",
+        "Gentle Kayak: Four selectable paddling speeds, strafing and braking.",
+        "Gentle Gym: Adjustable weight release speed for smoother workouts.",
+        "Analogue trigger controls for activities such as using the angle grinder.",
+        "Contextual Q/E vehicle indicators.",
+        "Improved radio menu navigation.",
+        "Fully customisable keybinds, pressure curves and HUD.",
+        "Assists can be toggled on and off during gameplay."
+      ],
+      "requirements": [
+        "VISE 1.0.0 or later.",
+        "GTA VI game build 1.0.2.1.",
+        "Built and tested on Tequila Native."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the downloaded ZIP.",
+        "Copy Gentle.asi and Gentle.ini into your native/plugins/ folder.",
+        "Launch the game.",
+        "Press Ctrl + Shift + M to open the settings panel.",
+        "Press Ctrl + Shift + G to toggle the entire mod on or off.",
+        "When updating from a previous version of Gentle, replace only Gentle.asi to retain your existing settings.",
+        "For offline single-player use only.",
+        "Free and open source. Suggestions, bug reports and feedback are always welcome!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252312",
+      "url": "https://libertycity.net/files/gta-6/252312-native-subs-chinese-and-english.html",
+      "name": "Native Subs — Chinese and English Subtitles for Radio, Music, Pedestrians and Police Scanner [VODKA, Clancy]",
+      "description": "Download Native Subs — Chinese and English Subtitles for Radio, Music, Pedestrians and Police Scanner [VODKA, Clancy] for GTA 6. Native Subs is a native C++ .asi plugin for GTA 6 (GTA VI) that shows Chinese and English subtitles for the radio, music, pedestrian conversations and the police scanner. It runs on the PC build of the Xbox version 1.0.2.1 under VODKA or Clancy. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-subs-chinese-and-english_1798797926_67676.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-subs-chinese-and-english_1798797926_633611.webp"
+      ],
+      "notes": [
+        "Native Subs is a native C++ .asi plugin for GTA 6 (GTA VI) that shows Chinese and English subtitles for the radio, music, pedestrian conversations and the police scanner. It runs on the PC build of the Xbox version 1.0.2.1 under VODKA or Clancy. The subtitle texts and audio fingerprints come from the separate Veyra-LocalizationPlus subtitle engine; the plugin maps what the game is playing straight onto the subtitle timeline, with no speech recognition at runtime and no internet connection."
+      ],
+      "features": [
+        "Four channels: Radio, Music, NPC and Police, each can be switched on or off.",
+        "Movie-style three-zone layout: music and radio on the left, police scanner on the right, pedestrian dialogue centred at the bottom.",
+        "Matching by the game's own audio events first (active wave slot, resource ID, real playback position and wave-map.sqlite), with a native audio fingerprint as a fallback.",
+        "No microphone and no online speech service: it captures only the sound of vodka.exe or clancy.exe and falls back to the default playback device if that is silent.",
+        "Bilingual Chinese and English lines with outline, shadow, word wrap, source labels and song titles.",
+        "Full look customisation: font size, dialogue width, opacity, outline, English size, line gap, side column and dialogue heights, bold, source labels and font.",
+        "OPPO Sans loaded privately from mods\\gtasubs-data\\fonts, with a fallback to the system sans-serif font.",
+        "Separate transparent layered windows that redraw only the zone that changed; it does not hook the D3D12 swapchain, so it does not interfere with OptiScaler or frame generation.",
+        "Windows settings window with light and dark themes, live preview and settings that are kept between launches."
+      ],
+      "controls": [
+        "Ctrl+F6 — show or hide subtitles.",
+        "Ctrl+F7 — open the settings panel."
+      ],
+      "installation": [
+        "Close the game. Do not run the older AIGitSubs.exe together with gtasubs.asi.",
+        "Download the Veyra-LocalizationPlus v2.2.5.9 full package for your graphics card (it contains the engine and the Radio, Music, NPC and Police subtitle libraries) and extract it next to your VODKA or Clancy folder.",
+        "Extract this archive to a writable folder and run Install-GTANativeSubs.cmd. It finds VODKA and Clancy in common folders, copies gtasubs.asi into mods and writes gtasubs.ini only if you do not have one yet.",
+        "If the engine is in a non-standard place, set engineRoot in gtasubs.ini to the extracted Veyra-LocalizationPlus folder.",
+        "Build the maps with Python: tools\\build_wave_map.py and tools\\build_event_map.py (the engine folder as --engine-root, output into mods\\gtasubs-data). Repeat this after changing the engine version.",
+        "Optionally run tools\\fetch_oppo_sans.py to download the OPPO Sans font from its official site.",
+        "In the settings check that the sources you want are on (NPC and Police are off in the default config) and start the game.",
+        "Requires Windows 10 2004 or newer (x64) and game build 1.0.2.1. The archive does not include the Veyra-LocalizationPlus engine, the subtitle databases, the fingerprints or the maps; they come from the engine's own releases. Python is only needed to build the maps and fetch the font, not to run the plugin. Version 1.3.2 moves to Veyra-LocalizationPlus 2.2.5.9 and finds versioned engine folders next to the game by itself."
+      ],
+      "credits": [
+        "Native Subs (GTA 原生字幕) is a project by Zichun18-fk (GPL-3.0-or-later). The subtitle library engine is Veyra-LocalizationPlus / GameSub by liusihang."
+      ]
+    },
+    {
+      "id": "252287",
+      "url": "https://libertycity.net/files/gta-6/252287-celebrity-status.html",
+      "name": "Celebrity Status",
+      "description": "Download Celebrity Status for GTA 6. You wanted to be famous. This is your fault. Spare a thought for the famous. They can’t buy a coffee without it becoming a documentary. They own forty pairs of sunglasses, and none of them are for the sun. They haven’t walked anywhere at a normal...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/celebrity-status_1798759571_545552.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/celebrity-status_1798759571_705960.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/celebrity-status_1798759571_485310.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/celebrity-status_1798759571_42230.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/celebrity-status_1798759571_322222.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/celebrity-status_1798759571_827522.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/celebrity-status_1798759571_529870.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/celebrity-status_1798759571_250933.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/celebrity-status_1798759571_274149.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/celebrity-status_1798759571_417160.webp"
+      ],
+      "notes": [
+        "You wanted to be famous. This is your fault.",
+        "Spare a thought for the famous. They can’t buy a coffee without it becoming a documentary. They own forty pairs of sunglasses, and none of them are for the sun. They haven’t walked anywhere at a normal speed in years.",
+        "Now it’s your turn.",
+        "Celebrity Mode is the opposite of « Everyone Ignores You ». Everyone in Leonida adores you, loudly, with their phones out.",
+        "The Public:",
+        "People who spot you stop, film you and shower you with compliments.",
+        "They keep turning as you walk past, because they will get your good side.",
+        "Insults become compliments. Even the guy who came to fight you is a fan now.",
+        "Most get their shot and move on. About 2 in 100 follow you down the street. There’s always one.",
+        "The Disguise:",
+        "Hat: 25% less likely to be recognised. A brave effort.",
+        "Hat and sunglasses: 85%. Congratulations, you’re nobody again.",
+        "Sunglasses alone: 0%. You just look more famous.",
+        "Fans have to actually see you, so walls, corners and lurking behind strangers are all valid career moves.",
+        "The Entourage:",
+        "Works with Sentinel Guard 1.1.2: Private Security and Motorcade, and with bodyguards in your group.",
+        "When a fan gets too close, a guard steps in, has a quiet word and returns to his post.",
+        "On the move, they hold formation and do the talking, so you can stare straight ahead and pretend to take a call.",
+        "Your People Have Arranged:",
+        "No adoring crowds during missions, cutscenes or police chases. Even fans know when it’s a bad time.",
+        "Fire a gun and the meet-and-greet is over."
+      ],
+      "controls": [
+        "Ctrl + Y: fame on / off (real celebrities would pay millions for this button)",
+        "Ctrl + U: summon everyone nearby, for when the attention stops and you realise you miss it",
+        "Requires: GTA VI 1.0.2.1 Story Mode and VISE with Luau scripts. Turn off « Everyone Ignores You » first. You can’t have it both ways.",
+        "No paparazzi were harmed in the making of this mod. Several were asked to step back, sir.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252293",
+      "url": "https://libertycity.net/files/gta-6/252293-vice-grip.html",
+      "name": "Vice Grip",
+      "description": "Download Vice Grip for GTA 6. Grab anything. Hang on. Climb it. First public release of Vice Grip, a GTA VI story mode mod for VISE. Features: Grab cars, planes, walls and objects with each hand Hang on with real ragdoll physics and keep your momentum when you let go Climb ha...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-grip_1798768651_116871.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-grip_1798768651_182491.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-grip_1798768651_258182.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-grip_1798768651_127726.webp"
+      ],
+      "notes": [
+        "Grab anything. Hang on. Climb it.",
+        "First public release of Vice Grip, a GTA VI story mode mod for VISE."
+      ],
+      "features": [
+        "Grab cars, planes, walls and objects with each hand",
+        "Hang on with real ragdoll physics and keep your momentum when you let go",
+        "Climb hand over hand and pull yourself over ledges",
+        "Stamina, with an unlimited option",
+        "In-game menu with artwork, sounds and remappable grab buttons",
+        "Controller and keyboard support"
+      ],
+      "installation": [
+        "Download `ViceGrip.zip` below and open it.",
+        "Copy `ViceGrip.luau` and the `vice_grip` folder into VISE's `scripts` folder.",
+        "Start the game and stand on flat, open ground, away from walls and cars.",
+        "Press HOME and wait for \"All set\" (up to a minute, one time only).",
+        "Open the menu with F1, or Square + D-pad up on a controller.",
+        "Requires [VISE ](https://github.com/letilav0/VISE).",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Only after receiving the author's permission Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252301",
+      "url": "https://libertycity.net/files/gta-6/252301-daily-outfit-changer.html",
+      "name": "Daily Outfit Changer",
+      "description": "Download Daily Outfit Changer for GTA 6. Automatically rotates Jason and Lucia through separate pools of outfits after everyday activities: sleeping, showering, changing at a gym locker, removing scuba gear, or changing out of swimwear. Features: Add or remove the currently worn outfit ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/daily-outfit-changer_1798775761_274723.webp"
+      ],
+      "notes": [
+        "Automatically rotates Jason and Lucia through separate pools of outfits after everyday activities: sleeping, showering, changing at a gym locker, removing scuba gear, or changing out of swimwear."
+      ],
+      "features": [
+        "Add or remove the currently worn outfit with F1. Supports saved outfits, store sets, and custom combinations.",
+        "Outfit pools store clothing piece IDs, so changing or deleting a saved outfit slot won’t affect them.",
+        "Configure each of the five swap triggers in DailyOutfitChanger.ini.",
+        "Avoid recently worn outfits with exclude_recent (0–20).",
+        "Optional outfit syncing for the inactive character after bed sleep, gym locker use, or scuba activity.",
+        "Prevents temporary activity outfits from being added to the pool and pauses auto-swaps briefly after wardrobe changes.",
+        "Reload settings and outfit pools with F2; changes to the .ini are also detected automatically."
+      ],
+      "requirements": [
+        "GTA 6 PC, build 1.0.2.1 (x64)",
+        "VISE / ViceHook",
+        "No additional dependencies"
+      ],
+      "installation": [
+        "Copy DailyOutfitChanger.asi and DailyOutfitChanger.ini to the folder where ViceHook loads .asi mods.",
+        "Launch the game and press F2 to check that the mod loaded.",
+        "Add at least two outfits for each character: equip each outfit and press F1."
+      ],
+      "controls": [
+        "F1 — Add or remove the equipped outfit from the pool.",
+        "F2 — Reload settings and outfit files.",
+        "Important: Equip the outfit and exit wardrobe or shop previews before pressing F1. The mod reads the outfit currently worn by the character, not the outfit being previewed.",
+        "The mod is built for game version 1.0.2.1. Game updates may require a new version. Outfit pools are global and stored next to the .asi file. Back up or replace the pool file when switching saves with different unlocked clothing.",
+        "Uninstall: Delete DailyOutfitChanger.asi and DailyOutfitChanger.ini. You can also delete the generated .pool.txt, .names.txt, and .log files.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252303",
+      "url": "https://libertycity.net/files/gta-6/252303-leonida-collectibles.html",
+      "name": "Leonida Collectibles",
+      "description": "Download Leonida Collectibles for GTA 6. Install it at 0% or at 90%. Leonida Collectibles reads your save and marks what you&#039;ve already collected. Everything you need for 100% is tracked automatically, and every Completionist subcategory, too. Over 8,000 entries on the game&#039;s own map. I...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-collectibles_1798776886_67765.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-collectibles_1798776886_90139.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-collectibles_1798776886_689837.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-collectibles_1798776886_31732.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-collectibles_1798776886_604133.webp"
+      ],
+      "notes": [
+        "Install it at 0% or at 90%. Leonida Collectibles reads your save and marks what you've already collected. Everything you need for 100% is tracked automatically, and every Completionist subcategory, too. Over 8,000 entries on the game's own map. It is a single-player mod for the PC version. New in 1.5: everything on the map at once. Turn on every subcategory, and nothing is left out. Markers combine as you zoom out and come apart as you zoom in. The map is ready in a third of the time, and a subcategory switches in 0.1 seconds instead of 1.5."
+      ],
+      "features": [
+        "It knows your save. All 55 subcategories that count for 100% or true completion are filled in with what the game has recorded, at any point of a playthrough. What you collect is marked while you play.",
+        "It lives in the game. Real markers on the game's own map and minimap, with a card for each one: picture, clue, how far above or below you it is, and what you still need there.",
+        "It goes far beyond 100%. 24 more subcategories with over 5,300 entries: meteorites, random events, more than 300 easter eggs, yellow loot boxes, hidden packages, cheats, scenery, shops and more.",
+        "It warns you in time. 128 missables with a timeline and steps. If you want, a warning stays on the screen before something closes for good.",
+        "It knows what no shop sells. Standout vehicles and weapon variants with their unique parts, what these do to the ratings, and what you shouldn't replace.",
+        "It keeps secrets. Missions, tools and cheats stay hidden until you want to see them.",
+        "New in 1.5",
+        "The new map system. In our test with nearly all subcategories on, 1.4.0 had to leave out about 2,210 of 4,451 entries. 1.5 left out 0 of 5,212. Even with every subcategory on, 8,486 entries in all, none is left out in our calculation. How the new map system works",
+        "18 new subcategories with more than 3,800 entries, in the new categories Events & Secrets and Shops & Services, and elsewhere",
+        "More automatic tracking: all 312 meteorites, map regions, equipment and unique clothing, and also trophies, hunting areas, safes, 100 random events and 15 easter eggs",
+        "A new menu: twice as many entries in view, a setup on the first start, sorting with Y, and jumps from a gang operation straight to the vehicle, weapon or safe it needs",
+        "Safe codes on the map, hidden until you press a button",
+        "Combine the way you like: choose how close markers have to be to combine, and which subcategories may do so",
+        "Your editions count: content of the Ultimate Edition, the Vintage Vice City Pack or GTA+ only shows if you have it",
+        "Much faster than 1.4.0",
+        "Ready after the start: 19.5 seconds in 1.4.0, 6.4 seconds in 1.5",
+        "Another save loaded: 6.7 seconds in 1.4.0, 2.4 seconds in 1.5",
+        "One subcategory on or off: 1.5 seconds in 1.4.0, 0.1 seconds in 1.5",
+        "Map up to date after a 3 km drive: 4.0 to 4.3 seconds in 1.4.0, 1.4 to 1.6 seconds in 1.5",
+        "Both versions ran the same test outside the game, with nearly all subcategories on. The times in the game depend on your PC. How we measured it, and all numbers",
+        "Also in the box",
+        "Search through everything, routes and tours, sorting and filters",
+        "Clothing for Lucia and Jason, piece by piece, and the stores that still have something for you",
+        "Gang operations and robberies that list what you have to take, and what you already have",
+        "Mouse, keyboard and controller, with any key or button you like",
+        "English, German, Spanish, Brazilian Portuguese, Romanian and Russian. Most clues and the texts about missions are still in English, in Russian only the clues of some new finds",
+        "Separate progress for each manual save. The mod never writes to your savegames",
+        "What the game doesn't record",
+        "\"Automatic\" needs a record in the game, and some things have none. This is what you mark by hand, or should know:",
+        "By hand: 40 of the 128 missables, and many Extras, such as towable ATMs, arcade machines, most easter eggs, loot boxes, packages, scenery and shops",
+        "Only while the numbers add up: races, challenges, video games, pool, mini golf and messages in a bottle are marked as long as the single records match the game's total. If they don't, the mod says so and you mark them yourself",
+        "Only from now on: fishing spots. SCOOP containers and safes you emptied earlier can be missing",
+        "No location: a few entries have no marker, such as ordinary vehicles and weapons, which have no fixed location",
+        "Not certain: some missables, trophies and random events say so themselves. If such a mark is wrong, you can take it back",
+        "Higher Map Marker Limit is experimental and off by default. A crash is possible. You don't need it to see everything"
+      ],
+      "requirements": [
+        "GTA VI for PC, version 1.0.2.1",
+        "A mod loader with VISE 1.1.0 or newer in it, for example Darner, Tequila or Vodka-continued. If it is missing, the installer can add it",
+        "Windows 10 or 11, and about 60 MB of space. Linux is not supported at the moment",
+        "Install",
+        "Close the game.",
+        "Download the mod and unzip it anywhere.",
+        "Double-click install.bat . It lists the mod loaders it finds, explains when to pick which one, and asks. If it can't find your mod loader or your game, it asks for the folder.",
+        "Start the game and press F3 , or R3 + D-pad down on a controller. A short setup asks what you want to see.",
+        "No VISE yet? The installer offers to get it from VISE's own page , and asks first. This is experimental. If it doesn't work with your mod loader, install VISE yourself and run install.bat again.The download contains no pictures from the game. The installer takes them out of your own copy and only reads the game's files.If you use CompletionistVI, the installer replaces it and keeps a copy.",
+        "Update",
+        "From 1.0.0: close the game and run the install.bat of the new version once",
+        "From 1.1 on: close the game and run update.bat . It gets the newest version from GitHub",
+        "Your progress and settings stay",
+        "After the update, the menu shows one page with the new choices. Nothing changes unless you confirm it",
+        "If you installed the mouse add-on separately, it is replaced",
+        "Uninstall",
+        "Double-click uninstall.bat . It removes only this mod's files",
+        "Antivirus warnings and network access",
+        "The archive has no .exe. It contains scripts (.luau, .bat, .ps1) and the add-on leonida_collectibles_addon.asi . Antivirus programs may wrongly report the add-on, because it's new, unsigned, reads the mouse while the menu is open, copies links, goes online and moves the mod's markers in the game's memory. The source code is public .If your antivirus removes it, tracking, keyboard and controller still work. The markers on the map, the mouse, the update notice and link copying don't. With some VISE settings, the menu and the marker cards are missing too, and a message says why. You don't need to turn off your antivirus.By default, the mod contacts GitHub when the game starts and about every 30 minutes, to check for a newer version. It sends nothing about you or your savegame, and it doesn't install anything. As with any website, GitHub sees your IP address. To stop it, turn off Settings > Help & About > Update Notice ."
+      ],
+      "credits": [
+        "CompletionistVI by bigFloofster, the mod this one is built on",
+        "Based on Save Garage by NotHGM ( https://github.com/NotHGM/save-garage ). This is a modified version, not an official one",
+        "Clues and many locations: Open GTA 6 Map by fbritoferreira (CC BY 4.0), shortened",
+        "Many of the codes: GTA-VI-Save-Library by whiteshark-1975 (GPL-3.0)",
+        "Script platform and some data: VISE by letilav0 (MIT)",
+        "Russian translation: neoskynet89",
+        "All credits and licences . The mod is under the GPL-3.0",
+        "Full guide, source code and bug reports: Leonida Collectibles on GitHub . All changes: changelog .Not made or endorsed by Rockstar Games or Take-Two Interactive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "252297",
+      "url": "https://libertycity.net/files/gta-6/252297-hot-pursuit-dating-simulation-mod-rc3.html",
+      "name": "Hot Pursuit - Dating Simulation Mod (RC3, public test)",
+      "description": "Download Hot Pursuit - Dating Simulation Mod (RC3, public test) for GTA 6. Romance between adults: flirting, kissing and sharing a bed. The mod adds nothing explicit (yet). Leonida is full of people. Go and meet one.You&#039;ve robbed them, run them over and stolen their cars. Hot Pursuit lets you ask for their number instea...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/b77dbbf2a3371c0357869b50f21ce96d.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/1bd26f0a2084748d58ef89d28c3c31da.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/5e16301b43a730747cb133399f717b37.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/4ef59f8c883f80ad32289213c8511f01.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/97d615c355d47b8c22d8d3d829ea4304.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/994689ae08ebbfa20e985c427d93a1d7.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/a7c8cc5df5d94c65c431443227885c5e.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/92ff2eb2eea3546ba5ba3cbe40ac8515.webp"
+      ],
+      "notes": [
+        "Romance between adults: flirting, kissing and sharing a bed. The mod adds nothing explicit (yet).",
+        "Leonida is full of people. Go and meet one.You've robbed them, run them over and stolen their cars. Hot Pursuit lets you ask for their number instead.",
+        "That woman by the pool. The guy at the end of the bar. The stranger who just told you to watch where you're going. Walk up, say something charming (or don't) and see where the night takes you. It might be dinner. It might be a hot lap. It might be a polite no, because not everybody is going to fall for you.",
+        "Love who you likePlay as Jason or Lucia and date women, men or both. Nearly 700 different character models can be dated. Every pairing is part of the mod, and none of them is a side mode. Your dates are Black, white, Latin and Asian, from party people to silver-haired charmers, with their own voices and personalities: flirty, dry, goofy, sarcastic, sweet. Everybody you can date is an adult.",
+        "From hello to good morning",
+        "Break the ice: chat, compliment, joke, and try for a number.",
+        "Keep in touch: ring them, and get their texts on your in-game phone.",
+        "Get closer: talks, hugs, kisses and holding hands as you walk. It takes time, and that is the point.",
+        "Bring company: two dates at once? Hold hands with both.",
+        "Stay over: take a date home, spend the night side by side and wake up together.",
+        "Dates worth dressing up for",
+        "Dinner out, or a quick bite on the street",
+        "Dancing together",
+        "Fishing",
+        "A round of golf",
+        "Hot laps for those who like it fast",
+        "Beach days: change into swimwear and claim your patch of sand",
+        "Or simply sit down: bar stools, benches, loungers, club seats and sofas",
+        "Meet Minge",
+        "Too shy for the street? Open Minge, the dating app on your in-game phone. It shows people you actually walked past. Swipe, match, text, and try to explain the name to your mother.",
+        "They talk. A lot.",
+        "About 53,000 spoken lines, moods that remember how you behaved, and plenty of opinions about you, your driving and your outfit. They might be right about the outfit.",
+        "And nobody gets hurt",
+        "You can never harm a date, however badly you drive. Feelings are your own responsibility.",
+        "Free, no ads, no account, and it never goes online. This is an early public test, so come and break it, then tell us how the date went.",
+        "What it needs",
+        "Tested only with LMB 0.9.1, game build 1.0.2.1 and VISE with its script plugin. About 1.5 GB free while installing, 750 MB afterwards. VISE is not included.",
+        "Install",
+        "Back up your saves and close the game. Unpack the whole zip, double-click Install.cmd and choose your game folder. It takes about five minutes.",
+        "Remove",
+        "Close the game and double-click Uninstall.cmd. Your scores stay until you delete them; README.txt says how.",
+        "Known faults",
+        "Snuggling on sofas, at railings and in bed is switched off until it looks right.",
+        "Dates only sit down at seats we have tested. Elsewhere they wait beside you.",
+        "A date can bounce up once while sitting down.",
+        "Getting into or out of bed can look odd. At the Salton house a woman beside Jason lies badly.",
+        "No contact photos yet, in the phone or in Minge.",
+        "The test PC crashed now and then, cause unknown. Save often.",
+        "Tested on one PC only.",
+        "Feedback",
+        "This is a test version, so please tell us what breaks: Jason or Lucia, where you were, who was with you, your other mods, and the file vise.log. Look through the log first, it can name folders on your PC.",
+        "Voice lines are AI-generated. Code and texts were made with AI assistance. Free. Please do not sell it or upload it elsewhere. Unofficial fan-made mod for offline story mode. Not affiliated with or endorsed by Rockstar Games or Take-Two.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252209",
+      "url": "https://libertycity.net/files/gta-6/252209-skin-and-hair-color-changer.html",
+      "name": "Skin and Hair color changer",
+      "description": "Download Skin and Hair color changer for GTA 6. A small GTA VI mod that changes only the skin tone and hair color of Jason and Lucia, with no body or clothing features. Why this mod exists: I made it for myself. Some of my other mods conflicted with the original editor, and all I cared about w...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/skinhaircolor_1798715211_362374.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/skinhaircolor_1798715211_953705.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/skinhaircolor_1798715211_391473.webp"
+      ],
+      "notes": [
+        "A small GTA VI mod that changes only the skin tone and hair color of Jason and Lucia, with no body or clothing features.",
+        "Why this mod exists: I made it for myself. Some of my other mods conflicted with the original editor, and all I cared about was changing the color and tone of the skin and the color of the hair. So this version keeps just that."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1, story mode",
+        "VISE 1.1.0 or newer"
+      ],
+      "installation": [
+        "Close the game.",
+        "If you use Modmee Character Editor, remove it first. Do not run both.",
+        "Download the latest SkinHairColor zip from the Releases page and extract it.",
+        "Copy the contents of its plugins folder into your game's plugins folder. plugins/ SkinHairColor.asi SkinHairColor.ini SkinHairColor_core/ SkinHairColor_core.dll",
+        "Menu: Press F7 in game (default).",
+        "While the menu is open the camera frames the character you are playing from the chest up, on the right side of the screen. The character stands still and looks ahead, and actions are blocked (pause still works)",
+        "Turn the character: drag with the mouse on the picture, or Q/E. The mouse wheel zooms",
+        "Mouse: click a row to select or press it, use < > or the wheel over a row to change it",
+        "Up/Down selects a row, Left/Right changes it (hold Shift for steps of 1)",
+        "Hair part picks All, Roots, Upper, Middle or Tips. Parts left at Original keep the game's color",
+        "Custom color opens a hue wheel and a color square: click or drag in them (or arrows for the square, Q/E for the wheel). OK or Enter keeps, Cancel or Backspace cancels",
+        "Recent colors: the last 5 colors you kept, under the wheel. Click one to use it again",
+        "The mouse needs the game in windowed or borderless mode",
+        "Keep settings ON saves your colors and applies them every time you play, while the mod is installed. OFF starts each game with the original colors",
+        "Menu key: press Enter on it, then press the key you want. If you forget it, set key=118 (F7) in the ini file",
+        "The menu key or Backspace closes the menu",
+        "Settings file: The menu writes SkinHairColor.ini. You can also edit it by hand, for example to type an exact hair color.",
+        "Key / Values:",
+        "skin_tone | -100 (lighter) to 100 (darker), 0 = original",
+        "skin_warmth | -100 to 100, 0 = original",
+        "hair_root, hair_upper, hair_middle, hair_tips | #RRGGBB, empty = original",
+        "hair_color | one color for the parts left empty",
+        "beard_brow_color | #RRGGBB, empty = original",
+        "The in-game shading can make a hair color look a little different from the code you typed.",
+        "If something does not work, open an issue and attach plugins/SkinHairColor.log.",
+        "Credits and license",
+        "Made by @NatheJRosell (idea, direction and in-game testing), with code written by Claude.",
+        "Based on Modmee Character Editor 0.43.8 by the Modmee contributors, modified in December 2026. The skin and hair techniques are their work. See NOTICE.md for further attributions.",
+        "Licensed under GPL-3.0-or-later (see LICENSE). If you share a build or a modified version, share its source under the same license.",
+        "Unofficial fan project, not affiliated with or endorsed by Rockstar Games, Take-Two or the Modmee authors.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252212",
+      "url": "https://libertycity.net/files/gta-6/252212-seven-eleven-san4san-street-dice-v1-3.html",
+      "name": "Seven Eleven - San4San Street Dice v1.3",
+      "description": "Download Seven Eleven - San4San Street Dice v1.3 for GTA 6. Pick a corner and shoot dice against a San4San opponent in GTA VI story mode. Set your own outdoor spot, wager $25 to $1,000 in pocket cash and watch the dice land beside the cash pile. The winner keeps the dice. When your opponent shoots, you be...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seven-eleven-san4san-street-dice-v1-3_1798723064_19248.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seven-eleven-san4san-street-dice-v1-3_1798723064_702140.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/seven-eleven-san4san-street-dice-v1-3_1798723064_298466.webp"
+      ],
+      "notes": [
+        "Pick a corner and shoot dice against a San4San opponent in GTA VI story mode. Set your own outdoor spot, wager $25 to $1,000 in pocket cash and watch the dice land beside the cash pile. The winner keeps the dice. When your opponent shoots, you bet against them.",
+        "On the opening roll, 7 or 11 wins and 2, 3 or 12 loses. Any other total becomes the point. Hit it again before a 7 to win.",
+        "Once you set a point, you can offer double or triple the pot. With $50 each on the ground, you can keep the $50 stake or risk $200 or $300. San4San can refuse. A long losing streak can lead to a rare armed standoff. In-game cash only."
+      ],
+      "requirements": [
+        "Tested on a Vodka setup with VISE Luau, GameUI, HUD and cash support. Check that scripts\\lib contains prompt_helpers.luau and npc_director.luau. These libraries are required and are not included. Minimum versions are unknown.",
+        "Installation and controls:",
+        "Back up your save and close the game. Copy SevenEleven.luau into the active VISE scripts folder. In free roam, stand outdoors on foot with the phone closed. Press Ctrl + Alt + ] to save your spot, then step back two meters. Approach the opponent and select Shoot dice. Use left/right arrows or the D-pad to adjust bets and follow the prompts. See README.txt for removal instructions.",
+        "Gameplay screenshots show an earlier build. Version 1.3 moves side bets to the point roll. The cover is AI-generated promotional artwork.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252228",
+      "url": "https://libertycity.net/files/gta-6/252228-pulse-arousal.html",
+      "name": "Pulse Arousal",
+      "description": "Download Pulse Arousal for GTA 6. An open arousal and physiology system for Grand Theft Auto VI, powered by ViceHook. The mod is part of the Pulse ecosystem and adds arousal, libido, stamina, and recovery systems for Lucia, Jason, and the NPCs around them. Direct integration with...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/d9d8186ce5da7c807857c73a1d194dd2.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/563b5f0058ee17f41218faa0a283f141.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/dcec8163a985f1f78b7d94aa20475b27.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/7afa8d4ae497971d3fe3d647ef0f6496.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/efb186f246d297beddd33a00b13ac7eb.webp"
+      ],
+      "notes": [
+        "An open arousal and physiology system for Grand Theft Auto VI, powered by ViceHook. The mod is part of the Pulse ecosystem and adds arousal, libido, stamina, and recovery systems for Lucia, Jason, and the NPCs around them. Direct integration with OStimGTA is also included."
+      ],
+      "requirements": [
+        "ViceHook 0.33.0 or newer.",
+        "OStimGTA 5.8.0.3 or newer — optional, but recommended. Starting with this version, the mod connects directly via C-ABI and exchanges data in real time. Older versions use fallback log reading.",
+        "Installation: Extract the mods\\/ folder containing PulseArousal.asi and PulseArousal.ini into the game's mods\\/ folder.",
+        "Launch the game and press Ъ (] on an English keyboard layout) to open the Pulse menu.",
+        "When upgrading from ViceArousal: remove ViceArousal.asi from the mods\\/ folder. Old settings and saves (ViceArousal.ini and ViceArousal_state.ini) will be migrated automatically.",
+        "Default controls",
+        "Ъ (]) — open or close the Pulse menu.",
+        "Q \\/ E or PgUp \\/ PgDn — switch tabs.",
+        "A \\/ D — switch sections in the “Settings” tab.",
+        "Arrow keys, Enter, and Esc — navigate and change options.",
+        "J — approach the nearest NPC. This function is automatically disabled during OStimGTA scenes to avoid conflicting with photo mode.",
+        "Y \\/ N — accept or reject “Mutual Spark” or “NPC Initiative.”",
+        "K — prompt to call a partner when arousal is at 75% or higher.",
+        "Main features",
+        "Physiology and libido",
+        "Lucia's and Jason's arousal is calculated separately and retained when switching between protagonists. The timer is recalculated automatically when changing characters. Levels are affected by the libido cycle, stamina, fatigue after several consecutive releases, and an adrenaline cooldown during combat or when wanted.",
+        "Realistic balance",
+        "In Balance 1.0, the rate at which arousal increases gradually slows after 65% and 85%. Without external stimuli, passive arousal is capped at 88%. Reaching the peak of 100% requires stimuli such as a club, the beach, revealing clothing on passersby, alcohol, flirting, or a scene.",
+        "Effects of peak arousal",
+        "At levels from 90% to 100%, a pulsing vignette appears around the edges of the screen, stamina recovery slows, and the impatience counter increases. The slowdown is guaranteed to turn off when the protagonist leaves the peak state, enters combat or a scene, or exits the game.",
+        "Compact interface",
+        "The minimalist HUD displays a floating heart with a smoothly changing fill and an exact percentage inside. The percentage can be hidden in the settings. In Dynamic mode, levels of 70% or higher are always displayed.",
+        "OStimGTA integration",
+        "With OStimGTA version 5.8 or newer, the mod tracks scene stages, arousal levels, and actual orgasms via OStimGTA_GetExternalApi. Heroes and NPCs have different reactions and recovery periods after a scene. You can also disable automatic scene exit when stamina is depleted.",
+        "Living NPCs",
+        "- Mutual Spark and NPC Initiative: highly aroused passersby may approach the player on their own. The card displays their gender, arousal level, distance, and the number of other aroused NPCs nearby.",
+        "- Autonomous flirting: passersby can move closer, look at each other, and flirt. This increases their arousal and creates an aura that affects the player nearby.",
+        "Menu and saving",
+        "The menu has six tabs: “Overview,” “Heroes,” “Settings,” “NPCs,” “Debug,” and “Log.” While the menu is open, game controls are completely blocked. Progress is saved automatically to PulseArousal_state.ini.",
+        "Open SDK",
+        "Pulse Arousal is an open platform for mod authors. The mod exports the PulseArousal_GetExternalApi C-ABI interface, sends pulse:* events, and accepts pulse:cmd_* commands via the ViceHook bus.",
+        "Открытая система возбуждения и физиологии для Grand Theft Auto VI на базе ViceHook. Мод входит в экосистему Pulse и добавляет систему возбуждения, либидо, выносливости и восстановления для Люсии, Джейсона и окружающих их NPC. Также предусмотрена прямая интеграция с OStimGTA.",
+        "Требования:",
+        "ViceHook 0.33.0 или новее.",
+        "OStimGTA 5.8.0.3 или новее — необязательно, но рекомендуется. Начиная с этой версии мод подключается напрямую через C-ABI и обменивается данными в реальном времени. В более старых версиях используется резервное чтение лога.",
+        "Установка: Распакуйте папку mods/ с файлами PulseArousal.asi и PulseArousal.ini в папку mods/ игры.",
+        "Запустите игру и нажмите Ъ (] на английской раскладке), чтобы открыть меню Pulse.",
+        "При обновлении с ViceArousal: удалите ViceArousal.asi из папки mods/. Старые настройки и сохранения (ViceArousal.ini и ViceArousal_state.ini) перенесутся автоматически.",
+        "Управление по умолчанию",
+        "Ъ (]) — открыть или закрыть меню Pulse.",
+        "Q / E или PgUp / PgDn — переключить вкладку.",
+        "A / D — переключить раздел во вкладке «Настройки».",
+        "Стрелки, Enter и Esc — навигация и изменение параметров.",
+        "J — подойти к ближайшему NPC. Во время сцен OStimGTA функция автоматически отключается, чтобы не конфликтовать с фоторежимом.",
+        "Y / N — принять или отклонить «Взаимную искру» или «Инициативу NPC».",
+        "K — подсказка позвонить напарнику при возбуждении от 75%.",
+        "Основные возможности",
+        "Физиология и либидо",
+        "Возбуждение Люсии и Джейсона рассчитывается отдельно и сохраняется при переключении между героями. При смене персонажа время пересчитывается автоматически. На показатели влияют цикл либидо, выносливость, усталость после нескольких разрядок подряд и адреналиновая пауза во время боя или розыска.",
+        "Реалистичный баланс",
+        "В версии Balance 1.0 скорость роста возбуждения плавно снижается после 65% и 85%. Без внешних стимулов пассивный рост ограничен 88%. Чтобы достичь пиковых 100%, понадобятся стимулы: клуб, пляж, открытая одежда прохожих, алкоголь, флирт или сцена.",
+        "Последствия пикового возбуждения",
+        "При уровне от 90% до 100% появляется пульсирующая виньетка по краям экрана, замедляется восстановление выносливости и растёт счётчик нетерпения. Замедление гарантированно отключается, когда герой выходит из пикового состояния, вступает в бой или сцену либо покидает игру.",
+        "Компактный интерфейс",
+        "Минималистичный HUD отображает плавающее сердце с плавно меняющимся заполнением и точным процентом внутри. Процент можно скрыть в настройках. В динамическом режиме уровень от 70% показывается постоянно.",
+        "Интеграция с OStimGTA",
+        "При использовании OStimGTA версии 5.8 или новее мод отслеживает стадии сцен, уровень возбуждения и реальные оргазмы через OStimGTA_GetExternalApi. Для героев и NPC предусмотрены разные реакции и периоды восстановления после сцены. Также можно отключить автоматический выход из сцены при предельной выносливости.",
+        "Живые NPC",
+        "- Взаимная искра и Инициатива NPC: сильно возбуждённые прохожие могут сами подойти к игроку. На карточке отображаются пол, уровень возбуждения, расстояние и количество других возбуждённых NPC поблизости.",
+        "- Автономный флирт: прохожие могут сближаться, смотреть друг на друга и флиртовать. Это повышает их возбуждение и создаёт ауру, влияющую на игрока поблизости.",
+        "Меню и сохранение",
+        "Меню включает шесть вкладок: «Обзор», «Герои», «Настройки», «NPC», «Дебаг» и «Лог». Пока меню открыто, управление игрой полностью блокируется. Прогресс автоматически сохраняется в PulseArousal_state.ini.",
+        "Открытый SDK",
+        "Pulse Arousal — открытая платформа для авторов модов. Мод экспортирует интерфейс C-ABI PulseArousal_GetExternalApi, отправляет события pulse:* и принимает команды pulse:cmd_* через шину ViceHook.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252208",
+      "url": "https://libertycity.net/files/gta-6/252208-extended-weapon-customization-ewc-0-9.html",
+      "name": "Extended Weapon Customization (EWC) 0.9 beta [VISE]",
+      "description": "Download Extended Weapon Customization (EWC) 0.9 beta [VISE] for GTA 6. 28 new magazines for six rifles, sold at the gun shop next to the original ones. There are 14 designs, each in metal and in polymer. The original magazines are never replaced. Magazines: Kozlov KZ-59 (AK) and Kozlov Hind: long curved 75, drum 75,...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extended-weapon-customization-ewc-0-9_1798715209_242748.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extended-weapon-customization-ewc-0-9_1798715209_670420.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extended-weapon-customization-ewc-0-9_1798715209_857395.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extended-weapon-customization-ewc-0-9_1798715209_215458.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extended-weapon-customization-ewc-0-9_1798715209_682599.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extended-weapon-customization-ewc-0-9_1798715209_183360.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extended-weapon-customization-ewc-0-9_1798715209_191748.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extended-weapon-customization-ewc-0-9_1798715209_526073.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/extended-weapon-customization-ewc-0-9_1798715209_476247.webp"
+      ],
+      "notes": [
+        "28 new magazines for six rifles, sold at the gun shop next to the original ones. There are 14 designs, each in metal and in polymer. The original magazines are never replaced.",
+        "Magazines:",
+        "Kozlov KZ-59 (AK) and Kozlov Hind: long curved 75, drum 75, double drum 150",
+        "Duke 556: extended 60, drum 75, double drum 150",
+        "Vom Feuer VF-G1: extended 60, drum 75, double drum 150",
+        "Hillinger Heathen: extended 60, drum 75",
+        "AdB FRA: extended 45, drum 60, double drum 100",
+        "Also included:",
+        "Reload animations made for the big magazines.",
+        "The weapon on the back and the front hand are adjusted to the size of the magazine.",
+        "AK without a stock: buy the \"None\" stock once for your AK at the gun shop, then remove or attach the stock from the weapon wheel.",
+        "Item names follow the game's language (13 languages)."
+      ],
+      "requirements": [
+        "GTA VI version 1.0.2.1",
+        "VISE 0.9.10 or newer",
+        "Windows 10 or 11, 64-bit",
+        "700 MB of free space"
+      ],
+      "installation": [
+        "Extract the whole folder. Do not start the installer from inside the zip.",
+        "Close the game and your launcher.",
+        "Double-click Installer.cmd.",
+        "Check the launcher and the game folder. Use Browse if one is missing.",
+        "When every line is green, click Install. It takes 2 to 10 minutes.",
+        "Start the game. The magazines are on sale at the gun shop.",
+        "The installer is in English and French. Keep its folder: you also need it to uninstall.",
+        "Uninstallation:",
+        "Close the game and the launcher, start Installer.cmd again, pick your launcher and click Uninstall. Your save stays usable. Magazines from the mod disappear from your weapons: equip another one at the shop.",
+        "What the installer does:",
+        "It reads a few game files, builds the magazines on your PC and adds them to your launcher. It never changes the game folder and never connects to the Internet. The download contains no game file.",
+        "Known issues:",
+        "AK, Lucia, 150 double drum: the front hand does not sit well when aiming.",
+        "Heathen, reloading a partly used magazine: the magazine is about 15 cm off during the animation.",
+        "AdB FRA, 100 double drum: with the weapon on the left side, the magazine comes very close to Jason's body.",
+        "The mod's messages in vise.log are in French.",
+        "The installer shows \"VISE ? is installed\" when it cannot read the VISE version. Check yourself that you have 0.9.10 or newer.",
+        "This is a beta: it was checked in game on a single PC so far. Reports are welcome.",
+        "Source code: https://github.com/S1N4Y/Extended-Weapon-Customization",
+        "Permissions: You may share it and reuse it in your own mod, as long as you credit S1N4Y and keep it free (no sale, no paid access). The installer program is under GPL-3.0.",
+        "Credits: VISE by letilav0, SixNG, bc7enc by Richard Geldreich, Jr.",
+        "Free, unofficial mod. Not affiliated with, endorsed by or supported by Rockstar Games or Take-Two Interactive.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252244",
+      "url": "https://libertycity.net/files/gta-6/252244-nv2-sounds.html",
+      "name": "NV2 Sounds",
+      "description": "Download NV2 Sounds for GTA 6. A car sound workshop for Leonida, now for VISE. Put subwoofers and LED lights in your own car, place every part yourself and hear the bass, inside and outside. Only for VISE 1.2.5 or newer. Playing with VODKA and ViceHook, without VISE? Use &quot;NV2 ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nv2-sounds-1-2-4-vise-beta_1798737254_715129.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nv2-sounds-1-2-4-vise-beta_1798737254_399205.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nv2-sounds-1-2-4-vise-beta_1798737254_423570.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nv2-sounds-1-2-4-vise-beta_1798737254_385407.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nv2-sounds-1-2-4-vise-beta_1798737254_438435.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nv2-sounds-1-2-4-vise-beta_1798737254_381971.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nv2-sounds-1-2-4-vise-beta_1798737254_293578.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nv2-sounds-1-2-4-vise-beta_1798737254_649561.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/nv2-sounds-1-2-4-vise-beta_1798737254_385762.webp"
+      ],
+      "notes": [
+        "A car sound workshop for Leonida, now for VISE. Put subwoofers and LED lights in your own car, place every part yourself and hear the bass, inside and outside.",
+        "Only for VISE 1.2.5 or newer. Playing with VODKA and ViceHook, without VISE? Use \"NV2 Sounds 1.2.3 (ViceHook)\". Install only one of the two.",
+        "This is the first VISE version and updates will follow."
+      ],
+      "features": [
+        "Four sound categories, $500 to $7,500, bought once for each car",
+        "18 subwoofers with moving cones that make the open boot lid shake, six of them light up",
+        "Ten lights, seven amplifiers and equalizers",
+        "11 colours with rainbow: steady, blinking or with the bass",
+        "Place, turn and resize every part yourself, and change it later in MY CAR",
+        "Set the bass strength with B on the radio page of the vehicle menu",
+        "Park with the music on and people react"
+      ],
+      "requirements": [
+        "VISE 1.2.5 or newer",
+        "Game version 1.0.2.1, story mode only",
+        "A keyboard for the workshop"
+      ],
+      "installation": [
+        "Close the game.",
+        "Coming from the ViceHook version: first move mods\\NV2Sounds.asi, mods\\ViceHook.dll, mods\\vicerpf_mods.dll and mods\\loose\\NV2SoundSystem out of the game's mods folder. Two ViceHook.dll files at once can crash the game. Keep mods\\SoundSystem.txt, your parts are in it.",
+        "Copy the folders \"mods\" and \"plugins\" of the zip into the folder that holds vodka.exe (or your runner) and vise.ini. Say yes to merging folders.",
+        "vise.ini must say: enable_overlay = true",
+        "Start the game and drive to the NV2 SOUNDS sign (Compass Marine). Stop at the red shutter, sound the horn, drive in and press K.",
+        "Good to know:",
+        "The bass is strong. Start with a low volume, above all with headphones.",
+        "Your parts are kept in mods\\SoundSystem.txt. Keep that file, also when you update.",
+        "Do not use it together with another mod that brings its own am_ld_icons.ztyp.",
+        "If something goes wrong, write on our Discord and add the file vise.log (beside vodka.exe).",
+        "No game files are changed. Back up your save before using mods.",
+        "Removal: close the game and delete plugins\\NV2Sounds.asi and the folder mods\\stream\\NV2SoundSystem.",
+        "Do not re-upload this mod, changed or unchanged. Videos and streams are free to use it. NV2 Sounds is not part of VISE. The licenses are in the zip.",
+        "GitHub: https://github.com/Nv2Studio/Nv2-Sounds",
+        "Discord: https://discord.gg/MtMuwZWtR",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Under no circumstances Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "252309",
       "url": "https://libertycity.net/files/gta-6/252309-advance-control-state-aware-keyboard.html",
       "name": "Advance Control — State-Aware Keyboard and Mouse Controls with Separate Bindings On Foot, in Vehicles, Aircraft, the Phone and Menus [VISE]",
