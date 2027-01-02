@@ -1,6 +1,148 @@
 {
   "rows": [
     {
+      "id": "252389",
+      "url": "https://libertycity.net/files/gta-6/252389-leonida-yachts-live-on-your-own-yacht.html",
+      "name": "Leonida Yachts - Live on your own yacht",
+      "description": "Download Leonida Yachts - Live on your own yacht for GTA 6. Buy a yacht on your phone and live on it. Sail it yourself or let a captain do it, and sleep, cook, watch TV and change clothes aboard. There are three yachts to choose from: the Dibnah, the CB69 and the Yakuruna. The captain Sails to your waypoi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-yachts-live-on-your-own-yacht_1798831230_736251.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-yachts-live-on-your-own-yacht_1798830726_773015.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-yachts-live-on-your-own-yacht_1798830726_333184.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-yachts-live-on-your-own-yacht_1798830726_256140.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-yachts-live-on-your-own-yacht_1798830726_352744.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-yachts-live-on-your-own-yacht_1798830726_423944.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-yachts-live-on-your-own-yacht_1798830726_350450.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-yachts-live-on-your-own-yacht_1798830726_273851.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-yachts-live-on-your-own-yacht_1798830726_183077.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-yachts-live-on-your-own-yacht_1798830726_461171.webp"
+      ],
+      "notes": [
+        "Buy a yacht on your phone and live on it. Sail it yourself or let a captain do it, and sleep, cook, watch TV and change clothes aboard.",
+        "There are three yachts to choose from: the Dibnah, the CB69 and the Yakuruna.",
+        "The captain",
+        "Sails to your waypoint or a place you pick, around land, low bridges and other boats",
+        "Moors along a quay, refuels on the way and brings the yacht to you when you are on shore",
+        "Finds swim and dive spots and lowers the SeaShark",
+        "Life aboard",
+        "Sleep in a double bed with the game's own bed scene, with your phone and the TV within reach",
+        "TV with five channels, a radio, mood lights, a hob, the wardrobe, and seats that work while sailing",
+        "Your partner joins you on the couch or in bed",
+        "Make it yours",
+        "Interior editor: place furniture from a top-down view",
+        "Mod shop at the boat pumps, including the name on the stern",
+        "Thrusters to move sideways, and a tank you have to fill at boat pumps",
+        "A start screen to choose where you begin. It is off until you turn it on under Yacht in the phone app",
+        "The mod follows the language of the game, 13 in all. The prompts on screen show the buttons."
+      ],
+      "installation": [
+        "You need GTA VI story mode 1.0.2.1 and VISE Luau.",
+        "Back up your save and close the game. The plugins are only installed while the game is closed.",
+        "Unpack the zip, open PowerShell in the unpacked folder and run: powershell -ExecutionPolicy Bypass -File install.ps1 -Game \"C:\\Path\\To\\Game\"",
+        "Start story mode and open Leonida Yachts on your phone.",
+        "By hand: copy the contents of scripts to native\\scripts and the three .asi files from plugins to native\\plugins.",
+        "Good to know",
+        "Tested on one PC, on Tequila Native, mostly with the Dibnah. What you can do on the CB69 and the Yakuruna is new. Keep a backup of your save",
+        "On the CB69 you sleep on a day bed on the upper deck, without the game's own bed scene",
+        "The wardrobe has only been tested together with Immersive Camping",
+        "Only English has been seen in the game. The translations have not been checked by native speakers, corrections are welcome",
+        "Works with Leonida Fuel. Coming from Yacht Life: Extended? Install over it, you keep your yacht"
+      ],
+      "credits": [
+        "Immersive Camping by Zlizz3R (MIT): bed scene and clothes menu, the bed after an idea of sjackp. VISE by letilav0 (MIT). Homestead: style, logo, keys and house pictures of the start screen, house data, and the source of the furniture pictures. Fonts: Barlow by Jeremy Tribby, Roboto Condensed and Noto Sans (SIL OFL).",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252424",
+      "url": "https://libertycity.net/files/gta-6/252424-rental-mansory-52-mansory-and-brabus.html",
+      "name": "Rental Mansory — 52 Mansory and Brabus Style Builds at the Rental Agency [ViceHook]",
+      "description": "Download Rental Mansory — 52 Mansory and Brabus Style Builds at the Rental Agency [ViceHook] for GTA 6. Rental Mansory is an ASI plugin for GTA 6 (GTA VI) on the PC build that turns the car rental agency into a luxury tuning showroom: instead of ordinary cars, the lot is filled with 52 fully customized ones in the spirit of Mansory and Brabus — car...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/rental-mansory-52-mansory-and-brabus_1798848374_197562.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/rental-mansory-52-mansory-and-brabus_1798848374_771818.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/rental-mansory-52-mansory-and-brabus_1798848374_86836.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/rental-mansory-52-mansory-and-brabus_1798848374_19668.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/rental-mansory-52-mansory-and-brabus_1798848374_737238.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/rental-mansory-52-mansory-and-brabus_1798848374_495390.webp"
+      ],
+      "notes": [
+        "Rental Mansory is an ASI plugin for GTA 6 (GTA VI) on the PC build that turns the car rental agency into a luxury tuning showroom: instead of ordinary cars, the lot is filled with 52 fully customized ones in the spirit of Mansory and Brabus — carbon, bold colors, interiors matched to the body and performance parts. It runs on ViceHook , single-player only."
+      ],
+      "features": [
+        "52 cars. Supercars, sports cars, muscle cars, classics, sedans, SUVs and 4x4s, drawn at random.",
+        "A new line-up every visit. The cars change each time the agency loads again.",
+        "Parts from the game itself. Body kits and tuning are chosen to suit each type of vehicle.",
+        "Special builds. A full carbon edition (about 1 visit in 3) and a rare build (about 1 in 10).",
+        "The podium car is often the game's own Emerus with its original vinyl.",
+        "You rent the cars the usual way, with the game's own menu and prices. Your own cars are never changed, and nothing is drawn on screen.",
+        "The cars",
+        "Supercars: Vitello, Emerus, Furia, Tempesta, Thrax, Zorrusso, '95 Cheetah, '96 Infernus",
+        "Sports cars: Banshee, Carbonizzare, Comet S2, '88 Comet, Coquette, Coquette D10, Cypher, 8F Drafter, '90 Elegy, FR36, Growler, Itali RSX, Jugular, Neon, Paragon, Penumbra, '97 Penumbra FF, Sugoi, Sultan, Vectre, V-STR",
+        "Muscle cars: Gauntlet Hellfire, Dominator GT, Vigero ZX",
+        "Classics: '64 Coquette, '72 Tulip, '65 Dominator, '74 Vamos, '56 Slamvan, '55 Bobcat 500",
+        "Sedans and convertible: '07 Buffalo, Tailgater S, Animus, Schafter S, Windsor Drop",
+        "SUVs and 4x4s: Toros, Jubilee, Baller ST-D, Astron, Rebla GTS, Dubsta, Cavalcade XL, Mesa, Montagne"
+      ],
+      "requirements": [
+        "Xbox Series game build 1.0.2.1, launched with Suspect.",
+        "ViceHook (tested by the author with 0.38.0).",
+        "Single-player only."
+      ],
+      "installation": [
+        "Back up your save.",
+        "Copy RentalMansory.asi into %LOCALAPPDATA%\\VIctorySuspect\\mods.",
+        "Start the game with Suspect. If it is already running, press Insert, wait about ten seconds, then reload your save.",
+        "To uninstall, delete RentalMansory.asi and Location_places.txt from that folder.",
+        "Known issues",
+        "The mod relies on this exact game build; on another build it does nothing.",
+        "It has only been tested in game on one PC, at one rental agency, and not with VISE.",
+        "The cars are not replaced during missions.",
+        "Some parts may not show on every car.",
+        "If something fails, the author asks for the [Location] lines of ViceHook.log, with anything personal removed."
+      ],
+      "credits": [
+        "Rental Mansory is a project by xDaniau . It uses the ViceHook SDK by Ethan Aldrich (MIT license)."
+      ]
+    },
+    {
+      "id": "252356",
+      "url": "https://libertycity.net/files/gta-6/252356-formula-gta.html",
+      "name": "Formula GTA",
+      "description": "Download Formula GTA for GTA 6. Formula GTA changes how opponents drive in GTA 6 road races. It takes over the competing cars and drives them with steering, throttle and brakes, using a practised racing line and a suitable speed for every corner instead of the game&#039;s catch-up a...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/formula-gta_1798813805_303902.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/formula-gta_1798813805_416453.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/formula-gta_1798813805_869091.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/formula-gta_1798813805_472645.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/formula-gta_1798813805_576479.webp"
+      ],
+      "notes": [
+        "Formula GTA changes how opponents drive in GTA 6 road races. It takes over the competing cars and drives them with steering, throttle and brakes, using a practised racing line and a suitable speed for every corner instead of the game's catch-up and erratic race AI.",
+        "What it changes",
+        "No rubber banding. Switch off the game's catch-up so that the cars behind are no longer sped up and the cars ahead are no longer slowed down.",
+        "Drivers that know the course. The mod includes practised lines and corner speeds for 17 road courses, including the Gellhorn circuits and Vice City street races. On any other road course it learns the way while you race there and takes over once it knows the route.",
+        "Better racecraft. Opponents brake at real braking points, leave room for a car beside them, close up behind slower cars and pull out to pass. They steer around traffic, parked cars and wrecks, and take it more easily in the rain.",
+        "Difficulty that you can tune. Choose Very Easy, Easy, Medium or Hard, then use the Pace and Aggression sliders for finer control. On these four normal levels the mod gives the opponents no extra speed or grip.",
+        "Verstappen mode. The opponents drive flat out at every difficulty and their cars pull harder and run faster on the straights, just enough to approach what the car could really do. This mode deliberately bends the fair-car rule and is meant to be extremely hard. It needs catch-up disabled.",
+        "Fun mode. Off by default. Drivers ahead ease off until you catch up, with a larger effect when they are far ahead. Drivers behind keep the chosen difficulty's pace. Nobody gets extra speed or grip. This applies only where Formula GTA drives the opponents.",
+        "In-game controls. Press F12 to open the settings window. Changes count immediately, even during a race. Press R to reset the settings to their starting values."
+      ],
+      "installation": [
+        "Close the game and your launcher.",
+        "Download and extract the archive. It contains a mods folder with race_ai.dll and a race_ai folder.",
+        "Copy race_ai.dll and the whole race_ai folder from inside mods into your launcher's mods folder, side by side. For VODKA, use Mods > Folders > \"Open folder\". For LMB, the folder is %LOCALAPPDATA%\\larp\\mods. The project page lists the folders for other launchers.",
+        "Start the game with native mods enabled and press F12. If the Formula GTA settings window opens, it is installed.",
+        "To update, copy the new files over the old ones. Your settings, learned courses and car data are kept. To remove Formula GTA, delete race_ai.dll and the race_ai folder. The mod never touches your save.",
+        "Compatibility and privacy",
+        "This is version 1.1.0-rc.2, a release candidate for 1.1.0. It is made for PC game build 1.0.2.1 and stays switched off on game builds it does not recognise. Use a compatible native-mod launcher; the GitHub page lists the launchers and how far each one has been tested.Dirt races and motorcycle events keep the game's own riders. There the mod switches off catch-up and makes the AI more careful around you. On road races, occasional spins and multi-car incidents can still happen, especially with a full field and the hardest settings.Formula GTA never goes online and sends nothing. It can record a race only while \"Record for a problem report\" is switched on in the F12 window; that switch starts off at every launch and is never saved. If the game crashes because of the mod, the next start can offer to prepare a report and open a filled-in GitHub issue form in your browser. Nothing is sent unless you choose to submit it.",
+        "Credits and source",
+        "Created by pancakeofwallst, with development help from Claude. Thanks to worldsmith by worldsmithh, whose public work showed how to reach the game's own functions. No art from worldsmith is used. Formula GTA is free software under the GNU GPL, version 3 or later; the archive includes the licence, notices and a plain-text readme.The source code, full release notes and current launcher list are maintained in the project's GitHub repository.",
+        "Gallery",
+        "The screenshots are frames from the official gameplay demo linked from the project's README. They show the Rental Emerus at Gellhorn Intermediate with catch-up disabled and the mod driving the opponents."
+      ]
+    },
+    {
       "id": "252413",
       "url": "https://libertycity.net/files/gta-6/252413-beige-shapewear-a-new-figure-for-lucia.html",
       "name": "Beige Shapewear — A New Figure for Lucia: Copy Another Woman's Body or Set 34 Body Parts [VISE]",
