@@ -1,6 +1,1469 @@
 {
   "rows": [
     {
+      "id": "252466",
+      "url": "https://libertycity.net/files/gta-6/252466-vice-city-moods-the-purple-mission.html",
+      "name": "Vice City Moods — the Purple Mission Night, Neon or Hybrid Lighting All Over the City",
+      "description": "Download Vice City Moods — the Purple Mission Night, Neon or Hybrid Lighting All Over the City for GTA 6. Vice City Moods is a VISE plugin for GTA 6 (GTA VI) that puts the purple night from Mattia&#039;s mission on the whole city, all the time, or gives it a neon look instead. It changes the game&#039;s own lighting rather than adding a filter, so your minimap...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-city-moods-the-purple-mission_1798884689_184545.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-city-moods-the-purple-mission_1798884689_645327.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-city-moods-the-purple-mission_1798884689_278683.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-city-moods-the-purple-mission_1798884689_614737.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-city-moods-the-purple-mission_1798884689_618428.webp"
+      ],
+      "notes": [
+        "Vice City Moods is a VISE plugin for GTA 6 (GTA VI) that puts the purple night from Mattia's mission on the whole city, all the time, or gives it a neon look instead. It changes the game's own lighting rather than adding a filter, so your minimap and menus stay normal. Game version 1.0.2.1, PC build with VISE ."
+      ],
+      "features": [
+        "Violet (mode=1) — the purple night from the mission, on by default.",
+        "Neon (mode=2) — brighter colours and no purple.",
+        "Hybrid (mode=3) — neon in the day and purple at night.",
+        "mode=0 — the normal game.",
+        "The mode changes in the game right away, no restart: just save the ini.",
+        "It follows the time of day, and dawn and dusk change slowly.",
+        "When a mission sets its own mood, the purple goes away and comes back after.",
+        "It's one small file: no textures, no shaders to rebuild."
+      ],
+      "controls": [
+        "There are no keys. Open plugins/ambiance_vice_city.ini, change the number after mode= and save the file — the picture in the game changes at once."
+      ],
+      "installation": [
+        "Install VISE in your launcher's game folder if you don't have it.",
+        "Copy the plugins folder from the archive (two files) into the game folder.",
+        "Start the game — it's on Violet, change it whenever you want.",
+        "To remove it, delete the two files ambiance_vice_city.asi and ambiance_vice_city.ini. The author asks to be told if something looks wrong on your launcher. In every screenshot the game without the mod is on the left."
+      ],
+      "credits": [
+        "Vice City Moods is a mod by justr4mzi (GPL-3.0-or-later). Loader: VISE by letilav0 (MIT). Single player only."
+      ]
+    },
+    {
+      "id": "252468",
+      "url": "https://libertycity.net/files/gta-6/252468-krm-streetwear-5-lacoste-tracksuits-and.html",
+      "name": "KRM Streetwear — 5 Lacoste Tracksuits and 6 Pairs of TN Sneakers for Jason [PS5]",
+      "description": "Download KRM Streetwear — 5 Lacoste Tracksuits and 6 Pairs of TN Sneakers for Jason [PS5] for GTA 6. KRM Streetwear is a streetwear pack for Jason in GTA 6 (GTA VI) on PS5: 5 Lacoste tracksuits and 6 pairs of TN sneakers, plus a backwards TN cap, a navy tank top and white socks. Two files to copy, one small menu to send — no PC tool and no game ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/krm-streetwear-5-lacoste-tracksuits-and_1798884744_658088.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/krm-streetwear-5-lacoste-tracksuits-and_1798884744_117200.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/krm-streetwear-5-lacoste-tracksuits-and_1798884744_817605.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/krm-streetwear-5-lacoste-tracksuits-and_1798884744_224353.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/krm-streetwear-5-lacoste-tracksuits-and_1798884744_573712.webp"
+      ],
+      "notes": [
+        "KRM Streetwear is a streetwear pack for Jason in GTA 6 (GTA VI) on PS5: 5 Lacoste tracksuits and 6 pairs of TN sneakers, plus a backwards TN cap, a navy tank top and white socks. Two files to copy, one small menu to send — no PC tool and no game file to rebuild. Jailbroken PS5 only, game version 1.002.001 (PPSA38500), not for PC or Xbox."
+      ],
+      "features": [
+        "Tracksuits: navy, white and red with navy, white with blue stripes, black and white, white and sky blue. The first one is the full navy outfit: sneakers, cap, tank top and socks included.",
+        "Sneakers: PSG (navy and red), white, Hyper Blue, Sunset, Voltage Purple, Tough Red.",
+        "A small in-game menu with two pages — Survêts (5 tracksuits) and Requins (6 pairs of sneakers).",
+        "Your game files are never modified: the new textures are placed over the original ones while the game reads them."
+      ],
+      "controls": [
+        "L1 + Right — open the menu.",
+        "Cross — wear, Circle — back."
+      ],
+      "requirements": [
+        "An FTP server and a payload loader (port 9021) on the PS5.",
+        "ShadowMountPlus 1.7beta12 or newer, with the AMPR emulator and its file index already working for GTA VI."
+      ],
+      "installation": [
+        "Close GTA VI completely and back up your save.",
+        "Keep a copy of your own /data/shadowmount/fakelib/libSceAmpr.sprx.",
+        "With your FTP program, copy what is inside 1_copy_to_data into /data on the console and accept replacing libSceAmpr.sprx: krm_clothes.pak goes to /data/homebrew/backports/PPSA38500/, libSceAmpr.sprx to /data/shadowmount/fakelib/.",
+        "Start the game, load your game with Jason and send 2_send_each_time/KRM_Streetwear_Menu.elf to port 9021 — do this again each time you start the game.",
+        "Do not load another mod menu at the same time. Some in-game clothes are replaced: a few pedestrians, hats, slippers, accessories and one animal also change. To remove the mod, close the game and delete krm_clothes.pak; you can put your own libSceAmpr.sprx back. Without krm_clothes.pak in a game folder the modified libSceAmpr.sprx behaves like the normal one. The author tested it on one PS5 (firmware 11.60)."
+      ],
+      "credits": [
+        "KRM Streetwear is a mod by Rim-K06510 (MIT licence, keep the author's name). libSceAmpr.sprx is based on ampr_emu by drakmor (GPL-3.0); the menu's screen layer uses the screen format of ps5-fgng by Swordpdf and bsk193. Built with ps5-payload-sdk by John Törnblom; the game functions for clothes were found with the help of Leonida by AlexZero. Inter font — OFL. Lacoste and Nike are trademarks of their owners."
+      ]
+    },
+    {
+      "id": "252469",
+      "url": "https://libertycity.net/files/gta-6/252469-invisible-boatmobile-for-ps5-an.html",
+      "name": "Invisible Boatmobile for PS5 — an Invisible Feroci with Only the Driver and Passengers Visible [Malice Menu]",
+      "description": "Download Invisible Boatmobile for PS5 — an Invisible Feroci with Only the Driver and Passengers Visible [Malice Menu] for GTA 6. Invisible Boatmobile for PS5 is the author&#039;s own PS5 port of Invisible Boatmobile for GTA 6 (GTA VI). A Lua plugin for Malice Menu automatically makes the player&#039;s target vehicle invisible (the 98&#039; Feroci by default) while the driver and passenge...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/invisible-boatmobile-for-ps5-an_1798884755_219272.webp"
+      ],
+      "notes": [
+        "Invisible Boatmobile for PS5 is the author's own PS5 port of Invisible Boatmobile for GTA 6 (GTA VI). A Lua plugin for Malice Menu automatically makes the player's target vehicle invisible (the 98' Feroci by default) while the driver and passengers stay visible — recreating the \"Invisible Boatmobile\" look where the characters seem to sit in mid-air."
+      ],
+      "features": [
+        "The car turns invisible as soon as you get in or are entering it; the driver and passengers stay visible.",
+        "When you switch to another car of the same model, the previous one becomes visible again.",
+        "Unloading the plugin brings the car back to normal.",
+        "The target model can be changed to any other vehicle with the second plugin, VehicleHash."
+      ],
+      "requirements": [
+        "A jailbroken PS5 and GTA VI 1.003.1 (the version Malice Menu currently requires — check whether it has been updated for newer versions).",
+        "The ps5debug-ng plugin.",
+        "Malice Menu."
+      ],
+      "installation": [
+        "Jailbreak your PS5 and run the Payload Manager.",
+        "Run the ps5debug-ng plugin, then the Malice Auto Loader plugin (or wait for the game to open and run the Malice Loader plugin).",
+        "Place InvBoatMobile.lua in /data/malice/plugins on your PS5 with FTP or another method.",
+        "Launch the game, open Malice Menu ( L3 + Square ), go to the Plugins tab and enable Invisible Boatmobile.",
+        "Changing the target vehicle",
+        "Place VehicleHash.lua in /data/malice/plugins and enable it in the Plugins tab.",
+        "Get into the car you want — text appears at the top of the screen: copy everything after \"Veh:\" (for example 0x96412BE222F408B).",
+        "Put that value as TARGET_HASH on line 2 of InvBoatMobile.lua and reload plugins in Malice Menu.",
+        "Known limitations: it does not look for player-owned target vehicles, only one you have already entered, so when you first load the game your car stays visible until you get in. The loadout case and stash bag storage in the trunk of owned vehicles, and random trash inside stolen vehicles, are still visible."
+      ],
+      "credits": [
+        "Invisible Boatmobile for PS5 is a mod by DustinRepo (MIT licence). Script loading by Malice Menu."
+      ]
+    },
+    {
+      "id": "252467",
+      "url": "https://libertycity.net/files/gta-6/252467-leonidawalker-map-and-model-viewer-fly.html",
+      "name": "LeonidaWalker — Map and Model Viewer: Fly Over Leonida, Every Vehicle, Clothes and RPF9 Archives",
+      "description": "Download LeonidaWalker — Map and Model Viewer: Fly Over Leonida, Every Vehicle, Clothes and RPF9 Archives for GTA 6. LeonidaWalker is a GTA 6 (GTA VI) map viewer and model viewer for Windows — think CodeWalker, but for the new game. It reads the files of your own copy of the game (Xbox Series build 1.0.2.1) and lets you fly freely over the whole map, look at an...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonidawalker-map-and-model-viewer-fly_1798884713_530614.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonidawalker-map-and-model-viewer-fly_1798884713_810002.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonidawalker-map-and-model-viewer-fly_1798884713_474952.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonidawalker-map-and-model-viewer-fly_1798884713_186885.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonidawalker-map-and-model-viewer-fly_1798884713_547077.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonidawalker-map-and-model-viewer-fly_1798884713_570089.webp"
+      ],
+      "notes": [
+        "LeonidaWalker is a GTA 6 (GTA VI) map viewer and model viewer for Windows — think CodeWalker, but for the new game. It reads the files of your own copy of the game (Xbox Series build 1.0.2.1) and lets you fly freely over the whole map, look at any model, vehicle or outfit, and browse the RPF9 archives. It is a separate project in C++ with Direct3D and Dear ImGui and uses none of CodeWalker's code."
+      ],
+      "features": [
+        "World : the whole map — about 2.5 million objects and 25 million instances, loaded nearest first with levels of detail that fade into each other, grass, water, power lines, sign texts and building interiors.",
+        "Light : time of day, weather, volumetric clouds with their shadows, rain with wet ground and puddles, street and room lamps, windows that light up and go dark by the game's own timetable, ray traced sun shadows (DXR 1.1).",
+        "Wind and water : trees, flags, tarpaulins and ropes sway, waves rise with the wind and break on the shore, rivers flow.",
+        "States of places : some 500 places can be put into any state the game's scripts have for them — a tower standing or fallen, a shop open or shuttered, a building site at another stage.",
+        "Models : any model by name or by right-clicking it in the world, OBJ export.",
+        "Clothes : the characters and everything there is to wear, with previews — put it on, pick the colour, shave or dye the hair, save a piece or the whole outfit as GLB with textures and the game's skeleton.",
+        "Vehicles : all 327 in every look — paint, liveries, stickers, number plates, lamps, tinted glass, dirt and wear, bolt-on parts; saved as GLB.",
+        "Archives and textures : a tree of the game's archives with search, hex and decoded views; .ttpf texture packs with channels, mips and PNG export.",
+        "It is a viewer only — it cannot edit or write game files. The map is shown without traffic or people, and some effects are still stand-ins."
+      ],
+      "controls": [
+        "Drag to look around; W A S D or arrow keys, E or Space, Q — move, up, down.",
+        "Shift / Ctrl and the wheel — faster, slower, speed.",
+        "Right click — what is this object (Info tab); H — back to the start."
+      ],
+      "installation": [
+        "Unpack the archive into a folder you can write to and start LeonidaWalker.exe (it is not signed, so Windows may warn on the first start).",
+        "On the first start, point it to your game folder (build 1.0.2.1). Texture packs open without it; LeonidaWorld.cmd opens the world directly.",
+        "The first load of the whole map builds an index with interiors and lamps — under a minute and about 6 GB on disk (~/.cache/openvi/world/).",
+        "Requirements: Windows 10 or 11 (64-bit) and a Direct3D 12 graphics card (without one it falls back to Direct3D 11 without ray traced shadows); it was made on 8 GB of video memory and uses 3–4 GB of RAM. If it stutters, switch off RT shadows. After a game update the .bin files have to be rebuilt — wait for a newer release or make them with make_tables.py and OpenVI."
+      ],
+      "credits": [
+        "LeonidaWalker is a program by Atlantic1929 (MIT licence). Much of the archive reading is a C++ port of OpenVI by Phial , published with the author's permission; the interface uses Dear ImGui, and the BCPack and BC6H decoders come from bcpack-rs."
+      ]
+    },
+    {
+      "id": "252421",
+      "url": "https://libertycity.net/files/gta-6/252421-fh6vi-swap-exporting-cars-from-forza.html",
+      "name": "FH6VI SWAP — Exporting Cars from Forza Horizon 6",
+      "description": "Download FH6VI SWAP — Exporting Cars from Forza Horizon 6 for GTA 6. Bring real cars from Forza Horizon 6 to the streets of GTA 6! This mod replaces 140 GTA 6 vehicles with real-world cars from Forza, complete with custom engine sounds, tuning parts, and performance upgrades. The new vehicles appear in traffic, pa...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/fh6vi-swap_1798847043_23101.webp"
+      ],
+      "notes": [
+        "Bring real cars from Forza Horizon 6 to the streets of GTA 6! This mod replaces 140 GTA 6 vehicles with real-world cars from Forza, complete with custom engine sounds, tuning parts, and performance upgrades. The new vehicles appear in traffic, parked locations, police fleets, and taxi services, and are available in garages and tuning shops.",
+        "Important:",
+        "You need your own copies of both GTA 6 and Forza Horizon 6, installed on your PC;",
+        "No game files are included in the download. Every vehicle is converted locally on your PC using assets from your own copies of the games;",
+        "The mod is intended for offline single-player Story Mode only;",
+        "Back up your save files before installation."
+      ],
+      "features": [
+        "Replaces 140 GTA 6 vehicles with cars from Forza Horizon 6, ranging from the Skyline GT-R to the Crown Victoria;",
+        "New vehicles appear in regular traffic, parked locations, police fleets, and taxis;",
+        "More than 700 Forza tuning parts are available in GTA 6's standard tuning shops, including widebody kits, bumpers, splitters, side skirts, bonnets, wings, and roll cages;",
+        "Engine, gearbox, and turbo upgrades affect the performance of swapped vehicles;",
+        "The five electric cars only support motor upgrades;",
+        "132 cars feature their own Forza engine and exhaust sounds. This feature is experimental and can be disabled in the installer;",
+        "Realistic damage: bumpers, doors, and body panels deform, while windows shatter. Repairs restore damaged parts;",
+        "Real-world vehicle dimensions, individual interiors, and working doors are preserved;",
+        "Police vehicles and taxis receive matching light bars, lettering, and taxi signs;",
+        "Real car names are displayed in all 13 game languages."
+      ],
+      "requirements": [
+        "GTA 6 — Xbox build 1.0.2.1, your own copy;",
+        "Forza Horizon 6 — your own installed copy;",
+        "A supported launcher: Darner, VODKA, or Tequila (tested by the author). Other launchers have not yet been tested;",
+        "Free disk space: approximately 25 GB during installation and 3 GB after completion."
+      ],
+      "installation": [
+        "Back up your save files and close the game;",
+        "Download the ZIP archive from the latest release: https://github.com/33noah3/FH6VI-SWAP/releases/latest . Extract it before running the installer. Do not launch the program directly from the ZIP file;",
+        "Run FH6VI SWAP.exe. It automatically detects GTA 6, Forza Horizon 6, and your mods folder. Make sure the Mods folder points to the folder used by your launcher, where your other mods are installed. If the path is incorrect, click Change. The installer is unsigned, so Windows may display a security warning;",
+        "Choose whether to install the Forza engine sounds, then click Install.",
+        "Installation Time:",
+        "Installation takes approximately 25 minutes on a Ryzen 7 9800X3D with 32 GB of RAM;",
+        "With fewer CPU cores or less memory, the process may take an hour or longer;",
+        "The processor remains under heavy load throughout installation;",
+        "You can stop the process at any time and resume later.",
+        "Updating:",
+        "Click New update available in the installer, then select Update and restart;",
+        "If the installer subsequently displays New version of the cars, close the game and click Update.",
+        "Uninstallation:",
+        "Run FH6VI SWAP.exe and click Uninstall. Original game files are not modified.",
+        "Known Issues and Limitations:",
+        "This is an early release, so minor issues are expected. Some parts may sit slightly out of place, doors may open incorrectly, and certain lights may look wrong;",
+        "Engine sounds are experimental. Some vehicles may sound too loud, too quiet, or slightly inaccurate;",
+        "Some bonnets and doors open less than they do on the original models, or may not open at all;",
+        "Five large vehicles cannot be customized in tuning shops;",
+        "Trucks, buses, and some vans and cars retain their original GTA 6 models;",
+        "If Forza does not have a matching vehicle, a similar model is used instead;",
+        "GTA 6 updates may break the mod until a compatible version is released.",
+        "Bug Reports:",
+        "If you find a problem, open an issue on GitHub: https://github.com/33noah3/FH6VI-SWAP/issues . Include the vehicle, the affected part, and a screenshot.",
+        "Source Code and Downloads: https://github.com/33noah3/FH6VI-SWAP"
+      ],
+      "credits": [
+        "Free software released under the GPL-3.0 license;",
+        "Vehicle conversion is based on Vice City Studio, with custom modifications: https://github.com/DVS-code/Vice-City-Studio;",
+        "Full credits and acknowledgements are available on GitHub.",
+        "Unofficial project. Not affiliated with Rockstar Games, Take-Two, Microsoft, Playground Games, or any car manufacturer.",
+        "Bring the Forza Horizon 6 experience to the streets of Leonida!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "252464",
+      "url": "https://libertycity.net/files/gta-6/252464-greek-translation-greek-subtitles-menus.html",
+      "name": "Greek Translation — Greek Subtitles, Menus and Messages",
+      "description": "Download Greek Translation — Greek Subtitles, Menus and Messages for GTA 6. GTA VI στα ελληνικά is an unofficial Greek translation of GTA 6 (GTA VI) by Kudasai: dialogue subtitles, menus, the settings screen, phone messages and contacts. Version 0.8.2 for the PC build of the game, 1.0.2.1 (Windows x64, story mode). Featu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/greek-translation-greek-subtitles-menus_1798884646_730298.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/greek-translation-greek-subtitles-menus_1798884646_422623.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/greek-translation-greek-subtitles-menus_1798884646_939801.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/greek-translation-greek-subtitles-menus_1798884646_66197.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/greek-translation-greek-subtitles-menus_1798884646_709332.webp"
+      ],
+      "notes": [
+        "GTA VI στα ελληνικά is an unofficial Greek translation of GTA 6 (GTA VI) by Kudasai: dialogue subtitles, menus, the settings screen, phone messages and contacts. Version 0.8.2 for the PC build of the game, 1.0.2.1 (Windows x64, story mode)."
+      ],
+      "features": [
+        "Greek subtitles in cutscenes and conversations, translated menus and settings, phone messages and contacts.",
+        "562,989 text entries checked; 0.8.2 fixes 4,344 entries — spelling, character names and the wording of dialogue.",
+        "Its own font with Greek letters based on Noto Sans Regular and Bold: accents on lowercase, unaccented capitals, final sigma.",
+        "One archive for every way of starting the game: Suspect Native and Tequila Native, Vodka Continued Native, Vodka Continued Legacy."
+      ],
+      "installation": [
+        "Unpack the archive and open only the one folder for your setup: 01 — Suspect or Tequila Native, 02 — Vodka Continued Native, 03 — Vodka Continued Legacy. In Vodka Continued the mode is shown under Settings → Graphics → Renderer.",
+        "Native needs VISE and VISE VFS: copy the plugins and mods folders from INSTALL into your launcher's game folder.",
+        "Legacy only needs the four files from folder 03 in the mods folder, no VISE.",
+        "In the game keep the language on English and turn subtitles on.",
+        "Updating from 0.8.1: close the game and replace only the text file — plugins/gr.bin (Native) or mods/greek_text.bin (Legacy). Every folder has detailed instructions in Greek (ΟΔΗΓΙΕΣ.txt).",
+        "About this version: the author says the files and the mapping of all entries have been checked, but in-game testing of this exact version is still pending, and Vodka Continued Native is still experimental. Translation mistakes can be reported on the Kudasai Subs Discord with the exact phrase, where it appears, your launcher and renderer."
+      ],
+      "credits": [
+        "GTA VI στα ελληνικά is a translation by Kudasai . The text plugin greek_text.asi is based on GTA6-Ukrainizer-VISE by Elinchi ; the font template and the Legacy DLL come from GTA6-Arabic by Tetn_5 ; loading on Native is done by VISE and VISE VFS. The Greek letters are based on the Noto Sans fonts (OFL licence)."
+      ]
+    },
+    {
+      "id": "252463",
+      "url": "https://libertycity.net/files/gta-6/252463-2021-bmw-m-1000-rr.html",
+      "name": "2021 BMW M 1000 RR",
+      "description": "Download 2021 BMW M 1000 RR for GTA 6. 2021 BMW M 1000 RR for GTA 6 This mod replaces the stock Principe Alvino V1 with a 2021 BMW M 1000 RR (spawn code: alvinov1). This repack has been rebuilt for VISE 1.2.5+ as a zero-disk-patch package. It also features an improved first-person dig...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/bmw-m1000rr-2021-gta6-vise_1798881412_423831.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/bmw-m1000rr-2021-gta6-vise_1798881412_283398.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/bmw-m1000rr-2021-gta6-vise_1798881412_296727.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/bmw-m1000rr-2021-gta6-vise_1798881412_541231.webp"
+      ],
+      "notes": [
+        "2021 BMW M 1000 RR for GTA 6",
+        "This mod replaces the stock Principe Alvino V1 with a 2021 BMW M 1000 RR (spawn code: alvinov1). This repack has been rebuilt for VISE 1.2.5+ as a zero-disk-patch package. It also features an improved first-person digital TFT dashboard.",
+        "Does not conflict with mods replacing other motorcycle slots, such as sfb1000;",
+        "When using DLSS 3x/4x Frame Generation, slight visual latency affecting the 2D-projected TFT digits during sharp turns is a normal Frame Generation limitation and has no FPS impact;",
+        "If any original asset author requests removal of this repack, the author is willing to take it down immediately."
+      ],
+      "features": [
+        "Highly detailed 2021 BMW M 1000 RR model, with approximately 270,000 triangles at the highest LOD;",
+        "Three LOD levels: alvinov1, alvinov1_mid, and alvinov1_hi;",
+        "Crisp M-Sport tricolor livery, carbon-fiber details, winglets, blue M brake calipers, and Akrapovič exhaust;",
+        "All 142 custom lighting channels (DRLs, headlights, brake and tail lights, indicators, and license plate light) are applied in memory at runtime through VISE 1.2.5 byte_ranges and ranges.json;",
+        "No levels.rpf modification required: the original 76 GB game archive remains completely untouched;",
+        "Improved live 3D-projected first-person TFT dashboard displaying speed, RPM bar, estimated six-speed gear, and D-pad turn signal indicators;",
+        "Automatically hides the original Alvino wheels and tires using BMW-Rodas v7, preventing duplicate wheels from appearing;",
+        "Compatible with VISE-based runners for game version 1.0.2.1, including Tequila, VODKA, LarpCity, Vesper, VIctory, Darner, and others.",
+        "Improvements in the VISE 1.2.5 Repack:",
+        "Converted from the original hardcoded-path levels.rpf patcher into a portable VISE package that does not modify game archives;",
+        "Package location: packages\\bmw-m1000rr\\;",
+        "Fixed mid-tick black flickering on the TFT dashboard using atomic state updates;",
+        "Expanded motion-tracking tolerance for smoother camera-synchronized projection;",
+        "Changed the dashboard gear label from MARCHA to GEAR;",
+        "Added one-click installation and uninstallation scripts with a Chinese-language interface, SHA-256 verification, and automatic conflict checks."
+      ],
+      "installation": [
+        "Use the included one-click installation and uninstallation scripts. Make sure VISE 1.2.5 or newer is installed;",
+        "The installer verifies SHA-256 and checks for potential conflicts."
+      ],
+      "credits": [
+        "Original 3D model from RIDE 4 / GTA 5 km1000rr — by15;",
+        "GTA 6 conversion, three LOD levels, 142-channel lighting, TFT dashboard, and wheel script (alvinov1) — RDTK_;",
+        "VISE Script Extender and zero-patch VFS / byte_ranges framework — letilav0 and contributors: https://github.com/letilav0/VISE;",
+        "VISE 1.2.5 zero-patch repack, TFT flicker and tracking fixes, GEAR label, and one-click installer — kisskk.",
+        "Take the BMW M 1000 RR for a ride and enjoy the improved cockpit display!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252465",
+      "url": "https://libertycity.net/files/gta-6/252465-sushi-gps-smarter-routes-arrows-on-the.html",
+      "name": "Sushi GPS — Smarter Routes, Arrows on the Road, Braking Warnings and Minimap Zoom",
+      "description": "Download Sushi GPS — Smarter Routes, Arrows on the Road, Braking Warnings and Minimap Zoom for GTA 6. Sushi GPS is a navigation mod for GTA 6 (GTA VI): the GPS takes a sensible way to your waypoint, lays route arrows on the road and lets you set the minimap zoom. It is one DLL with its own in-game menu, no script extender needed. For the PC build...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/sushi-gps-smarter-routes-arrows-on-the_1798884663_753305.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/sushi-gps-smarter-routes-arrows-on-the_1798884663_405632.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/sushi-gps-smarter-routes-arrows-on-the_1798884663_540958.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/sushi-gps-smarter-routes-arrows-on-the_1798884663_883019.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/sushi-gps-smarter-routes-arrows-on-the_1798884663_290610.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/sushi-gps-smarter-routes-arrows-on-the_1798884663_813897.webp"
+      ],
+      "notes": [
+        "Sushi GPS is a navigation mod for GTA 6 (GTA VI): the GPS takes a sensible way to your waypoint, lays route arrows on the road and lets you set the minimap zoom. It is one DLL with its own in-game menu, no script extender needed. For the PC build of the game, 1.0.2.1 (Vodka, larp); on any other build it does nothing and says so in sushigps.log.",
+        "The game's own GPS plans only legal routes to the lane nearest your pin: put the pin on the wrong side of a street and it sends you round the block (in the author's test, two pins 12 m apart gave routes of 1321 m and 2637 m). Sushi GPS fixes that."
+      ],
+      "features": [
+        "Better routes: one-way streets both ways, the better side of the pin, planning by distance or by time, avoiding highways or the police. Presets Default, Smart, Shortest and Legal.",
+        "Stops: up to eight on the way, and a finder for the nearest gun store, gas station, garage and more.",
+        "Arrows on the road: they turn yellow (lift off) or red (brake) when you are too fast for the bend ahead.",
+        "Turn help: floating arrows over turns, a U-turn sign, spoken directions and automatic turn signals.",
+        "Minimap: zoom, position, size and north-up.",
+        "Auto drive with the normal camera: steer, use the handbrake or hold the brake to take over."
+      ],
+      "controls": [
+        "Home — open or close the menu.",
+        "Q / E — tabs, arrow keys and Enter — move and change, Backspace / Esc — close.",
+        "Stops on the map: click a place to make it the new end of the route, hold the mouse button to add it where it makes the least detour."
+      ],
+      "installation": [
+        "If you use x3GPS , take x3GPS.dll out of the mods folder — only one of the two can work; leave its x3gps.ini and Sushi GPS takes your settings over.",
+        "Put SushiGPS.dll into your runner's mods folder: Vodka 0.7.0 and later — mods beside vodka.exe; larp and Vodka before 0.7.0 — %LOCALAPPDATA%\\larp\\mods.",
+        "Start the game and press Home.",
+        "Routes and arrows work only while you drive. The game's own route shows first and changes after a few seconds if a better one is found. Corner speeds go by the type of vehicle, not by road surface or weather. Stops are not available during missions."
+      ],
+      "credits": [
+        "Sushi GPS is a mod by TheSushi22 (MIT licence), based on x3GPS by Alexr03 , who wrote most of it. How the road chevrons work was learnt from Route Arrows by SpysyWeeb, where the game keeps route directions from GPS HUD by garuspl; stops, police avoidance, the finder and auto drive are built on GPS-Tools by Broekmans (MIT). The voices were made with Kokoro (Apache 2.0)."
+      ]
+    },
+    {
+      "id": "252418",
+      "url": "https://libertycity.net/files/gta-6/252418-beige-shapewear-lucia-body-proportions.html",
+      "name": "Beige Shapewear — Lucia Body Proportions Editor",
+      "description": "Download Beige Shapewear — Lucia Body Proportions Editor for GTA 6. Beige Shapewear — Lucia Body Proportions Editor for GTA 6 Beige Shapewear is a GTA 6 mod that lets you customize Lucia&#039;s body proportions. Adjust individual body parts using sliders, choose from ready-made presets, and see the results immediately...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/beige-shapewear-a-lucia-body-editor_1798844274_611258.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/beige-shapewear-a-lucia-body-editor_1798844274_496197.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/beige-shapewear-a-lucia-body-editor_1798844274_664663.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/beige-shapewear-a-lucia-body-editor_1798844274_180590.webp"
+      ],
+      "notes": [
+        "Beige Shapewear — Lucia Body Proportions Editor for GTA 6",
+        "Beige Shapewear is a GTA 6 mod that lets you customize Lucia's body proportions. Adjust individual body parts using sliders, choose from ready-made presets, and see the results immediately in-game. Gym workouts and food consumption continue to dynamically affect the body values you set."
+      ],
+      "features": [
+        "Adjust 34 body parameters, from shoulders and breasts to buttocks and calves;",
+        "More than 80 ready-made body presets;",
+        "Copy a body shape from the available preset list;",
+        "Gym workouts and food dynamically influence your customized proportions;",
+        "Compatible with all vanilla clothing without model clipping issues;",
+        "Changes work in wardrobe scenes and cinematics.",
+        "How to Use:",
+        "Load a save and play as Lucia;",
+        "Open the menu with LB + D-pad Right on a controller or F5 on a keyboard. The menu appears on the left, with Lucia displayed beside it;",
+        "On the first tab, select a starting preset — the body shape you want to use as your base;",
+        "Navigate through the following tabs and adjust individual body parts using the sliders. Changes appear immediately;",
+        "Close the menu to save your settings."
+      ],
+      "controls": [
+        "Open or close the menu: LB + D-pad Right / F5;",
+        "Switch tabs: LB / RB or Q / E;",
+        "Move up or down: D-pad Up / Down or the Up / Down arrow keys;",
+        "Adjust a slider: D-pad Left / Right or the Left / Right arrow keys. Hold a button to adjust faster;",
+        "Skip 10 presets at a time on the first tab: D-pad Left / Right or the Left / Right arrow keys;",
+        "Select a preset or change an option: A or Enter;",
+        "Reset an individual body part to the selected preset's value: Y or F;",
+        "Close the menu: B or Backspace.",
+        "Menu Key Configuration:",
+        "If the menu shortcut conflicts with another mod, you can change the opening buttons. The controls inside the menu remain unchanged;",
+        "Open plugins/beige-shapewear-keys.ini in Notepad;",
+        "Edit either or both of these lines:;",
+        "pad = LB + DPAD_RIGHT — controller shortcut;",
+        "key = F5 — keyboard shortcut."
+      ],
+      "requirements": [
+        "VISE: https://github.com/letilav0/VISE/releases/latest .",
+        "Important:",
+        "Do not use Beige Shapewear alongside another mod that changes Lucia's body proportions."
+      ],
+      "installation": [
+        "Download beige-shapewear-.zip from the mod page and extract it;",
+        "Copy the plugins and scripts folders from the archive into the folder of the program used to run the game. Allow Windows to merge them with existing folders;",
+        "Launch the game and load a save while playing as Lucia.",
+        "VODKA Folder Structure:",
+        "plugins:;",
+        "beige-shapewear.asi — main mod file;",
+        "beige-shapewear.ini — settings;",
+        "beige-shapewear-characters.ini — available body presets;",
+        "beige-shapewear-keys.ini — menu shortcut configuration;",
+        "scripts:;",
+        "beige-shapewear.luau — mod menu;",
+        "beige-shapewear — interface images;",
+        "libbeige_shapewear_art.luau — supporting image library.",
+        "Source code and latest releases: https://github.com/Silverking-dev/beige-shapewear/releases/latest",
+        "Customize Lucia's figure and find the perfect look for every outfit!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252415",
+      "url": "https://libertycity.net/files/gta-6/252415-airlift-personal-aircraft-delivery.html",
+      "name": "Airlift — Personal Aircraft Delivery",
+      "description": "Download Airlift — Personal Aircraft Delivery for GTA 6. Airlift — Personal Aircraft Delivery for GTA 6 Airlift lets you request delivery of your own helicopters and planes through an in-game phone app. Select an aircraft you own and choose the nearest helipad or airfield. Your aircraft will be deliver...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/airlift-get-your-own-helicopters-and_1798841963_644232.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/airlift-get-your-own-helicopters-and_1798841963_15697.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/airlift-get-your-own-helicopters-and_1798841963_99228.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/airlift-get-your-own-helicopters-and_1798841963_959511.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/airlift-get-your-own-helicopters-and_1798841963_690091.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/airlift-get-your-own-helicopters-and_1798841963_771620.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/airlift-get-your-own-helicopters-and_1798841963_788360.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/airlift-get-your-own-helicopters-and_1798841963_26572.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/airlift-get-your-own-helicopters-and_1798841963_168553.webp"
+      ],
+      "notes": [
+        "Airlift — Personal Aircraft Delivery for GTA 6",
+        "Airlift lets you request delivery of your own helicopters and planes through an in-game phone app. Select an aircraft you own and choose the nearest helipad or airfield. Your aircraft will be delivered to the selected location in approximately 20 seconds.",
+        "Important:",
+        "Airlift does not provide aircraft purchasing or storage by itself. You need at least one of the following mods:;",
+        "Real Garages VI (Sunshine) version 0.34.0 or newer: https://github.com/korpsicle/real-garages-vi/releases;",
+        "Homestead: https://gta6-mods.fr/en/homestead-buy-and-customise-properties/;",
+        "SKYPORT: Planes & Hangars: https://github.com/XTBK/skyport-planes-and-hangars;",
+        "VISE Luau is also required. Phone-kit by dazacode, which adds the app to your in-game phone, is included in the download."
+      ],
+      "features": [
+        "Delivers your own helicopters and planes in approximately 20 seconds;",
+        "Lets you choose a helipad or airfield from a list sorted by distance;",
+        "For rooftop helipads, the marker guides you to the building's actual elevator. If the rooftop door is locked, you can break it open;",
+        "Repair your aircraft, retrieve wrecks, send aircraft back to the hangar, or rename them;",
+        "One free delivery per in-game day. Additional deliveries cost in-game money;",
+        "Airlift Premium provides three free deliveries per day for a one-time payment of $25,000 in-game;",
+        "Supports all 13 languages of GTA 6."
+      ],
+      "installation": [
+        "Back up your save and close the game. You need GTA 6 Story Mode version 1.0.2.1, VISE Luau, and at least one of the mods listed above;",
+        "Download and extract the archive;",
+        "Locate your VISE folder. It is the folder containing vise.log. With Tequila Native, this is the native folder inside your game directory. With other launchers, it is usually the folder of the program that starts the game. If you cannot find vise.log, install VISE and launch the game once;",
+        "Open the native folder in the Airlift archive and copy its entire contents into your VISE folder. Merge the folders and replace files if Windows asks;",
+        "Check whether scripts/phone_kit_runtime.luau exists in your VISE folder. If it does, skip this step. Otherwise, open phone-kit/native in the archive and copy its contents into your VISE folder;",
+        "Only if you use Real Garages VI or SKYPORT: run Link Airlift.cmd in your VISE folder. Repeat this after every update of either mod. If you only use Homestead, skip this step;",
+        "Start Story Mode and open Airlift on your phone.",
+        "Updating:",
+        "Close the game and repeat step 4. Your credits and Premium status will be preserved.",
+        "If the app does not appear on your phone:",
+        "Check vise.log for the line [Airlift] 1.2.4 loaded. If it is missing, the files are probably installed in the wrong folder;",
+        "If the line is present, check your phone-kit installation by following step 5.",
+        "Compatibility and Testing:",
+        "Real Garages VI and Homestead have been tested in-game;",
+        "SKYPORT has only been tested outside the game so far, so the author welcomes feedback;",
+        "Version 1.2.4 fixes the detection of Homestead aircraft across different launchers, including VODKA, Vodka Continued, Darner, and Coroq;",
+        "It also fixes an issue where the app displayed \"Load a story save first\" even when a save was loaded, as well as a blank app screen when the player did not own any aircraft yet;",
+        "These last two fixes have only been tested outside the game."
+      ],
+      "credits": [
+        "Created by Paradox101. Licensed under GPL-3.0;",
+        "Helipad locations by GTA6MAP.IO, used with permission;",
+        "Airfield locations and building names from GTA VI Landmarks Data by gtadb.org and contributors, licensed under CC BY 4.0;",
+        "Runs on VISE by letilav0 and phone-kit by dazacode.",
+        "Source code and bug reports: https://github.com/Paradox101/airlift",
+        "SHA-256 of airlift-1.2.4.zip: 08e008a0750ab7c1cd3e750531ed3562630522aa80b973e35995e1666750be71",
+        "Call in your aircraft and get moving without making the trip back to the hangar!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252422",
+      "url": "https://libertycity.net/files/gta-6/252422-armed-attire-npc-clothing-interaction.html",
+      "name": "Armed Attire — NPC Clothing Interaction",
+      "description": "Download Armed Attire — NPC Clothing Interaction for GTA 6. Armed Attire — NPC Clothing Interaction for GTA 6 Armed Attire adds a contextual knife interaction that lets you remove clothing from NPCs who are unconscious or dead. The action features a visual prompt styled after the GTA 6 interface, along wi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/27cc3e4277b16eafe4887c8922b170b3.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/6062931b67975ed06a1a0d25dd4fd8a6.webp"
+      ],
+      "notes": [
+        "Armed Attire — NPC Clothing Interaction for GTA 6",
+        "Armed Attire adds a contextual knife interaction that lets you remove clothing from NPCs who are unconscious or dead. The action features a visual prompt styled after the GTA 6 interface, along with accompanying sound effects."
+      ],
+      "features": [
+        "Remove clothing from unconscious or dead NPCs using a knife;",
+        "Contextual visual prompt styled after the GTA 6 interface;",
+        "Positional fabric-tearing audio originating directly from the NPC;",
+        "Clear visual feedback during the interaction;",
+        "Does not modify save files or create permanent clothing data;",
+        "Requires no trainer, ScriptHook, or cheat menu."
+      ],
+      "requirements": [
+        "GTA 6 for PC, version 1.0.2.1;",
+        "Vodka Continued;",
+        "VISE version 1.2.6+: https://github.com/letilav0/VISE .",
+        "Discover what Leonida's NPCs are wearing beneath the surface!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252426",
+      "url": "https://libertycity.net/files/gta-6/252426-liberty-city-reconstructed.html",
+      "name": "Liberty City Reconstructed",
+      "description": "Download Liberty City Reconstructed for GTA 6. This mod adds a separate island to GTA 6, bringing together four restored locations connected to Liberty City in the game&#039;s storyline. These include the city from the City Trasher minigame, a cut section of Liberty City, a café, and the house fro...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vosstanovlennyjj-liberti-siti-s-fajjlov_1798849327_73722.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vosstanovlennyjj-liberti-siti-s-fajjlov_1798849327_495109.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vosstanovlennyjj-liberti-siti-s-fajjlov_1798849327_458937.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vosstanovlennyjj-liberti-siti-s-fajjlov_1798849327_586780.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vosstanovlennyjj-liberti-siti-s-fajjlov_1798849327_208034.webp"
+      ],
+      "notes": [
+        "This mod adds a separate island to GTA 6, bringing together four restored locations connected to Liberty City in the game's storyline. These include the city from the City Trasher minigame, a cut section of Liberty City, a café, and the house from the final cutscenes. All four locations are connected into one explorable area."
+      ],
+      "features": [
+        "Adds a separate island featuring four restored locations;",
+        "The city from the City Trasher minigame;",
+        "A cut section of Liberty City;",
+        "The café from the final cutscene;",
+        "The house from the final cutscene;",
+        "Combines all four locations into one continuous area."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "VISE;",
+        "VODKA, Vodka Continued, LarpCity, or any other GTA 6 loader with VISE support.",
+        "Installation: copy the mod files into your game folder.",
+        "Explore restored corners of Liberty City and discover new places beyond the familiar map!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed without additional conditions. Is it allowed to edit or update the file and upload its updated versions separately? Allowed without additional conditions. Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed without additional conditions. Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252450",
+      "url": "https://libertycity.net/files/gta-6/252450-vicewheel-pro-racing-wheel-pedals-ffb.html",
+      "name": "ViceWheel Pro — Racing Wheel, Pedals, FFB, Drift & Forza/GT Showroom (PS5)",
+      "description": "Download ViceWheel Pro — Racing Wheel, Pedals, FFB, Drift & Forza/GT Showroom (PS5) for GTA 6. ViceWheel Pro brings full racing wheel, pedal, clutch, and Force Feedback support to GTA 6, along with arcade drifting, a native first-person cockpit camera, real-life vehicle names, and a Forza / Gran Turismo-style 3D Car Showroom. Designed for ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicewheel-pro-racing-wheel-pedals-ffb_1798875613_603547.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicewheel-pro-racing-wheel-pedals-ffb_1798875613_394428.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicewheel-pro-racing-wheel-pedals-ffb_1798875613_705083.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicewheel-pro-racing-wheel-pedals-ffb_1798875613_944757.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vicewheel-pro-racing-wheel-pedals-ffb_1798875613_278006.webp"
+      ],
+      "notes": [
+        "ViceWheel Pro brings full racing wheel, pedal, clutch, and Force Feedback support to GTA 6, along with arcade drifting, a native first-person cockpit camera, real-life vehicle names, and a Forza / Gran Turismo-style 3D Car Showroom. Designed for PS5 with Leonida Menu v0.8 / GoodLoader."
+      ],
+      "features": [
+        "Universal racing wheel and pedal support: built-in profiles and presets for Logitech G29, G923, G920, G27, DFGT; Thrustmaster T150, T300RS, T248, T-GT, TX, T500RS; Fanatec GT DD Pro, CSL DD, CSL Elite, ClubSport; Moza R3, R5, R9, R12; plus universal adapters and DualSense;",
+        "Native PS5 USB-HID daemon (ViceWheelUSB.elf): runs alongside GoodLoader without requiring any modifications to GoodLoader;",
+        "Automatically switches the Logitech G29 from PS4 mode (0xC260) to Native Mode (0xC24F);",
+        "Configures a smooth, natural car-like hardware centering spring and a 270-degree arcade steering lock range;",
+        "Streams steering, throttle, brake, clutch, and dynamic Force Feedback data at 16-bit resolution;",
+        "Six-gear driving system with smooth acceleration, realistic upshift dips, progressive braking, and reverse after coming to a complete stop;",
+        "Optional manual paddle shifting: R / N / 1–6, with clutch support;",
+        "Automatic throttle cutoff while airborne;",
+        "Double-tap gas arcade drift: quickly tap and hold the gas pedal twice at speeds above 18 km/h to break rear traction and initiate a controlled drift. Grip smoothly recovers when you release the pedal;",
+        "Forza / Gran Turismo-style 3D Car Showroom: accessible from the ViceWheel menu, featuring 157 real-life vehicles across 8 categories. Browse cars on a live rotating 3D turntable with a revolving carousel, Class/PI badges, and performance bars. Press Square/Cross to drive the selected vehicle immediately;",
+        "Real-life names for 157 vehicles throughout the HUD and menus. This feature can be toggled in the menu;",
+        "Native first-person cockpit camera: toggle with R1 + D-pad Down. Includes adjustable FOV, dynamic speed-based FOV, Look-to-Apex, and seat position adjustment;",
+        "Low-latency two-fiber menu with conflict detection: open with L1 + D-pad Down. The phone and weapon wheel are suppressed while navigating. Includes an in-menu keybind remapper and automatic control conflict warnings."
+      ],
+      "installation": [
+        "Copy asi/ViceWheel.asi to /data/leonida/mods/thirdparty/asi/ViceWheel.asi on your PS5 using FTP or USB;",
+        "For direct USB racing wheel support (Logitech G29/G923, Thrustmaster, Fanatec, Moza), send ViceWheelUSB.elf to your PS5 ELF loader on port 9021 before launching GTA 6. For example, from a computer, use: c -w 5 YOUR_PS5_IP 9021 < ViceWheelUSB.elf;",
+        "In Leonida Menu, open Plugin Loader Menu -> PC mods and enable ViceWheel;",
+        "Launch GTA 6. Press L1 + D-pad Down to open the ViceWheel menu / Showroom. While driving, press R1 + D-pad Down to enable Native First-Person."
+      ],
+      "requirements": [
+        "PS5;",
+        "GTA 6;",
+        "Leonida Menu v0.8;",
+        "GoodLoader;",
+        "For direct USB racing wheel support, an ELF Loader listening on port 9021.",
+        "Source code and latest releases: https://github.com/sxuse/ViceWheel-PS5",
+        "License: PolyForm Noncommercial 1.0.0.",
+        "Credits: GoodLoader and ViceHook authors.Take the wheel of a sports car and enjoy your own racing experience across Leonida!"
+      ]
+    },
+    {
+      "id": "252394",
+      "url": "https://libertycity.net/files/gta-6/252394-garlictransfer-russian-version-easy-mode.html",
+      "name": "GarlicTransfer (Russian Version + Easy Mode)",
+      "description": "Download GarlicTransfer (Russian Version + Easy Mode) for GTA 6. GarlicTransfer is a Russian-localized program for transferring and editing PS5 / PS4 save files A fully Russian-localized build of the free GarlicTransfer program, based on the original project by earthonion. It lets you transfer, back up, and ed...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/garlictransfer-russkaja-versija_1798833807_157409.webp"
+      ],
+      "notes": [
+        "GarlicTransfer is a Russian-localized program for transferring and editing PS5 / PS4 save files",
+        "A fully Russian-localized build of the free GarlicTransfer program, based on the original project by earthonion. It lets you transfer, back up, and edit save files between PS5 / PS4 consoles and a computer without jailbreaking the console. The program supports any games and current official PS5 firmware, including GTA 6. You can use it to install other players’ 100% completion saves, transfer progress between regional versions of a game (PPSA), and create backups on your PC."
+      ],
+      "features": [
+        "Control it from your phone using a QR code: scan the code with your smartphone camera to manage transfers and confirm save uploads without going to your computer;",
+        "Easy Mode by default: the sidebar has four sequential steps — “Connect PS5” → “Download Saves” → “Decrypt / Edit” → “Send to PS5”;",
+        "All features of the original program are available via the “Advanced Mode” button;",
+        "Fully Russian-localized interface, settings, Guided Save wizard, built-in help, and PS5 error code explanations;",
+        "Automatic updates: the program checks for new versions and downloads current Russian-language releases from GitHub;",
+        "Lightweight Tauri engine: the program is about 15–20 MB in size and launches quickly;",
+        "Works offline: Python and the required libraries are already included in the build, so no additional components need to be installed.",
+        "Installing another player’s save on PS5 (GTA 6 example):",
+        "Download the save that matches the region code of your game version. The GTA 6 codes listed are PPSA01547, PPSA38500, and PPSA29660;",
+        "Register a free account at https://garlicsaves.com and sign in through the program: “Advanced Mode” → “Settings” → “Key Service”;",
+        "Create a backup of your own saves, then delete the game’s old save from the console and disable automatic PS Plus synchronization;",
+        "Re-sign the downloaded save and send it to your PS5 through the program. For convenience, you can manage the process from your smartphone by scanning the QR code.",
+        "Important:",
+        "Your PS5, computer, and smartphone (if using QR control) must be on the same home network and connected to the same router;",
+        "In the Windows network adapter properties, enable “Internet Protocol Version 6 (TCP/IPv6).” Otherwise, sending saves to the console may fail;",
+        "When you first launch the program, allow it through Windows Firewall for private networks;",
+        "If Windows Defender or SmartScreen displays a warning because the program does not have a paid digital signature, click “More info” → “Run anyway.”",
+        "Source code and download: https://github.com/1jkeey/GarlicTransfer",
+        "License: GPL-3.0.",
+        "Easily transfer saves between your PC and console, and keep backups of your game progress!",
+        "GarlicTransfer — русифицированная программа для переноса и редактирования сохранений PS5 / PS4",
+        "Полностью русифицированная сборка бесплатной программы GarlicTransfer на базе оригинального проекта earthonion. Позволяет переносить, резервировать и редактировать сохранения между консолями PS5 / PS4 и компьютером без взлома консоли. Программа поддерживает любые игры и актуальные официальные прошивки PS5, включая GTA 6. С её помощью можно устанавливать чужие сохранения с прохождением на 100%, переносить прогресс между региональными версиями игры (PPSA) и создавать резервные копии на ПК.",
+        "Особенности:",
+        "Управление с телефона по QR-коду: отсканируйте код камерой смартфона, чтобы управлять переносом и подтверждать загрузку сохранений, не подходя к компьютеру;",
+        "Простой режим по умолчанию: боковое меню содержит четыре последовательных шага — «Подключить PS5» → «Скачать сохранения» → «Расшифровать / Изменить» → «Отправить на PS5»;",
+        "Полный функционал оригинальной программы доступен через кнопку «Расширенный режим»;",
+        "Полная русификация интерфейса, настроек, мастера пошагового сохранения (Guided Save), встроенной справки и расшифровки кодов ошибок PS5;",
+        "Автоматическое обновление: программа проверяет наличие новых версий и загружает актуальные русскоязычные релизы с GitHub;",
+        "Лёгкий движок Tauri: размер программы составляет около 15–20 МБ, запуск происходит быстро;",
+        "Автономная работа: Python и необходимые библиотеки уже включены в сборку, поэтому устанавливать дополнительные компоненты не требуется.",
+        "Установка чужого сохранения на PS5 (пример для GTA 6):",
+        "Скачайте нужное сохранение, соответствующее коду региона вашей версии игры. Для GTA 6 указаны PPSA01547, PPSA38500 и PPSA29660;",
+        "Зарегистрируйте бесплатный аккаунт на https://garlicsaves.com и войдите в него через программу: «Расширенный режим» → «Настройки» → «Сервис ключей»;",
+        "Создайте резервную копию собственных сохранений, затем удалите старое сохранение игры с консоли и отключите автоматическую синхронизацию PS Plus;",
+        "Переподпишите скачанное сохранение и отправьте его на PS5 через программу. Для удобства можно управлять процессом со смартфона, отсканировав QR-код.",
+        "Важно:",
+        "PS5, компьютер и смартфон (если используется QR-управление) должны находиться в одной домашней сети и быть подключены к одному роутеру;",
+        "В свойствах сетевого адаптера Windows необходимо включить «IP версии 6 (TCP/IPv6)». Без этого отправка сохранений на консоль может завершиться ошибкой;",
+        "При первом запуске разрешите программе доступ через Брандмауэр Windows для частных сетей;",
+        "Если Windows Defender или SmartScreen покажет предупреждение из-за отсутствия платной цифровой подписи, нажмите «Подробнее» → «Выполнить в любом случае».",
+        "Исходный код и загрузка: https://github.com/1jkeey/GarlicTransfer",
+        "Лицензия: GPL-3.0.",
+        "Удобно переносите сохранения между ПК и консолью и храните резервные копии игрового прогресса!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252437",
+      "url": "https://libertycity.net/files/gta-6/252437-psychokinesis-1-3-3-telepathy-and.html",
+      "name": "Psychokinesis 1.3.3 — Telepathy and Telekinesis",
+      "description": "Download Psychokinesis 1.3.3 — Telepathy and Telekinesis for GTA 6. Psychokinesis 1.3.3 — Telepathy and Telekinesis for GTA 6 Psychokinesis adds telepathy and telekinesis abilities to GTA 6 Story Mode. Possess other characters, lift and throw vehicles, control cars from across the street, fly, and unleash many ot...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/psychokinesis_1798864576_505943.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/psychokinesis_1798864576_184888.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/psychokinesis_1798864576_810634.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/psychokinesis_1798864576_556426.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/psychokinesis_1798864576_952527.webp"
+      ],
+      "notes": [
+        "Psychokinesis 1.3.3 — Telepathy and Telekinesis for GTA 6",
+        "Psychokinesis adds telepathy and telekinesis abilities to GTA 6 Story Mode. Possess other characters, lift and throw vehicles, control cars from across the street, fly, and unleash many other supernatural powers. The mod features 27 abilities across four pages of a power wheel, with an on-screen marker showing your current target."
+      ],
+      "features": [
+        "Mind:",
+        "Possess anyone and control them: walk, fight, shoot, and drive as that character;",
+        "Take control of a vehicle from a distance;",
+        "Freeze people, scare them, or put entire streets to sleep;",
+        "Turn crowds against each other or make people follow and fight for you;",
+        "Forget Me — make the police forget your face, clothes, and vehicle.",
+        "Metal:",
+        "Lift people and cars and throw them around;",
+        "Make vehicles circle around you or create a tornado of cars;",
+        "Stand on a vehicle and fly with it;",
+        "Stop bullets in mid-air and send them back;",
+        "Take weapons from people and make them float around you and fire automatically.",
+        "Force:",
+        "Fly using motion-captured animations;",
+        "Unleash shockwaves, crush cars, and disarm people;",
+        "Open doors from a distance;",
+        "Disable the engines and headlights of all nearby vehicles.",
+        "Gore:",
+        "Seven brutal powers with bloody effects;",
+        "Disabled by default and activated through the menu.",
+        "Dark Phoenix:",
+        "Using powers fills a special energy bar;",
+        "Once full, activate one minute of maximum power;",
+        "During this mode, you become invincible, the sky turns black, and nearby vehicles rise into the air.",
+        "The in-game menu lets you enable and disable powers, adjust their settings, activate invincibility, set health to 10,000, choose flying styles, and adjust volume."
+      ],
+      "controls": [
+        "Shown as PlayStation (Xbox, keyboard);",
+        "Menu — Square + D-pad Left (X + D-pad Left, F3);",
+        "Power wheel — Hold L1 (LB, Tab). On keyboard, select powers with the mouse or keys 1–8;",
+        "Next wheel page — L1 + D-pad Right (LB + D-pad Right, Tab + E);",
+        "Aim — L2 (LT, right mouse button);",
+        "Use power — R2 (RT, left mouse button);",
+        "Flying — L3 to accelerate, D-pad Up to ascend, Circle to descend (LS, A, B on Xbox; Shift, Space, Ctrl on keyboard);",
+        "Dark Phoenix — L1 + R1 (LB + RB, Tab + Q) when the energy bar is full.",
+        "On PC, keys can be remapped in the last two menu pages. Movement supports WASD, ZQSD, ESDF, or the arrow keys.",
+        "PS5 Installation:",
+        "Requires a jailbroken PS5 with an ELF Loader on port 9021, VIModLoader Beta 0.36 or newer, and VISE;",
+        "Created for game version 01.003.001 and firmware 14.40;",
+        "Set up VIModLoader and make sure it is working;",
+        "Download the VISE Runner Bundle. Extract only plugins/vise-luau.asi and place it in /data/GTAVI-MODS/VISE/plugins/;",
+        "When updating, delete the old Psychokinesis folder first;",
+        "Close the game. Install Psychokinesis-PS5.zip through the VIModLoader mods page, or extract it and copy the entire Psychokinesis folder to /data/GTAVI-MODS/;",
+        "Launch the game and wait for the message \"Psychokinesis 1.3.1 is ready\";",
+        "Open the menu and enable ALL POWERS.",
+        "Links:",
+        "VIModLoader: https://github.com/flashierpeak/VIModLoader;",
+        "VISE: https://github.com/letilav0/VISE/releases .",
+        "PC Installation:",
+        "Requires GTA 6 build 1.0.2.1 and the full VISE package version 1.3.0 or newer;",
+        "Close the game and install VISE. Launch the game once to verify that it works, then close it again;",
+        "Extract Psychokinesis-PC.zip and copy the mods, plugins, scripts, and packages folders into your VISE installation directory. Merge folders and replace existing files when updating;",
+        "Do not skip the mods folder: it contains the flying animations;",
+        "Launch the game and wait for the message \"Psychokinesis 1.3.3 is ready\";",
+        "Press F3 and enable ALL POWERS.",
+        "Important:",
+        "Story Mode only;",
+        "Save your game and back up your saves before installation;",
+        "The PS5 version remains at 1.3.1, as the project was originally developed for that platform. The PC version is newer but has not been tested on every setup;",
+        "If you encounter problems, open an issue on GitHub: https://github.com/JakobChannel/PsychokinesisVI .",
+        "What's New in Version 1.3.3 (PC Only):",
+        "Flying now uses real animation files;",
+        "Added customizable key bindings, with the mod handling keyboard and mouse input directly;",
+        "Sleep power: cars come to a complete stop, and Z symbols appear above sleeping characters.",
+        "License: MIT. Free and open source.",
+        "Special thanks to flashierpeak for VIModLoader, letilav0 for VISE, and 0x000NULL for ViceHook. Animations are based on the Carnegie Mellon motion capture library, and sound effects use Creative Commons 0 recordings from freesound. See NOTICE.txt for the full list of credits.",
+        "Become the ultimate master of minds and metal, and bend the entire city to your will!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252438",
+      "url": "https://libertycity.net/files/gta-6/252438-mercedes-amg-sl-63.html",
+      "name": "Mercedes-AMG SL 63",
+      "description": "Download Mercedes-AMG SL 63 for GTA 6. Mercedes-AMG SL 63 for GTA 6 This Add-On mod brings the Mercedes-AMG SL 63 luxury convertible to GTA 6. The car is already parked outside the beachfront hotel on Shore Dr in Ocean Beach, so you don&#039;t need a trainer to find it. If you prefer to sp...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mercedes-amg-sl-63_1798866486_88280.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mercedes-amg-sl-63_1798866486_407026.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mercedes-amg-sl-63_1798866486_501266.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mercedes-amg-sl-63_1798866486_634189.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mercedes-amg-sl-63_1798866486_696850.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mercedes-amg-sl-63_1798866486_58933.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mercedes-amg-sl-63_1798866486_651031.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mercedes-amg-sl-63_1798866486_924172.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/mercedes-amg-sl-63_1798866486_730056.webp"
+      ],
+      "notes": [
+        "Mercedes-AMG SL 63 for GTA 6",
+        "This Add-On mod brings the Mercedes-AMG SL 63 luxury convertible to GTA 6. The car is already parked outside the beachfront hotel on Shore Dr in Ocean Beach, so you don't need a trainer to find it. If you prefer to spawn it yourself, enter the model name sl63.",
+        "Exterior Features:",
+        "Folding soft top with its own animation, including two moving flaps behind the seats;",
+        "14 soft-top color options available at mod shops;",
+        "Active rear spoiler: raises at 65 km/h, lowers below 50 km/h, and tilts further under hard braking;",
+        "Rear lights inspired by the real car, featuring ribbed lenses, a honeycomb reflector, a separate indicator strip on each light, and white reversing lights;",
+        "Scratches and dents with a more durable damage model than the game's standard vehicles.",
+        "Interior Features:",
+        "Working dashboard gauges;",
+        "AMG drive-mode display on the center screen;",
+        "Illuminated S+ and AMG Dynamics dials on the steering wheel;",
+        "Button icons on the steering wheel, doors, and center console;",
+        "Blue ambient lighting in the doors, dashboard, center console, and air vents;",
+        "Customizable interior colors at mod shops.",
+        "Mansory Body Kit:",
+        "Vented hood;",
+        "Front and rear bumpers;",
+        "Side skirts;",
+        "Side skirts with wide wheel arches;",
+        "Carbon-fiber spoiler.",
+        "Wheel Kits:",
+        "13 wheel and suspension setups based on the game's existing options;",
+        "Configurations ranging from lowered and cambered setups to lowrider, donk, and off-road lift styles;",
+        "All kits are available at any mod shop.",
+        "Handling:",
+        "Tuned for fun and responsive driving;",
+        "Based on the Comet S2 handling characteristics."
+      ],
+      "configuration": [
+        "The sl63.ini file lets you adjust engine sound, ambient lighting brightness, dents, spoiler behavior, and the parked vehicle."
+      ],
+      "requirements": [
+        "GTA 6 for Xbox Series, build 1.0.2.1;",
+        "Valet 1.5 or newer: https://github.com/H4zeyaf/Valet/releases/download/1.5/Valet-1.5.zip;",
+        "ViceHook — required for the vehicle's name, the parked car, and repaired body kit parts;",
+        "Made and tested on Tequila only."
+      ],
+      "installation": [
+        "Close the game and back up your saves;",
+        "Install Valet;",
+        "Copy the mods folder from the archive into your game port's folder;",
+        "Launch the game. The first startup may take longer than usual;",
+        "If the vehicle is owned by your character and you want to uninstall the mod, remove it in-game and save first. Otherwise, the save may become stuck on a black screen.",
+        "Important:",
+        "The center screen and steering wheel dials always display Sport+. They do not change according to your driving style;",
+        "The wide wheel arches leave limited clearance, so some wheel kits may rub against them slightly."
+      ],
+      "credits": [
+        "SL 63 model — Phaien (BeamNG mod);",
+        "Mansory body kit — based on a VTX model from Sketchfab;",
+        "s21 — for CarLoader, which Valet is built upon.",
+        "Take the AMG convertible for a stylish drive along the Ocean Beach coastline!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? Yes"
+      ]
+    },
+    {
+      "id": "252393",
+      "url": "https://libertycity.net/files/gta-6/252393-skull-mask-with-sunglasses-and-headset.html",
+      "name": "Skull Mask with Sunglasses and Headset for Jason",
+      "description": "Download Skull Mask with Sunglasses and Headset for Jason for GTA 6. Jason&#039;s Additional Wardrobe Items for GTA 6 The author&#039;s first publicly released mod adds three new items to Jason&#039;s wardrobe: a skull mask, sunglasses that can be worn together with the mask, and headphones under the helmet category. This preven...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/skull-mask-with-sunglasses-and-headset_1798833504_374994.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/skull-mask-with-sunglasses-and-headset_1798833504_865234.webp"
+      ],
+      "notes": [
+        "Jason's Additional Wardrobe Items for GTA 6",
+        "The author's first publicly released mod adds three new items to Jason's wardrobe: a skull mask, sunglasses that can be worn together with the mask, and headphones under the helmet category. This prevents the headphones from being removed every time Jason enters a vehicle."
+      ],
+      "features": [
+        "Skull mask for Jason;",
+        "Sunglasses compatible with the skull mask;",
+        "Headphones available under the helmet category, so they remain equipped when entering a vehicle."
+      ],
+      "requirements": [
+        "VODKA — tested on the Xbox game build 1.0.2.1;",
+        "VISE;",
+        "Leonida Outfitters: https://libertycity.net/files/gta-6/250450-leonida-outfitters-clothes-salons.html .",
+        "Special thanks to slpgnght for the mod used as a reference for adding items to the game: https://github.com/slpgdnght/cc4vi-converter . Special thanks also to SirReborn for their mod and the workarounds that made it possible to use the new items together. SirReborn's Leonida Outfitters is a required dependency.",
+        "Note: AI was used during the creation of this mod.",
+        "Give Jason's wardrobe a fresh look with these new accessories!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252419",
+      "url": "https://libertycity.net/files/gta-6/252419-x-phone-1-0-0-use-x-twitter-on-the.html",
+      "name": "X Phone 1.0.0 — Use X (Twitter) on the iFruit Phone",
+      "description": "Download X Phone 1.0.0 — Use X (Twitter) on the iFruit Phone for GTA 6. X Phone 1.0.0 — Use X (Twitter) on the iFruit Phone in GTA 6 X Phone lets you access your real X (Twitter) account directly through the 3D iFruit phone in GTA 6 on PC. Browse posts, interact with users, search for content, and listen to X Spaces ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/x-phone-twitter-phone_1798846438_654298.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/x-phone-twitter-phone_1798846438_347075.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/x-phone-twitter-phone_1798846438_210296.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/x-phone-twitter-phone_1798846438_346415.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/x-phone-twitter-phone_1798846438_15223.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/x-phone-twitter-phone_1798846438_611800.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/x-phone-twitter-phone_1798846438_714169.webp"
+      ],
+      "notes": [
+        "X Phone 1.0.0 — Use X (Twitter) on the iFruit Phone in GTA 6",
+        "X Phone lets you access your real X (Twitter) account directly through the 3D iFruit phone in GTA 6 on PC. Browse posts, interact with users, search for content, and listen to X Spaces without leaving the game or manually opening a browser. Designed for Offline Story Mode on build 1.0.2.1, it works with any VISE and phone-kit compatible runner, including VODKA and LARP. No browser extensions or paid X API keys are required."
+      ],
+      "features": [
+        "Real-time timeline with For You and Following feeds and paginated loading;",
+        "Full post interactions: Like, Repost, reply to threads, and compose new posts directly from the phone;",
+        "Quick actions: Like a post with X or Repost it with Y without opening it;",
+        "Threads and quotes: read full conversations and jump directly to quoted posts or authors' profiles;",
+        "Media viewer: expand photos and videos to fill the phone screen, play videos with audio in-game, or open them in your Windows browser;",
+        "X automatic post translation;",
+        "Built-in search for Posts, Accounts, and X Spaces, both live and recorded;",
+        "Open user profiles and browse their latest posts;",
+        "X Spaces: a live bar showing followed accounts currently broadcasting, with access from timelines, profiles, and search;",
+        "Full X Spaces room with speaker and volume controls, pause/resume, and ±30-second seeking through recordings;",
+        "Background mini-player: Space audio continues playing after closing the phone and driving away;",
+        "X Spaces comments: newest-first sorting, live chat and Space replies, quick Likes and Reposts, and access to comment threads;",
+        "Built-in virtual keyboard for composing posts, replies, searches, and Space comments with a controller;",
+        "Automatic language detection: English by default, switching to Spanish when GTA 6 is set to Spanish;",
+        "Minimal idle overhead: x-worker.exe starts only when X is opened and shuts down automatically 45 seconds after closing the app, unless a Space is playing in the background;",
+        "The worker process closes immediately when GTA 6 exits;",
+        "Never modifies .rpf archives or game executables."
+      ],
+      "requirements": [
+        "GTA 6 PC build 1.0.2.1, Offline Story Mode;",
+        "Any runner compatible with VISE and phone-kit, such as VODKA or LARP;",
+        "VISE 0.5.2 or newer (tested on 1.2.6);",
+        "phone-kit 0.3.0 or newer by dazacode (not included);",
+        ".NET 8 Desktop Runtime (x64) from Microsoft. Make sure to download the Windows x64 Desktop Runtime, not the Console Runtime or SDK;",
+        "Microsoft Edge WebView2 Runtime (usually pre-installed on Windows 11);",
+        "A gamepad. phone-kit 0.3.0 navigation is controller-only; keyboard and mouse navigation inside the phone app are not supported."
+      ],
+      "installation": [
+        "Close the game and launcher before installing. Make sure VISE, phone-kit, and .NET 8 Desktop Runtime (x64) are installed;",
+        "Manual installation (any VISE runner): extract the ZIP and copy the plugins and scripts folders into your runner's root directory, next to vise_core.dll. Merge folders if prompted;",
+        "Keystone Mod Manager: place the becquer.x-phone folder (containing mod.json, plugins, and scripts) in your Keystone mods directory and enable the mod;",
+        "Launch GTA 6 and open the iFruit phone. The X icon will appear on the home screen.",
+        "First-Time Login and Privacy:",
+        "Open the in-game phone and launch X;",
+        "Select Sign in with X;",
+        "A standard Microsoft Edge WebView2 window will open in Windows for secure authentication. Two-factor authentication is supported;",
+        "Once authenticated, the window automatically hides and your timeline loads inside the phone;",
+        "Your cookies and session data stay on your PC in plugins/XPhone/userdata/. Never share this folder;",
+        "Your game runner executable (e.g. vodka.exe) does not connect to the internet and can remain blocked in Windows Firewall;",
+        "Only the helper process plugins/XPhone/x-worker.exe connects to the internet. It uses x.com, api.x.com, pbs.twimg.com, and video.twimg.com."
+      ],
+      "controls": [
+        "Timeline, Search and Profiles:",
+        "D-Pad — navigate posts, tabs, and buttons;",
+        "A — open a tweet thread and replies, or activate the selected button;",
+        "X — quick Like on the focused post;",
+        "Y — quick Repost on the focused post, or create a new post from the top bar;",
+        "LB / RB — switch between For You and Following, or between Posts, Accounts, and Spaces in Search;",
+        "B — go back or exit the app.",
+        "Post Details and Media Viewer:",
+        "A — expand a photo, play or expand a video, open a quoted post or author profile, or use Like, Repost, Reply, or Browser;",
+        "X / Y — Like / Repost;",
+        "B — close the expanded photo or video, or return to the previous screen.",
+        "X Spaces Room:",
+        "A — control audio (Play/Pause, Mute, Volume, ±30-second seeking on recordings, Leave) or open a comment thread;",
+        "X — Like the focused comment or open the Space comment composer;",
+        "Y — Repost the focused comment or Play/Pause Space audio;",
+        "B — minimize to the background mini-player while keeping playback active.",
+        "Virtual Keyboard:",
+        "D-Pad + A — select on-screen keys, including Shift, ABC/123 switching, and Backspace;",
+        "X — delete the last character;",
+        "Y — insert a space;",
+        "RT / R2 — submit a search or post directly;",
+        "B — close the composer.",
+        "Important Notes:",
+        "VISE icon limit: VISE currently supports up to 8 custom phone app icons shared across all installed mods. If the X icon does not appear on the iFruit home screen, check how many other phone-kit apps are installed;",
+        "External HUD prompts in the bottom-right corner outside the phone belong to GTA 6's native phone menu. X Phone's own control bar remains pinned to the bottom of the phone screen;",
+        "Avatars and photos are cached locally as resized JPEGs, with a maximum of 60 files;",
+        "Videos are downloaded on demand. A maximum of two .mp4 files can be active at once; they are automatically deleted when the app closes or the game exits;",
+        "Rapid Likes, Reposts, or posts may trigger X's temporary anti-spam notice (code 226). Wait a few seconds and try again.",
+        "Uninstallation:",
+        "Close the game and delete plugins/x_bridge.asi, the plugins/XPhone/ folder, scripts/x_bridge.luau, and scripts/phone_kit/apps/x/;",
+        "If installed through Keystone, remove becquer.x-phone using the mod manager.",
+        "Bug Reports:",
+        "Leave a comment or open a GitHub issue. Include your runner, VISE and phone-kit versions, a description of the problem, and the relevant lines from vise.log.",
+        "Created by Bécquer (BecquerMods).",
+        "Source code and releases: https://github.com/BecquerMods/X-Phone",
+        "License: MIT.",
+        "Special thanks to letilav0 for VISE and dazacode for phone-kit.",
+        "Not affiliated with or endorsed by Rockstar Games, Take-Two Interactive, or X Corp. No game files are included.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252451",
+      "url": "https://libertycity.net/files/gta-6/252451-leonida-seasons-snow-and-changing.html",
+      "name": "Leonida Seasons — Snow and Changing Seasons",
+      "description": "Download Leonida Seasons — Snow and Changing Seasons for GTA 6. Leonida Seasons — Snow and Changing Seasons for GTA 6 This mod adds a complete snow and seasonal weather system to GTA 6. Snow gradually accumulates, forms a visible 3D layer across the ground, leaves detailed tracks and eventually melts. Dynamic...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-seasons-0-1-beta_1798876885_226184.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-seasons-0-1-beta_1798876885_574407.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/leonida-seasons-0-1-beta_1798876885_114292.webp"
+      ],
+      "notes": [
+        "Leonida Seasons — Snow and Changing Seasons for GTA 6",
+        "This mod adds a complete snow and seasonal weather system to GTA 6. Snow gradually accumulates, forms a visible 3D layer across the ground, leaves detailed tracks and eventually melts. Dynamic weather and seasonal changes transform the game's world throughout the year."
+      ],
+      "features": [
+        "3D snow across the entire map, with gradual accumulation and melting;",
+        "Footprints and tyre tracks with realistic depth;",
+        "Snow buildup on vehicles and snow chains for wheels;",
+        "Reduced road grip on snow and ice;",
+        "Blizzards with wind strong enough to move trees;",
+        "Four seasons, including autumn and spring;",
+        "In-game settings menu: F6 or LB + D-pad Left on a controller.",
+        "The mod initially starts in June, so snow will not appear immediately. To see it right away, open the menu and manually start a snowfall."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "VODKA Continued 1.1.5 in Legacy mode or CNF 2.0;",
+        "VISE version 1.3.0 or newer;",
+        "At least 10 GB of free disk space."
+      ],
+      "installation": [
+        "Two files are required: the smaller package for your game port and the main Leonida-Seasons-Base-1.7z archive (1.75 GB);",
+        "Download the main archive from the releases page: https://github.com/LeonidaSeasons/leonida-seasons/releases/tag/v0.1.0-beta",
+        "Back up your save before installation, then follow README-LEONIDA.txt included in the smaller package.",
+        "Important:",
+        "This is a beta version, tested primarily on an RTX 3070. Performance may decrease;",
+        "AMD testing was limited to VODKA Continued with an RX 6650 XT. Intel GPUs have not been tested;",
+        "Snow may appear raised above the surface on certain highway sections;",
+        "The game and game ports are not included;",
+        "Ground snow height and vehicle snow coverage are calculated using the game's geometry, while the shaders are built from the game's own resources. These elements may belong to Rockstar Games."
+      ],
+      "credits": [
+        "VISE by letilav0;",
+        "Sound effects by SoundsLikeYukon and kyles (freesound.org, CC0);",
+        "Regional weather data based on modified Open GTA 6 Map data by fbritoferreira and contributors (CC BY 4.0).",
+        "Experience Leonida in every season, from summer sunshine to deep winter snow!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252420",
+      "url": "https://libertycity.net/files/gta-6/252420-cashisking-pay-for-purchases-with-cash.html",
+      "name": "CashIsKing — Pay for Purchases with Cash",
+      "description": "Download CashIsKing — Pay for Purchases with Cash for GTA 6. CashIsKing — Pay for Purchases with Cash for GTA 6 CashIsKing lets you pay for expensive purchases using pocket cash. By default, the game only accepts cash for purchases below $1,000 and requires BuckMe for anything more expensive. With this mod...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/cashisking_1798846889_771084.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/cashisking_1798846889_232846.webp"
+      ],
+      "notes": [
+        "CashIsKing — Pay for Purchases with Cash for GTA 6",
+        "CashIsKing lets you pay for expensive purchases using pocket cash. By default, the game only accepts cash for purchases below $1,000 and requires BuckMe for anything more expensive. With this mod, your cash can cover any purchase as long as you carry enough."
+      ],
+      "features": [
+        "Pay cash for purchases over $1,000, up to the $20,000 pocket-cash limit;",
+        "If you don't have enough cash, the store automatically uses BuckMe as usual;",
+        "Hold the purchase button for half a second to switch between cash and BuckMe. An on-screen indicator shows the currently selected payment method;",
+        "Switching only works in stores, so holding the button to skip a cutscene won't change the payment method;",
+        "Dedicated settings menu for keyboard and controller;",
+        "Negligible performance impact;",
+        "A single small file that does not modify game files."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1, Story Mode;",
+        "ViceHook 0.37.0 or newer: https://github.com/0x000NULL/vicehook/releases ."
+      ],
+      "installation": [
+        "Place ViceHook.dll and cashisking.asi in your game launcher's mods folder. For Tequila, this is the mods folder next to tequila.exe;",
+        "Launch the game;",
+        "To update, replace the old cashisking.asi. Your settings will be preserved;",
+        "To uninstall, delete cashisking.asi and restart the game."
+      ],
+      "configuration": [
+        "Press End to open the settings menu;",
+        "Configure which payment methods are available, the hold duration, the purchase button and its key binding, and the key used to open the settings screen;",
+        "The same options are available in cashisking.ini next to the mod.",
+        "Important:",
+        "Holding the button also completes the purchase: the game processes the transaction when you release it. Holding the button over an item switches the payment method and then buys that item using the newly selected method;",
+        "The hold only registers while standing still inside a store. It may not work at outdoor stands or garages;",
+        "Services that only accept BuckMe, such as certain phone services, continue to use BuckMe;",
+        "Tested in Tequila with the Native renderer, in two stores, using a controller. Other launchers, stores, and keyboard controls have not yet been tested;",
+        "If you encounter a problem, report your launcher and include the lines containing CashIsKing from ViceHook.log;",
+        "The images in the description are illustrations, not in-game screenshots.",
+        "0x000NULL and ViceHook contributors.",
+        "License: MIT.",
+        "Spend your pocket cash on the things you want, without the usual payment restriction!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252429",
+      "url": "https://libertycity.net/files/gta-6/252429-viceflight-1-0-1-aircraft-stunts-and.html",
+      "name": "ViceFlight 1.0.1 — Aircraft Stunts and Improved Camera",
+      "description": "Download ViceFlight 1.0.1 — Aircraft Stunts and Improved Camera for GTA 6. ViceFlight 1.0.1 — Aircraft Stunts and Improved Camera for GTA 6 This mod adds flips, rolls and loops to helicopters and planes, along with an improved follow camera. While airborne, hold X (A on Xbox) and move the left stick to perform a stunt. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/viceflight_1798852829_82415.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/viceflight_1798852829_499364.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/viceflight_1798852829_995420.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/viceflight_1798852829_308373.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/viceflight_1798852829_165041.webp"
+      ],
+      "notes": [
+        "ViceFlight 1.0.1 — Aircraft Stunts and Improved Camera for GTA 6",
+        "This mod adds flips, rolls and loops to helicopters and planes, along with an improved follow camera. While airborne, hold X (A on Xbox) and move the left stick to perform a stunt. Once the manoeuvre is complete, the helicopter automatically returns to an upright position. The camera smoothly follows the aircraft and stays behind it throughout the stunt.",
+        "Stunts:",
+        "While airborne, hold X (A on Xbox) and move the left stick:",
+        "Back — helicopter backflip or plane loop;",
+        "Forward — frontflip;",
+        "Left or right — barrel roll.",
+        "On keyboard, hold X and use the game's standard flight controls.",
+        "Stunt Mechanics:",
+        "Helicopter flips and rolls consume speed and altitude;",
+        "Starting with more speed reduces altitude loss;",
+        "Controller vibration increases during demanding manoeuvres;",
+        "After each stunt, the mod displays its name, duration and altitude lost;",
+        "Leave enough room below the aircraft: a helicopter can lose 30–60 metres of altitude.",
+        "Improved Camera:",
+        "Low and close behind planes, slightly farther back behind helicopters;",
+        "Looks further down when approaching a landing and widens its view at full speed;",
+        "Smooth transitions between camera angles, including the look-behind view activated with R3;",
+        "Avoids walls, rooftops and the ground (requires ViceHook 0.32 or newer);",
+        "R1 + R3 switches between the new camera, the game's original camera and first-person view (RB + RS on Xbox)."
+      ],
+      "configuration": [
+        "Open the menu in an aircraft by holding L1 + D-Pad Right for half a second (LB on Xbox), or press F1 anywhere.",
+        "Available Options:",
+        "Camera presets: Close, Normal, Far and Cinematic, or create a custom setup using sliders;",
+        "Separate camera settings for helicopters and planes;",
+        "Free camera with a level horizon or a camera fixed to the aircraft;",
+        "Adjust helicopter stunt speed and altitude costs;",
+        "Adjust controller vibration strength;",
+        "Set the minimum altitude required to start a stunt;",
+        "Toggle stunts, camera or the entire mod independently.",
+        "Compatibility with Other Mods:",
+        "ViceShift, ViceRally, ViceManual, ViceWheelie, ViceDrag and ViceDriftCam can be used in any combination. These mods are designed for cars and bikes, while ViceFlight handles aircraft;",
+        "ViceUnleashed already includes all ViceFlight features. If ViceUnleashed is installed, ViceFlight automatically disables itself.",
+        "Important: Only one of these mods' menus can be open at a time. If another mod menu is already open, ViceFlight asks you to close it first.",
+        "The video and screenshots were recorded using ViceUnleashed, which includes the same camera and stunt features. ViceFlight itself has not yet been tested in-game by the author, and combinations with other mods have only been tested outside the game so far. The author welcomes reports of any issues."
+      ],
+      "requirements": [
+        "GTA 6 for PC, game build 1.0.2.1;",
+        "Story Mode;",
+        "A ViceHook-compatible runner: VODKA, larp, VIctory or darner;",
+        "ViceHook 0.24.0 or newer with ViceLua;",
+        "A controller or keyboard.",
+        "ViceHook download: https://github.com/0x000NULL/vicehook/releases",
+        "Important for PlayStation Controllers on VODKA: SDL3 is required. In the VODKA launcher, go to System → Runtimes and install SDL3. Then open Controls → Controller → PlayStation controller input, select SDL and restart the game."
+      ],
+      "installation": [
+        "Install ViceHook and close the game;",
+        "Copy asi/ViceFlight.asi into your mods folder, the one containing ViceHook.dll;",
+        "Copy the scripts/vice-flight folder into mods/scripts;",
+        "Start the game and enter a helicopter or plane.",
+        "Alternatively, use the ViceHook installer:",
+        "install.bat -Mod path/to/ViceFlight-1.0.1.zip",
+        "Troubleshooting:",
+        "Nothing happens in the air — open the menu. The line below the title explains why the features are unavailable;",
+        "The message \"ViceFlight.asi isn't loaded\" appears — place the .asi file next to ViceHook.dll and restart the game;",
+        "No menu appears — ViceHook may be missing or installed in a different mods folder. Keep all files together in the same folder;",
+        "For other issues, leave a comment with your aircraft, runner and controller, along with the ViceFlight lines from ViceHook.log in your mods folder.",
+        "Note: Some antivirus programs may flag the .asi file as suspicious. It modifies the running game's code in memory, like other mods of this type. It contains no network code.",
+        "Author: Claus. Built on ViceHook by Ethan Aldrich.",
+        "Source Code: https://github.com/Claus-GS/ViceFlight",
+        "Unofficial fan-made mod. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.",
+        "Take to the skies, master aerial stunts and enjoy a new perspective on flight!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252456",
+      "url": "https://libertycity.net/files/gta-6/252456-netease-cloud-music-phone-app-your.html",
+      "name": "NetEase Cloud Music Phone App — Your Playlists, Lyrics and Car Radio on the In-Game Phone",
+      "description": "Download NetEase Cloud Music Phone App — Your Playlists, Lyrics and Car Radio on the In-Game Phone for GTA 6. NetEase Cloud Music Phone App is a music mod for GTA 6 (GTA VI) on PC that puts NetEase Cloud Music (网易云音乐) right into the game&#039;s native 3D phone screen and links it to the car radio. Log in with your own NetEase account and listen to your p...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/netease-cloud-music-phone-app-your_1798878100_517622.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/netease-cloud-music-phone-app-your_1798878100_15971.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/netease-cloud-music-phone-app-your_1798878100_876138.webp"
+      ],
+      "notes": [
+        "NetEase Cloud Music Phone App is a music mod for GTA 6 (GTA VI) on PC that puts NetEase Cloud Music (网易云音乐) right into the game's native 3D phone screen and links it to the car radio. Log in with your own NetEase account and listen to your playlists in Leonida, with lyrics on the phone and on screen. The package is built on ViceHook and is made for the Vodka Continued launcher in Native mode."
+      ],
+      "features": [
+        "App on the native 3D phone : not an overlay glued to the screen, it follows the phone's view. The icon sits on the phone home screen without covering the system icons.",
+        "Dark player interface with a gradient taken from the current album cover, two rows of controls: shuffle, previous, play/pause, next, single and list repeat, song list and volume.",
+        "Full-screen bilingual lyrics with wrapping: scroll with up and down, press A on a line to jump to it.",
+        "Direct streaming : playback starts in about a tenth of a second, nothing is saved to disk.",
+        "Immersion : music pauses when the game is paused or loading, is turned down during dialogue, and fades depending on whether you are inside or outside the car. Lyrics on screen move up when someone speaks so they do not cover the subtitles.",
+        "Your account : QR code login, playlists and songs, two-way sync of \"liked\" songs, song search with an input method window, play history reported to your account.",
+        "Story-friendly : the app steps aside for cutscenes, loading screens, story pop-ups and new text messages; the game radio is muted when you get into a car."
+      ],
+      "controls": [
+        "In the app: arrows — move focus and pages, A / Enter — confirm, B / Esc — back, A + left/right on the progress bar — seek 10 seconds.",
+        "Anywhere: F5 — NetEase radio panel, F4 — ViceMenu, Numpad 5 / End — play/pause, Numpad 4 / 6 — previous/next, Numpad 8 / 2 — volume ±10%, Numpad 9 — switch playlist, R3 + D-pad on a controller — quick song switching in the car."
+      ],
+      "requirements": [
+        "GTA 6 on PC, version 1.0.2.1, with the Vodka Continued launcher.",
+        "A NetEase Cloud Music account and the NetEase app on your phone for the QR login.",
+        "Offline story mode; the music itself is streamed from NetEase."
+      ],
+      "installation": [
+        "In Vodka Continued set the renderer to Native, start the game once and exit, so the native folder with larp.exe is created.",
+        "Extract the archive and run 一键安装.cmd (install). It finds the game by itself, or drag the game root folder onto the script. For a manual install copy everything from files into the folder with larp.exe.",
+        "In the game press F5 or open 127.0.0.1:16380 in a browser and scan the QR code with the NetEase app. The login stays only in the local cookie.txt and is kept when you update.",
+        "The archive already contains the ViceHook 0.36.0 core, so nothing else has to be installed. To remove the mod, close the game and run 一键卸载.cmd (uninstall); you can keep cookie.txt and the ViceHook files."
+      ],
+      "credits": [
+        "NetEase Cloud Music Phone App is a project by HergeBechine (MIT license), built on gtavi-netease-radio by VideoStarVox and gtavi-netease-phone-mod by JINGHAN0711 (both MIT), with the player design inspired by Melodia and spotify-radio-kerosene. ViceHook is by Ethan Aldrich (MIT), the QR code generator by Project Nayuki."
+      ]
+    },
+    {
+      "id": "252457",
+      "url": "https://libertycity.net/files/gta-6/252457-lock-on-aim-assist-aimbot-customizable.html",
+      "name": "Lock-on Aim Assist & Aimbot — Customizable Target Lock and Aim Assistance",
+      "description": "Download Lock-on Aim Assist & Aimbot — Customizable Target Lock and Aim Assistance for GTA 6. Lock-on Aim Assist &amp; Aimbot — Customizable Target Lock and Aim Assistance for GTA 6 This mod adds a customizable controller aim-assist system. Simply hold LT to automatically lock onto and track targets, reducing the need for manual aiming. Multi...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/better-auto-aim_1798878857_217406.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/better-auto-aim_1798878857_413084.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/better-auto-aim_1798878857_954904.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/better-auto-aim_1798878857_747403.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/better-auto-aim_1798878857_95375.webp"
+      ],
+      "notes": [
+        "Lock-on Aim Assist & Aimbot — Customizable Target Lock and Aim Assistance for GTA 6",
+        "This mod adds a customizable controller aim-assist system. Simply hold LT to automatically lock onto and track targets, reducing the need for manual aiming. Multiple assistance levels and detailed settings let players choose their preferred balance between automatic targeting and manual control.",
+        "The general control concept may feel familiar to players who have used the lock-on accessibility features in The Last of Us. However, this mod features its own implementation with a wider range of customization options. According to the author's personal testing, the strongest settings provide considerably more assistance than the maximum aim-assist settings in The Last of Us."
+      ],
+      "features": [
+        "Automatic camera lock-on and target tracking;",
+        "Three assistance presets: Light Assist, Standard Lock and Strong Lock;",
+        "Customizable settings for players who prefer their own balance of assistance and manual control;",
+        "Manual target and aiming-point selection using the right stick;",
+        "Temporary manual override without disabling the entire mod;",
+        "Adjustable target filtering and optional Hostile Priority;",
+        "Support for on-foot aiming, scoped weapons and passenger-seat aiming;",
+        "Eight menu languages: English, Simplified Chinese, Traditional Chinese, Spanish, Portuguese, French, German and Russian;",
+        "English is the default language.",
+        "Important: The mod does not change weapon damage, ammunition, recoil, bullet spread or penetration. It does not fire automatically — it only assists with aiming.",
+        "Assistance Presets:",
+        "Light Assist — subtle aiming assistance that leaves more control to the player;",
+        "Standard Lock — stronger and more convenient target locking for general gameplay;",
+        "Strong Lock — the most powerful preset, providing the strongest automatic lock-on and tracking;",
+        "Custom — fine-tune the available settings yourself. Distance units can be displayed in meters or feet.",
+        "Target Filtering:",
+        "Hostile Only — selects only NPCs currently recognized as hostile by the game. Characters who have not yet become hostile may not be available;",
+        "Everyone — includes non-hostile NPCs, such as ordinary civilians. Keep this limitation in mind when using the mode;",
+        "Hostile Priority — enabled by default. Reduces accidental selection of non-hostile NPCs during combat while retaining the flexibility of Everyone mode and manual target selection. This option can be disabled in the settings."
+      ],
+      "controls": [
+        "Ctrl + Shift + 1 — toggle the mod on or off;",
+        "Ctrl + Shift + 2 — open the settings menu;",
+        "LT — hold to activate aiming assistance;",
+        "Right Stick — adjust the aiming point or switch targets. Sustained stick movement gives you manual aiming control. Release the stick and press LT again to reactivate automatic assistance.",
+        "Important: The settings menu does not pause the game. Avoid opening it while your character is in danger."
+      ],
+      "installation": [
+        "Install a compatible version of VISE. Version 0.9.7 or newer is recommended;",
+        "Extract the archive into the game directory containing the VISE scripts folder. Keep both mod files together in that folder;",
+        "If updating from an earlier version, remove the previous ShadowAim script to avoid loading duplicate versions;",
+        "Launch the game. Disabling the original in-game aim assist is recommended to prevent interference."
+      ],
+      "compatibility": [
+        "Successfully tested with Vodka and LARP AMD;",
+        "Other launchers using a compatible VISE framework should theoretically work, but have not been individually tested;",
+        "Earlier VISE versions and other launcher configurations are untested;",
+        "Differences in framework and game builds, installation paths, script-loading behavior or conflicting mods may cause compatibility issues;",
+        "Traditional Chinese localization has passed script and glyph coverage checks but has not yet been visually tested in-game.",
+        "If the mod does not work, the author suggests checking the installation and game logs, potentially with the help of an AI assistant. Feedback is also welcome — include your launcher name and VISE version.",
+        "Important Limitations:",
+        "Primarily designed for controllers. Keyboard and mouse compatibility has not been fully tested;",
+        "Vehicle aiming is supported from the passenger seat only. The driver's seat is not supported because normal LT aiming is unavailable there;",
+        "Lock-on does not guarantee that every shot will hit. Cover, vehicle geometry, weapon spread and the game's original shooting mechanics still apply;",
+        "NPC streaming distance and game limitations can affect target availability;",
+        "Not every Story Mode mission has been tested."
+      ],
+      "credits": [
+        "Created and adapted by ShadowModLab;",
+        "Part of the implementation is based on the open-source Neon Gator mod. Special thanks to speedforyou and the Neon Gator contributors, letilav0 and the VISE project;",
+        "The Last of Us inspired the general controller interaction concept only. No game code from that title was used;",
+        "Original third-party license notices are included in the download.",
+        "This mod is completely free. Any sale of this mod for money is unauthorized by its creator.",
+        "Choose your preferred level of aiming assistance and enjoy a more comfortable target-locking experience!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252405",
+      "url": "https://libertycity.net/files/gta-6/252405-swap-x-and-o-swap-confirm-and-cancel.html",
+      "name": "Swap X and O — Swap Confirm and Cancel Buttons",
+      "description": "Download Swap X and O — Swap Confirm and Cancel Buttons for GTA 6. Swap X and O — Swap Confirm and Cancel Buttons in GTA 6 Menus Grew up using O to confirm? This mod swaps the X and O buttons in menus, bringing back the familiar control scheme. The changes affect menus and interfaces only: driving, shooting and ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/swap-x-and-o-confirm-with-o-in-menus_1798837050_569109.webp"
+      ],
+      "notes": [
+        "Swap X and O — Swap Confirm and Cancel Buttons in GTA 6 Menus",
+        "Grew up using O to confirm? This mod swaps the X and O buttons in menus, bringing back the familiar control scheme. The changes affect menus and interfaces only: driving, shooting and all other gameplay controls remain untouched."
+      ],
+      "features": [
+        "Works with the pause menu, map, phone and shops;",
+        "Swaps both the button functions and their on-screen icons;",
+        "Driving, shooting and all other gameplay controls remain unchanged;",
+        "On Xbox controllers, swaps A and B instead;",
+        "Shops and in-world screens have a separate toggle;",
+        "Disabling the mod immediately restores the original button layout."
+      ],
+      "requirements": [
+        "GTA 6, game build 1.0.2.1. The plugin does nothing on other builds;",
+        "VISE 1.2 or newer. A recent version is recommended for the settings page in the pause menu; tested with VISE 1.2.6;",
+        "Tested only with LarpMoreBetter."
+      ],
+      "installation": [
+        "Close the game;",
+        "Copy the plugins folder from the archive into LarpMoreBetter/bin;",
+        "Start the game and open the pause menu."
+      ],
+      "configuration": [
+        "Esc → VISE Plugins → madPsyko's Mods → Swap X/O;",
+        "Alternative path: VISE menu → Extensions & Custom Menus → Swap X and O.",
+        "Uninstallation:",
+        "Delete SwapXO.asi and SwapXO.ini from bin/plugins. Only delete madPsykoMods.ini if you are not using any other mods by this author.",
+        "Compatibility and Notes:",
+        "Tested with a DualSense controller. Xbox controller support is intended to work the same way, but has not been tested by the author;",
+        "Menus created independently by other mods may still use X to confirm;",
+        "Other loaders, including Tequila and VODKA, may work but have not been tested;",
+        "ViceHook support is built in, but has not yet been tested in-game. Settings are available through ViceMenu → Plugins. The pause menu settings page and update notification are not available in this mode;",
+        "When reporting an issue, include your launcher and its version, VISE version, steps to reproduce the problem and the SwapXO lines from vise.log. Remove your username from the log before sharing it.",
+        "Update Check:",
+        "Once per game launch, the mod contacts GitHub to check whether a new version is available and displays a notification on the in-game phone. Nothing is downloaded and no personal information is sent, but GitHub can see your IP address, just as it would when you visit any website. Disable this feature in the Updates tab, or before the first launch by setting notify=0 under [Updates] in plugins/madPsykoMods.ini."
+      ],
+      "credits": [
+        "VISE by letilav0, MIT license (included in the archive).",
+        "The picture is an edited in-game screenshot. The mod does not change road signs in the game.",
+        "Source Code and Bug Reports: https://github.com/davehornik/gtaVI-mods/tree/main/swap-x-and-o",
+        "Enjoy the familiar button layout and confirm your choices the way you prefer!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252392",
+      "url": "https://libertycity.net/files/gta-6/252392-classic-respawn-classic-respawn-system.html",
+      "name": "Classic Respawn — Classic Respawn System",
+      "description": "Download Classic Respawn — Classic Respawn System for GTA 6. Classic Respawn — Classic Respawn System for GTA 6 This mod brings the respawn system from older GTA games to GTA 6 Story Mode. After dying, the character wakes up outside the nearest hospital and pays a medical fee. After being arrested, they le...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/classic-respawn_1798833418_676693.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/classic-respawn_1798833418_331618.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/classic-respawn_1798833418_381018.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/classic-respawn_1798833418_507730.webp"
+      ],
+      "notes": [
+        "Classic Respawn — Classic Respawn System for GTA 6",
+        "This mod brings the respawn system from older GTA games to GTA 6 Story Mode. After dying, the character wakes up outside the nearest hospital and pays a medical fee. After being arrested, they leave the nearest police station after paying a bribe and losing their weapons."
+      ],
+      "features": [
+        "32 hand-placed respawn points across the map: 15 medical and 17 police;",
+        "Death — $1,000 in medical fees, while keeping all weapons;",
+        "Arrest — $2,500 for each wanted star, with all weapons confiscated;",
+        "Only carried cash is used for payments. Money in the bank account is never affected;",
+        "Small red on-screen notifications styled after the game's standard cash popups;",
+        "Missions are left untouched, so the game's original respawn and retry systems continue to work normally;",
+        "Adjustable fees, weapon loss and notification size at the top of the script file."
+      ],
+      "requirements": [
+        "GTA 6, game build 1.0.2.1;",
+        "Offline Story Mode;",
+        "VISE script loader 1.2.5 or later (made and tested with version 1.2.5);",
+        "Vodka Continued 1.1.5 — the setup used for development and testing. Other configurations are untested."
+      ],
+      "installation": [
+        "Back up your save;",
+        "Extract the archive and place classic_respawn.luau directly in your scripts folder, not inside a subfolder;",
+        "Start the game.",
+        "Uninstallation: delete classic_respawn.luau from the scripts folder.",
+        "Good to Know:",
+        "You may briefly see the game's original respawn scene before being moved to the new location;",
+        "Do not save or quit after dying or during an arrest. Your displayed cash temporarily drops to $0 until you reach the hospital or police station, after which the remaining money is restored;",
+        "Do not use this mod alongside other mods that change respawn locations;",
+        "Game or VISE updates may break compatibility until the mod is updated."
+      ],
+      "credits": [
+        "Idea, respawn points and in-game testing — xl3g3nd4ryx;",
+        "Script written with Claude;",
+        "Weapon names and IDs from VISE by letilav0 (MIT license): https://github.com/letilav0/VISE;",
+        "Some locations identified using GTA VI Landmarks Data by GTADB.ORG and contributors (CC BY 4.0), and GTA 6 Streets. The actual respawn points were recorded in-game.",
+        "Full credits, links and licenses are available in credits.txt. Source code and settings guide: https://github.com/xl3g3nd4ryx/Classic-Respawn",
+        "Unofficial, non-commercial fan mod. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.",
+        "Bring the classic GTA respawn experience back to your Story Mode!"
+      ]
+    },
+    {
+      "id": "252452",
+      "url": "https://libertycity.net/files/gta-6/252452-vice-acres-your-own-farm-fields-tractor.html",
+      "name": "Vice Acres — Your Own Farm: Fields, Tractor, Livestock and Workers",
+      "description": "Download Vice Acres — Your Own Farm: Fields, Tractor, Livestock and Workers for GTA 6. Vice Acres is a farming mod for the story mode of GTA 6 (GTA VI) on PC, made as a VISE plugin: buy a farm and make it pay. Till the ground, sow, water, harvest and sell, by hand at first and then with a tractor. Keep cows, pigs and hens, hire peo...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-acres-your-own-farm-fields-tractor_1798878063_997548.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-acres-your-own-farm-fields-tractor_1798878063_330638.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/vice-acres-your-own-farm-fields-tractor_1798878063_875068.webp"
+      ],
+      "notes": [
+        "Vice Acres is a farming mod for the story mode of GTA 6 (GTA VI) on PC, made as a VISE plugin: buy a farm and make it pay. Till the ground, sow, water, harvest and sell, by hand at first and then with a tractor. Keep cows, pigs and hens, hire people and take the orders of the shop down the road."
+      ],
+      "features": [
+        "Six fields of 24 pieces each. The plants come out of the ground and grow with the game clock.",
+        "Five crops : corn, wheat, tomatoes, strawberries and sugar cane, each with its own growing time, watering and price. A dry plant stops growing, gives less and then dies. Prices change every day from 80% to 130% and fall when you sell a lot of the same crop.",
+        "A tractor and three implements : seeder, sprayer and grain trailer. The seeder opens the ground and sows it in one pass, the trailer picks corn, wheat and sugar cane, the rest is picked by hand.",
+        "Cows, pigs and hens in a pen with a trough to fill. They give milk and eggs or fatten to be sold; without feed and water for half a day they start to get sick.",
+        "Up to three workers at $180 a day who work the fields from 6 to 18. After two days without pay they leave.",
+        "Farm shop orders : once you have the grain trailer, the shop asks for something two days out of three and pays more than the market.",
+        "The game's rain waters the fields, and so do sprinklers.",
+        "Vice Acres app on the in-game phone: your fields, the market and the supplies.",
+        "Everything lives in your save: load an older save and the farm goes back with it.",
+        "How to play",
+        "Buy the farm for $95,000: go to the barn on the map and hold the key shown on screen, or buy it in the app.",
+        "Get seeds in Vice Acres → Supplies.",
+        "Till, sow and water: stand on a piece of a field and press the key on screen, keep it down to go on to the end of the row.",
+        "Harvest when it is ripe and sell in Vice Acres → Market. The buyer comes to the farm and pays 85% of the price.",
+        "Works with keyboard and mouse using the keys set in the game, and with an Xbox or PlayStation controller (the on-screen buttons follow the device in your hands; the author tested the controller with simulated input only). In English and Brazilian Portuguese, following the game language."
+      ],
+      "requirements": [
+        "GTA 6 on PC, version 1.0.2.1.",
+        "VISE 1.1.0.",
+        "Offline story mode only."
+      ],
+      "installation": [
+        "Close the game and back up your save folder.",
+        "Open your VISE folder, the one with vise_core.dll.",
+        "Extract the archive there and let it merge the plugins folder.",
+        "Start the game and load a save. If it worked, vise.log has the line \"viceacres: version 0.1.0\" and there is a barn on the map.",
+        "If the app is not on the phone, it may be on the second page together with other mods' apps. \"Farm stopped\" — load the save once more. During a mission the farm waits until it is over. To remove the mod, delete plugins/viceacres.asi; the save keeps working without it."
+      ],
+      "credits": [
+        "Vice Acres is a project by pdkomito (MIT license). Fonts are open fonts with their own licenses."
+      ]
+    },
+    {
+      "id": "252454",
+      "url": "https://libertycity.net/files/gta-6/252454-gta-gunsmith-tarkov-style-weapon.html",
+      "name": "GTA Gunsmith — Tarkov-Style Weapon Workbench: 55 Weapons, All Attachments",
+      "description": "Download GTA Gunsmith — Tarkov-Style Weapon Workbench: 55 Weapons, All Attachments for GTA 6. GTA Gunsmith is an in-game weapon modding workbench for GTA 6 (GTA VI) on PC, inspired by the weapon modding screen of Escape from Tarkov. It runs as a Luau script with a small plugin under VISE : hold a weapon, press F12 and the real weapon appe...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/gta-gunsmith-tarkov-style-weapon_1798878076_933062.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/gta-gunsmith-tarkov-style-weapon_1798878076_761859.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/gta-gunsmith-tarkov-style-weapon_1798878076_295610.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/gta-gunsmith-tarkov-style-weapon_1798878076_47410.webp"
+      ],
+      "notes": [
+        "GTA Gunsmith is an in-game weapon modding workbench for GTA 6 (GTA VI) on PC, inspired by the weapon modding screen of Escape from Tarkov. It runs as a Luau script with a small plugin under VISE : hold a weapon, press F12 and the real weapon appears in front of you with its attachment slots around it."
+      ],
+      "features": [
+        "55 weapons : every gun in the game's weapon parts data, including pistols, SMGs, shotguns, rifles and LMGs.",
+        "Tarkov-style interface : slot boxes around the gun with the names of installed parts, coloured slot labels, a MODS panel with every part of the selected slot, its FITTED / UNLOCKED status and stat changes.",
+        "CHARACTERISTICS panel : Handling, Accuracy and Range bars on a -20…+20 scale with a breakdown of which fitted parts change each stat.",
+        "Live preview : highlight a part and its stats are shown in amber next to your current build.",
+        "All attachments unlocked : fitting a part you do not own books it onto the gun through the game's own gun store purchase transaction, at no cost.",
+        "Remove parts : strip the fitted part of a slot, it goes back to your spare parts.",
+        "Stable camera in front of an indoor backdrop with time frozen at noon, zoom and rotation. Other weapons stowed on the character are hidden while the bench is open."
+      ],
+      "controls": [
+        "Open / close: F12 or LB + D-pad Left.",
+        "Select slot / part: arrow keys or D-pad.",
+        "Fit highlighted part: Enter or A. Remove fitted part: Space or X.",
+        "Rotate view: W A S D or sticks. Zoom: Q / E or LT / RT. Back: Backspace or B."
+      ],
+      "requirements": [
+        "GTA 6 on PC, version 1.0.2.1 exactly — the plugin checks the game code and does nothing on other builds.",
+        "VISE with vise_core, vise-luau and vise-menu, in a VISE-compatible runner.",
+        "Windows x64, story mode only."
+      ],
+      "installation": [
+        "Close the game.",
+        "Extract the archive and run in PowerShell: powershell -ExecutionPolicy Bypass -File install.ps1 (add -Target \"path\" if the runner folder is not found automatically). The script copies the script, the plugin and six fonts from your own Windows Fonts folder.",
+        "Or manually: copy scripts\\gs_main.luau and plugins\\gunsmith_fit.asi into the runner folder that contains scripts and plugins, and copy bahnschrift, consola, consolab, segoeui, segoeuib and seguisb from C:\\Windows\\Fonts into scripts\\fonts.",
+        "Restart the game fully, hold a weapon and press F12.",
+        "When updating, delete old gunsmith_fit.asi / gunsmith_fit_v2.asi first. To remove the mod, run install.ps1 -Uninstall or delete the two files."
+      ],
+      "credits": [
+        "GTA Gunsmith is a project by seasoningsenpai (MIT license). The part booking follows the public research of the Kerosene project and the VISE documentation."
+      ]
+    },
+    {
+      "id": "252455",
+      "url": "https://libertycity.net/files/gta-6/252455-atm-quick-amount-one-press-deposit-and.html",
+      "name": "ATM Quick Amount — One-Press Deposit and Withdraw Buttons at BuckMe ATMs",
+      "description": "Download ATM Quick Amount — One-Press Deposit and Withdraw Buttons at BuckMe ATMs for GTA 6. ATM Quick Amount is a small VISE plugin for GTA 6 (GTA VI) on PC that speeds up the BuckMe ATMs: on the Deposit and Withdraw screens it adds three quick amount buttons right under the custom amount selector, in the style of the game&#039;s own interfa...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/atm-quick-amount-one-press-deposit-and_1798878087_9029.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/atm-quick-amount-one-press-deposit-and_1798878087_700325.webp"
+      ],
+      "notes": [
+        "ATM Quick Amount is a small VISE plugin for GTA 6 (GTA VI) on PC that speeds up the BuckMe ATMs: on the Deposit and Withdraw screens it adds three quick amount buttons right under the custom amount selector, in the style of the game's own interface. One press of A and the money is deposited or withdrawn, and the ATM closes through the game's own BuckMe exit screen with no extra confirmation."
+      ],
+      "features": [
+        "Three quick amounts on both the Deposit and the Withdraw screen, lined up under the amount selector. Defaults are $500, $1,000 and $5,000.",
+        "One-press transaction : focus an option with the D-pad or stick and press A — the operation is done and the native BuckMe thank-you screen plays and exits the ATM.",
+        "The original flow stays : the custom amount selector and the Confirm button at the bottom work as before, for any other sum.",
+        "Smart greying out : options larger than your cash, your bank balance or the remaining deposit limit of the account turn grey. You can still move over them, but A does nothing.",
+        "Your own presets : the three deposit and three withdraw amounts are set separately in atm_quick_amount.toml, and changes are picked up while the game is running."
+      ],
+      "configuration": [
+        "The atm_quick_amount.toml file has two sections, [deposit] and [withdraw], each with a line amounts = [500, 1000, 5000]. Change the numbers, save the file and the new buttons appear in the game without a restart."
+      ],
+      "requirements": [
+        "GTA 6 on PC, version 1.0.2.1.",
+        "A VISE runtime with ABI 1.11 (for example in the VODKA launcher)."
+      ],
+      "installation": [
+        "Extract the archive.",
+        "Copy atm_quick_amount.asi and atm_quick_amount.toml together into the plugins folder of your launcher or game directory.",
+        "Start the game — the plugin loads by itself. Go to any ATM and open Deposit or Withdraw.",
+        "The author notes that version 1.0.1 only adds the license and documentation; the plugin itself works the same as in 1.0.0."
+      ],
+      "credits": [
+        "ATM Quick Amount is a project by zloreye (GPL-3.0 license), built on the VISE modding framework."
+      ]
+    },
+    {
       "id": "251958",
       "url": "https://libertycity.net/files/gta-6/251958-chamber-check-on-demand.html",
       "name": "Chamber Check on Demand",
