@@ -1,6 +1,82 @@
 {
   "rows": [
     {
+      "id": "252425",
+      "url": "https://libertycity.net/files/gta-6/252425-lights-out.html",
+      "name": "Lights Out",
+      "description": "Download Lights Out for GTA 6. You die. The screen cuts to black. Total silence. No WASTED. Features: Instant cut to black, with the whole game muted Injuries: blurred sight from fights, red vision when you are close to death, and flames that close over you as you burn Differe...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lights-out_1798848468_824088.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lights-out_1798848468_438916.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lights-out_1798848468_454153.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lights-out_1798848468_722368.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lights-out_1798848468_670905.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/lights-out_1798848468_159873.webp"
+      ],
+      "notes": [
+        "You die. The screen cuts to black. Total silence. No WASTED."
+      ],
+      "features": [
+        "Instant cut to black, with the whole game muted",
+        "Injuries: blurred sight from fights, red vision when you are close to death, and flames that close over you as you burn",
+        "Different deaths: drowning slowly goes dark, explosions flash white",
+        "Come up for air just in time and your sight slowly returns",
+        "Strength sliders for every effect, or turn them off",
+        "Animated menu with its own artwork and sounds (F3, or hold Square + D-pad down)",
+        "Requires VISE.",
+        "Flashing light warning: explosions flash the screen white. This can be turned off in the menu.",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252417",
+      "url": "https://libertycity.net/files/gta-6/252417-bugatti-tourbillon-2026-add-on.html",
+      "name": "Bugatti Tourbillon 2026 [Add-On]",
+      "description": "Download Bugatti Tourbillon 2026 [Add-On] for GTA 6. Bugatti Tourbillon 2026 Beta 1.0 — GTA 6 port by Mondoro The Bugatti Tourbillon 2026 hypercar, with its V16 hybrid powertrain, is now available for GTA 6! It is a separate add-on vehicle and does not replace any stock car: the Tempesta stays in t...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/bugatti-tourbillon-2026-add-on_1798843713_388931.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/bugatti-tourbillon-2026-add-on_1798843713_583166.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/bugatti-tourbillon-2026-add-on_1798843713_890257.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/bugatti-tourbillon-2026-add-on_1798843713_175231.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/bugatti-tourbillon-2026-add-on_1798843713_888680.webp"
+      ],
+      "notes": [
+        "Bugatti Tourbillon 2026 Beta 1.0 — GTA 6 port by Mondoro The Bugatti Tourbillon 2026 hypercar, with its V16 hybrid powertrain, is now available for GTA 6! It is a separate add-on vehicle and does not replace any stock car: the Tempesta stays in the game.This is the first beta version. If something doesn't work or you notice an issue, please write it in the comments."
+      ],
+      "features": [
+        "Working LED headlights.",
+        "Rear LED light bar with BUGATTI lettering.",
+        "Working left and right brake lights.",
+        "Opening front trunk and engine cover with cleaned-up panel edges.",
+        "Corrected body paint on the detailed and mid-distance models (hi/mid LOD).",
+        "Level rear number plate.",
+        "Installer and uninstaller with backup and restoration of previous files.",
+        "What's in Beta 1.0",
+        "The first public version of the Bugatti Tourbillon as the separate vehicle bugat.",
+        "The vehicle is added to the Kerosene list (Super category) as Bugatti Tourbillon.",
+        "Known beta issues",
+        "Small teeth remain on the edge of the opened front trunk on the mid-distance model (mid LOD).",
+        "Small teeth also remain on the inner rear edge.",
+        "The installer stops without making changes if another carloader add-on car is already installed, because these cars use shared tables.",
+        "Handling is based on the stock Tempesta."
+      ],
+      "installation": [
+        "Close the game and the VODKA launcher.",
+        "Install the required components listed below.",
+        "Extract the entire ZIP archive.",
+        "Run install.cmd and enter your VODKA folder, or press Enter to use D:\\VODKA.",
+        "Start the game and spawn the car with Kerosene: Super category > Bugatti Tourbillon (spawn name: bugat).",
+        "Uninstall: close the game and the launcher, then run uninstall.cmd. Your previous files will be restored."
+      ],
+      "requirements": [
+        "VODKA launcher: Vodka Continued 1.1.5",
+        "carloader 0.3.0",
+        "Kerosene 0.15.6",
+        "VISE 1.2.5 (for displaying the vehicle name)",
+        "Credits: GTA 6 port by Mondoro. Thanks to the authors of the original GTA V model and the Sketchfab base model."
+      ]
+    },
+    {
       "id": "252389",
       "url": "https://libertycity.net/files/gta-6/252389-leonida-yachts-live-on-your-own-yacht.html",
       "name": "Leonida Yachts - Live on your own yacht",
