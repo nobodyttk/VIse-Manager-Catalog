@@ -1,6 +1,208 @@
 {
   "rows": [
     {
+      "id": "251958",
+      "url": "https://libertycity.net/files/gta-6/251958-chamber-check-on-demand.html",
+      "name": "Chamber Check on Demand",
+      "description": "Download Chamber Check on Demand for GTA 6. Inspect your weapon at the press of a button. Your character checks the chamber using the game&#039;s own animation, complete with slide or bolt movement and sound. Press the reload button while your magazine is full to trigger the animation. You can ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chamber-check-on-demand_1798730353_92974.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/chamber-check-on-demand_1798730353_879180.webp"
+      ],
+      "notes": [
+        "Inspect your weapon at the press of a button. Your character checks the chamber using the game's own animation, complete with slide or bolt movement and sound.",
+        "Press the reload button while your magazine is full to trigger the animation. You can walk during the inspection, but aiming, shooting or running immediately interrupts it. The animation does not play while holding a weapon in each hand.",
+        "Important: This is a purely cosmetic mod: your ammunition count and magazine state are never changed."
+      ],
+      "features": [
+        "Chamber checks enabled by default for pistols, assault and tactical rifles, sniper rifles, machine guns and one shotgun — the Kozlov KVGA-12;",
+        "Uses the game's original animations and sounds;",
+        "Can be triggered with a separate keyboard key or controller button;",
+        "All settings are managed through an INI file, with no in-game menu.",
+        "Disabled by Default:",
+        "SMGs: after the animation, your character holds the weapon as if it were a long rifle;",
+        "Revolvers: the character handles them like pistols with a sliding action, which looks incorrect for a revolver;",
+        "Shotguns, except the Kozlov KVGA-12: the character holds the weapon by the pump and racks it up and down with one hand. It looks cool, but does not make much sense as a chamber check.",
+        "These categories can still be enabled manually in the INI file, but their animations may look unrealistic."
+      ],
+      "configuration": [
+        "After the first launch, ChamberCheckOnDemand.ini appears next to the mod. Open it with Notepad;",
+        "ReloadButton: set to 1 to trigger the check with the reload button when the magazine is full, or 0 to disable it;",
+        "Key: a separate keyboard key, such as K or Mouse4;",
+        "PadButton: a separate controller button or combination, such as Down or LB+Down;",
+        "[Weapons]: enable (1) or disable (0) individual weapon categories, for example to keep chamber checks for pistols only;",
+        "[Experimental]: weapon categories disabled by default. Set the relevant value to 1 to enable them.",
+        "Settings changes take effect immediately, even while the game is running.",
+        "Source code: https://github.com/kGierek/chamber-check-on-demand",
+        "Author: lagman (kGierek). Thanks to VISE, Vice Lens and Kerosene for their findings about the game, and to ViceHook for the plugin loader.",
+        "Give your weapon a quick check before heading into action!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252434",
+      "url": "https://libertycity.net/files/gta-6/252434-weapon-wheel-unlocked-expanded-weapon.html",
+      "name": "Weapon Wheel Unlocked — Expanded Weapon Selection Wheel",
+      "description": "Download Weapon Wheel Unlocked — Expanded Weapon Selection Wheel for GTA 6. Weapon Wheel Unlocked — Expanded Weapon Selection Wheel for GTA 6 A Vice City-inspired Carry wheel that gives you access to the full available weapon catalog. The interface features six visual themes, Favorites, Quick Settings and saved weapon cu...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/weapon-wheel-unlocked-0-1-0-beta-vise_1798860561_971885.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/weapon-wheel-unlocked-0-1-0-beta-vise_1798860561_753953.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/weapon-wheel-unlocked-0-1-0-beta-vise_1798860561_659829.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/weapon-wheel-unlocked-0-1-0-beta-vise_1798860561_474918.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/weapon-wheel-unlocked-0-1-0-beta-vise_1798860561_305729.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/weapon-wheel-unlocked-0-1-0-beta-vise_1798860561_484320.webp"
+      ],
+      "notes": [
+        "Weapon Wheel Unlocked — Expanded Weapon Selection Wheel for GTA 6",
+        "A Vice City-inspired Carry wheel that gives you access to the full available weapon catalog. The interface features six visual themes, Favorites, Quick Settings and saved weapon customization. Control prompts automatically adapt to PlayStation, Xbox and keyboard/mouse input."
+      ],
+      "features": [
+        "Access to the full available weapon catalog through a single selection wheel;",
+        "Six visual interface themes;",
+        "Favorites system for quick access to preferred weapons;",
+        "Quick Settings section;",
+        "Saved weapon customization settings;",
+        "Cycle weapons using L2/R2 (LT/RT) or the mouse wheel;",
+        "Automatic input detection with matching PlayStation, Xbox and keyboard/mouse prompts;",
+        "Extended weapon previews installed automatically."
+      ],
+      "requirements": [
+        "GTA 6 version 1.0.2.1;",
+        "VISE version 1.2.6;",
+        "Vodka version 0.9.2;",
+        "Offline Story Mode only."
+      ],
+      "installation": [
+        "Extract the ZIP archive and close the game;",
+        "Run Install-WWU.bat and press Y;",
+        "The installer automatically installs the mod and extended weapon previews.",
+        "Uninstallation: close the game and run Uninstall-WWU.bat. The mod will be removed without affecting your saves.",
+        "Important:",
+        "The game's native weapon wheel opens when standing near vehicle trunks;",
+        "The game's native reticle may appear over the mod interface.",
+        "Author: PacoSebago. AI-assisted implementation.",
+        "Inerthel-agi (Open Carry, MIT license), letilav0 (VISE) and UriFuentes (Expanded Weapon Icons). Original licenses are included.",
+        "Re-uploads are allowed with proper credits, intact original licenses and a link to the official GitHub project.",
+        "GitHub: https://github.com/PacoSebago/Weapon-Wheel-Unlocked",
+        "Automatic installer: https://github.com/PacoSebago/Weapon-Wheel-Unlocked/releases/download/v0.1.0-beta.1/Weapon-Wheel-Unlocked-v0.1.0-beta.1-Windows-Installer.zip",
+        "Keep your entire arsenal within easy reach!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252375",
+      "url": "https://libertycity.net/files/gta-6/252375-vicenights-v0-33-immersion-realism.html",
+      "name": "ViceNights v0.33 — Immersion & Realism Update (PS5)",
+      "description": "Download ViceNights v0.33 — Immersion & Realism Update (PS5) for GTA 6. ViceNights is an open-source gameplay modification that restores classic nighttime NPC encounters. Characters can approach the player with invitations, temporarily become passengers, and interact through in-game payments, cinematic camera work an...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/7388b6f9f0db18036434e2966dfcf1f3.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/3497c37e1eacc15711cbc80c45236297.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/713d6ba415b67327f66080eeac0b4c5a.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/e6c6a744ff70b90d1bc851358307bfc9.webp"
+      ],
+      "notes": [
+        "ViceNights is an open-source gameplay modification that restores classic nighttime NPC encounters. Characters can approach the player with invitations, temporarily become passengers, and interact through in-game payments, cinematic camera work and configurable vehicle movement. Designed for mature audiences and offline Story Mode only.",
+        "What's New in v0.33:",
+        "Vehicle Influence:",
+        "Executive sedans increase the NPC acceptance chance by 10 percentage points;",
+        "Luxury SUVs increase it by 15 points;",
+        "Sports cars increase it by 20 points;",
+        "Supercars increase it by 30 points;",
+        "Industrial and commercial vehicles reduce it by 15 points;",
+        "Heavily damaged vehicles receive an additional 25-point penalty;",
+        "The default base acceptance chance is 40%;",
+        "Base values of 0% and 100% override all modifiers;",
+        "Vehicle Influence can be disabled.",
+        "Smart Privacy:",
+        "Passengers react to their surroundings, including nearby pedestrians, police, moving traffic and visibility;",
+        "If a location is too exposed, find a more private spot before confirming the interaction;",
+        "No payment is charged while confirmation is blocked;",
+        "Smart Privacy can be disabled independently.",
+        "Redesigned Menu:",
+        "Enable/Disable;",
+        "Duration;",
+        "Price;",
+        "Car Influence;",
+        "Smart Privacy;",
+        "Car Sway;",
+        "Settings.",
+        "The Settings section includes Spawn Passenger, Base Acceptance Chance, Language and Restore Defaults. The menu displays the vehicle category, active modifiers, damage penalty and final acceptance chance in real time, using color-coded indicators.",
+        "Improved NPC Detection:",
+        "Expanded group scanning;",
+        "Better temporary companion management;",
+        "Additional NPC detection attempts;",
+        "Improved character selection in crowded areas;",
+        "New notifications explain unsuitable locations, traffic, police presence and unavailable NPCs;",
+        "All new features and notifications are available in English, Brazilian Portuguese and Spanish."
+      ],
+      "requirements": [
+        "PlayStation 5;",
+        "GTA 6 offline Story Mode;",
+        "VIModLoader;",
+        "VISE.",
+        "Reference setup: PS5 firmware 14.42, game version 01.003.001 and VIModLoader Beta 0.36. Other combinations have not been fully verified.",
+        "Installation and Update:",
+        "Back up your saves and close the game;",
+        "Make sure VIModLoader and VISE are installed;",
+        "Extract the v0.33 ZIP and copy ViceNights.asi to /data/GTAVI-MODS/VISE/plugins/ or /user/data/GTAVI-MODS/VISE/plugins/, replacing the previous version;",
+        "No additional files or dependencies are required."
+      ],
+      "controls": [
+        "L1 + D-Pad Right — open the mod menu.",
+        "Important:",
+        "Eligible vehicles include cars, SUVs, vans, pickups and trucks with an available passenger seat;",
+        "Motorcycles, boats, jet skis and aircraft are excluded;",
+        "Custom character animations are not included;",
+        "The mod is intended for mature audiences and offline gameplay only;",
+        "The attached gameplay showcase is from a previous release.",
+        "Author: PedroModz (yDarkJS). Open-source project under the GPL-3.0 license. Full changelog, source code and credits: https://github.com/yDarkJS/ViceNights/releases/tag/v0.33",
+        "Explore Leonida after dark, choose your ride and pay attention to your surroundings!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? Allowed only with the author's attribution Is it allowed to create paid mods using the developments, components, or assets presented in this file? Allowed only with the author's attribution Is it allowed to edit or update the file and upload its updated versions separately? Allowed only with the author's attribution Is it allowed to convert the file for use in other games? Allowed only with the author's attribution Is it allowed to use the developments, components, or assets presented in this file to create your own files? Allowed only with the author's attribution Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
+      "id": "252174",
+      "url": "https://libertycity.net/files/gta-6/252174-peugeot-208-gt-2023-facelift.html",
+      "name": "Peugeot 208 GT 2023 Facelift",
+      "description": "Download Peugeot 208 GT 2023 Facelift for GTA 6. Peugeot 208 GT 2023 Facelift for GTA 6 This mod replaces the Declasse Akane with the facelifted 2023 Peugeot 208 GT. The car features the distinctive claw-style lighting, three-module headlights and redesigned front grille. Features: Rear lights ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/peugeot-208-gt-2023_1798724242_63427.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/peugeot-208-gt-2023_1798724242_47873.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/peugeot-208-gt-2023_1798724242_897144.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2026-12/peugeot-208-gt-2023_1798724242_310929.webp"
+      ],
+      "notes": [
+        "Peugeot 208 GT 2023 Facelift for GTA 6",
+        "This mod replaces the Declasse Akane with the facelifted 2023 Peugeot 208 GT. The car features the distinctive claw-style lighting, three-module headlights and redesigned front grille."
+      ],
+      "features": [
+        "Rear lights with three full-width light bars on each side, which become thicker when braking;",
+        "Custom wheels and front and rear license plates;",
+        "Detailed interior featuring the game's original instrument cluster and centre screen;",
+        "Opening tailgate hinged at the roof, with a fully finished inner side;",
+        "Detailed engine bay;",
+        "Vehicle body damage;",
+        "Three levels of detail (LODs);",
+        "Driving behaviour and sound matching the original Declasse Akane."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1;",
+        "VISE 1.2.0 or newer."
+      ],
+      "installation": [
+        "Close the game;",
+        "Copy the mods and scripts folders from the archive into your VISE folder, the one containing vise_core.dll;",
+        "Launch the game and spawn a Declasse Akane.",
+        "Updating from version 1.0 to 1.1: copy the new files over the old ones.",
+        "Important:",
+        "The separate lights file has not yet been tested in-game. If the lights look incorrect, please report the issue in the comments;",
+        "All screenshots were taken in-game.",
+        "Author: Handsome Jax. Based on the \"2021 Peugeot 208\" model by tonielpro520 (Sketchfab), licensed under CC BY 4.0 and modified. The original model link is included in CREDITS.txt inside the archive.",
+        "Cruise through Leonida in a stylish French hatchback!",
+        "Permissions and distribution rules The author answered the following questions upon publication. By downloading the file, you agree to abide by these rules. Is it allowed to reupload the file to other websites / platforms / services? No Is it allowed to create paid mods using the developments, components, or assets presented in this file? Under no circumstances Is it allowed to edit or update the file and upload its updated versions separately? Only after receiving the author's permission Is it allowed to convert the file for use in other games? Under no circumstances Is it allowed to use the developments, components, or assets presented in this file to create your own files? Only after receiving the author's permission Are there any developments from other people in this file for which the author has permissions, but which cannot be distributed without the consent of their authors? No"
+      ]
+    },
+    {
       "id": "252445",
       "url": "https://libertycity.net/files/gta-6/252445-viui-pack-survival-cross-cross-weapon.html",
       "name": "VIUI Pack — Survival Cross: Cross Weapon Selector and Corner HUD",
