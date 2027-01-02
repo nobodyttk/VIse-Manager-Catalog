@@ -1,6 +1,85 @@
 {
   "rows": [
     {
+      "id": "252445",
+      "url": "https://libertycity.net/files/gta-6/252445-viui-pack-survival-cross-cross-weapon.html",
+      "name": "VIUI Pack — Survival Cross: Cross Weapon Selector and Corner HUD",
+      "description": "Download VIUI Pack — Survival Cross: Cross Weapon Selector and Corner HUD for GTA 6. VIUI Pack — Survival Cross is an add-on pack for VIUI , the keyboard-and-mouse interface for GTA 6 (GTA VI) on the Linux runner PengVIn. It swaps the weapon wheel for a minimalist shoulder-anchored cross selector and adds a segmented corner HUD. ...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/viui-pack-survival-cross-cross-weapon_1798870194_476914.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/viui-pack-survival-cross-cross-weapon_1798870194_938213.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/viui-pack-survival-cross-cross-weapon_1798870194_907596.webp"
+      ],
+      "notes": [
+        "VIUI Pack — Survival Cross is an add-on pack for VIUI , the keyboard-and-mouse interface for GTA 6 (GTA VI) on the Linux runner PengVIn. It swaps the weapon wheel for a minimalist shoulder-anchored cross selector and adds a segmented corner HUD. VIUI's built-in menus and radio interface stay untouched."
+      ],
+      "features": [
+        "Cross selector for weapons, items and the vehicle trunk, anchored at the character's shoulder instead of a round wheel.",
+        "Segmented corner HUD .",
+        "Two icon styles: monochrome white silhouettes or the game's full-color native icons, switched live without reloading.",
+        "A muted grey-green theme: bracket-style minimap frame, wanted stars and subdued backgrounds.",
+        "Hot reload: edit packs/survival-cross/ui.luau, theme.toml or the images in assets, and VIUI picks up the changes without restarting the game."
+      ],
+      "requirements": [
+        "GTA 6 on the Linux runner PengVIn (x86_64 build, ABI 1.6).",
+        "VIUI installed and enabled."
+      ],
+      "installation": [
+        "Install and enable VIUI (~/.local/share/PengVIn/mods/viui/).",
+        "Extract the viui-pack-survival-cross/ folder from the archive into ~/.local/share/PengVIn/mods/ and make sure viui-pack-survival-cross/mod.toml says enabled = true.",
+        "In game, pick Survival Cross (survival-cross) in VIUI's Pause Command Center, in PengVIn Mod Options, or with mod.viui.pack survival-cross."
+      ],
+      "controls": [
+        "Switch icon style with Weapon Wheel: Color Native Icons in VIUI settings or with mod.viui.weapon icons mono|color|toggle.",
+        "There is no Windows build: the pack works only where VIUI works."
+      ],
+      "credits": [
+        "VIUI Pack — Survival Cross is a project by mraerozz (GPL-3.0-or-later license). Bundles the Noto Sans Condensed fonts (SIL OFL 1.1)."
+      ]
+    },
+    {
+      "id": "252444",
+      "url": "https://libertycity.net/files/gta-6/252444-native-dealership-buy-cars-right-in.html",
+      "name": "[NATIVE+] Dealership — Buy Cars Right in Leonida's Showrooms",
+      "description": "Download [NATIVE+] Dealership — Buy Cars Right in Leonida's Showrooms for GTA 6. [NATIVE+] Dealership is a GTA 6 (GTA VI) mod that opens Leonida&#039;s car showrooms for business: walk up to a car behind the glass, look it over, pay and drive away in that very car. It works in offline story mode on the PC build 1.0.2.1 through VIS...",
+      "images": [
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-dealership-buy-cars-right-in_1798870178_142037.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-dealership-buy-cars-right-in_1798870178_780078.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-dealership-buy-cars-right-in_1798870178_123741.webp",
+        "https://files.libertycity.net/download/gta6_diff/thumbs/2027-01/native-dealership-buy-cars-right-in_1798870178_116345.webp"
+      ],
+      "notes": [
+        "[NATIVE+] Dealership is a GTA 6 (GTA VI) mod that opens Leonida's car showrooms for business: walk up to a car behind the glass, look it over, pay and drive away in that very car. It works in offline story mode on the PC build 1.0.2.1 through VISE and ViceHook. There is no mod menu: everything happens in the world, and the cards, buttons, sounds and map icons follow the game's own interface."
+      ],
+      "features": [
+        "Nine showrooms : Status Auto Imports, Marlin Motors, Sunrise Premium Autos, Übermacht, Vapid, Gallivanter, Karin, Coil and Fontana Motorsports.",
+        "Each showroom has its own animated sign that appears every time you come in.",
+        "Walk up to an empty car and hold Inspect: a free camera circles the car and a WAiNK-style card shows the model, price, type and buyer. Cars in the way turn see-through and walls don't block the view.",
+        "Pay from BuckMe or in cash, at the price the game itself gives the car.",
+        "Get behind the wheel and the car is registered to Lucia or Jason; order it later in Scooter Bros.",
+        "Cars from podiums and halls are brought to the nearest road after purchase; locks, the engine block and the dealer's stickers are removed.",
+        "Showrooms get proper map icons and a map section of their own.",
+        "Your character rests nearby while you look at the car.",
+        "The mod follows the game's language and units (km/h or mph). 13 languages: English, Russian, French, German, Italian, Spanish (plus Mexican Spanish), Portuguese, Polish, Japanese, Korean, Traditional and Simplified Chinese.",
+        "Keyboard and gamepad, wide screens supported."
+      ],
+      "requirements": [
+        "GTA 6 build 1.0.2.1, offline story mode only.",
+        "VISE 1.1.0 with its scripts (scripts\\lib must contain ui_kit_draw.luau and game_ui.luau); ViceHook comes with VISE.",
+        "The author has only tried the mod on VODKA Continued 1.1.5. Kerosene is not needed."
+      ],
+      "installation": [
+        "Close the game and back up your saves.",
+        "Copy the plugins and scripts folders from the archive's game folder into the game folder that contains ViceHook.dll.",
+        "Start the game — the mod is active right away.",
+        "Settings live in plugins\\Dealership\\settings.txt, created on first start (1 = on, 0 = off); restart the game after a change. To remove: set enabled=0, start the game once and close it, then delete plugins\\Dealership.asi, the plugins\\Dealership folder and every dealership_* file in scripts, scripts\\lib and scripts\\media.",
+        "Good to know: the car you register replaces your character's current personal car. Don't load a save until the registration message appears. Translations were not checked by native speakers, and the author's English notes say version 2.9.0 has not been tested in game yet."
+      ],
+      "credits": [
+        "[NATIVE+] Dealership is a project by NATIVEplus (CC BY 4.0 license)."
+      ]
+    },
+    {
       "id": "252369",
       "url": "https://libertycity.net/files/gta-6/252369-plugvice-free-gta-vi-mod-manager.html",
       "name": "PlugVice - Free GTA VI Mod Manager",
